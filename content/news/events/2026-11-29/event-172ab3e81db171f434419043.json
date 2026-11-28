@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-172ab3e81db171f434419043",
+  "title": "机器之心报道白泽通境两轮融资近亿元，聚焦机器人“大脑”",
+  "firstSeen": "2026-11-29",
+  "editionDate": "2026-11-29",
+  "occurrences": [
+    {
+      "id": "occ-172ab3e81db171f434419043",
+      "fact": {
+        "subject": "白泽通境",
+        "action": "报道公司两轮融资及机器人世界模型业务",
+        "object": "种子轮和种子加轮融资与具身智能方案",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-29",
+      "reports": [
+        {
+          "ref": "2026-11-29/2026-11-29-baiz-robot-brain-financing-report",
+          "itemId": "2026-11-29-baiz-robot-brain-financing-report",
+          "editionDate": "2026-11-29",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076822&idx=1&sn=5fd55da9ad7ea848921603193d83e63f",
+          "source": "wechat-jiqizhixin",
+          "owner": "机器之心",
+          "role": "observer",
+          "publishedAt": "2026-11-28T12:00:00+08:00",
+          "title": "机器之心报道白泽通境两轮融资近亿元，聚焦机器人“大脑”"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-29"
+}

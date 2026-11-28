@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-11-29-silicon-star-glm54-independent-test",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635941&idx=1&sn=8832c7cfa2fd48fad7e71865ef5384df",
+  "publishedAt": "2026-11-28T11:20:00+08:00",
+  "fact": {
+    "subject": "硅星人Pro",
+    "action": "发表GLM-5.4网页与动画任务实测",
+    "object": "GLM-5.4生成三维网页等任务的表现",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "硅星人Pro",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7e3e4337d7cd4666abe1eac13570e58a4e1ac265d881f95b9a6a050ea9c42e1c",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635941&idx=1&sn=8832c7cfa2fd48fad7e71865ef5384df",
+    "originalPublishedAt": "2026-11-28T11:20:00+08:00",
+    "checkedAt": "2026-11-28T23:37:12.642Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7e3e4337d7cd4666abe1eac13570e58a4e1ac265d881f95b9a6a050ea9c42e1c",
+      "kind": "fact",
+      "quote": "GLM-5.4 首跑在 704.5 秒结束，5 次重试，未写出 HTML。按原题复跑时，第一份 HTML 因 JavaScript 变量重复声明而停在解析阶段。"
+    }
+  ],
+  "title": "实测 GLM-5.4 ｜ Loop Transformer 的确有一套，“雷霆大思考”但收益明显",
+  "source": "wechat-silicon-star",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-28T10:54:20.164Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "硅星人Pro"
+  ],
+  "summary": "硅星人对GLM-5.4开展三维网页与Blender动画等任务测试，记录网页任务首跑未写出HTML、复跑出现脚本错误及后续修复过程；该实测不等同于系统性基准。",
+  "investorNote": "模型比较要同时观察首跑成功率、重试次数、总耗时和人工介入，单次最终画面不能代表稳定性。",
+  "displayTitle": "硅星人实测GLM-5.4：复杂网页生成首跑失败，后续仍需修复",
+  "narrative": "硅星人对GLM-5.4进行三维网页和Blender动画任务实测：在一个网页任务中，模型首跑经过约704.5秒和5次重试仍未写出HTML，复跑后又遇到JavaScript变量重复等错误。报道记录了后续修复和效果观察，但样本有限，不能据此推断模型整体排名。对应用采购来说，首跑成功率、修复次数和端到端耗时，与最终演示效果同样重要。",
+  "score": 0.65,
+  "duplicateOf": null,
+  "clusterId": "event-c37cfb8ba1344a2054d3a017",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周现有事件中的主体、对象和报道动作不同。"
+  },
+  "eventId": "event-c37cfb8ba1344a2054d3a017",
+  "occurrenceId": "occ-c37cfb8ba1344a2054d3a017",
+  "relatedItems": []
+}

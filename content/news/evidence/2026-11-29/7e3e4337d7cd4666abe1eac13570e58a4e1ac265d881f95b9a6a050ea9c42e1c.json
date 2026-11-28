@@ -1,0 +1,13 @@
+{
+  "snapshotId": "7e3e4337d7cd4666abe1eac13570e58a4e1ac265d881f95b9a6a050ea9c42e1c",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635941&idx=1&sn=8832c7cfa2fd48fad7e71865ef5384df",
+  "publishedAt": "2026-11-28T11:20:00+08:00",
+  "publishedAtQuote": "2026-11-28 11:20",
+  "retrievedAt": "2026-11-28T23:37:12.642Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/c62ceda9eed269d851802bdbc5f33c4fabbf7462.xml",
+  "contentHash": "58f5548b0e8b852a79f6776a0a6c160eec0c1b4e88d4dcab89cd305321a54e8f",
+  "quotations": [
+    "GLM-5.4 首跑在 704.5 秒结束，5 次重试，未写出 HTML。按原题复跑时，第一份 HTML 因 JavaScript 变量重复声明而停在解析阶段。"
+  ]
+}

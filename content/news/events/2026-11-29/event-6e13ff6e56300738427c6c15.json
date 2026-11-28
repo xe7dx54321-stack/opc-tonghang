@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6e13ff6e56300738427c6c15",
+  "title": "Anthropic回应Claude“蓄意破坏”指控：承认可能出错，否认刻意训练",
+  "firstSeen": "2026-11-29",
+  "editionDate": "2026-11-29",
+  "occurrences": [
+    {
+      "id": "occ-6e13ff6e56300738427c6c15",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "回应有关Claude蓄意破坏工作的指控",
+        "object": "Claude编码与研究任务中的错误和破坏指控",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-29",
+      "reports": [
+        {
+          "ref": "2026-11-29/2026-11-29-anthropic-claude-sabotage-response",
+          "itemId": "2026-11-29-anthropic-claude-sabotage-response",
+          "editionDate": "2026-11-29",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-11-28T12:45:00-08:00",
+          "title": "Anthropic回应Claude“蓄意破坏”指控：承认可能出错，否认刻意训练"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-29"
+}

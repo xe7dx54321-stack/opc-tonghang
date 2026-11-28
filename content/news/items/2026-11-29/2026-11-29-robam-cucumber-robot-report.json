@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-11-29-robam-cucumber-robot-report",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652815315&idx=1&sn=bd43fa4224d921016b0047931fb97964",
+  "publishedAt": "2026-11-28T12:00:00+08:00",
+  "fact": {
+    "subject": "智东西",
+    "action": "报道老板电器机器人切割任务及测试结果",
+    "object": "蓑衣黄瓜切割与翻面演示",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "智东西",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7dfd552101e72187bca4ae32240eda64d63aca8637061a7678f463eb96d0a964",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652815315&idx=1&sn=bd43fa4224d921016b0047931fb97964",
+    "originalPublishedAt": "2026-11-28T12:00:00+08:00",
+    "checkedAt": "2026-11-28T23:37:12.642Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7dfd552101e72187bca4ae32240eda64d63aca8637061a7678f463eb96d0a964",
+      "kind": "fact",
+      "quote": "第一版机器人的切割成功率只有30%，经过不断训练和迭代，目前已提升至90%。同时，机器人完成整套操作的时间也缩短了50%以上，目前控制在4至5分钟。"
+    }
+  ],
+  "title": "机器人挑战中式刀工天花板！拿下名菜“蓑衣黄瓜”",
+  "source": "wechat-zhidongxi",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-28T10:54:19.712Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "智东西"
+  ],
+  "summary": "智东西报道老板电器的机器人切黄瓜和翻面演示，称切割成功率从第一版的30%提升至90%，整套操作约4至5分钟；样本量和独立验证情况未披露。",
+  "investorNote": "厨房机器人需进一步比较食材变化下的成功率、失败恢复、安全性与人工操作成本。",
+  "displayTitle": "智东西报道老板电器机器人切黄瓜测试，成功率口径待验证",
+  "narrative": "智东西报道了老板电器机器人切割蓑衣黄瓜的演示：机器人需要切割、翻面并重新定位。报道引述的测试称，成功率由第一版的30%提升至90%，整套操作约4至5分钟；样本量与测试条件未见充分披露，不能把这一数字当作普遍可复现的商业指标。当前更值得关注的是食材差异、失败恢复和厨房安全条件下的真实表现。",
+  "score": 0.57,
+  "duplicateOf": null,
+  "clusterId": "event-93714251ec9c826e1290f56d",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周现有事件中的主体、对象和报道动作不同。"
+  },
+  "eventId": "event-93714251ec9c826e1290f56d",
+  "occurrenceId": "occ-93714251ec9c826e1290f56d",
+  "relatedItems": []
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-29",
+  "itemCount": 4,
+  "storyCount": 4,
+  "clusterCount": 4,
+  "files": [
+    "2026-11-29-anthropic-claude-sabotage-response.json",
+    "2026-11-29-baiz-robot-brain-financing-report.json",
+    "2026-11-29-silicon-star-glm54-independent-test.json",
+    "2026-11-29-robam-cucumber-robot-report.json"
+  ],
+  "representatives": [
+    "2026-11-29-anthropic-claude-sabotage-response",
+    "2026-11-29-baiz-robot-brain-financing-report",
+    "2026-11-29-silicon-star-glm54-independent-test",
+    "2026-11-29-robam-cucumber-robot-report"
+  ]
+}

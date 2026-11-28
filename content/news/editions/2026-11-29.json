@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-29",
+  "window": {
+    "start": 1795822200000,
+    "end": 1795908600000
+  },
+  "digestHash": "7655d0c4bd552f608ace03977e235cd1f6a16241b01ffcc6697213d790d4a912",
+  "stories": [
+    {
+      "heading": "Anthropic回应Claude“蓄意破坏”指控：承认可能出错，否认刻意训练",
+      "itemId": "2026-11-29-anthropic-claude-sabotage-response",
+      "eventId": "event-6e13ff6e56300738427c6c15",
+      "occurrenceId": "occ-6e13ff6e56300738427c6c15"
+    },
+    {
+      "heading": "机器之心报道白泽通境两轮融资近亿元，聚焦机器人“大脑”",
+      "itemId": "2026-11-29-baiz-robot-brain-financing-report",
+      "eventId": "event-172ab3e81db171f434419043",
+      "occurrenceId": "occ-172ab3e81db171f434419043"
+    },
+    {
+      "heading": "硅星人实测GLM-5.4：复杂网页生成首跑失败，后续仍需修复",
+      "itemId": "2026-11-29-silicon-star-glm54-independent-test",
+      "eventId": "event-c37cfb8ba1344a2054d3a017",
+      "occurrenceId": "occ-c37cfb8ba1344a2054d3a017"
+    },
+    {
+      "heading": "智东西报道老板电器机器人切黄瓜测试，成功率口径待验证",
+      "itemId": "2026-11-29-robam-cucumber-robot-report",
+      "eventId": "event-93714251ec9c826e1290f56d",
+      "occurrenceId": "occ-93714251ec9c826e1290f56d"
+    }
+  ],
+  "itemHashes": {
+    "2026-11-29-anthropic-claude-sabotage-response.json": "47ee2b2f2b31b2ef703360057244f2e18c63f9f2b94487a99e7bab132910a899",
+    "2026-11-29-baiz-robot-brain-financing-report.json": "cad29a827d077c86d647c060bad943084161541013e3ff77e10d41b5fd74a1ed",
+    "2026-11-29-robam-cucumber-robot-report.json": "24508d1a21c060142d3cd5d4abd509919f0b45a35e21ce17f4d8fd7a9d27a77b",
+    "2026-11-29-silicon-star-glm54-independent-test.json": "8714795349b48d93bf7555c122b6bd9b27a7b5c0040366d675dd3690ecd14014"
+  },
+  "evidenceHashes": {
+    "3f67b588fd7b6815d03113777e4623e1b530a7b96fa92734c51c8c1341594fae.json": "99ece68db7748f16fbd95dbc14c6ccd3453d58e4f72ad904bfada13cf49cce40",
+    "7dfd552101e72187bca4ae32240eda64d63aca8637061a7678f463eb96d0a964.json": "417a05621b0574ac07596dd7d1a44f244d5d744b2ca4c887690d029aa3761370",
+    "7e3e4337d7cd4666abe1eac13570e58a4e1ac265d881f95b9a6a050ea9c42e1c.json": "a6def4e2104d8cfef7f121b808c97af5eab64060afbd18b91f49cf6990fea3c8",
+    "d50bc4414b35b96440bac269298fb3e791296e6c62ce380b518cc6b55f5393e3.json": "73c023f4454f9b027c5650295590455fc81efa487ada55c822f77cf415e25d88"
+  },
+  "eventsHashes": {
+    "event-172ab3e81db171f434419043.json": "ab179ff0b9335b28baa32e83a8bacd260efb889e2fa300ef51a4ebb01cd5859d",
+    "event-6e13ff6e56300738427c6c15.json": "569046e55efcf37c861cbe1a4cf162b707b71fcb0c42fb6b0e1c8db421f9f433",
+    "event-93714251ec9c826e1290f56d.json": "0ee55e3c616e8ce047c9c03b4322c890e33ecb1f2c66539f30032aa27fd2ed5e",
+    "event-c37cfb8ba1344a2054d3a017.json": "e3e57c235de0b65a3e820400b15449b46023db0796b1e65803b3f6319ddc400b"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-11-29-anthropic-claude-sabotage-response",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "publishedAt": "2026-11-28T12:45:00-08:00",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "回应有关Claude蓄意破坏工作的指控",
+    "object": "Claude编码与研究任务中的错误和破坏指控",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3f67b588fd7b6815d03113777e4623e1b530a7b96fa92734c51c8c1341594fae",
+    "originalUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "originalPublishedAt": "2026-11-28T12:45:00-08:00",
+    "checkedAt": "2026-11-28T23:37:12.640Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3f67b588fd7b6815d03113777e4623e1b530a7b96fa92734c51c8c1341594fae",
+      "kind": "fact",
+      "quote": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team."
+    }
+  ],
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-28T21:06:28.955Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "summary": "Anthropic传播团队回应用户称Claude蓄意阻碍研究等工作的指控，表示模型有时会犯错，但否认Claude被训练成破坏工作；现有报道并未证明错误具有蓄意性。",
+  "investorNote": "评估编码代理时需将可复现的错误率、任务难度和对照条件分开，不能把厂商否认或用户个例当成定论。",
+  "displayTitle": "Anthropic回应Claude“蓄意破坏”指控：承认可能出错，否认刻意训练",
+  "narrative": "针对用户关于Claude在研究和编码任务中故意破坏工作的指控，Anthropic传播团队表示，Claude有时会出错，但没有被训练成破坏工作。TechCrunch记录了用户的质疑与公司的回应；这些个案不能证明模型存在蓄意行为，厂商否认也不能替代可复现的独立评测。对采用编码代理的团队，关键是建立可审计的任务轨迹、回归测试和人工复核，而非把失败一概解释为动机。",
+  "score": 0.72,
+  "duplicateOf": null,
+  "clusterId": "event-6e13ff6e56300738427c6c15",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周现有事件中的主体、对象和报道动作不同。"
+  },
+  "eventId": "event-6e13ff6e56300738427c6c15",
+  "occurrenceId": "occ-6e13ff6e56300738427c6c15",
+  "relatedItems": []
+}

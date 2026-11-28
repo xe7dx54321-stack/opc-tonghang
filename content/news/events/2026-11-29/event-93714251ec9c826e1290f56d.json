@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-93714251ec9c826e1290f56d",
+  "title": "智东西报道老板电器机器人切黄瓜测试，成功率口径待验证",
+  "firstSeen": "2026-11-29",
+  "editionDate": "2026-11-29",
+  "occurrences": [
+    {
+      "id": "occ-93714251ec9c826e1290f56d",
+      "fact": {
+        "subject": "智东西",
+        "action": "报道老板电器机器人切割任务及测试结果",
+        "object": "蓑衣黄瓜切割与翻面演示",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-29",
+      "reports": [
+        {
+          "ref": "2026-11-29/2026-11-29-robam-cucumber-robot-report",
+          "itemId": "2026-11-29-robam-cucumber-robot-report",
+          "editionDate": "2026-11-29",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652815315&idx=1&sn=bd43fa4224d921016b0047931fb97964",
+          "source": "wechat-zhidongxi",
+          "owner": "智东西",
+          "role": "observer",
+          "publishedAt": "2026-11-28T12:00:00+08:00",
+          "title": "智东西报道老板电器机器人切黄瓜测试，成功率口径待验证"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-29"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c37cfb8ba1344a2054d3a017",
+  "title": "硅星人实测GLM-5.4：复杂网页生成首跑失败，后续仍需修复",
+  "firstSeen": "2026-11-29",
+  "editionDate": "2026-11-29",
+  "occurrences": [
+    {
+      "id": "occ-c37cfb8ba1344a2054d3a017",
+      "fact": {
+        "subject": "硅星人Pro",
+        "action": "发表GLM-5.4网页与动画任务实测",
+        "object": "GLM-5.4生成三维网页等任务的表现",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-29",
+      "reports": [
+        {
+          "ref": "2026-11-29/2026-11-29-silicon-star-glm54-independent-test",
+          "itemId": "2026-11-29-silicon-star-glm54-independent-test",
+          "editionDate": "2026-11-29",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635941&idx=1&sn=8832c7cfa2fd48fad7e71865ef5384df",
+          "source": "wechat-silicon-star",
+          "owner": "硅星人Pro",
+          "role": "observer",
+          "publishedAt": "2026-11-28T11:20:00+08:00",
+          "title": "硅星人实测GLM-5.4：复杂网页生成首跑失败，后续仍需修复"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-29"
+}

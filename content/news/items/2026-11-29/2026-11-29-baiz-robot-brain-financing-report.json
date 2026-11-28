@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-11-29-baiz-robot-brain-financing-report",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076822&idx=1&sn=5fd55da9ad7ea848921603193d83e63f",
+  "publishedAt": "2026-11-28T12:00:00+08:00",
+  "fact": {
+    "subject": "白泽通境",
+    "action": "报道公司两轮融资及机器人世界模型业务",
+    "object": "种子轮和种子加轮融资与具身智能方案",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "机器之心",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d50bc4414b35b96440bac269298fb3e791296e6c62ce380b518cc6b55f5393e3",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076822&idx=1&sn=5fd55da9ad7ea848921603193d83e63f",
+    "originalPublishedAt": "2026-11-28T12:00:00+08:00",
+    "checkedAt": "2026-11-28T23:37:12.641Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "d50bc4414b35b96440bac269298fb3e791296e6c62ce380b518cc6b55f5393e3",
+      "kind": "fact",
+      "quote": "成立四个月，它连融种子轮与种子加轮，合计近亿元，股东包括中芯聚源、国华、合肥创投、爱时带 、 科大校友企业 伏日曦、正德、 福迪等产业资本与当地国资。"
+    }
+  ],
+  "title": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿",
+  "source": "wechat-jiqizhixin",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-28T10:23:43.942Z",
+  "topic": [
+    "embodied-ai",
+    "ai"
+  ],
+  "entities": [
+    "白泽通境"
+  ],
+  "summary": "机器之心报道，白泽通境在四个月内完成种子轮和种子加轮，合计近亿元；公司以具身世界模型和端侧推理引擎为核心，探索工业场景应用。报道未明确两轮交割日期。",
+  "investorNote": "应重点核查机器人场景的付费客户、部署频率、模型迁移成本及软硬一体方案的单位经济性。",
+  "displayTitle": "机器之心报道白泽通境两轮融资近亿元，聚焦机器人“大脑”",
+  "narrative": "机器之心报道，白泽通境在四个月内完成种子轮和种子加轮，合计近亿元；公司不做机器人本体，而是围绕具身世界模型、端侧推理和计算终端提供机器人“大脑”方案。文章未明确融资交割日期，因此不能将两轮交易写成当天发生。公司披露的工业巡操演示提供了观察方向，但实际商业化仍要看跨本体适配、客户付费和可复制部署的成本。",
+  "score": 0.71,
+  "duplicateOf": null,
+  "clusterId": "event-172ab3e81db171f434419043",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周现有事件中的主体、对象和报道动作不同。"
+  },
+  "eventId": "event-172ab3e81db171f434419043",
+  "occurrenceId": "occ-172ab3e81db171f434419043",
+  "relatedItems": []
+}

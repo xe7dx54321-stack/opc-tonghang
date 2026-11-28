@@ -1,0 +1,12 @@
+{
+  "snapshotId": "3f67b588fd7b6815d03113777e4623e1b530a7b96fa92734c51c8c1341594fae",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "publishedAt": "2026-11-28T12:45:00-08:00",
+  "publishedAtQuote": "2026-11-28T12:45:00-08:00",
+  "retrievedAt": "2026-11-28T23:37:12.640Z",
+  "method": "agent-tool",
+  "contentHash": "ba02eeb200d46cf4fbc0dc839edf7d32b17442ccc24315eac9fcd030f16c5cfe",
+  "quotations": [
+    "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team."
+  ]
+}
