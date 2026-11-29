@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-312eacbde11d4957091f3d39",
+  "title": "印度 AI 编程平台 Rocket 宣布年底关闭，提醒用户导出数据",
+  "firstSeen": "2026-11-30",
+  "editionDate": "2026-11-30",
+  "occurrences": [
+    {
+      "id": "occ-312eacbde11d4957091f3d39",
+      "fact": {
+        "subject": "Rocket",
+        "action": "通知用户关闭平台",
+        "object": "AI 编程平台 Rocket",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-30",
+      "reports": [
+        {
+          "ref": "2026-11-30/2026-11-30-rocket-shutdown",
+          "itemId": "2026-11-30-rocket-shutdown",
+          "editionDate": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-11-29T15:36:00+00:00",
+          "title": "印度 AI 编程平台 Rocket 宣布年底关闭，提醒用户导出数据"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-30"
+}

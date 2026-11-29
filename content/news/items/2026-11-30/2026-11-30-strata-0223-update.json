@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-11-30-strata-0223-update",
+  "url": "https://www.appinn.com/strata-0-2-23/",
+  "publishedAt": "2026-11-29T16:19:18+08:00",
+  "fact": {
+    "subject": "Strata",
+    "action": "更新至 0.2.23",
+    "object": "本地推理工具及 Inkling-2-Mini 支持",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "小众软件",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0953e1285970432a781838bf414b1578b47c791080ea2b29a4f9fb2c384df3d1",
+    "originalUrl": "https://www.appinn.com/strata-0-2-23/",
+    "originalPublishedAt": "2026-11-29T16:19:18+08:00",
+    "checkedAt": "2026-11-29T23:34:51.494Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "0953e1285970432a781838bf414b1578b47c791080ea2b29a4f9fb2c384df3d1",
+      "kind": "fact",
+      "quote": "最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。"
+    },
+    {
+      "snapshotId": "0953e1285970432a781838bf414b1578b47c791080ea2b29a4f9fb2c384df3d1",
+      "kind": "condition",
+      "quote": "为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。"
+    }
+  ],
+  "title": "Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存",
+  "displayTitle": "Strata 更新本地推理工具，增加 Inkling-2-Mini 量化支持",
+  "source": "web-search",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Strata",
+    "Inkling-2-Mini"
+  ],
+  "summary": "小众软件报道，Strata 0.2.23 更新本地推理工具，新增 Inkling-2-Mini 的两种 GGUF 量化版本，并更新相关推理引擎。不同精度与硬件组合的性能仍需独立验证。",
+  "investorNote": "本地推理工具的价值在于降低部署摩擦，但应比较具体硬件、量化精度和可复现速度。",
+  "narrative": "据小众软件报道，Strata 0.2.23 更新了本地推理工具，为 Inkling-2-Mini 增加两种 GGUF 量化版本，并调整相关推理引擎。量化使较小显存设备有机会运行模型，但速度和效果依赖显卡、精度与任务；报道中的跨模型性能比较不应直接视为独立基准结论。对本地部署产品来说，能否把模型适配、资源占用和实际任务质量稳定结合，比单独宣称支持某个模型更重要。",
+  "score": 0.61,
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-29T23:30:36.184Z",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周已存事件相比，主体、具体动作与对象均不构成已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-7572d98c64378d9fc3317dd1",
+  "occurrenceId": "occ-7572d98c64378d9fc3317dd1",
+  "clusterId": "event-7572d98c64378d9fc3317dd1",
+  "duplicateOf": null,
+  "relatedItems": []
+}

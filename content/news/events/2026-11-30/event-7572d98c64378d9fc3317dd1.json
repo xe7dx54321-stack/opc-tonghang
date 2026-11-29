@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7572d98c64378d9fc3317dd1",
+  "title": "Strata 更新本地推理工具，增加 Inkling-2-Mini 量化支持",
+  "firstSeen": "2026-11-30",
+  "editionDate": "2026-11-30",
+  "occurrences": [
+    {
+      "id": "occ-7572d98c64378d9fc3317dd1",
+      "fact": {
+        "subject": "Strata",
+        "action": "更新至 0.2.23",
+        "object": "本地推理工具及 Inkling-2-Mini 支持",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-30",
+      "reports": [
+        {
+          "ref": "2026-11-30/2026-11-30-strata-0223-update",
+          "itemId": "2026-11-30-strata-0223-update",
+          "editionDate": "2026-11-30",
+          "url": "https://www.appinn.com/strata-0-2-23/",
+          "source": "web-search",
+          "owner": "小众软件",
+          "role": "observer",
+          "publishedAt": "2026-11-29T16:19:18+08:00",
+          "title": "Strata 更新本地推理工具，增加 Inkling-2-Mini 量化支持"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-30"
+}

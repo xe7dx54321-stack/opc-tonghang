@@ -1,0 +1,13 @@
+{
+  "snapshotId": "0953e1285970432a781838bf414b1578b47c791080ea2b29a4f9fb2c384df3d1",
+  "url": "https://www.appinn.com/strata-0-2-23/",
+  "publishedAt": "2026-11-29T16:19:18+08:00",
+  "publishedAtQuote": "2026-11-29T16:19:18+08:00",
+  "retrievedAt": "2026-11-29T23:34:51.494Z",
+  "method": "agent-tool",
+  "contentHash": "6ccbe587874b66fa51b4416a8dcdf291b5d4140051d64a75f1f4db31e2bf0b5a",
+  "quotations": [
+    "最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。",
+    "为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。"
+  ]
+}

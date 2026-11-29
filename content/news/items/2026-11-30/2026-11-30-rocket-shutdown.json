@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-11-30-rocket-shutdown",
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "publishedAt": "2026-11-29T15:36:00+00:00",
+  "fact": {
+    "subject": "Rocket",
+    "action": "通知用户关闭平台",
+    "object": "AI 编程平台 Rocket",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "82807856f39b880199491301da21cb7f4863205ad9dd67e192a6f09ce6bd8925",
+    "originalUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "originalPublishedAt": "2026-11-29T15:36:00+00:00",
+    "checkedAt": "2026-11-29T23:34:51.442Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "82807856f39b880199491301da21cb7f4863205ad9dd67e192a6f09ce6bd8925",
+      "kind": "fact",
+      "quote": "In a notice emailed to its users, Rocket said it would shut down on December 31 and urged them to download their code and data before that date."
+    },
+    {
+      "snapshotId": "82807856f39b880199491301da21cb7f4863205ad9dd67e192a6f09ce6bd8925",
+      "kind": "condition",
+      "quote": "A Rocket spokesperson told TechCrunch that the decision to wind down came after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani in late September."
+    }
+  ],
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "displayTitle": "印度 AI 编程平台 Rocket 宣布年底关闭，提醒用户导出数据",
+  "source": "techcrunch-ai",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Rocket",
+    "Vishal Virani"
+  ],
+  "summary": "TechCrunch 报道，印度 AI 编程创业公司 Rocket 通知用户平台将于 12 月 31 日关闭，并提示提前下载代码和数据。公司发言人将关闭与一轮融资取消及创始人健康问题联系起来。",
+  "investorNote": "对 AI 开发工具而言，融资连续性和客户数据可迁移性，都是产品能力之外的关键风险。",
+  "narrative": "印度 AI 编程平台 Rocket 通知用户将于 12 月 31 日关闭，要求用户提前下载代码和数据。公司发言人称，CEO 健康问题发生后，投资者取消了原计划融资，公司当时仅剩数月资金。对开发者和投资人而言，这既是单一创业公司的融资风险，也提醒采购方评估代码与数据的退出能力；报道没有证明整个赛道需求下降。",
+  "score": 0.75,
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-29T23:30:36.184Z",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周已存事件相比，主体、具体动作与对象均不构成已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-312eacbde11d4957091f3d39",
+  "occurrenceId": "occ-312eacbde11d4957091f3d39",
+  "clusterId": "event-312eacbde11d4957091f3d39",
+  "duplicateOf": null,
+  "relatedItems": []
+}

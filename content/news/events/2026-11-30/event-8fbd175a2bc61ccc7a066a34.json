@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8fbd175a2bc61ccc7a066a34",
+  "title": "Stripe 数据显示黑五 AI 购物代理交易额创新高，但未公布规模",
+  "firstSeen": "2026-11-30",
+  "editionDate": "2026-11-30",
+  "occurrences": [
+    {
+      "id": "occ-8fbd175a2bc61ccc7a066a34",
+      "fact": {
+        "subject": "Stripe",
+        "action": "披露黑五 AI 购物代理交易数据",
+        "object": "Stripe 与 Link 交易趋势",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-11-30",
+      "reports": [
+        {
+          "ref": "2026-11-30/2026-11-30-stripe-agent-black-friday",
+          "itemId": "2026-11-30-stripe-agent-black-friday",
+          "editionDate": "2026-11-30",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "observer",
+          "publishedAt": "2026-11-29T11:12:57+00:00",
+          "title": "Stripe 数据显示黑五 AI 购物代理交易额创新高，但未公布规模"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-11-30"
+}
