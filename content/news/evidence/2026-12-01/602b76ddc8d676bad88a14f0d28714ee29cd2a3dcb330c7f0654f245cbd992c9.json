@@ -1,0 +1,13 @@
+{
+  "snapshotId": "602b76ddc8d676bad88a14f0d28714ee29cd2a3dcb330c7f0654f245cbd992c9",
+  "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "publishedAtQuote": "2026-11-30T00:00:00.000Z",
+  "retrievedAt": "2026-11-30T23:36:03.217Z",
+  "method": "agent-tool",
+  "contentHash": "0be244740db036e28cc1633f8afac17df4ccd175a5c59d3fc4d4ab52abc697cf",
+  "quotations": [
+    "CVE-2026-97631 is a remote code execution flaw in the TianoCore EDK II network-boot driver.",
+    "An unauthenticated attacker who can deliver a crafted ICMP error message to a machine while it boots over the network using PXE (the Preboot Execution Environment) can corrupt firmware memory and execute code in the pre-boot environment."
+  ]
+}

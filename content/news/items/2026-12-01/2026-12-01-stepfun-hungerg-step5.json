@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-stepfun-hungerg-step5",
+  "url": "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html",
+  "publishedAt": "2026-11-30T02:25:00.000Z",
+  "fact": {
+    "subject": "阶跃星辰",
+    "action": "认领匿名模型并预告",
+    "object": "HungerG 和 Step 5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9dd221b974d776ed6b2384f420d5dd16725b4513f1c2cbc288258903de66d202",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html",
+    "originalPublishedAt": "2026-11-30T02:25:00.000Z",
+    "checkedAt": "2026-11-30T23:36:03.225Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "9dd221b974d776ed6b2384f420d5dd16725b4513f1c2cbc288258903de66d202",
+      "kind": "fact",
+      "quote": "11 月 30 日，阶跃星辰官方发布一则预热视频，配文“HungerG, step into the light. Step 5 is coming.”，正式认领近期在海外开发者社区引发广泛关注的匿名模型 HungerG。"
+    }
+  ],
+  "title": "阶跃认领匿名模型 HungerG，印奇透露 Step 5 即将正式发布",
+  "displayTitle": "阶跃星辰认领 HungerG，预告 Step 5",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T04:42:07.458Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "阶跃星辰"
+  ],
+  "summary": "阶跃星辰认领匿名模型 HungerG，董事长称其为 Step 5 早期测试版本，并预告正式发布。",
+  "investorNote": "匿名试用热度可以产生发现机会，但价格、能力和开放范围仍需等正式发布。",
+  "narrative": "雷峰网报道，阶跃星辰 11 月 30 日认领此前以匿名形式供开发者测试的 HungerG，并预告 Step 5。董事长印奇称 HungerG 是 Step 5 的早期测试版本，与 Step 5 Preview 使用相同架构。这里的新信息是模型身份和后续发布预告，不是 Step 5 已经正式发布。 文章提到该模型曾在 OpenCode、Qoder 等平台引发开发者测试，但未给出足以独立检验的完整基准、价格和部署数据，因而不能据此认定它在所有任务上领先。匿名模型先进入真实工作流，再披露提供方，能够积累使用反馈，却也容易让围绕身份和排行榜的关注超过可复现的能力评估。 后续应重点比较正式版本的 API 定价、上下文与工具调用可靠性，以及编程任务的真实完成率。对应用团队而言，这些因素往往比一次匿名榜单排名更直接决定替换成本。",
+  "score": 0.7,
+  "duplicateOf": null,
+  "clusterId": "event-8270d5ae2fff57610e331a11",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-8270d5ae2fff57610e331a11",
+  "occurrenceId": "occ-8270d5ae2fff57610e331a11",
+  "relatedItems": []
+}

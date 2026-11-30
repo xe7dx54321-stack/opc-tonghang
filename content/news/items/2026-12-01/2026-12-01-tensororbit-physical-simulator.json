@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-tensororbit-physical-simulator",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247519732&idx=1&sn=c9e6a365d621b0ca3083e3cf9b61ecbb",
+  "publishedAt": "2026-11-30T04:58:00.000Z",
+  "fact": {
+    "subject": "物原科技",
+    "action": "发布物理世界模拟器",
+    "object": "TensorOrbit",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Z Potentials",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ff968d06a2d174f01cbb5afbc8bb853351fb5d5295d6f0ac022f256e6dfdbf29",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247519732&idx=1&sn=c9e6a365d621b0ca3083e3cf9b61ecbb",
+    "originalPublishedAt": "2026-11-30T04:58:00.000Z",
+    "checkedAt": "2026-11-30T23:36:03.215Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ff968d06a2d174f01cbb5afbc8bb853351fb5d5295d6f0ac022f256e6dfdbf29",
+      "kind": "fact",
+      "quote": "11 月 30 日，TensorWorld 物原科技发布首个模型 TensorOrbit，针对的就是这道门槛。"
+    },
+    {
+      "snapshotId": "ff968d06a2d174f01cbb5afbc8bb853351fb5d5295d6f0ac022f256e6dfdbf29",
+      "kind": "condition",
+      "quote": "TensorOrbit 的定位是 “ 物理世界 模拟器 ” ：一张照片或一段第一人称短视频就能成为训练环境的起点， 给定机器人的动作，它会预测场景中的物体如何接触、运动或形变。"
+    }
+  ],
+  "title": "深度｜要多准才够格当机器人的训练场？物原科技发布物理世界模拟器 TensorOrbit",
+  "displayTitle": "物原科技发布物理世界模拟器 TensorOrbit",
+  "source": "wechat-zpotentials",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T10:20:25.012Z",
+  "topic": [
+    "embodied-ai",
+    "ai"
+  ],
+  "entities": [
+    "物原科技"
+  ],
+  "summary": "物原科技发布首个物理世界模拟器 TensorOrbit，尝试根据照片或第一人称视频生成可交互的机器人训练环境；相关速度与效果为团队测试结果。",
+  "investorNote": "世界模型的商业化关键不是生成画面，而是策略能否稳定迁移到不同机器人和现场。",
+  "narrative": "据 Z Potentials 报道，物原科技 11 月 30 日发布首个模型 **TensorOrbit**，定位为物理世界模拟器：输入一张照片或一段第一人称视频，模型预测物体在机器人动作下的接触、运动与形变，为策略训练提供可交互环境。公众号原网页要求验证，本条依据带原文日期和链接的 RSS 转存正文；实验表现均来自受访团队，尚非独立复现。 有意思的是它试图跨过世界模型的一个实际门槛：能看起来像真实世界，不等于足够精确到可以在里面训练动作。文章介绍，团队使用并行智能体探索操作任务，并报告训练所得控制程序可部署到真机；照片生成训练环境和布料等软物体实验的速度对比，也都应理解为特定设置下的公司测试，而非行业通用指标。 对投资人而言，最值得追踪的不是某次演示中的倍数，而是新场地、新物体和不同机械臂上的成功率，以及训练、验证和现场部署的总成本。如果每换一个客户仍要大量人工校准，虚拟训练省下的时间可能在落地环节被吃掉；反过来，若这些数据能经独立测试站住脚，仿真资产可能成为具身公司的可复用基础设施。",
+  "score": 0.88,
+  "duplicateOf": null,
+  "clusterId": "event-a365cf73f64e7dd7015d40fc",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-a365cf73f64e7dd7015d40fc",
+  "occurrenceId": "occ-a365cf73f64e7dd7015d40fc",
+  "relatedItems": []
+}

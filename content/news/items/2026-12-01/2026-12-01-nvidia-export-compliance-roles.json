@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-nvidia-export-compliance-roles",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "publishedAt": "2026-11-30T15:03:11.000Z",
+  "fact": {
+    "subject": "NVIDIA",
+    "action": "宣布加强出口合规",
+    "object": "管理岗位和非美国 neocloud 客户芯片追踪",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "b79dd1d7c2fd7d9cab6a7e631ebe02ce54cd6d9be3b2333a14f95238b17ef40d",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "originalPublishedAt": "2026-11-30T15:03:11.000Z",
+    "checkedAt": "2026-11-30T23:36:03.223Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "b79dd1d7c2fd7d9cab6a7e631ebe02ce54cd6d9be3b2333a14f95238b17ef40d",
+      "kind": "fact",
+      "quote": "Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS)."
+    },
+    {
+      "snapshotId": "b79dd1d7c2fd7d9cab6a7e631ebe02ce54cd6d9be3b2333a14f95238b17ef40d",
+      "kind": "condition",
+      "quote": "Now Nvidia says it will require non-US neocloud customers to use Fleet Intelligence, a tool for tracking where the products they purchase actually end up, and that it’s implementing the new remote access rules recently laid out by the Commerce Department."
+    }
+  ],
+  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+  "displayTitle": "英伟达新增合规与安全岗位并强化芯片追踪",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T15:27:39.131Z",
+  "topic": [
+    "semiconductor",
+    "ai"
+  ],
+  "entities": [
+    "NVIDIA"
+  ],
+  "summary": "英伟达宣布新增合规、安全与全球情报岗位，并要求非美国 neocloud 客户使用 Fleet Intelligence 追踪产品流向。",
+  "investorNote": "芯片交付后的流向审计正在成为算力供应链的持续运营成本。",
+  "narrative": "The Verge 报道，英伟达宣布加强先进 AI 芯片的出口合规，新增首席合规官、首席安全官和全球情报／国家安全副总裁三个岗位。公司还表示，将要求非美国 neocloud 客户使用 **Fleet Intelligence**，追踪所购买产品的实际去向，并执行美国商务部近期公布的远程访问规则。 这不是宣布新的芯片禁运，也不意味着所有海外云客户的业务受到同样限制。它是英伟达在此前公司治理风波后的一个具体后续动作：此前日报报道董事会恢复黄仁勋职务，本次新增的是芯片流向和组织责任的合规措施。最终实施范围、客户配合方式和执法效果，仍取决于具体规则及执行。 对于 GPU 云和跨境算力业务，值得计入的不只是硬件价格和电力成本，还包括设备去向、客户身份及访问权限的持续管理。合规链条越长，中间服务商的运营能力就越可能影响项目交付。",
+  "score": 0.8,
+  "duplicateOf": null,
+  "clusterId": "event-8a95f60940aa6333c3d5d9c7",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-11-24/2026-11-24-nvidia-huang-reinstated",
+    "reason": "黄仁勋重返管理岗位后，公司公布出口合规整改措施。",
+    "newInformation": "新增合规、安全及情报岗位，并对非美国 neocloud 客户引入芯片流向追踪要求。"
+  },
+  "eventId": "event-8a95f60940aa6333c3d5d9c7",
+  "occurrenceId": "occ-a2d971e6ef2dbaade2cff6fb",
+  "relatedItems": []
+}

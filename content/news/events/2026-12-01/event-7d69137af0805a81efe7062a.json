@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7d69137af0805a81efe7062a",
+  "title": "Anthropic CEO 提议限制 AI 自动研发下一代模型",
+  "firstSeen": "2026-12-01",
+  "editionDate": "2026-12-01",
+  "occurrences": [
+    {
+      "id": "occ-7d69137af0805a81efe7062a",
+      "fact": {
+        "subject": "Anthropic CEO Dario Amodei",
+        "action": "提出监管建议并宣布内部试验",
+        "object": "前沿模型参与下一代模型研发的等待期",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-01",
+      "reports": [
+        {
+          "ref": "2026-12-01/2026-12-01-anthropic-ai-speed-limit-proposal",
+          "itemId": "2026-12-01-anthropic-ai-speed-limit-proposal",
+          "editionDate": "2026-12-01",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-11-30T15:10:04.000Z",
+          "title": "Anthropic CEO 提议限制 AI 自动研发下一代模型"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-01"
+}

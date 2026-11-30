@@ -1,0 +1,13 @@
+{
+  "snapshotId": "e9ea33988b0dac422c7b805f19c83fc8459154361ecadd81cd09dd9378eea3d9",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+  "publishedAt": "2026-11-30T15:10:04.000Z",
+  "publishedAtQuote": "2026-11-30T15:10:04+00:00",
+  "retrievedAt": "2026-11-30T23:36:03.225Z",
+  "method": "agent-tool",
+  "contentHash": "60ea9d40d1c59237810f08a91c01c4e1c0fe21fb85399dae2ad9be26d611243d",
+  "quotations": [
+    "Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models “all without any human intervention and understanding.”",
+    "As an “experiment,” Amodei says Anthropic will adopt a 14-day waiting period after training a frontier model before using it to develop new AI systems."
+  ]
+}

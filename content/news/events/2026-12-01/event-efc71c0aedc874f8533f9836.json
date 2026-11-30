@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-efc71c0aedc874f8533f9836",
+  "title": "苹果与多家新闻机构合作扩充 Siri 回答内容",
+  "firstSeen": "2026-12-01",
+  "editionDate": "2026-12-01",
+  "occurrences": [
+    {
+      "id": "occ-efc71c0aedc874f8533f9836",
+      "fact": {
+        "subject": "Apple",
+        "action": "宣布与新闻机构达成商业合作",
+        "object": "Siri AI 新闻内容授权",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-01",
+      "reports": [
+        {
+          "ref": "2026-12-01/2026-12-01-apple-siri-news-licensing",
+          "itemId": "2026-12-01-apple-siri-news-licensing",
+          "editionDate": "2026-12-01",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-11-30T15:15:41.000Z",
+          "title": "苹果与多家新闻机构合作扩充 Siri 回答内容"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-01"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-apple-siri-news-licensing",
+  "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "publishedAt": "2026-11-30T15:15:41.000Z",
+  "fact": {
+    "subject": "Apple",
+    "action": "宣布与新闻机构达成商业合作",
+    "object": "Siri AI 新闻内容授权",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0d7f8bb77847c6d7eb211fa220964e9987c2765093020a7943def4d10d6370d1",
+    "originalUrl": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "originalPublishedAt": "2026-11-30T15:15:41.000Z",
+    "checkedAt": "2026-11-30T23:36:03.226Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "0d7f8bb77847c6d7eb211fa220964e9987c2765093020a7943def4d10d6370d1",
+      "kind": "fact",
+      "quote": "Through these new agreements, Siri AI responses can include “past and real-time reporting” licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph."
+    }
+  ],
+  "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "displayTitle": "苹果与多家新闻机构合作扩充 Siri 回答内容",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T15:27:39.131Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Apple"
+  ],
+  "summary": "苹果宣布与多家新闻出版机构合作，授权 Siri AI 回答使用历史与实时报道，具体商业条款未在报道中明确。",
+  "investorNote": "授权内容能改善信息供给，但引用质量、分发流量与合作经济性仍待观察。",
+  "narrative": "The Verge 报道，苹果与美联社、BBC、CNN 等多家新闻机构建立商业合作，Siri AI 的回答可以使用获授权的历史和实时新闻报道，未来还可能加入更多出版方。报道没有披露可供核实的完整定价或分成条款，不宜推断每家机构的实际收入。 对于助手产品，更新及时的内容来源只是第一步：用户是否能看到清晰引用、出版方能否获得合理分发，以及回答何时退回原文，都影响合作的长期价值。苹果的既有设备入口能带来用户触达，但授权本身并不保证每一条回答准确，也不能替代对事实的核验。",
+  "score": 0.68,
+  "duplicateOf": null,
+  "clusterId": "event-efc71c0aedc874f8533f9836",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-efc71c0aedc874f8533f9836",
+  "occurrenceId": "occ-efc71c0aedc874f8533f9836",
+  "relatedItems": []
+}

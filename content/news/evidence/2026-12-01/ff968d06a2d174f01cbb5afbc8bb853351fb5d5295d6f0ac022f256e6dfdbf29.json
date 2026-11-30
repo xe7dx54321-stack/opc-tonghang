@@ -1,0 +1,14 @@
+{
+  "snapshotId": "ff968d06a2d174f01cbb5afbc8bb853351fb5d5295d6f0ac022f256e6dfdbf29",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247519732&idx=1&sn=c9e6a365d621b0ca3083e3cf9b61ecbb",
+  "publishedAt": "2026-11-30T04:58:00.000Z",
+  "publishedAtQuote": "2026-11-30 12:58",
+  "retrievedAt": "2026-11-30T23:36:03.215Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/c47f4bc00ea912c37b6e23b22b146db0e85b3e19.xml",
+  "contentHash": "2eed51a301230a7b455499ecc853e6761f2a2e45c097259477ac0662a795ab54",
+  "quotations": [
+    "11 月 30 日，TensorWorld 物原科技发布首个模型 TensorOrbit，针对的就是这道门槛。",
+    "TensorOrbit 的定位是 “ 物理世界 模拟器 ” ：一张照片或一段第一人称短视频就能成为训练环境的起点， 给定机器人的动作，它会预测场景中的物体如何接触、运动或形变。"
+  ]
+}

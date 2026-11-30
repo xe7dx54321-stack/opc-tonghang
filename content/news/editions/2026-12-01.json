@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-01",
+  "window": {
+    "start": 1795995000000,
+    "end": 1796081400000
+  },
+  "digestHash": "ad40278060c8a66c2eeec80d39140f59448aaed29de8bba90371a6677aae129b",
+  "stories": [
+    {
+      "heading": "物原科技发布物理世界模拟器 TensorOrbit",
+      "itemId": "2026-12-01-tensororbit-physical-simulator",
+      "eventId": "event-a365cf73f64e7dd7015d40fc",
+      "occurrenceId": "occ-a365cf73f64e7dd7015d40fc"
+    },
+    {
+      "heading": "Anthropic 披露 AI 辅助发现的服务器固件漏洞",
+      "itemId": "2026-12-01-anthropic-server-firmware-cve",
+      "eventId": "event-d9dfdd07554ae4305e51c1a7",
+      "occurrenceId": "occ-d9dfdd07554ae4305e51c1a7"
+    },
+    {
+      "heading": "三星拟在 ISSCC 展示 500 层以上 NAND",
+      "itemId": "2026-12-01-samsung-500-layer-nand",
+      "eventId": "event-831fbe9eadbc6e4e4667620d",
+      "occurrenceId": "occ-831fbe9eadbc6e4e4667620d"
+    },
+    {
+      "heading": "AWS 推出面向 Agent 协作的文档、表格与幻灯片",
+      "itemId": "2026-12-01-aws-quick-office-agents",
+      "eventId": "event-8252b31fe0f3ea763ae03d61",
+      "occurrenceId": "occ-8252b31fe0f3ea763ae03d61"
+    },
+    {
+      "heading": "英伟达新增合规与安全岗位并强化芯片追踪",
+      "itemId": "2026-12-01-nvidia-export-compliance-roles",
+      "eventId": "event-8a95f60940aa6333c3d5d9c7",
+      "occurrenceId": "occ-a2d971e6ef2dbaade2cff6fb"
+    },
+    {
+      "heading": "Anthropic CEO 提议限制 AI 自动研发下一代模型",
+      "itemId": "2026-12-01-anthropic-ai-speed-limit-proposal",
+      "eventId": "event-7d69137af0805a81efe7062a",
+      "occurrenceId": "occ-7d69137af0805a81efe7062a"
+    },
+    {
+      "heading": "阶跃星辰认领 HungerG，预告 Step 5",
+      "itemId": "2026-12-01-stepfun-hungerg-step5",
+      "eventId": "event-8270d5ae2fff57610e331a11",
+      "occurrenceId": "occ-8270d5ae2fff57610e331a11"
+    },
+    {
+      "heading": "苹果与多家新闻机构合作扩充 Siri 回答内容",
+      "itemId": "2026-12-01-apple-siri-news-licensing",
+      "eventId": "event-efc71c0aedc874f8533f9836",
+      "occurrenceId": "occ-efc71c0aedc874f8533f9836"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-01-anthropic-ai-speed-limit-proposal.json": "c6a9330051ff2db8d24b22915375f789e65b8e10cde114d5e69638a8bc466835",
+    "2026-12-01-anthropic-server-firmware-cve.json": "1d896d509f1fadb6fe6a6b319f263d7330d6b673b7885e08a647f30acc23d4e1",
+    "2026-12-01-apple-siri-news-licensing.json": "5dcc340aa341602b8d0e663380a4cbe164d5341829366832e2e55641d1b9114c",
+    "2026-12-01-aws-quick-office-agents.json": "6893b8b021a82fda2fa368b4413997db4c234caa2e52b4f70c255cbe03df81cf",
+    "2026-12-01-nvidia-export-compliance-roles.json": "664998fbf3c07f783619b20b1b3e55cb007fb15500172b839babc4ced6133890",
+    "2026-12-01-samsung-500-layer-nand.json": "15932f03f28464c4249c4a6f265064d546ba82ff7cd718d85f16aa59d862a720",
+    "2026-12-01-stepfun-hungerg-step5.json": "c4546482221e4c97b969e8772c1ce69d38a8cc39f867137c651692867c219502",
+    "2026-12-01-tensororbit-physical-simulator.json": "64927bb444fca712a5b0b161f50875f73b6d308b6a52e8706c7ea0eccbdd01c9"
+  },
+  "evidenceHashes": {
+    "0d7f8bb77847c6d7eb211fa220964e9987c2765093020a7943def4d10d6370d1.json": "2981ff7ab439e05493bdf383c71b9da0618bf647f1922a883a54ebb3a3017add",
+    "602b76ddc8d676bad88a14f0d28714ee29cd2a3dcb330c7f0654f245cbd992c9.json": "9ad5952b4ed15084e15028ece1ff481e36ad1a391fcdfdc31a46b5b98c4890df",
+    "9dd221b974d776ed6b2384f420d5dd16725b4513f1c2cbc288258903de66d202.json": "96aedbb2c888b8d328a8d45fa4a9e2f43d5207c2284a71c0e89a629bd0ab02c4",
+    "aa0c412a69735ec8f8d762cfdeb3c106301ea25b4e0960bd343aa403b0a7ed86.json": "ac2a0ac0fbfb65097db2546d6fa858ab4f346d7a90bef83a7d345fb4af55c732",
+    "b79dd1d7c2fd7d9cab6a7e631ebe02ce54cd6d9be3b2333a14f95238b17ef40d.json": "4e95542cadf5510aedd79bb5b8623f33dead8384d67e630e7ae030104ce9ebed",
+    "cfc1249ba80c9405db96533dafb3efb053dd1abae1385c81d0d6ef3448ca2575.json": "a12c0ea3d1d0e1a6d60e26f9bd7dad549c060ad4d9bc3fe42b041e7e2e5bbdcd",
+    "e9ea33988b0dac422c7b805f19c83fc8459154361ecadd81cd09dd9378eea3d9.json": "4e7d58154ff0824d46570d4edf049b86d063ecfb9eeeb9360b3503a272686bcc",
+    "ff968d06a2d174f01cbb5afbc8bb853351fb5d5295d6f0ac022f256e6dfdbf29.json": "241b51ad376e3a5ec5c26e777907b7654befe1ecf9467e949c6cd48cb1432773"
+  },
+  "eventsHashes": {
+    "event-7d69137af0805a81efe7062a.json": "8a07fccd1e0501ef21eede0c4c2f735a7b6864921e03fae3f77b582565fe736a",
+    "event-8252b31fe0f3ea763ae03d61.json": "d00f4f752a1b4c73769a26df81ef20c668c57d19bce38db59584a5742b6fa055",
+    "event-8270d5ae2fff57610e331a11.json": "8b3299629d3d53d774ad424828d0869ee299177dac1f08a3a9c235c8b0a00c94",
+    "event-831fbe9eadbc6e4e4667620d.json": "e2ced94f6a3937b79d79617303c00ded12443479874217c8083e921b821aeae0",
+    "event-8a95f60940aa6333c3d5d9c7.json": "ed1c5fe8ff0b51aecbc26d84cb3d58279dbebda4f3dd9f7b0fb3e90c84a5af25",
+    "event-a365cf73f64e7dd7015d40fc.json": "6e384b3a571fb43f2c2ed3efe07d7b01349b01d65805426e2555fe9b9875f512",
+    "event-d9dfdd07554ae4305e51c1a7.json": "afaca45d870d32f1cda0f68a1d82981ede6f74724f5b89e289384fd05364a357",
+    "event-efc71c0aedc874f8533f9836.json": "6fbfde4049f23c0cf06b81ad5e28be615502d267dce5e41fd250d33b1048aab2"
+  }
+}

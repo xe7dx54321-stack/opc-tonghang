@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-samsung-500-layer-nand",
+  "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+  "publishedAt": "2026-11-30T12:30:00.000Z",
+  "fact": {
+    "subject": "三星",
+    "action": "拟在 ISSCC 展示",
+    "object": "500 层以上 1.5Tb NAND 芯片",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Tom's Hardware",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "cfc1249ba80c9405db96533dafb3efb053dd1abae1385c81d0d6ef3448ca2575",
+    "originalUrl": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+    "originalPublishedAt": "2026-11-30T12:30:00.000Z",
+    "checkedAt": "2026-11-30T23:36:03.220Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "cfc1249ba80c9405db96533dafb3efb053dd1abae1385c81d0d6ef3448ca2575",
+      "kind": "fact",
+      "quote": "Samsung is set to reveal details on its 500-plus-layer NAND at the International Solid-State Circuits Conference (ISSCC) in February,"
+    },
+    {
+      "snapshotId": "cfc1249ba80c9405db96533dafb3efb053dd1abae1385c81d0d6ef3448ca2575",
+      "kind": "condition",
+      "quote": "One thing to keep in mind is that flash announcements don’t always correspond with actual products."
+    }
+  ],
+  "title": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
+  "displayTitle": "三星拟在 ISSCC 展示 500 层以上 NAND",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T12:53:59.550Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "三星"
+  ],
+  "summary": "媒体援引会议议程及报道指出，三星计划在 2027 年 ISSCC 展示 500 层以上、单 die 1.5Tb 的 NAND 技术。",
+  "investorNote": "会议论文的密度和接口指标值得跟踪，但尚不能推断量产时间或良率。",
+  "narrative": "Tom’s Hardware 报道，三星计划在 2027 年 2 月的 ISSCC 披露 **500 层以上、单 die 1.5Tb** 的 TLC NAND 设计。报道列出的目标参数包括每引脚 6.8 Gb/s I/O，较此前 400 层以上方案的论文数字提高约 21%；单颗容量相比后者提高约 50%。这些是会议披露前根据论文题目及议程整理的规格，不是已经量产的产品参数。 单颗容量增加意味着相同容量的 SSD 可以使用更少 die，或者在相似封装空间内容纳更多容量；但堆叠层数不是成本的唯一变量，良率、晶圆键合、控制器与封装同样决定实际性价比。报道也特别提醒，会议论文与最终量产产品之间可能有时间差，甚至规格会改变。 对产业链的观察重点因此是三星后续是否给出良率和导入节奏，以及对手的密度和能效进展，而不是把实验室论文直接折算成明年的可采购产能。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-831fbe9eadbc6e4e4667620d",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-831fbe9eadbc6e4e4667620d",
+  "occurrenceId": "occ-831fbe9eadbc6e4e4667620d",
+  "relatedItems": []
+}

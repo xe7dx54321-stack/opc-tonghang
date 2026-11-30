@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-d9dfdd07554ae4305e51c1a7",
+  "title": "Anthropic 披露 AI 辅助发现的服务器固件漏洞",
+  "firstSeen": "2026-12-01",
+  "editionDate": "2026-12-01",
+  "occurrences": [
+    {
+      "id": "occ-d9dfdd07554ae4305e51c1a7",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "披露发现及修复过程",
+        "object": "EDK II 固件漏洞 CVE-2026-97631",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-01",
+      "reports": [
+        {
+          "ref": "2026-12-01/2026-12-01-anthropic-server-firmware-cve",
+          "itemId": "2026-12-01-anthropic-server-firmware-cve",
+          "editionDate": "2026-12-01",
+          "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+          "source": "anthropic-official",
+          "owner": "Anthropic",
+          "role": "principal",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "title": "Anthropic 披露 AI 辅助发现的服务器固件漏洞"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-01"
+}

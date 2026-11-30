@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-anthropic-ai-speed-limit-proposal",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+  "publishedAt": "2026-11-30T15:10:04.000Z",
+  "fact": {
+    "subject": "Anthropic CEO Dario Amodei",
+    "action": "提出监管建议并宣布内部试验",
+    "object": "前沿模型参与下一代模型研发的等待期",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e9ea33988b0dac422c7b805f19c83fc8459154361ecadd81cd09dd9378eea3d9",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "originalPublishedAt": "2026-11-30T15:10:04.000Z",
+    "checkedAt": "2026-11-30T23:36:03.225Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e9ea33988b0dac422c7b805f19c83fc8459154361ecadd81cd09dd9378eea3d9",
+      "kind": "fact",
+      "quote": "Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models “all without any human intervention and understanding.”"
+    },
+    {
+      "snapshotId": "e9ea33988b0dac422c7b805f19c83fc8459154361ecadd81cd09dd9378eea3d9",
+      "kind": "condition",
+      "quote": "As an “experiment,” Amodei says Anthropic will adopt a 14-day waiting period after training a frontier model before using it to develop new AI systems."
+    }
+  ],
+  "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+  "displayTitle": "Anthropic CEO 提议限制 AI 自动研发下一代模型",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T15:27:39.131Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic CEO Dario Amodei"
+  ],
+  "summary": "Anthropic CEO 提议对前沿模型用于下一代研发设置等待期，并称公司将试行 14 天等待。",
+  "investorNote": "提案与已生效规则应区分；真正值得跟踪的是等待期如何界定和审计。",
+  "narrative": "Anthropic CEO Dario Amodei 提出，对使用前沿模型研发下一代模型设置“限速”，建议企业等待 60 至 90 天，防止未经人类理解的递归式自我改进失控。The Verge 同时报道，Anthropic 将以实验方式在内部采用 **14 天等待期**；公司另称会推迟下一代模型的预训练至少六周以处理安全与对齐问题。 这些是企业负责人的政策主张和公司自述的内部安排，**不是已经生效的法律**。报道也明确，Amodei 认为模型目前尚不具备他描述的完全自主递归改进能力；不能把对未来风险的担忧写成现有能力已经被证实。 提案的难点在可执行性：研发中“用一个模型帮助训练另一个模型”的边界可能很宽，从生成合成数据到评估实验都需要具体定义。对投资人来说，模型研发节奏和外部评测机制可能影响上市时间与资本消耗，但眼下尚无法据此推断全行业会同步放慢。",
+  "score": 0.72,
+  "duplicateOf": null,
+  "clusterId": "event-7d69137af0805a81efe7062a",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-7d69137af0805a81efe7062a",
+  "occurrenceId": "occ-7d69137af0805a81efe7062a",
+  "relatedItems": []
+}

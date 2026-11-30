@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-01",
+  "itemCount": 8,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2026-12-01-tensororbit-physical-simulator.json",
+    "2026-12-01-anthropic-server-firmware-cve.json",
+    "2026-12-01-samsung-500-layer-nand.json",
+    "2026-12-01-aws-quick-office-agents.json",
+    "2026-12-01-nvidia-export-compliance-roles.json",
+    "2026-12-01-anthropic-ai-speed-limit-proposal.json",
+    "2026-12-01-stepfun-hungerg-step5.json",
+    "2026-12-01-apple-siri-news-licensing.json"
+  ],
+  "representatives": [
+    "2026-12-01-tensororbit-physical-simulator",
+    "2026-12-01-anthropic-server-firmware-cve",
+    "2026-12-01-samsung-500-layer-nand",
+    "2026-12-01-aws-quick-office-agents",
+    "2026-12-01-nvidia-export-compliance-roles",
+    "2026-12-01-anthropic-ai-speed-limit-proposal",
+    "2026-12-01-stepfun-hungerg-step5",
+    "2026-12-01-apple-siri-news-licensing"
+  ]
+}

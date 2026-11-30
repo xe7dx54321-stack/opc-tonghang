@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-anthropic-server-firmware-cve",
+  "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "披露发现及修复过程",
+    "object": "EDK II 固件漏洞 CVE-2026-97631",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "602b76ddc8d676bad88a14f0d28714ee29cd2a3dcb330c7f0654f245cbd992c9",
+    "originalUrl": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "originalPublishedAt": "2026-11-30T00:00:00.000Z",
+    "checkedAt": "2026-11-30T23:36:03.217Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "602b76ddc8d676bad88a14f0d28714ee29cd2a3dcb330c7f0654f245cbd992c9",
+      "kind": "fact",
+      "quote": "CVE-2026-97631 is a remote code execution flaw in the TianoCore EDK II network-boot driver."
+    },
+    {
+      "snapshotId": "602b76ddc8d676bad88a14f0d28714ee29cd2a3dcb330c7f0654f245cbd992c9",
+      "kind": "condition",
+      "quote": "An unauthenticated attacker who can deliver a crafted ICMP error message to a machine while it boots over the network using PXE (the Preboot Execution Environment) can corrupt firmware memory and execute code in the pre-boot environment."
+    }
+  ],
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+  "displayTitle": "Anthropic 披露 AI 辅助发现的服务器固件漏洞",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T17:00:17.897Z",
+  "topic": [
+    "ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "summary": "Anthropic 披露借助内部研究模型发现 EDK II 网络启动驱动漏洞的过程，修复已在十月合并，但设备固件更新仍需时间。",
+  "investorNote": "安全工具机会不仅在发现漏洞，也在固件厂商协调、修补分发和暴露面管理。",
+  "narrative": "Anthropic 披露，团队使用尚未发布的内部研究模型分析 EDK II 网络代码，发现 **CVE-2026-97631**；随后在受控实验环境复现并协助维护者修补。公司称受影响代码可追溯至 2008 年，维护者在 10 月 15 日合并了修复。本期新发生的是技术披露，不是漏洞当天才产生或补丁当天首次发布。 攻击条件很重要：攻击者必须能在机器通过 PXE 网络启动时送达特制 ICMP 错误消息，才有机会破坏启动前固件内存并执行代码。Anthropic 还表示 Google 团队在大致相近时间独立发现了问题；这些发现和风险评估是该公司的披露，不应扩大为已确认的大规模在野攻击。 投资视角下，AI 把发现与验证压到更短时间，并不自动解决设备升级：服务器固件需要厂商适配、测试和分发。于是扫描、资产识别、隔离启动网络和修补协调可能比单纯生成一份漏洞报告更有持续价值。这里真正的时间差，是公开补丁与实际设备完成更新之间的时间差。",
+  "score": 0.85,
+  "duplicateOf": null,
+  "clusterId": "event-d9dfdd07554ae4305e51c1a7",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-d9dfdd07554ae4305e51c1a7",
+  "occurrenceId": "occ-d9dfdd07554ae4305e51c1a7",
+  "relatedItems": []
+}

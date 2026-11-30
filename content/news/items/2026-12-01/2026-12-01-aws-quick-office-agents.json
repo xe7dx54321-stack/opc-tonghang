@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-01-aws-quick-office-agents",
+  "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+  "publishedAt": "2026-11-30T13:14:30.000Z",
+  "fact": {
+    "subject": "Amazon Web Services",
+    "action": "推出",
+    "object": "Quick Docs、Quick Sheets 和 Quick Slides",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "aa0c412a69735ec8f8d762cfdeb3c106301ea25b4e0960bd343aa403b0a7ed86",
+    "originalUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "originalPublishedAt": "2026-11-30T13:14:30.000Z",
+    "checkedAt": "2026-11-30T23:36:03.222Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "aa0c412a69735ec8f8d762cfdeb3c106301ea25b4e0960bd343aa403b0a7ed86",
+      "kind": "fact",
+      "quote": "Amazon says Quick Docs will be available in preview for customers starting in December, with previews for Quick Sheets and Quick Slides following in January 2027."
+    },
+    {
+      "snapshotId": "aa0c412a69735ec8f8d762cfdeb3c106301ea25b4e0960bd343aa403b0a7ed86",
+      "kind": "condition",
+      "quote": "Sivasubramanian said that Quick tools users will be able to import Microsoft Word, Excel and PowerPoint files and export them in Microsoft file formats,"
+    }
+  ],
+  "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+  "displayTitle": "AWS 推出面向 Agent 协作的文档、表格与幻灯片",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-11-30T13:24:16.200Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Amazon Web Services"
+  ],
+  "summary": "AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides，主打人类与 Agent 在云端共同编辑，预览分批开放。",
+  "investorNote": "新的竞争点是 Agent 对文档的持续操作、权限和兼容性，而不仅是生成文本。",
+  "narrative": "AWS 为企业 AI 工作空间 Quick 推出 Docs、Sheets 和 Slides，主打人和 Agent 在同一份文件中协作。The Verge 报道，Agent 可以连接数据、更新项目、在文件中留言或回复，并以可见光标显示工作位置。**Quick Docs 计划 12 月开始预览，Sheets 和 Slides 的预览要到 2027 年 1 月**；正式开放范围尚未确认。 AWS 表示，用户将能导入和导出 Microsoft Office 文件格式。这个细节比“又有一家做办公套件”更关键：企业既有文档和协作流程形成很高的迁移成本，新入口必须先能接住旧文件，才有机会把用户从一次性对话带到持续操作。格式兼容不等于复杂公式、插件和权限规则都已完整兼容，仍需实际验证。 接下来要看的指标不是模型写出一篇文档需要几秒，而是多步修改是否可审计、出错后能否回滚、以及 Agent 在真实权限边界内能否安全连接数据。AWS 有云和企业客户基础，但同样需要证明用户愿意改变已有的办公习惯。",
+  "score": 0.82,
+  "duplicateOf": null,
+  "clusterId": "event-8252b31fe0f3ea763ae03d61",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "经比对近两周事件，未找到同一具体动作的已收录记录。"
+  },
+  "eventId": "event-8252b31fe0f3ea763ae03d61",
+  "occurrenceId": "occ-8252b31fe0f3ea763ae03d61",
+  "relatedItems": []
+}

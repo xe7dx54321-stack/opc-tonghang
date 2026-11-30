@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8270d5ae2fff57610e331a11",
+  "title": "阶跃星辰认领 HungerG，预告 Step 5",
+  "firstSeen": "2026-12-01",
+  "editionDate": "2026-12-01",
+  "occurrences": [
+    {
+      "id": "occ-8270d5ae2fff57610e331a11",
+      "fact": {
+        "subject": "阶跃星辰",
+        "action": "认领匿名模型并预告",
+        "object": "HungerG 和 Step 5",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-01",
+      "reports": [
+        {
+          "ref": "2026-12-01/2026-12-01-stepfun-hungerg-step5",
+          "itemId": "2026-12-01-stepfun-hungerg-step5",
+          "editionDate": "2026-12-01",
+          "url": "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-11-30T02:25:00.000Z",
+          "title": "阶跃星辰认领 HungerG，预告 Step 5"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-01"
+}

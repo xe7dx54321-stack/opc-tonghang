@@ -1,0 +1,13 @@
+{
+  "snapshotId": "b79dd1d7c2fd7d9cab6a7e631ebe02ce54cd6d9be3b2333a14f95238b17ef40d",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "publishedAt": "2026-11-30T15:03:11.000Z",
+  "publishedAtQuote": "2026-11-30T15:03:11+00:00",
+  "retrievedAt": "2026-11-30T23:36:03.223Z",
+  "method": "agent-tool",
+  "contentHash": "402d77641e5f6e6a8be50023765b7dd90377d41ba65ee55d451490810a50221a",
+  "quotations": [
+    "Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS).",
+    "Now Nvidia says it will require non-US neocloud customers to use Fleet Intelligence, a tool for tracking where the products they purchase actually end up, and that it’s implementing the new remote access rules recently laid out by the Commerce Department."
+  ]
+}
