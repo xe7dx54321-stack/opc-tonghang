@@ -1,0 +1,12 @@
+{
+  "snapshotId": "c3fd3b7ed1371f54870f56781490ef9bfcadce11e928082c6a1a9c632f746278",
+  "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+  "publishedAt": "2026-12-01T16:30:02+00:00",
+  "publishedAtQuote": "2026-12-01T16:30:02+00:00",
+  "retrievedAt": "2026-12-01T23:35:10.475Z",
+  "method": "agent-tool",
+  "contentHash": "3f3847b9b5cb986d896f86ed02653c9b3555151a5153a2d31fa4766caea24bce",
+  "quotations": [
+    "mathematicians\n, says Novelli-Killeen. AWS’s new tool, called Greenlight, sidesteps this by using LLMs to automatically convert rules stated in natural language into formally verified policies that constrain an agent’s behavior at runtime."
+  ]
+}

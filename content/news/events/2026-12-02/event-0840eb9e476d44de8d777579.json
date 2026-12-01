@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-0840eb9e476d44de8d777579",
+  "title": "观界启策获数千万元种子轮，切入检验检测机器人",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-0840eb9e476d44de8d777579",
+      "fact": {
+        "subject": "观界启策",
+        "action": "披露",
+        "object": "检验检测机器人业务及种子轮融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-guanjie-robotics",
+          "itemId": "2026-12-02-guanjie-robotics",
+          "editionDate": "2026-12-02",
+          "url": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-01T17:46:00+08:00",
+          "title": "观界启策获数千万元种子轮，切入检验检测机器人"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}

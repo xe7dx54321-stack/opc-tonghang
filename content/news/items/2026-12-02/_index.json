@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "itemCount": 7,
+  "storyCount": 7,
+  "clusterCount": 7,
+  "files": [
+    "2026-12-02-amazon-ergo.json",
+    "2026-12-02-aws-vera-rubin.json",
+    "2026-12-02-aws-greenlight-agent.json",
+    "2026-12-02-proception-pro-1.json",
+    "2026-12-02-guanjie-robotics.json",
+    "2026-12-02-gray-swan-reward-hacking.json",
+    "2026-12-02-nvidia-spacex-kyber.json"
+  ],
+  "representatives": [
+    "2026-12-02-amazon-ergo",
+    "2026-12-02-aws-vera-rubin",
+    "2026-12-02-aws-greenlight-agent",
+    "2026-12-02-proception-pro-1",
+    "2026-12-02-guanjie-robotics",
+    "2026-12-02-gray-swan-reward-hacking",
+    "2026-12-02-nvidia-spacex-kyber"
+  ]
+}

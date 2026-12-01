@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-amazon-ergo",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "publishedAt": "2026-12-01T17:45:05.191Z",
+  "fact": {
+    "subject": "Amazon",
+    "action": "推出",
+    "object": "Ergo 开放权重推理模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "08e6cf282f9c99c41c7caf29768c21aa664b9518473418b55b80f0affe5c6539",
+    "originalUrl": "https://www.aboutamazon.com/amazon-ergo",
+    "originalPublishedAt": "2026-12-01T17:45:05.191Z",
+    "checkedAt": "2026-12-01T23:35:10.420Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "08e6cf282f9c99c41c7caf29768c21aa664b9518473418b55b80f0affe5c6539",
+      "kind": "fact",
+      "quote": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work."
+    }
+  ],
+  "title": "Introducing Amazon Ergo, a frontier open weights model",
+  "displayTitle": "Amazon Ergo 开放权重，押注编程与企业 Agent",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Amazon"
+  ],
+  "summary": "Amazon 发布面向企业智能体和软件开发的 Ergo 推理模型，并开放模型权重，支持用户在自有硬件运行或使用私有数据定制。",
+  "investorNote": "开放权重把模型交付和定制权交给客户，实际竞争力仍需看独立评测与部署成本。",
+  "narrative": "Amazon 发布面向企业智能体和软件开发的 Ergo 推理模型，并开放模型权重，支持用户在自有硬件运行或使用私有数据定制。开放权重把模型交付和定制权交给客户，实际竞争力仍需看独立评测与部署成本。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-fb3b27010ded44c458b4b037",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-fb3b27010ded44c458b4b037",
+  "occurrenceId": "occ-fb3b27010ded44c458b4b037",
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-dfb226a210873af91410611e",
+  "title": "AWS Greenlight 用形式化规则约束 Agent 操作",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-dfb226a210873af91410611e",
+      "fact": {
+        "subject": "AWS",
+        "action": "推出",
+        "object": "Greenlight 智能体策略工具",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-aws-greenlight-agent",
+          "itemId": "2026-12-02-aws-greenlight-agent",
+          "editionDate": "2026-12-02",
+          "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+          "source": "ieee-spectrum-ai",
+          "owner": "IEEE Spectrum",
+          "role": "observer",
+          "publishedAt": "2026-12-01T16:30:02+00:00",
+          "title": "AWS Greenlight 用形式化规则约束 Agent 操作"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}

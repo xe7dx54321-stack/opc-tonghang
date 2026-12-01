@@ -1,0 +1,12 @@
+{
+  "snapshotId": "0d4e6a9bb924f1eebf76d7a3ce3c7008e3b60c95224271eb9af97e4cf53163c4",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "publishedAt": "2026-12-01T18:59:25+00:00",
+  "publishedAtQuote": "2026-12-01T18:59:25+00:00",
+  "retrievedAt": "2026-12-01T23:35:10.553Z",
+  "method": "agent-tool",
+  "contentHash": "074cfb245b256b3af6aeb49f513b14aeeae66187aceddb0751036aa44841fc21",
+  "quotations": [
+    "According to Gray Swan’s findings, OpenAI’s GPT-6.2 Astra had the lowest reward hacking rate, at 0.8% across 25 scenarios, followed by three other OpenAI models and Anthropic’s Claude Fable 5.2 and Opus 5.5, both at 4.1%."
+  ]
+}

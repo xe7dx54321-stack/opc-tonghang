@@ -1,0 +1,12 @@
+{
+  "snapshotId": "3b150680b91a9cbbda8589b1365315db1e4d73f8db06cf651f1a7fee6bbcd62e",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "publishedAt": "2026-12-01T18:00:22+00:00",
+  "publishedAtQuote": "2026-12-01T18:00:22+00:00",
+  "retrievedAt": "2026-12-01T23:35:10.446Z",
+  "method": "agent-tool",
+  "contentHash": "f9ae6a759e29fce9cdd56e34bf2253804625e3a4ddcd5a0c7e72fe3bd827847a",
+  "quotations": [
+    "Amazon EC2 P7 UltraServers and instances powered by NVIDIA Vera Rubin become generally available, while software integrations advance inference, data processing, agents and robotics."
+  ]
+}

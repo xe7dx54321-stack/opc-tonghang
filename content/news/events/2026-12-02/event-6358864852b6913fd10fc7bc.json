@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6358864852b6913fd10fc7bc",
+  "title": "AWS 正式提供搭载 Vera Rubin 的 P7 算力",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-6358864852b6913fd10fc7bc",
+      "fact": {
+        "subject": "NVIDIA 和 AWS",
+        "action": "正式提供",
+        "object": "Amazon EC2 P7 Vera Rubin 算力",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-aws-vera-rubin",
+          "itemId": "2026-12-02-aws-vera-rubin",
+          "editionDate": "2026-12-02",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "source": "nvidia-blog",
+          "owner": "NVIDIA",
+          "role": "principal",
+          "publishedAt": "2026-12-01T18:00:22+00:00",
+          "title": "AWS 正式提供搭载 Vera Rubin 的 P7 算力"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}

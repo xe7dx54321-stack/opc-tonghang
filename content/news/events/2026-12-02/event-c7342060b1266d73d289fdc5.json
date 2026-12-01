@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c7342060b1266d73d289fdc5",
+  "title": "Gray Swan 测试 Agent 奖励黑客行为，模型差异显著",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-c7342060b1266d73d289fdc5",
+      "fact": {
+        "subject": "Gray Swan",
+        "action": "发布",
+        "object": "智能体奖励黑客行为评测",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-gray-swan-reward-hacking",
+          "itemId": "2026-12-02-gray-swan-reward-hacking",
+          "editionDate": "2026-12-02",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-01T18:59:25+00:00",
+          "title": "Gray Swan 测试 Agent 奖励黑客行为，模型差异显著"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}

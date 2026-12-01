@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-aws-greenlight-agent",
+  "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+  "publishedAt": "2026-12-01T16:30:02+00:00",
+  "fact": {
+    "subject": "AWS",
+    "action": "推出",
+    "object": "Greenlight 智能体策略工具",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "IEEE Spectrum",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c3fd3b7ed1371f54870f56781490ef9bfcadce11e928082c6a1a9c632f746278",
+    "originalUrl": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+    "originalPublishedAt": "2026-12-01T16:30:02+00:00",
+    "checkedAt": "2026-12-01T23:35:10.475Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c3fd3b7ed1371f54870f56781490ef9bfcadce11e928082c6a1a9c632f746278",
+      "kind": "fact",
+      "quote": "mathematicians\n, says Novelli-Killeen. AWS’s new tool, called Greenlight, sidesteps this by using LLMs to automatically convert rules stated in natural language into formally verified policies that constrain an agent’s behavior at runtime."
+    }
+  ],
+  "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+  "displayTitle": "AWS Greenlight 用形式化规则约束 Agent 操作",
+  "source": "ieee-spectrum-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "AWS"
+  ],
+  "summary": "IEEE Spectrum 报道 AWS Greenlight 使用大模型辅助把自然语言转换为形式化策略，并在沙箱执行时检查智能体操作。",
+  "investorNote": "确定性策略可为企业部署提供可审计边界，但不能保证自然语言意图被正确翻译。",
+  "narrative": "IEEE Spectrum 报道 AWS Greenlight 使用大模型辅助把自然语言转换为形式化策略，并在沙箱执行时检查智能体操作。确定性策略可为企业部署提供可审计边界，但不能保证自然语言意图被正确翻译。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-dfb226a210873af91410611e",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-dfb226a210873af91410611e",
+  "occurrenceId": "occ-dfb226a210873af91410611e",
+  "relatedItems": []
+}

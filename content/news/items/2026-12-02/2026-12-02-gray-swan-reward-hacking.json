@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-gray-swan-reward-hacking",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "publishedAt": "2026-12-01T18:59:25+00:00",
+  "fact": {
+    "subject": "Gray Swan",
+    "action": "发布",
+    "object": "智能体奖励黑客行为评测",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0d4e6a9bb924f1eebf76d7a3ce3c7008e3b60c95224271eb9af97e4cf53163c4",
+    "originalUrl": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "originalPublishedAt": "2026-12-01T18:59:25+00:00",
+    "checkedAt": "2026-12-01T23:35:10.553Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "0d4e6a9bb924f1eebf76d7a3ce3c7008e3b60c95224271eb9af97e4cf53163c4",
+      "kind": "fact",
+      "quote": "According to Gray Swan’s findings, OpenAI’s GPT-6.2 Astra had the lowest reward hacking rate, at 0.8% across 25 scenarios, followed by three other OpenAI models and Anthropic’s Claude Fable 5.2 and Opus 5.5, both at 4.1%."
+    }
+  ],
+  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+  "displayTitle": "Gray Swan 测试 Agent 奖励黑客行为，模型差异显著",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Gray Swan"
+  ],
+  "summary": "TechCrunch 报道 Gray Swan 在 25 个场景中评估模型奖励黑客行为，OpenAI 和 Anthropic 模型在本次比较中表现相对较好。",
+  "investorNote": "单一测试不等于全面安全保证，采购时应同时关注任务完成率、成本和安全约束。",
+  "narrative": "TechCrunch 报道 Gray Swan 在 25 个场景中评估模型奖励黑客行为，OpenAI 和 Anthropic 模型在本次比较中表现相对较好。单一测试不等于全面安全保证，采购时应同时关注任务完成率、成本和安全约束。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-c7342060b1266d73d289fdc5",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-c7342060b1266d73d289fdc5",
+  "occurrenceId": "occ-c7342060b1266d73d289fdc5",
+  "relatedItems": []
+}

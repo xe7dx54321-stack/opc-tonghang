@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-nvidia-spacex-kyber",
+  "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+  "publishedAt": "2026-12-01T14:55:32+00:00",
+  "fact": {
+    "subject": "NVIDIA 和 SpaceX",
+    "action": "展示",
+    "object": "Kyber Galaxy 太空 AI 服务器",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2d81443b3cf8568555c342749d54d6da4366867eaa356cdfdf3d25d1782a0fe0",
+    "originalUrl": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "originalPublishedAt": "2026-12-01T14:55:32+00:00",
+    "checkedAt": "2026-12-01T23:35:10.578Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2d81443b3cf8568555c342749d54d6da4366867eaa356cdfdf3d25d1782a0fe0",
+      "kind": "fact",
+      "quote": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space."
+    }
+  ],
+  "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+  "displayTitle": "NVIDIA 与 SpaceX 合作设计轨道 AI 服务器",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "NVIDIA 和 SpaceX"
+  ],
+  "summary": "The Verge 报道 NVIDIA 与 SpaceX 共同设计 Kyber Galaxy 服务器，拟用于太空数据中心，首套系统计划次年发射。",
+  "investorNote": "轨道算力仍在部署前阶段，散热、发射成本与实际任务经济性需要持续验证。",
+  "narrative": "The Verge 报道 NVIDIA 与 SpaceX 共同设计 Kyber Galaxy 服务器，拟用于太空数据中心，首套系统计划次年发射。轨道算力仍在部署前阶段，散热、发射成本与实际任务经济性需要持续验证。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-db9888baf0ddea442587369e",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-db9888baf0ddea442587369e",
+  "occurrenceId": "occ-db9888baf0ddea442587369e",
+  "relatedItems": []
+}

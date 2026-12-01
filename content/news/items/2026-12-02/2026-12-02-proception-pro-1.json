@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-proception-pro-1",
+  "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+  "publishedAt": "2026-12-01T17:08:29+00:00",
+  "fact": {
+    "subject": "Proception",
+    "action": "推出",
+    "object": "Pro-1 双臂机器人",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Robot Report",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "a6929bb2c5bda32bde7868b523d6464b2b5e1ac69a60b9f709c70b96ea971792",
+    "originalUrl": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+    "originalPublishedAt": "2026-12-01T17:08:29+00:00",
+    "checkedAt": "2026-12-01T23:35:10.501Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "a6929bb2c5bda32bde7868b523d6464b2b5e1ac69a60b9f709c70b96ea971792",
+      "kind": "fact",
+      "quote": "The Mountain View, Calif.-based startup today introduced the Pro-1 for $65,000, including a pair of its tendon-driven ProHand Gen 2 dexterous hands."
+    }
+  ],
+  "title": "Proception takes hands-first approach with Pro-1 robot",
+  "displayTitle": "Proception 开售 Pro-1 上半身机器人，双手售价占大头",
+  "source": "robot-report",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Proception"
+  ],
+  "summary": "Proception 发布并开始交付面向研究和工业探索的 Pro-1 上半身机器人，整机售价 6.5 万美元，配套双手单售 5 万美元。",
+  "investorNote": "双手占整机售价的大部分，说明灵巧操作硬件与训练数据仍是机器人商业化关键成本。",
+  "narrative": "Proception 发布并开始交付面向研究和工业探索的 Pro-1 上半身机器人，整机售价 6.5 万美元，配套双手单售 5 万美元。双手占整机售价的大部分，说明灵巧操作硬件与训练数据仍是机器人商业化关键成本。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-c94d1ef80052839e3354fa33",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-c94d1ef80052839e3354fa33",
+  "occurrenceId": "occ-c94d1ef80052839e3354fa33",
+  "relatedItems": []
+}

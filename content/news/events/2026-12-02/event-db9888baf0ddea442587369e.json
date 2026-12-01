@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-db9888baf0ddea442587369e",
+  "title": "NVIDIA 与 SpaceX 合作设计轨道 AI 服务器",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-db9888baf0ddea442587369e",
+      "fact": {
+        "subject": "NVIDIA 和 SpaceX",
+        "action": "展示",
+        "object": "Kyber Galaxy 太空 AI 服务器",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-nvidia-spacex-kyber",
+          "itemId": "2026-12-02-nvidia-spacex-kyber",
+          "editionDate": "2026-12-02",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-01T14:55:32+00:00",
+          "title": "NVIDIA 与 SpaceX 合作设计轨道 AI 服务器"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}

@@ -1,0 +1,12 @@
+{
+  "snapshotId": "08e6cf282f9c99c41c7caf29768c21aa664b9518473418b55b80f0affe5c6539",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "publishedAt": "2026-12-01T17:45:05.191Z",
+  "publishedAtQuote": "2026-12-01T17:45:05.191Z",
+  "retrievedAt": "2026-12-01T23:35:10.420Z",
+  "method": "agent-tool",
+  "contentHash": "cf8962877c2915d73120951164550a253cf8bc40a71d31616e6d9e0155c07d63",
+  "quotations": [
+    "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work."
+  ]
+}

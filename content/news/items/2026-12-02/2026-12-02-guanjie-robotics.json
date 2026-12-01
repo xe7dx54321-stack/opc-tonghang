@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-guanjie-robotics",
+  "url": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+  "publishedAt": "2026-12-01T17:46:00+08:00",
+  "fact": {
+    "subject": "观界启策",
+    "action": "披露",
+    "object": "检验检测机器人业务及种子轮融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e304e8edd415f9348422a8c078eb904fda05ba62a258e10308dd75821b3162e9",
+    "originalUrl": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+    "originalPublishedAt": "2026-12-01T17:46:00+08:00",
+    "checkedAt": "2026-12-01T23:35:10.527Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e304e8edd415f9348422a8c078eb904fda05ba62a258e10308dd75821b3162e9",
+      "kind": "fact",
+      "quote": "据雷峰网了解，目前观界启策已完成数千万元人民币的种子轮融资。"
+    }
+  ],
+  "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
+  "displayTitle": "观界启策获数千万元种子轮，切入检验检测机器人",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "观界启策"
+  ],
+  "summary": "雷峰网报道，龚惠民于 2026 年 9 月成立观界启策，团队切入检验检测样品前处理，并已完成数千万元种子轮融资。",
+  "investorNote": "检验检测为具身操作提供明确场景，但现场部署和量产交付仍处于规划阶段。",
+  "narrative": "雷峰网报道，龚惠民于 2026 年 9 月成立观界启策，团队切入检验检测样品前处理，并已完成数千万元种子轮融资。检验检测为具身操作提供明确场景，但现场部署和量产交付仍处于规划阶段。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-0840eb9e476d44de8d777579",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-0840eb9e476d44de8d777579",
+  "occurrenceId": "occ-0840eb9e476d44de8d777579",
+  "relatedItems": []
+}

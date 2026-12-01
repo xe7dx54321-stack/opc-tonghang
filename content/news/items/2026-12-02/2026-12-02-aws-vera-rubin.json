@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-02-aws-vera-rubin",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "publishedAt": "2026-12-01T18:00:22+00:00",
+  "fact": {
+    "subject": "NVIDIA 和 AWS",
+    "action": "正式提供",
+    "object": "Amazon EC2 P7 Vera Rubin 算力",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "NVIDIA",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3b150680b91a9cbbda8589b1365315db1e4d73f8db06cf651f1a7fee6bbcd62e",
+    "originalUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "originalPublishedAt": "2026-12-01T18:00:22+00:00",
+    "checkedAt": "2026-12-01T23:35:10.446Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3b150680b91a9cbbda8589b1365315db1e4d73f8db06cf651f1a7fee6bbcd62e",
+      "kind": "fact",
+      "quote": "Amazon EC2 P7 UltraServers and instances powered by NVIDIA Vera Rubin become generally available, while software integrations advance inference, data processing, agents and robotics."
+    }
+  ],
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "displayTitle": "AWS 正式提供搭载 Vera Rubin 的 P7 算力",
+  "source": "nvidia-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-01T23:31:39Z",
+  "topic": [
+    "ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "NVIDIA 和 AWS"
+  ],
+  "summary": "NVIDIA 宣布搭载 Vera Rubin 的 Amazon EC2 P7 UltraServers 和实例正式可用，面向训练、推理和智能体工作负载。",
+  "investorNote": "算力平台由发布进入可采购阶段，客户仍需比较实际价格、可用地域与端到端吞吐。",
+  "narrative": "NVIDIA 宣布搭载 Vera Rubin 的 Amazon EC2 P7 UltraServers 和实例正式可用，面向训练、推理和智能体工作负载。算力平台由发布进入可采购阶段，客户仍需比较实际价格、可用地域与端到端吞吐。",
+  "score": 0.78,
+  "duplicateOf": null,
+  "clusterId": "event-6358864852b6913fd10fc7bc",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核对近两周事件后，未发现同一次具体动作的已收录记录。"
+  },
+  "eventId": "event-6358864852b6913fd10fc7bc",
+  "occurrenceId": "occ-6358864852b6913fd10fc7bc",
+  "relatedItems": []
+}

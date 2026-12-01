@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-fb3b27010ded44c458b4b037",
+  "title": "Amazon Ergo 开放权重，押注编程与企业 Agent",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-fb3b27010ded44c458b4b037",
+      "fact": {
+        "subject": "Amazon",
+        "action": "推出",
+        "object": "Ergo 开放权重推理模型",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-amazon-ergo",
+          "itemId": "2026-12-02-amazon-ergo",
+          "editionDate": "2026-12-02",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "hnrss-frontpage",
+          "owner": "Amazon",
+          "role": "principal",
+          "publishedAt": "2026-12-01T17:45:05.191Z",
+          "title": "Amazon Ergo 开放权重，押注编程与企业 Agent"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}

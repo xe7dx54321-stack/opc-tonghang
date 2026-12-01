@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "window": {
+    "start": 1796081400000,
+    "end": 1796167800000
+  },
+  "digestHash": "753a16ed8f47cbe6ad23fd0d3724cecb0af547f6334e3ab036cbf29e9b358919",
+  "stories": [
+    {
+      "heading": "Amazon Ergo 开放权重，押注编程与企业 Agent",
+      "itemId": "2026-12-02-amazon-ergo",
+      "eventId": "event-fb3b27010ded44c458b4b037",
+      "occurrenceId": "occ-fb3b27010ded44c458b4b037"
+    },
+    {
+      "heading": "AWS 正式提供搭载 Vera Rubin 的 P7 算力",
+      "itemId": "2026-12-02-aws-vera-rubin",
+      "eventId": "event-6358864852b6913fd10fc7bc",
+      "occurrenceId": "occ-6358864852b6913fd10fc7bc"
+    },
+    {
+      "heading": "AWS Greenlight 用形式化规则约束 Agent 操作",
+      "itemId": "2026-12-02-aws-greenlight-agent",
+      "eventId": "event-dfb226a210873af91410611e",
+      "occurrenceId": "occ-dfb226a210873af91410611e"
+    },
+    {
+      "heading": "Proception 开售 Pro-1 上半身机器人，双手售价占大头",
+      "itemId": "2026-12-02-proception-pro-1",
+      "eventId": "event-c94d1ef80052839e3354fa33",
+      "occurrenceId": "occ-c94d1ef80052839e3354fa33"
+    },
+    {
+      "heading": "观界启策获数千万元种子轮，切入检验检测机器人",
+      "itemId": "2026-12-02-guanjie-robotics",
+      "eventId": "event-0840eb9e476d44de8d777579",
+      "occurrenceId": "occ-0840eb9e476d44de8d777579"
+    },
+    {
+      "heading": "Gray Swan 测试 Agent 奖励黑客行为，模型差异显著",
+      "itemId": "2026-12-02-gray-swan-reward-hacking",
+      "eventId": "event-c7342060b1266d73d289fdc5",
+      "occurrenceId": "occ-c7342060b1266d73d289fdc5"
+    },
+    {
+      "heading": "NVIDIA 与 SpaceX 合作设计轨道 AI 服务器",
+      "itemId": "2026-12-02-nvidia-spacex-kyber",
+      "eventId": "event-db9888baf0ddea442587369e",
+      "occurrenceId": "occ-db9888baf0ddea442587369e"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-02-amazon-ergo.json": "7e5a95bb1d7dca44dc66d906e96cc265bc98c608434e4a24a3483aa6ba7ef17a",
+    "2026-12-02-aws-greenlight-agent.json": "6867712d0ac77a635165ee7a0e379efc6c60880b94c24bbb00dd001f2a54d6c9",
+    "2026-12-02-aws-vera-rubin.json": "b19375fe8130363bbda36d6a69fc895c1fa1693c9de8f112d8f27fad85e52ba8",
+    "2026-12-02-gray-swan-reward-hacking.json": "a9566ae9763a9552be37ee9c393e725a4bdb4fced5c5bb823c77f2feabbc9319",
+    "2026-12-02-guanjie-robotics.json": "8bf683cda437af288268248b2288dcd270e3b600c1b65359b16a7395b760b466",
+    "2026-12-02-nvidia-spacex-kyber.json": "8faf14a45e2fecbf8041384bf9b9aa77ec4306f704772ccb446f36d5dd69b80a",
+    "2026-12-02-proception-pro-1.json": "46b8743b14c1e11e0fa66d27c48522773251508c46d4b88c7030046d7e693a5c"
+  },
+  "evidenceHashes": {
+    "08e6cf282f9c99c41c7caf29768c21aa664b9518473418b55b80f0affe5c6539.json": "6217e50e2f560f2e9981725236b05793108c3e7007a7a339da4df2d6417b9f3f",
+    "0d4e6a9bb924f1eebf76d7a3ce3c7008e3b60c95224271eb9af97e4cf53163c4.json": "cbd031ad9e2f3d40a4a1cde12230fbdf969874167258c3d637b398f95e0c25d3",
+    "2d81443b3cf8568555c342749d54d6da4366867eaa356cdfdf3d25d1782a0fe0.json": "ffe54158de7180345d5c1ecef241a9c15fe8431b79481a05de81f9bffb69247f",
+    "3b150680b91a9cbbda8589b1365315db1e4d73f8db06cf651f1a7fee6bbcd62e.json": "80f0e231f9626adeaa48105bcc7e1cfee9293e07cb22300fdcfb4b41a97745f4",
+    "a6929bb2c5bda32bde7868b523d6464b2b5e1ac69a60b9f709c70b96ea971792.json": "75a935b41af6b0f1e8cec3cf10a3eeed36163a32e0ac4b77e7cce6b19b9b7810",
+    "c3fd3b7ed1371f54870f56781490ef9bfcadce11e928082c6a1a9c632f746278.json": "6542b2125facac15d420b666e3b6eff3e1861e09605e75fd13624be3a0aae7b8",
+    "e304e8edd415f9348422a8c078eb904fda05ba62a258e10308dd75821b3162e9.json": "4e6749e03b0e7c89cfe6e861ce57d3f02fd076ef5ec18e57385b89965b6a5a37"
+  },
+  "eventsHashes": {
+    "event-0840eb9e476d44de8d777579.json": "b6392afd8e8c5cdd8830f1daaa50f8ebf851e366fcd0a49bb12998b40c5d70e0",
+    "event-6358864852b6913fd10fc7bc.json": "541350d121c84bd103f7048fc9e6ebc0320b579d7c69847ef11b49a8c518913b",
+    "event-c7342060b1266d73d289fdc5.json": "16a899491ae957100b5d9c492cc99fded948180a2742824c416a6991cdb539ae",
+    "event-c94d1ef80052839e3354fa33.json": "fdcf22ee6789f9d006acd09e20e21c530235475d5c2f3acb244cf43c90383b82",
+    "event-db9888baf0ddea442587369e.json": "1a5a1e24ecc8da13e63a3f0b236d6b14aebf75a6fddeb9d07d2b42cc503dfe06",
+    "event-dfb226a210873af91410611e.json": "7a1f757d5235f92442b49b2ae1c97ef057485508933973af071df170502e33a2",
+    "event-fb3b27010ded44c458b4b037.json": "b80ce32a58bfc4485cb9618e2b8b16874c0473d2026cb5fb05bba58fc40c9615"
+  }
+}

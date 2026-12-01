@@ -1,0 +1,12 @@
+{
+  "snapshotId": "2d81443b3cf8568555c342749d54d6da4366867eaa356cdfdf3d25d1782a0fe0",
+  "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+  "publishedAt": "2026-12-01T14:55:32+00:00",
+  "publishedAtQuote": "2026-12-01T14:55:32+00:00",
+  "retrievedAt": "2026-12-01T23:35:10.578Z",
+  "method": "agent-tool",
+  "contentHash": "ca11a310474e2452c12e84f24f3b1763e777c618850362a343775a8a0ac5f72c",
+  "quotations": [
+    "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space."
+  ]
+}

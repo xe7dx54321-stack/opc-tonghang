@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c94d1ef80052839e3354fa33",
+  "title": "Proception 开售 Pro-1 上半身机器人，双手售价占大头",
+  "firstSeen": "2026-12-02",
+  "editionDate": "2026-12-02",
+  "occurrences": [
+    {
+      "id": "occ-c94d1ef80052839e3354fa33",
+      "fact": {
+        "subject": "Proception",
+        "action": "推出",
+        "object": "Pro-1 双臂机器人",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-02",
+      "reports": [
+        {
+          "ref": "2026-12-02/2026-12-02-proception-pro-1",
+          "itemId": "2026-12-02-proception-pro-1",
+          "editionDate": "2026-12-02",
+          "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+          "source": "robot-report",
+          "owner": "The Robot Report",
+          "role": "observer",
+          "publishedAt": "2026-12-01T17:08:29+00:00",
+          "title": "Proception 开售 Pro-1 上半身机器人，双手售价占大头"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-02"
+}
