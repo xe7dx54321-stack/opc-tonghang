@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-03-jio-accenture-joint-venture",
+  "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+  "publishedAt": "2026-12-02T13:01:50Z",
+  "fact": {
+    "subject": "Jio Platforms与Accenture",
+    "action": "计划设立企业AI合资公司",
+    "object": "4.8亿美元企业AI合资项目",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c68ffcd09ee29f526e4764ede650d3920c909b1a123ead8289583cb748d7fae3",
+    "originalUrl": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "originalPublishedAt": "2026-12-02T13:01:50Z",
+    "checkedAt": "2026-12-02T23:35:43.647Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c68ffcd09ee29f526e4764ede650d3920c909b1a123ead8289583cb748d7fae3",
+      "kind": "fact",
+      "quote": "Accenture and Jio said they would each commit $240 million to the new company, which will develop and test AI products within Reliance’s sprawling telecom, retail, and energy businesses before adapting them for other customers. The venture is expected to begin operations by mid- to late 2027, the companies said in a joint statement."
+    }
+  ],
+  "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-02T23:36:19.122Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Jio Platforms",
+    "Accenture",
+    "Reliance"
+  ],
+  "summary": "Jio Platforms 和 Accenture 计划各出资2.4亿美元，合资开发企业运营自动化产品，预计2027年中后期开始运营。",
+  "investorNote": "项目以大型真实业务场景验证产品，再借咨询商渠道销售，但商业结果尚待证明。",
+  "score": 0.75,
+  "duplicateOf": null,
+  "clusterId": "event-32101ba4c79f24f31cac056e",
+  "displayTitle": "Jio 与 Accenture 拟各出资 2.4 亿美元组建企业 AI 合资公司",
+  "narrative": "Jio Platforms 与 Accenture 计划各投入 2.4 亿美元成立合资公司，在 Reliance 的电信、零售及能源业务中开发和测试企业 AI 产品，再向其他客户推广；双方预计公司于 2027 年中后期开始运营。这一安排把真实业务场景与咨询交付渠道结合，但目前仍是计划，尚不能将预期部署视为已经实现的收入或规模。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周候选不属于已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-32101ba4c79f24f31cac056e",
+  "occurrenceId": "occ-32101ba4c79f24f31cac056e",
+  "relatedItems": []
+}

@@ -1,0 +1,12 @@
+{
+  "snapshotId": "3a41d84ca27b57144b4bbfe75fe5c342e3802c5abb619df36be09dc3e8446b03",
+  "url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "publishedAtQuote": "2026-12-02T00:00:00.000Z",
+  "retrievedAt": "2026-12-02T23:35:43.702Z",
+  "method": "agent-tool",
+  "contentHash": "ee2081789c979628c526658b1cd184bbb428ecd9a254cfa1062b8c790e3607a9",
+  "quotations": [
+    "We developed a benchmark of 21 historical (i.e., since-patched) logic bugs that we collected from the change history of open-source codebases, and then tested out several new methods."
+  ]
+}

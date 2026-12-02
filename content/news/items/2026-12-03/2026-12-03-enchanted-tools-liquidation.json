@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-03-enchanted-tools-liquidation",
+  "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+  "publishedAt": "2026-12-02T17:34:07Z",
+  "fact": {
+    "subject": "Enchanted Tools",
+    "action": "进入司法清算并寻求买家",
+    "object": "Mirokaï服务机器人业务",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Robot Report",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7754b3724c0317e61553e71c9b99871e7ef9293613124f19653ebc875594daff",
+    "originalUrl": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+    "originalPublishedAt": "2026-12-02T17:34:07Z",
+    "checkedAt": "2026-12-02T23:35:43.675Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7754b3724c0317e61553e71c9b99871e7ef9293613124f19653ebc875594daff",
+      "kind": "fact",
+      "quote": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it seeks a buyer."
+    }
+  ],
+  "title": "Enchanted Tools enters liquidation, seeks buyer",
+  "source": "robot-report",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-02T23:36:19.122Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Enchanted Tools",
+    "Mirokaï"
+  ],
+  "summary": "法国服务机器人公司 Enchanted Tools 称融资未能完成，已进入司法清算，并寻求买家；公司预计运营至12月中旬。",
+  "investorNote": "机器人试点与潜在订单不等于可持续融资，商业化周期与资金消耗需要一起评估。",
+  "score": 0.77,
+  "duplicateOf": null,
+  "clusterId": "event-b363af53aace9859f27f180d",
+  "displayTitle": "服务机器人公司 Enchanted Tools 进入司法清算",
+  "narrative": "法国服务机器人公司 Enchanted Tools 表示，在未能完成融资后已进入司法清算，正在寻找买家，并预计运营至 12 月中旬。其 Mirokaï 以球形底座移动，面向医院、酒店等服务场景；公司称试点后已有潜在客户，但未披露客户名称或计划采购数量。案例提醒投资人，机器人演示与试点意向离可融资的规模化收入仍有距离。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周候选不属于已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-b363af53aace9859f27f180d",
+  "occurrenceId": "occ-b363af53aace9859f27f180d",
+  "relatedItems": []
+}

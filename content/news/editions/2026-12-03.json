@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "window": {
+    "start": 1796167800000,
+    "end": 1796254200000
+  },
+  "digestHash": "fd5543ad80086363f0d25c5635088836b422689904ec20e360ad054295ae3c87",
+  "stories": [
+    {
+      "heading": "OpenAI 将 Dots 向 ChatGPT Plus 用户开放",
+      "itemId": "2026-12-03-openai-dots-plus",
+      "eventId": "event-462b9bea4d1342d568c82a52",
+      "occurrenceId": "occ-462b9bea4d1342d568c82a52"
+    },
+    {
+      "heading": "Anthropic 用 21 个历史漏洞比较 AI 逻辑缺陷检测方法",
+      "itemId": "2026-12-03-anthropic-logic-bug-research",
+      "eventId": "event-3abffa2176dabe4d6222f565",
+      "occurrenceId": "occ-3abffa2176dabe4d6222f565"
+    },
+    {
+      "heading": "服务机器人公司 Enchanted Tools 进入司法清算",
+      "itemId": "2026-12-03-enchanted-tools-liquidation",
+      "eventId": "event-b363af53aace9859f27f180d",
+      "occurrenceId": "occ-b363af53aace9859f27f180d"
+    },
+    {
+      "heading": "Jio 与 Accenture 拟各出资 2.4 亿美元组建企业 AI 合资公司",
+      "itemId": "2026-12-03-jio-accenture-joint-venture",
+      "eventId": "event-32101ba4c79f24f31cac056e",
+      "occurrenceId": "occ-32101ba4c79f24f31cac056e"
+    },
+    {
+      "heading": "Perplexity 复盘针对模型账户的自动化攻击",
+      "itemId": "2026-12-03-perplexity-attack-postmortem",
+      "eventId": "event-1c19bd74f3d8ff36e700e174",
+      "occurrenceId": "occ-1c19bd74f3d8ff36e700e174"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-03-anthropic-logic-bug-research.json": "1039daa680c511e41b84cada7ed99976d9a6ccaa89c8ec2dccf0219cf95a4917",
+    "2026-12-03-enchanted-tools-liquidation.json": "390ca05b56d5b7b5db09b1b02ffaa5b00a0d4f1ff14a578e205d632e825df038",
+    "2026-12-03-jio-accenture-joint-venture.json": "bcab203f8096a34b8ca97343d0be1b699ffe0e4a8969d40fa9b9185c17b8f2e3",
+    "2026-12-03-openai-dots-plus.json": "cfdd6688e10a297fb30e888163078a3837391e5551abd5869c0e28f89143aaa2",
+    "2026-12-03-perplexity-attack-postmortem.json": "e4ccdfd178e30b4dd3c8fb8888b183ec4f35448b47f2b394f0f4f0544283036f"
+  },
+  "evidenceHashes": {
+    "3a41d84ca27b57144b4bbfe75fe5c342e3802c5abb619df36be09dc3e8446b03.json": "68e4a6edbcf451358bab33c8ad4a1a89b80aea0ebd6a7e2a74d964f6fd359000",
+    "7754b3724c0317e61553e71c9b99871e7ef9293613124f19653ebc875594daff.json": "e4abf9d459148db5f5734c160e4d2ce49fbded99f9269989231a4cf7ae7d458a",
+    "c68ffcd09ee29f526e4764ede650d3920c909b1a123ead8289583cb748d7fae3.json": "bf09c73fce66426bc7f9b0e9d4db03967e874a7ea4f2d3c1ab8d111b1ad3f92e",
+    "ef11bdb4c2d6924ab045c09baa71b847a4e2662952fcc1823906ca70276f23e6.json": "1acfaee16f0d8b76da4ee7b41df29e3ef05441c2ab22f611ab5cd33f262fd559",
+    "ff27f8bed809a160751dbf46e596ebe39cc471e9991592d59c5029a47fb27f27.json": "34f29fa6596bb6b5dddb7a75fec6c31c781157f8756d0e1923da1593cc905396"
+  },
+  "eventsHashes": {
+    "event-1c19bd74f3d8ff36e700e174.json": "3dbd6a67d9c13b5848f9ad88e1ff34f8e036b280dc6fe5d7b29cb9cf3b61cdc8",
+    "event-32101ba4c79f24f31cac056e.json": "faf270173eae7915beaeb4a8e8c756052bf5c4937ef649116db682edcbd67fcf",
+    "event-3abffa2176dabe4d6222f565.json": "cecc8a4e1e05427b2d4a15bc396de6dca2a61be2ad491570010070fa657e3463",
+    "event-462b9bea4d1342d568c82a52.json": "b7b716ac6a24b92b3a4c1dc5d6a748df2e83e1ea87974f29b0b4edbfc5913484",
+    "event-b363af53aace9859f27f180d.json": "42dfe2c7f92a715c01df4d9562892a25574dd4c44dab8d906b0a922a49d0dbbc"
+  }
+}

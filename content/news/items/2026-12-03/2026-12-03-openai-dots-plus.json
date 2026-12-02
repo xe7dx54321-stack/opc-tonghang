@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-03-openai-dots-plus",
+  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "publishedAt": "2026-12-02T14:35:00Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "向Plus用户开放Dots",
+    "object": "ChatGPT Dots",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ef11bdb4c2d6924ab045c09baa71b847a4e2662952fcc1823906ca70276f23e6",
+    "originalUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "originalPublishedAt": "2026-12-02T14:35:00Z",
+    "checkedAt": "2026-12-02T23:35:43.596Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ef11bdb4c2d6924ab045c09baa71b847a4e2662952fcc1823906ca70276f23e6",
+      "kind": "fact",
+      "quote": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent, which\nfirst launched in September\nin response to other popular AI assistants such as Instinct, Meta’s Muse, and Fo."
+    }
+  ],
+  "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-02T23:36:19.122Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "ChatGPT",
+    "Dots"
+  ],
+  "summary": "OpenAI 将 Dots 扩展至 ChatGPT Plus，并扩大到欧洲经济区、英国及瑞士等地区；助手可在授权下使用应用和虚拟计算机执行任务。",
+  "investorNote": "订阅层级下沉，让长期运行的助手更接近大众产品；权限边界与可控性将影响留存。",
+  "score": 0.79,
+  "duplicateOf": null,
+  "clusterId": "event-462b9bea4d1342d568c82a52",
+  "displayTitle": "OpenAI 将 Dots 向 ChatGPT Plus 用户开放",
+  "narrative": "OpenAI 向 ChatGPT Plus 用户开放 Dots，并扩大欧洲经济区、英国和瑞士的可用范围。Dots 使用虚拟计算机执行任务，可在授权后连接外部应用；新增活动视图允许用户查看和停止正在进行的任务。这不是全新模型发布，而是主动式助手的分发与使用门槛变化，实际价值仍取决于可靠性和用户对权限的信任。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周候选不属于已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-462b9bea4d1342d568c82a52",
+  "occurrenceId": "occ-462b9bea4d1342d568c82a52",
+  "relatedItems": []
+}

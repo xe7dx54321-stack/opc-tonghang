@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "itemCount": 5,
+  "storyCount": 5,
+  "clusterCount": 5,
+  "files": [
+    "2026-12-03-openai-dots-plus.json",
+    "2026-12-03-perplexity-attack-postmortem.json",
+    "2026-12-03-jio-accenture-joint-venture.json",
+    "2026-12-03-enchanted-tools-liquidation.json",
+    "2026-12-03-anthropic-logic-bug-research.json"
+  ],
+  "representatives": [
+    "2026-12-03-openai-dots-plus",
+    "2026-12-03-perplexity-attack-postmortem",
+    "2026-12-03-jio-accenture-joint-venture",
+    "2026-12-03-enchanted-tools-liquidation",
+    "2026-12-03-anthropic-logic-bug-research"
+  ]
+}

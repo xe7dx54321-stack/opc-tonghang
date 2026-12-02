@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-32101ba4c79f24f31cac056e",
+  "title": "Jio 与 Accenture 拟各出资 2.4 亿美元组建企业 AI 合资公司",
+  "firstSeen": "2026-12-03",
+  "editionDate": "2026-12-03",
+  "occurrences": [
+    {
+      "id": "occ-32101ba4c79f24f31cac056e",
+      "fact": {
+        "subject": "Jio Platforms与Accenture",
+        "action": "计划设立企业AI合资公司",
+        "object": "4.8亿美元企业AI合资项目",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-03",
+      "reports": [
+        {
+          "ref": "2026-12-03/2026-12-03-jio-accenture-joint-venture",
+          "itemId": "2026-12-03-jio-accenture-joint-venture",
+          "editionDate": "2026-12-03",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-02T13:01:50Z",
+          "title": "Jio 与 Accenture 拟各出资 2.4 亿美元组建企业 AI 合资公司"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-03"
+}

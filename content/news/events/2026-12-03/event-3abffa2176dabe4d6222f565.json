@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-3abffa2176dabe4d6222f565",
+  "title": "Anthropic 用 21 个历史漏洞比较 AI 逻辑缺陷检测方法",
+  "firstSeen": "2026-12-03",
+  "editionDate": "2026-12-03",
+  "occurrences": [
+    {
+      "id": "occ-3abffa2176dabe4d6222f565",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "发布逻辑漏洞发现方法研究",
+        "object": "21个历史逻辑漏洞基准",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-03",
+      "reports": [
+        {
+          "ref": "2026-12-03/2026-12-03-anthropic-logic-bug-research",
+          "itemId": "2026-12-03-anthropic-logic-bug-research",
+          "editionDate": "2026-12-03",
+          "url": "https://www.anthropic.com/research/finding-logic-bugs",
+          "source": "anthropic-official",
+          "owner": "Anthropic",
+          "role": "principal",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "title": "Anthropic 用 21 个历史漏洞比较 AI 逻辑缺陷检测方法"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-03"
+}

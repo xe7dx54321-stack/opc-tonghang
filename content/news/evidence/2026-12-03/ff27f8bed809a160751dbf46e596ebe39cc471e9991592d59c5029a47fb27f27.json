@@ -1,0 +1,12 @@
+{
+  "snapshotId": "ff27f8bed809a160751dbf46e596ebe39cc471e9991592d59c5029a47fb27f27",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "publishedAt": "2026-12-02T19:29:16Z",
+  "publishedAtQuote": "11:29 AM PST · December 2, 2026",
+  "retrievedAt": "2026-12-02T23:35:43.621Z",
+  "method": "agent-tool",
+  "contentHash": "8bad6d412389e6e8c04103496b9a95cb5fd1f7a81bc755f0c66eb32109547a42",
+  "quotations": [
+    "In broad strokes, it’s a familiar story: The attacker spent a few days quietly gathering credentials, then started spamming Perplexity servers with attempts at privilege escalation, trying to gain enough access to hijack the company’s Amazon Bedrock account."
+  ]
+}

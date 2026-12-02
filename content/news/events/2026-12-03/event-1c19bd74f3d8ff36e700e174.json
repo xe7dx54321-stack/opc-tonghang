@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1c19bd74f3d8ff36e700e174",
+  "title": "Perplexity 复盘针对模型账户的自动化攻击",
+  "firstSeen": "2026-12-03",
+  "editionDate": "2026-12-03",
+  "occurrences": [
+    {
+      "id": "occ-1c19bd74f3d8ff36e700e174",
+      "fact": {
+        "subject": "Perplexity",
+        "action": "披露自动化攻击复盘",
+        "object": "面向模型访问账户的攻击",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-03",
+      "reports": [
+        {
+          "ref": "2026-12-03/2026-12-03-perplexity-attack-postmortem",
+          "itemId": "2026-12-03-perplexity-attack-postmortem",
+          "editionDate": "2026-12-03",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-02T19:29:16Z",
+          "title": "Perplexity 复盘针对模型账户的自动化攻击"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-03"
+}

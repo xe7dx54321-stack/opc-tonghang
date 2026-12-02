@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-b363af53aace9859f27f180d",
+  "title": "服务机器人公司 Enchanted Tools 进入司法清算",
+  "firstSeen": "2026-12-03",
+  "editionDate": "2026-12-03",
+  "occurrences": [
+    {
+      "id": "occ-b363af53aace9859f27f180d",
+      "fact": {
+        "subject": "Enchanted Tools",
+        "action": "进入司法清算并寻求买家",
+        "object": "Mirokaï服务机器人业务",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-03",
+      "reports": [
+        {
+          "ref": "2026-12-03/2026-12-03-enchanted-tools-liquidation",
+          "itemId": "2026-12-03-enchanted-tools-liquidation",
+          "editionDate": "2026-12-03",
+          "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+          "source": "robot-report",
+          "owner": "The Robot Report",
+          "role": "observer",
+          "publishedAt": "2026-12-02T17:34:07Z",
+          "title": "服务机器人公司 Enchanted Tools 进入司法清算"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-03"
+}

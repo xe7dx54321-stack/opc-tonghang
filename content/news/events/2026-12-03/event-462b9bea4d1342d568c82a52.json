@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-462b9bea4d1342d568c82a52",
+  "title": "OpenAI 将 Dots 向 ChatGPT Plus 用户开放",
+  "firstSeen": "2026-12-03",
+  "editionDate": "2026-12-03",
+  "occurrences": [
+    {
+      "id": "occ-462b9bea4d1342d568c82a52",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "向Plus用户开放Dots",
+        "object": "ChatGPT Dots",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-03",
+      "reports": [
+        {
+          "ref": "2026-12-03/2026-12-03-openai-dots-plus",
+          "itemId": "2026-12-03-openai-dots-plus",
+          "editionDate": "2026-12-03",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-02T14:35:00Z",
+          "title": "OpenAI 将 Dots 向 ChatGPT Plus 用户开放"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-03"
+}

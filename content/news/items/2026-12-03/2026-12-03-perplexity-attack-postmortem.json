@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-03-perplexity-attack-postmortem",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "publishedAt": "2026-12-02T19:29:16Z",
+  "fact": {
+    "subject": "Perplexity",
+    "action": "披露自动化攻击复盘",
+    "object": "面向模型访问账户的攻击",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ff27f8bed809a160751dbf46e596ebe39cc471e9991592d59c5029a47fb27f27",
+    "originalUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "originalPublishedAt": "2026-12-02T19:29:16Z",
+    "checkedAt": "2026-12-02T23:35:43.621Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ff27f8bed809a160751dbf46e596ebe39cc471e9991592d59c5029a47fb27f27",
+      "kind": "fact",
+      "quote": "In broad strokes, it’s a familiar story: The attacker spent a few days quietly gathering credentials, then started spamming Perplexity servers with attempts at privilege escalation, trying to gain enough access to hijack the company’s Amazon Bedrock account."
+    }
+  ],
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-02T23:36:19.122Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Perplexity",
+    "Amazon Bedrock"
+  ],
+  "summary": "Perplexity 发布复盘，描述11月初一次试图取得云模型账户访问权的自动化攻击；公司称攻击被挡下。",
+  "investorNote": "模型调用额度与账户凭据正成为攻击目标，防护需要覆盖权限升级和异常调用。",
+  "score": 0.72,
+  "duplicateOf": null,
+  "clusterId": "event-1c19bd74f3d8ff36e700e174",
+  "displayTitle": "Perplexity 复盘针对模型账户的自动化攻击",
+  "narrative": "Perplexity 发布对一次攻击的复盘：攻击发生在11月初，攻击方先收集凭据，再尝试提升权限并接管公司的 Amazon Bedrock 账户。报道援引公司复盘称攻击被挡下；同类攻击还涉及另外两家未具名企业。新消息是复盘披露，不是攻击今天发生，安全团队需要同时关注凭据、权限边界与异常模型调用。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周候选不属于已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-1c19bd74f3d8ff36e700e174",
+  "occurrenceId": "occ-1c19bd74f3d8ff36e700e174",
+  "relatedItems": []
+}

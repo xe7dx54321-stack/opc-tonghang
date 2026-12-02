@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-03-anthropic-logic-bug-research",
+  "url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "发布逻辑漏洞发现方法研究",
+    "object": "21个历史逻辑漏洞基准",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3a41d84ca27b57144b4bbfe75fe5c342e3802c5abb619df36be09dc3e8446b03",
+    "originalUrl": "https://www.anthropic.com/research/finding-logic-bugs",
+    "originalPublishedAt": "2026-12-02T00:00:00Z",
+    "checkedAt": "2026-12-02T23:35:43.702Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3a41d84ca27b57144b4bbfe75fe5c342e3802c5abb619df36be09dc3e8446b03",
+      "kind": "fact",
+      "quote": "We developed a benchmark of 21 historical (i.e., since-patched) logic bugs that we collected from the change history of open-source codebases, and then tested out several new methods."
+    }
+  ],
+  "title": "Finding logic bugs without general-purpose bug oracles",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-02T23:36:19.122Z",
+  "topic": [
+    "ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "summary": "Anthropic 发布逻辑漏洞研究，以21个已修复历史漏洞比较多种方法，并讨论在真实软件中发现的其他漏洞。",
+  "investorNote": "基准显示简单的 agentic code review 值得优先验证，但历史样本与模型记忆限制外推。",
+  "score": 0.73,
+  "duplicateOf": null,
+  "clusterId": "event-3abffa2176dabe4d6222f565",
+  "displayTitle": "Anthropic 用 21 个历史漏洞比较 AI 逻辑缺陷检测方法",
+  "narrative": "Anthropic 发布逻辑漏洞检测研究，构建了由 21 个已修复历史漏洞组成的基准。公司报告称，在不给提示的设置中，基于 Claude 的 agentic code review 找回其中 11 个，而所比较的复杂方法未找回；这是特定实验条件下的厂商研究，不代表所有代码库都能达到相同效果。模型可能记住历史漏洞也是作者讨论的限制，实际评估仍需覆盖新的、未公开的缺陷。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "与近两周候选不属于已确认的同次发生或直接后续。"
+  },
+  "eventId": "event-3abffa2176dabe4d6222f565",
+  "occurrenceId": "occ-3abffa2176dabe4d6222f565",
+  "relatedItems": []
+}
