@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-oceanbase-financing",
+  "url": "https://www.qbitai.com/2026/12/514561.html",
+  "publishedAt": "2026-12-03T07:43:33.000Z",
+  "fact": {
+    "subject": "OceanBase",
+    "action": "披露首轮融资",
+    "object": "A1和A2轮合计超40亿元",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "1171b0b37b1ecd8cba0ecddc3eb910470dbcfd22ef2f5fc870ee9f9e434bd626",
+    "originalUrl": "https://www.qbitai.com/2026/12/514561.html",
+    "originalPublishedAt": "2026-12-03T07:43:33.000Z",
+    "checkedAt": "2026-12-03T23:38:31.669Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "1171b0b37b1ecd8cba0ecddc3eb910470dbcfd22ef2f5fc870ee9f9e434bd626",
+      "kind": "fact",
+      "quote": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录。"
+    },
+    {
+      "snapshotId": "1171b0b37b1ecd8cba0ecddc3eb910470dbcfd22ef2f5fc870ee9f9e434bd626",
+      "kind": "fact",
+      "quote": "超40亿元！\nOceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录。"
+    }
+  ],
+  "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+  "displayTitle": "OceanBase 披露首轮超40亿元融资",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T17:18:09.351Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OceanBase"
+  ],
+  "summary": "量子位报道，数据库公司 OceanBase 首次正式披露融资信息，A1、A2 两轮合计超过 40 亿元，投后估值有望超过 240 亿元。报道列出的领投方包括君联资本、鼎晖投资和深创投，原股东蚂蚁集团继续参投。估值是报道中的预期，不是本文独立确认的最终交割价格。",
+  "investorNote": "投资上值得区分两种生意：数据库替换是长周期、重可靠性的采购，AI 数据平台则要证明检索、权限、数据治理与现有系统衔接能带来增量预算。单次大额融资说明资本愿意支持这条路线，不等于 AI 工作负载已经解决了企业软件的销售周期和交付成本问题。",
+  "narrative": "量子位报道，数据库公司 OceanBase 首次正式披露融资信息，A1、A2 两轮合计超过 40 亿元，投后估值有望超过 240 亿元。报道列出的领投方包括君联资本、鼎晖投资和深创投，原股东蚂蚁集团继续参投。估值是报道中的预期，不是本文独立确认的最终交割价格。投资上值得区分两种生意：数据库替换是长周期、重可靠性的采购，AI 数据平台则要证明检索、权限、数据治理与现有系统衔接能带来增量预算。单次大额融资说明资本愿意支持这条路线，不等于 AI 工作负载已经解决了企业软件的销售周期和交付成本问题。",
+  "score": 0.8,
+  "duplicateOf": null,
+  "clusterId": "event-00840217845c3a2a85ad7d26",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-00840217845c3a2a85ad7d26",
+  "occurrenceId": "occ-00840217845c3a2a85ad7d26",
+  "relatedItems": []
+}

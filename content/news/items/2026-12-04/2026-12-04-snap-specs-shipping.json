@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-snap-specs-shipping",
+  "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+  "publishedAt": "2026-12-03T15:21:54.000Z",
+  "fact": {
+    "subject": "Snap",
+    "action": "开始交付预订单",
+    "object": "Specs AR眼镜",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "a1974b28fbaac9c1cc5eca3e7af53a8bd7051deea43b48ac7a36ca2183aecc03",
+    "originalUrl": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+    "originalPublishedAt": "2026-12-03T15:21:54.000Z",
+    "checkedAt": "2026-12-03T23:38:31.871Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "a1974b28fbaac9c1cc5eca3e7af53a8bd7051deea43b48ac7a36ca2183aecc03",
+      "kind": "fact",
+      "quote": "preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a “limited number” available immediately at its LA pop-up store."
+    }
+  ],
+  "title": "Snap’s $2,195 augmented reality glasses are here — who wants some Specs?",
+  "displayTitle": "Snap 开始交付 2195 美元 Specs AR 眼镜预订单",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T16:17:07.464Z",
+  "topic": [
+    "other"
+  ],
+  "entities": [
+    "Snap"
+  ],
+  "summary": "Snap 表示，售价 2195 美元的 Specs AR 眼镜预订单开始发货，洛杉矶快闪店也有少量现货。设备将计算平台装在眼镜内，可投射彩色显示，并通过语音或手势交互；报道指出，先发货的是 138 克、52 毫米版本。",
+  "investorNote": "这一产品的观察重点是独立式 AR 眼镜能否形成持续使用场景，而非只有首次体验。显示质量、佩戴舒适度、电池与应用生态需要一起权衡；如果交互新颖但用户不能在日常任务中持续获益，硬件能力本身不一定能带来复购和开发者投入。",
+  "narrative": "Snap 表示，售价 2195 美元的 Specs AR 眼镜预订单开始发货，洛杉矶快闪店也有少量现货。设备将计算平台装在眼镜内，可投射彩色显示，并通过语音或手势交互；报道指出，先发货的是 138 克、52 毫米版本。这一产品的观察重点是独立式 AR 眼镜能否形成持续使用场景，而非只有首次体验。显示质量、佩戴舒适度、电池与应用生态需要一起权衡；如果交互新颖但用户不能在日常任务中持续获益，硬件能力本身不一定能带来复购和开发者投入。",
+  "score": 0.61,
+  "duplicateOf": null,
+  "clusterId": "event-042fa7f901daf3dafca94a44",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-042fa7f901daf3dafca94a44",
+  "occurrenceId": "occ-042fa7f901daf3dafca94a44",
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-00840217845c3a2a85ad7d26",
+  "title": "OceanBase 披露首轮超40亿元融资",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-00840217845c3a2a85ad7d26",
+      "fact": {
+        "subject": "OceanBase",
+        "action": "披露首轮融资",
+        "object": "A1和A2轮合计超40亿元",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-oceanbase-financing",
+          "itemId": "2026-12-04-oceanbase-financing",
+          "editionDate": "2026-12-04",
+          "url": "https://www.qbitai.com/2026/12/514561.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-03T07:43:33.000Z",
+          "title": "OceanBase 披露首轮超40亿元融资"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

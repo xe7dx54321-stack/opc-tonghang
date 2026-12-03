@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-ai2-molmo-3",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "publishedAt": "2026-12-03T15:55:32.523Z",
+  "fact": {
+    "subject": "Ai2",
+    "action": "开放模型、训练数据和代码",
+    "object": "Molmo 3 4B和8B",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Allen Institute for AI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "11deca6963137ec7f4ee2d98cc71aeb87a8f7385ac9382fd8aedc7274751e532",
+    "originalUrl": "https://huggingface.co/blog/allenai/molmo3",
+    "originalPublishedAt": "2026-12-03T15:55:32.523Z",
+    "checkedAt": "2026-12-03T23:38:31.702Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "11deca6963137ec7f4ee2d98cc71aeb87a8f7385ac9382fd8aedc7274751e532",
+      "kind": "fact",
+      "quote": "We're releasing Molmo 3 4B and 8B along with the data used to train them, and the training code—giving researchers the resources to study, customize, and build on these capabilities."
+    }
+  ],
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "displayTitle": "Ai2 开放 Molmo 3 空间理解模型及训练数据",
+  "source": "hugging-face-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T16:17:13.551Z",
+  "topic": [
+    "ai",
+    "embodied-ai"
+  ],
+  "entities": [
+    "Ai2"
+  ],
+  "summary": "Ai2 发布 Molmo 3 的 4B 和 8B 版本，并开放训练数据与训练代码。模型把图像与视频理解扩展到空间任务，例如估计物体距离、表面方向、跨视角对应，以及用点、分割掩码或三维框定位对象。",
+  "investorNote": "相比又一个只开放权重的演示，数据与训练流程的开放更有研究价值：团队可以检查模型学到了哪些空间约束，也可以针对自己场景复训。真正部署仍要看不同摄像头、遮挡、动态环境以及模型输出接入控制系统后的可靠性，空间理解准确不等于机器人动作安全。",
+  "narrative": "Ai2 发布 Molmo 3 的 4B 和 8B 版本，并开放训练数据与训练代码。模型把图像与视频理解扩展到空间任务，例如估计物体距离、表面方向、跨视角对应，以及用点、分割掩码或三维框定位对象。相比又一个只开放权重的演示，数据与训练流程的开放更有研究价值：团队可以检查模型学到了哪些空间约束，也可以针对自己场景复训。真正部署仍要看不同摄像头、遮挡、动态环境以及模型输出接入控制系统后的可靠性，空间理解准确不等于机器人动作安全。",
+  "score": 0.76,
+  "duplicateOf": null,
+  "clusterId": "event-54b5db1baaff405669197b12",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-54b5db1baaff405669197b12",
+  "occurrenceId": "occ-54b5db1baaff405669197b12",
+  "relatedItems": []
+}

@@ -1,0 +1,12 @@
+{
+  "snapshotId": "11deca6963137ec7f4ee2d98cc71aeb87a8f7385ac9382fd8aedc7274751e532",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "publishedAt": "2026-12-03T15:55:32.523Z",
+  "publishedAtQuote": "2026-12-03T15:55:32.523Z",
+  "retrievedAt": "2026-12-03T23:38:31.702Z",
+  "method": "agent-tool",
+  "contentHash": "4c4477f5f7df82119a92c8a6fcaa4a4a6eaff44fe48e41b4515e7a264a587d38",
+  "quotations": [
+    "We're releasing Molmo 3 4B and 8B along with the data used to train them, and the training code—giving researchers the resources to study, customize, and build on these capabilities."
+  ]
+}

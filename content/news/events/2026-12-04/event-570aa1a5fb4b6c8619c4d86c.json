@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-570aa1a5fb4b6c8619c4d86c",
+  "title": "八家科技公司呼吁加速迁移后量子加密",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-570aa1a5fb4b6c8619c4d86c",
+      "fact": {
+        "subject": "科技公司联盟",
+        "action": "联合呼吁加速迁移",
+        "object": "后量子密码标准",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-pqc-coalition",
+          "itemId": "2026-12-04-pqc-coalition",
+          "editionDate": "2026-12-04",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-03T10:28:30.000Z",
+          "title": "八家科技公司呼吁加速迁移后量子加密"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-pqc-coalition",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+  "publishedAt": "2026-12-03T10:28:30.000Z",
+  "fact": {
+    "subject": "科技公司联盟",
+    "action": "联合呼吁加速迁移",
+    "object": "后量子密码标准",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "02df2437678749c472ac3b57703d1dd0f4d9e7cefb0ff811d011379c3f3d9c63",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "originalPublishedAt": "2026-12-03T10:28:30.000Z",
+    "checkedAt": "2026-12-03T23:38:31.636Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "02df2437678749c472ac3b57703d1dd0f4d9e7cefb0ff811d011379c3f3d9c63",
+      "kind": "fact",
+      "quote": "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible."
+    }
+  ],
+  "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+  "displayTitle": "八家科技公司呼吁加速迁移后量子加密",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T11:00:46.452Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "科技公司联盟"
+  ],
+  "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合支持美国政府的建议，呼吁机构尽快迁移至 NIST 的后量子密码标准。美国网络安全机构同时讨论了前沿 AI 数学能力对数字安全的潜在影响。",
+  "investorNote": "迁移的商业难点不只是更换一个算法，还包括识别系统依赖、更新证书和密钥管理、验证旧设备兼容性，并与供应商协调上线。安全产品的机会更可能出现在资产盘点、分阶段迁移与合规验证，而不是以尚未证实的破解传闻推销恐慌。",
+  "narrative": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合支持美国政府的建议，呼吁机构尽快迁移至 NIST 的后量子密码标准。美国网络安全机构同时讨论了前沿 AI 数学能力对数字安全的潜在影响。迁移的商业难点不只是更换一个算法，还包括识别系统依赖、更新证书和密钥管理、验证旧设备兼容性，并与供应商协调上线。安全产品的机会更可能出现在资产盘点、分阶段迁移与合规验证，而不是以尚未证实的破解传闻推销恐慌。",
+  "score": 0.82,
+  "duplicateOf": null,
+  "clusterId": "event-570aa1a5fb4b6c8619c4d86c",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-570aa1a5fb4b6c8619c4d86c",
+  "occurrenceId": "occ-570aa1a5fb4b6c8619c4d86c",
+  "relatedItems": []
+}

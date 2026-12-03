@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-55169039052145c26d5ec023",
+  "title": "小鹏介绍 X-World 1.6 与跨本体世界动作模型",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-55169039052145c26d5ec023",
+      "fact": {
+        "subject": "小鹏",
+        "action": "介绍世界模型升级与动作模型",
+        "object": "X-World 1.6和WorldGPT",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-xpeng-world-model",
+          "itemId": "2026-12-04-xpeng-world-model",
+          "editionDate": "2026-12-04",
+          "url": "https://www.qbitai.com/2026/12/514773.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-03T12:28:22.000Z",
+          "title": "小鹏介绍 X-World 1.6 与跨本体世界动作模型"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

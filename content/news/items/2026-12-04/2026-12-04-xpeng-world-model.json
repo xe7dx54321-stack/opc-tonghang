@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-xpeng-world-model",
+  "url": "https://www.qbitai.com/2026/12/514773.html",
+  "publishedAt": "2026-12-03T12:28:22.000Z",
+  "fact": {
+    "subject": "小鹏",
+    "action": "介绍世界模型升级与动作模型",
+    "object": "X-World 1.6和WorldGPT",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "08aa113a50ad20e8a2141b51b8b4ab4fb971e5418129351fa9a076c7102db4ff",
+    "originalUrl": "https://www.qbitai.com/2026/12/514773.html",
+    "originalPublishedAt": "2026-12-03T12:28:22.000Z",
+    "checkedAt": "2026-12-03T23:38:31.742Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "08aa113a50ad20e8a2141b51b8b4ab4fb971e5418129351fa9a076c7102db4ff",
+      "kind": "fact",
+      "quote": "再顺着这句口号看，小鹏最新发布的几款世界模型，正好一层层对应上去："
+    },
+    {
+      "snapshotId": "08aa113a50ad20e8a2141b51b8b4ab4fb971e5418129351fa9a076c7102db4ff",
+      "kind": "fact",
+      "quote": "新升级的驾驶世界模型\nX-World 1.6\n就是最好的例证。"
+    },
+    {
+      "snapshotId": "08aa113a50ad20e8a2141b51b8b4ab4fb971e5418129351fa9a076c7102db4ff",
+      "kind": "fact",
+      "quote": "同期发布的世界动作模型\nWorldGPT"
+    }
+  ],
+  "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+  "displayTitle": "小鹏介绍 X-World 1.6 与跨本体世界动作模型",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T17:18:09.351Z",
+  "topic": [
+    "embodied-ai",
+    "ai"
+  ],
+  "entities": [
+    "小鹏"
+  ],
+  "summary": "在小鹏科技日相关报道中，公司介绍驾驶世界模型 X-World 1.6，以及面向汽车、机器人等不同本体的世界动作模型 WorldGPT。前者侧重复现和控制驾驶场景，后者探索不同身体形态之间的经验能否共享。",
+  "investorNote": "这类世界模型的价值不是证明虚拟城市看起来逼真，而是让同一段真实道路能够重复测试不同驾驶策略，并产生可控的稀有场景。报道中的性能和榜单属于公司及作者所述，仍需独立评测验证；从仿真结果到真实道路的迁移误差，也不能用展示视频替代。",
+  "narrative": "在小鹏科技日相关报道中，公司介绍驾驶世界模型 X-World 1.6，以及面向汽车、机器人等不同本体的世界动作模型 WorldGPT。前者侧重复现和控制驾驶场景，后者探索不同身体形态之间的经验能否共享。这类世界模型的价值不是证明虚拟城市看起来逼真，而是让同一段真实道路能够重复测试不同驾驶策略，并产生可控的稀有场景。报道中的性能和榜单属于公司及作者所述，仍需独立评测验证；从仿真结果到真实道路的迁移误差，也不能用展示视频替代。",
+  "score": 0.73,
+  "duplicateOf": null,
+  "clusterId": "event-55169039052145c26d5ec023",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-55169039052145c26d5ec023",
+  "occurrenceId": "occ-55169039052145c26d5ec023",
+  "relatedItems": []
+}

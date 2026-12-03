@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-gemini-mid-conversation",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "publishedAt": "2026-12-03T18:00:00.000Z",
+  "fact": {
+    "subject": "Google",
+    "action": "预览会话中途系统指令和工具更新",
+    "object": "Gemini Interactions API",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ea4e73daa4ac426d6387d50043f00d76032dd6984181d26f9721c66c84457884",
+    "originalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "originalPublishedAt": "2026-12-03T18:00:00.000Z",
+    "checkedAt": "2026-12-03T23:38:31.805Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ea4e73daa4ac426d6387d50043f00d76032dd6984181d26f9721c66c84457884",
+      "kind": "fact",
+      "quote": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact."
+    }
+  ],
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "displayTitle": "Gemini API 预览会话中途更新系统指令与工具",
+  "source": "blog-google-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T18:49:24.984Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google"
+  ],
+  "summary": "Google 宣布 Gemini Interactions API 预览会话中途更新系统指令和工具的能力，同时保留先前提示缓存。开发者可在后续轮次加入 system_input，让 Agent 在长任务中适应规则、权限或工具变化，而不必重处理整段对话。",
+  "investorNote": "对长时运行 Agent，能否在业务状态变化时及时调整工具权限，直接关系到安全和成本。但目前是预览功能，实际节省多少 token、能否正确处理复杂权限撤销，仍需在具体模型和工作负载上测量。缓存命中率上升也不能代替对工具调用结果的审计。",
+  "narrative": "Google 宣布 Gemini Interactions API 预览会话中途更新系统指令和工具的能力，同时保留先前提示缓存。开发者可在后续轮次加入 system_input，让 Agent 在长任务中适应规则、权限或工具变化，而不必重处理整段对话。对长时运行 Agent，能否在业务状态变化时及时调整工具权限，直接关系到安全和成本。但目前是预览功能，实际节省多少 token、能否正确处理复杂权限撤销，仍需在具体模型和工作负载上测量。缓存命中率上升也不能代替对工具调用结果的审计。",
+  "score": 0.7,
+  "duplicateOf": null,
+  "clusterId": "event-053f7e99ecafe35e54e25e28",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-053f7e99ecafe35e54e25e28",
+  "occurrenceId": "occ-053f7e99ecafe35e54e25e28",
+  "relatedItems": []
+}

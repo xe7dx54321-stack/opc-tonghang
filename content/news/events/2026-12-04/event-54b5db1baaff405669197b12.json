@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-54b5db1baaff405669197b12",
+  "title": "Ai2 开放 Molmo 3 空间理解模型及训练数据",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-54b5db1baaff405669197b12",
+      "fact": {
+        "subject": "Ai2",
+        "action": "开放模型、训练数据和代码",
+        "object": "Molmo 3 4B和8B",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-ai2-molmo-3",
+          "itemId": "2026-12-04-ai2-molmo-3",
+          "editionDate": "2026-12-04",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "source": "hugging-face-blog",
+          "owner": "Allen Institute for AI",
+          "role": "principal",
+          "publishedAt": "2026-12-03T15:55:32.523Z",
+          "title": "Ai2 开放 Molmo 3 空间理解模型及训练数据"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

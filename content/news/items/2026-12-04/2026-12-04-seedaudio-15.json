@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-seedaudio-15",
+  "url": "https://www.qbitai.com/2026/12/514731.html",
+  "publishedAt": "2026-12-03T11:41:19.000Z",
+  "fact": {
+    "subject": "即梦",
+    "action": "上线音频创作模型",
+    "object": "SeedAudio 1.5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "869e74f583cb54f5be541b5c7ff0fd934ecac8b882c3f4f8ad6104481ba2c3b2",
+    "originalUrl": "https://www.qbitai.com/2026/12/514731.html",
+    "originalPublishedAt": "2026-12-03T11:41:19.000Z",
+    "checkedAt": "2026-12-03T23:38:31.839Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "869e74f583cb54f5be541b5c7ff0fd934ecac8b882c3f4f8ad6104481ba2c3b2",
+      "kind": "fact",
+      "quote": "刚上线的音频创作模型\nSeedAudio 1.5\n之手。"
+    },
+    {
+      "snapshotId": "869e74f583cb54f5be541b5c7ff0fd934ecac8b882c3f4f8ad6104481ba2c3b2",
+      "kind": "fact",
+      "quote": "即梦\n刚上线的音频创作模型\nSeedAudio 1.5"
+    },
+    {
+      "snapshotId": "869e74f583cb54f5be541b5c7ff0fd934ecac8b882c3f4f8ad6104481ba2c3b2",
+      "kind": "fact",
+      "quote": "单次生成时长从2分钟暴涨至6分钟"
+    }
+  ],
+  "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+  "displayTitle": "即梦推出 SeedAudio 1.5，扩展长音频与多音轨生成",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T17:18:09.351Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "即梦"
+  ],
+  "summary": "量子位介绍即梦上线的 SeedAudio 1.5。按报道，模型支持结合文字、视频、图片或音频参考生成声音，单次生成时长可达六分钟，并可将人声、音效和配乐拆分为最多六条音轨；报道也提到 30 种语言的视频翻配。",
+  "investorNote": "对于创作者工具，最关键的指标可能不是单次样片是否惊艳，而是修改后能否保持角色音色、时间轴同步和版权可用性。如果用户仍要反复导出、重新对齐和人工修音，表面上的生成速度未必转化为项目交付效率。",
+  "narrative": "量子位介绍即梦上线的 SeedAudio 1.5。按报道，模型支持结合文字、视频、图片或音频参考生成声音，单次生成时长可达六分钟，并可将人声、音效和配乐拆分为最多六条音轨；报道也提到 30 种语言的视频翻配。对于创作者工具，最关键的指标可能不是单次样片是否惊艳，而是修改后能否保持角色音色、时间轴同步和版权可用性。如果用户仍要反复导出、重新对齐和人工修音，表面上的生成速度未必转化为项目交付效率。",
+  "score": 0.64,
+  "duplicateOf": null,
+  "clusterId": "event-f3eafa953901bdcc6f0c3f79",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-f3eafa953901bdcc6f0c3f79",
+  "occurrenceId": "occ-f3eafa953901bdcc6f0c3f79",
+  "relatedItems": []
+}

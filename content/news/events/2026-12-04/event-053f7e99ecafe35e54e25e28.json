@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-053f7e99ecafe35e54e25e28",
+  "title": "Gemini API 预览会话中途更新系统指令与工具",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-053f7e99ecafe35e54e25e28",
+      "fact": {
+        "subject": "Google",
+        "action": "预览会话中途系统指令和工具更新",
+        "object": "Gemini Interactions API",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-gemini-mid-conversation",
+          "itemId": "2026-12-04-gemini-mid-conversation",
+          "editionDate": "2026-12-04",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "blog-google-ai",
+          "owner": "Google",
+          "role": "principal",
+          "publishedAt": "2026-12-03T18:00:00.000Z",
+          "title": "Gemini API 预览会话中途更新系统指令与工具"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

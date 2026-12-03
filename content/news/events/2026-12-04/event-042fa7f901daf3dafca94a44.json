@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-042fa7f901daf3dafca94a44",
+  "title": "Snap 开始交付 2195 美元 Specs AR 眼镜预订单",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-042fa7f901daf3dafca94a44",
+      "fact": {
+        "subject": "Snap",
+        "action": "开始交付预订单",
+        "object": "Specs AR眼镜",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-snap-specs-shipping",
+          "itemId": "2026-12-04-snap-specs-shipping",
+          "editionDate": "2026-12-04",
+          "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-03T15:21:54.000Z",
+          "title": "Snap 开始交付 2195 美元 Specs AR 眼镜预订单"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

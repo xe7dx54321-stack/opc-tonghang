@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f3eafa953901bdcc6f0c3f79",
+  "title": "即梦推出 SeedAudio 1.5，扩展长音频与多音轨生成",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-f3eafa953901bdcc6f0c3f79",
+      "fact": {
+        "subject": "即梦",
+        "action": "上线音频创作模型",
+        "object": "SeedAudio 1.5",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-seedaudio-15",
+          "itemId": "2026-12-04-seedaudio-15",
+          "editionDate": "2026-12-04",
+          "url": "https://www.qbitai.com/2026/12/514731.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-03T11:41:19.000Z",
+          "title": "即梦推出 SeedAudio 1.5，扩展长音频与多音轨生成"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-04-anthropic-agent-honeytokens",
+  "url": "https://www.anthropic.com/research/honeytokens",
+  "publishedAt": "2026-12-03T00:00:00.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "发布Agent越权检测和阻断方法",
+    "object": "honeytoken和inference hooks",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "76efae4596ebc32c4d90552b46d8850f920fd883f7164cd1de2d9e6a8fe2bf5c",
+    "originalUrl": "https://www.anthropic.com/research/honeytokens",
+    "originalPublishedAt": "2026-12-03T00:00:00.000Z",
+    "checkedAt": "2026-12-03T23:38:31.773Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "76efae4596ebc32c4d90552b46d8850f920fd883f7164cd1de2d9e6a8fe2bf5c",
+      "kind": "fact",
+      "quote": "Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes."
+    }
+  ],
+  "title": "Containing AI agents with honeytokens",
+  "displayTitle": "Anthropic 用 honeytoken 与推理钩子限制 Agent 越权",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-03T16:17:32.001Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "summary": "Anthropic 介绍一种为 Agent 设置“诱饵”的防护方法：在不应访问的位置放置 honeytoken，并通过推理钩子检查请求；一旦令牌被读入模型上下文，就中止相应生成。公司同时发布了一个与 inference hooks 集成的开源 Rust 实现。",
+  "investorNote": "这不是沙箱或权限控制的替代品：诱饵只能覆盖被布置到的路径，也可能影响合法工作流。对 Agent 平台而言，它更像是多层防御中的一个检测与熔断点；实际价值要看绕过率、误触发、令牌维护成本及事后可追踪性，而不能只看实验室示例。",
+  "narrative": "Anthropic 介绍一种为 Agent 设置“诱饵”的防护方法：在不应访问的位置放置 honeytoken，并通过推理钩子检查请求；一旦令牌被读入模型上下文，就中止相应生成。公司同时发布了一个与 inference hooks 集成的开源 Rust 实现。这不是沙箱或权限控制的替代品：诱饵只能覆盖被布置到的路径，也可能影响合法工作流。对 Agent 平台而言，它更像是多层防御中的一个检测与熔断点；实际价值要看绕过率、误触发、令牌维护成本及事后可追踪性，而不能只看实验室示例。",
+  "score": 0.72,
+  "duplicateOf": null,
+  "clusterId": "event-af1fa07f579108059608eec6",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的具体动作与已核验的本期及近两周事件不同。"
+  },
+  "eventId": "event-af1fa07f579108059608eec6",
+  "occurrenceId": "occ-af1fa07f579108059608eec6",
+  "relatedItems": []
+}

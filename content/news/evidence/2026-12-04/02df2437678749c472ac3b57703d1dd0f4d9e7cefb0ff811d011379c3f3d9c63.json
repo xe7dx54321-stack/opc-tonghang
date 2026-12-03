@@ -1,0 +1,12 @@
+{
+  "snapshotId": "02df2437678749c472ac3b57703d1dd0f4d9e7cefb0ff811d011379c3f3d9c63",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+  "publishedAt": "2026-12-03T10:28:30.000Z",
+  "publishedAtQuote": "2026-12-03T10:28:30+00:00",
+  "retrievedAt": "2026-12-03T23:38:31.636Z",
+  "method": "agent-tool",
+  "contentHash": "7589f3d12b3961a770d6b14b535c2630cb22abc83abd375061bd1d5b00584921",
+  "quotations": [
+    "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-af1fa07f579108059608eec6",
+  "title": "Anthropic 用 honeytoken 与推理钩子限制 Agent 越权",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-04",
+  "occurrences": [
+    {
+      "id": "occ-af1fa07f579108059608eec6",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "发布Agent越权检测和阻断方法",
+        "object": "honeytoken和inference hooks",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-anthropic-agent-honeytokens",
+          "itemId": "2026-12-04-anthropic-agent-honeytokens",
+          "editionDate": "2026-12-04",
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "source": "anthropic-official",
+          "owner": "Anthropic",
+          "role": "principal",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "title": "Anthropic 用 honeytoken 与推理钩子限制 Agent 越权"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-04"
+}

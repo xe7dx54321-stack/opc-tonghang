@@ -1,0 +1,12 @@
+{
+  "snapshotId": "ea4e73daa4ac426d6387d50043f00d76032dd6984181d26f9721c66c84457884",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "publishedAt": "2026-12-03T18:00:00.000Z",
+  "publishedAtQuote": "2026-12-03T18:00:00+00:00",
+  "retrievedAt": "2026-12-03T23:38:31.805Z",
+  "method": "agent-tool",
+  "contentHash": "9d64513c4d4b47e17b8af5beccb8eb3665337b5ff369436f61fb4723b005cba1",
+  "quotations": [
+    "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact."
+  ]
+}

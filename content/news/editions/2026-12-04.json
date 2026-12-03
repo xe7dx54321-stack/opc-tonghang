@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-04",
+  "window": {
+    "start": 1796254200000,
+    "end": 1796340600000
+  },
+  "digestHash": "c5b371ac9ae255f85de285e672c9cfaf70ed5d2c64cdd12137c12db5907b8000",
+  "stories": [
+    {
+      "heading": "八家科技公司呼吁加速迁移后量子加密",
+      "itemId": "2026-12-04-pqc-coalition",
+      "eventId": "event-570aa1a5fb4b6c8619c4d86c",
+      "occurrenceId": "occ-570aa1a5fb4b6c8619c4d86c"
+    },
+    {
+      "heading": "OceanBase 披露首轮超40亿元融资",
+      "itemId": "2026-12-04-oceanbase-financing",
+      "eventId": "event-00840217845c3a2a85ad7d26",
+      "occurrenceId": "occ-00840217845c3a2a85ad7d26"
+    },
+    {
+      "heading": "Ai2 开放 Molmo 3 空间理解模型及训练数据",
+      "itemId": "2026-12-04-ai2-molmo-3",
+      "eventId": "event-54b5db1baaff405669197b12",
+      "occurrenceId": "occ-54b5db1baaff405669197b12"
+    },
+    {
+      "heading": "小鹏介绍 X-World 1.6 与跨本体世界动作模型",
+      "itemId": "2026-12-04-xpeng-world-model",
+      "eventId": "event-55169039052145c26d5ec023",
+      "occurrenceId": "occ-55169039052145c26d5ec023"
+    },
+    {
+      "heading": "Anthropic 用 honeytoken 与推理钩子限制 Agent 越权",
+      "itemId": "2026-12-04-anthropic-agent-honeytokens",
+      "eventId": "event-af1fa07f579108059608eec6",
+      "occurrenceId": "occ-af1fa07f579108059608eec6"
+    },
+    {
+      "heading": "Gemini API 预览会话中途更新系统指令与工具",
+      "itemId": "2026-12-04-gemini-mid-conversation",
+      "eventId": "event-053f7e99ecafe35e54e25e28",
+      "occurrenceId": "occ-053f7e99ecafe35e54e25e28"
+    },
+    {
+      "heading": "即梦推出 SeedAudio 1.5，扩展长音频与多音轨生成",
+      "itemId": "2026-12-04-seedaudio-15",
+      "eventId": "event-f3eafa953901bdcc6f0c3f79",
+      "occurrenceId": "occ-f3eafa953901bdcc6f0c3f79"
+    },
+    {
+      "heading": "Snap 开始交付 2195 美元 Specs AR 眼镜预订单",
+      "itemId": "2026-12-04-snap-specs-shipping",
+      "eventId": "event-042fa7f901daf3dafca94a44",
+      "occurrenceId": "occ-042fa7f901daf3dafca94a44"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-04-ai2-molmo-3.json": "220eaac12b1e48819cec541fada20e2c13b7ba40efcad4a7694dae19e7da9a98",
+    "2026-12-04-anthropic-agent-honeytokens.json": "7a1426a0b69931f7508e7684eff3483cd6a5cccc7e9a2551a9c8c98ac0b75728",
+    "2026-12-04-gemini-mid-conversation.json": "fae7b978aa5d2b2576d70ddf436c076529348a46dbc9a9d2acf5912e25136d7a",
+    "2026-12-04-oceanbase-financing.json": "6dfc1dcd6c83b350582b747a571bc7d1fbab1d183d38db66dadb2d91e7d095f9",
+    "2026-12-04-pqc-coalition.json": "6921355ed76fca505442a312b30178ca4bd6a6e1c4d24eb38c4faab64827cc51",
+    "2026-12-04-seedaudio-15.json": "d604c5e70b52cb6a562239a1c096456bb353c807aa7145b8e0f2bad363cff752",
+    "2026-12-04-snap-specs-shipping.json": "ba8435e5991bab08021b45ca9b3b3730fed1b23c3bd71cc3bbce696f0b2d8e31",
+    "2026-12-04-xpeng-world-model.json": "daef52ac47799378800519938aa65d8758ee37ca4bda3cb773104b2b49b19fbd"
+  },
+  "evidenceHashes": {
+    "02df2437678749c472ac3b57703d1dd0f4d9e7cefb0ff811d011379c3f3d9c63.json": "2acbf336767fc870d308c394cc1e652a181eba5d66f8fad4eeb7ec87e442f946",
+    "08aa113a50ad20e8a2141b51b8b4ab4fb971e5418129351fa9a076c7102db4ff.json": "8603ba276e43db0b4a6fedc5946a7884037f150b16890dbd235e43132cf96d00",
+    "1171b0b37b1ecd8cba0ecddc3eb910470dbcfd22ef2f5fc870ee9f9e434bd626.json": "42c20ba7a8fbbbb5b15cb98a3592051236e0659e7967d04dc848e64318ed66c1",
+    "11deca6963137ec7f4ee2d98cc71aeb87a8f7385ac9382fd8aedc7274751e532.json": "ea5f0eff9c8f25a63965c48693fc10efae7c7e26e020a5cfafca89d4a615ccfa",
+    "76efae4596ebc32c4d90552b46d8850f920fd883f7164cd1de2d9e6a8fe2bf5c.json": "500fc4cfc15d07ecab0f4eedcad7cd97da4965a62193460111fea47e6dee27c9",
+    "869e74f583cb54f5be541b5c7ff0fd934ecac8b882c3f4f8ad6104481ba2c3b2.json": "6a81e359a3057461b16ca79e98b1e4aac4541e131e02b4b7b070caa4a422bb06",
+    "a1974b28fbaac9c1cc5eca3e7af53a8bd7051deea43b48ac7a36ca2183aecc03.json": "f41d36b71cab13d7dce94f97ccd1fc9ab4e69b6df491e6510b70e8985264c461",
+    "ea4e73daa4ac426d6387d50043f00d76032dd6984181d26f9721c66c84457884.json": "51740706ab6e44c50b74b5de0817c77a3750a70cb494a9f3fd40ed116178a6a3"
+  },
+  "eventsHashes": {
+    "event-00840217845c3a2a85ad7d26.json": "6599766f8cdfb5803513292a34f28b029a38ad7da0233c8afab42e9cbe2edef7",
+    "event-042fa7f901daf3dafca94a44.json": "b1b2d1c7c94830d243a0c33433decec92d9034ebe6f238db2d99d623437971b6",
+    "event-053f7e99ecafe35e54e25e28.json": "8d87e538aa7182791da759cc9fbdde3b7feae5c34b321670ed8be802424c74ab",
+    "event-54b5db1baaff405669197b12.json": "525faae0740ff7faa56a7ae1f0df108128315752a7ed42ec7d15e501e7ac5c5e",
+    "event-55169039052145c26d5ec023.json": "48fb6a08dff67e6afe25cc4a014a76507ee25348ffee6597819790b5086c3226",
+    "event-570aa1a5fb4b6c8619c4d86c.json": "fc71000c0b119789bcc7811705f7f5e326ac9b4e9d5b218412c253bd6a59bc42",
+    "event-af1fa07f579108059608eec6.json": "806abd5c25a5ff4ed19834a34b9191cd087a805542b412e43841978c53dcdea6",
+    "event-f3eafa953901bdcc6f0c3f79.json": "22ead03cf433ac0b6d43f619e539d9b455efb4fbc88683f65bfbf42b4ccde682"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-04",
+  "itemCount": 8,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2026-12-04-pqc-coalition.json",
+    "2026-12-04-oceanbase-financing.json",
+    "2026-12-04-ai2-molmo-3.json",
+    "2026-12-04-xpeng-world-model.json",
+    "2026-12-04-anthropic-agent-honeytokens.json",
+    "2026-12-04-gemini-mid-conversation.json",
+    "2026-12-04-seedaudio-15.json",
+    "2026-12-04-snap-specs-shipping.json"
+  ],
+  "representatives": [
+    "2026-12-04-pqc-coalition",
+    "2026-12-04-oceanbase-financing",
+    "2026-12-04-ai2-molmo-3",
+    "2026-12-04-xpeng-world-model",
+    "2026-12-04-anthropic-agent-honeytokens",
+    "2026-12-04-gemini-mid-conversation",
+    "2026-12-04-seedaudio-15",
+    "2026-12-04-snap-specs-shipping"
+  ]
+}

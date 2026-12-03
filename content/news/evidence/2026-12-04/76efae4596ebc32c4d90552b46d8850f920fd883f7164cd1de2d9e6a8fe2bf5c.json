@@ -1,0 +1,12 @@
+{
+  "snapshotId": "76efae4596ebc32c4d90552b46d8850f920fd883f7164cd1de2d9e6a8fe2bf5c",
+  "url": "https://www.anthropic.com/research/honeytokens",
+  "publishedAt": "2026-12-03T00:00:00.000Z",
+  "publishedAtQuote": "2026-12-03T00:00:00.000Z",
+  "retrievedAt": "2026-12-03T23:38:31.773Z",
+  "method": "agent-tool",
+  "contentHash": "86a26ae8a6e28aef9119dd9195db43e73f6362b83565d0fed1380257ac930438",
+  "quotations": [
+    "Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes."
+  ]
+}
