@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-sglang-one-zero",
+  "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+  "publishedAt": "2026-12-04T22:25:32Z",
+  "fact": {
+    "subject": "SGLang",
+    "action": "正式发布推理框架主版本",
+    "object": "SGLang v1.0.0",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "SGLang",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2b55d9824a708c1e610254838279495100abbc89acf6fdf0e4a8b539bb2aa74f",
+    "originalUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+    "originalPublishedAt": "2026-12-04T22:25:32Z",
+    "checkedAt": "2026-12-04T23:39:13.011Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2b55d9824a708c1e610254838279495100abbc89acf6fdf0e4a8b539bb2aa74f",
+      "kind": "fact",
+      "quote": "sgl-router 0.1.0 replaces sgl-model-gateway"
+    },
+    {
+      "snapshotId": "2b55d9824a708c1e610254838279495100abbc89acf6fdf0e4a8b539bb2aa74f",
+      "kind": "condition",
+      "quote": "the experimental Rust frontend server covers nearly all of the HTTP API."
+    },
+    {
+      "snapshotId": "2b55d9824a708c1e610254838279495100abbc89acf6fdf0e4a8b539bb2aa74f",
+      "kind": "condition",
+      "quote": "It is experimental and off by default"
+    }
+  ],
+  "title": "v1.0.0",
+  "source": "sglang-releases",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T22:45:17.337Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.93,
+  "displayTitle": "SGLang 发布 1.0，切换 Rust 路由器并明确升级规则",
+  "summary": "SGLang 1.0 正式发布，sgl-router 0.1.0 替代旧网关。新版清理已弃用参数，不能满足的部分配置会明确报错；实验性 Rust 前端默认关闭。",
+  "investorNote": "推理平台应先盘点旧网关、启动参数和运维接口，再考虑新前端或设备扩展带来的潜在收益。",
+  "narrative": "SGLang 进入 1.x，启用新版本的 Rust 路由器并取消部分旧配置，开始为升级和接口稳定性立规则。新路由器与实验性 Rust 前端是两件事，后者默认关闭；生产团队应先在影子流量上核对启动配置与请求行为。",
+  "entities": [
+    "SGLang",
+    "SGLang v1.0.0"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "1.0 是正式主版本及迁移边界，不是日常 RC 或任一模型上线的重复报道。"
+  },
+  "eventId": "event-36542dbc1ab0c41f458bda1f",
+  "occurrenceId": "occ-36542dbc1ab0c41f458bda1f",
+  "clusterId": "event-36542dbc1ab0c41f458bda1f",
+  "duplicateOf": null,
+  "relatedItems": []
+}

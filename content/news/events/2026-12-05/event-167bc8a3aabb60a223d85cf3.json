@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-167bc8a3aabb60a223d85cf3",
+  "title": "阿里开放 Qwen4-35B-A3B 权重，端侧部署要重算内存账",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-167bc8a3aabb60a223d85cf3",
+      "fact": {
+        "subject": "阿里巴巴通义千问",
+        "action": "发布开放权重模型",
+        "object": "Qwen4-35B-A3B",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-qwen4-open-weights",
+          "itemId": "2026-12-05-qwen4-open-weights",
+          "editionDate": "2026-12-05",
+          "url": "https://huggingface.co/blog/qwen4",
+          "source": "hugging-face-blog",
+          "owner": "Hugging Face",
+          "role": "principal",
+          "publishedAt": "2026-12-04T00:00:00.782Z",
+          "title": "阿里开放 Qwen4-35B-A3B 权重，端侧部署要重算内存账"
+        },
+        {
+          "ref": "2026-12-05/2026-12-05-qwen4-decoder",
+          "itemId": "2026-12-05-qwen4-decoder",
+          "editionDate": "2026-12-05",
+          "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-04T10:17:36+00:00",
+          "title": "阿里开放 Qwen4-35B-A3B 权重，端侧部署要重算内存账"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

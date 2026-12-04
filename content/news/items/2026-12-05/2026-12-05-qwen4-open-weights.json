@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-qwen4-open-weights",
+  "url": "https://huggingface.co/blog/qwen4",
+  "publishedAt": "2026-12-04T00:00:00.782Z",
+  "fact": {
+    "subject": "阿里巴巴通义千问",
+    "action": "发布开放权重模型",
+    "object": "Qwen4-35B-A3B",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Hugging Face",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ce9e5f937d50fde6c09be7b97e060c62c734500bea2ecb8ed96a20e3c4e9bd26",
+    "originalUrl": "https://huggingface.co/blog/qwen4",
+    "originalPublishedAt": "2026-12-04T00:00:00.782Z",
+    "checkedAt": "2026-12-04T23:39:12.909Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ce9e5f937d50fde6c09be7b97e060c62c734500bea2ecb8ed96a20e3c4e9bd26",
+      "kind": "fact",
+      "quote": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!"
+    },
+    {
+      "snapshotId": "ce9e5f937d50fde6c09be7b97e060c62c734500bea2ecb8ed96a20e3c4e9bd26",
+      "kind": "condition",
+      "quote": "~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total)"
+    },
+    {
+      "snapshotId": "ce9e5f937d50fde6c09be7b97e060c62c734500bea2ecb8ed96a20e3c4e9bd26",
+      "kind": "condition",
+      "quote": "with a 1M token native context window."
+    }
+  ],
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "hugging-face-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T02:24:52.865Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.96,
+  "displayTitle": "阿里开放 Qwen4-35B-A3B 权重，端侧部署要重算内存账",
+  "summary": "通义千问团队上线原生多模态 Qwen4-35B-A3B。协作发布帖给出约 350 亿主参数、单 Token 约 38 亿活跃参数，以及约 205 亿逐层 n-gram 嵌入参数，原生上下文达百万 Token。",
+  "investorNote": "活跃参数少更直接影响计算量，不能替代对完整权重、上下文缓存和量化质量的评估。",
+  "narrative": "阿里开放 Qwen4-35B-A3B 权重，模型原生支持文本、图像与视频输入及百万 Token 上下文。名字里的 35B 不是完整权重体积，A3B 也不是部署内存预算。端侧选型要同时核对嵌入参数、量化格式和长上下文预填充成本。",
+  "entities": [
+    "阿里巴巴通义千问",
+    "Qwen4-35B-A3B"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新公开权重模型具体版本是 Qwen4-35B-A3B，不是既往 Qwen3.8 模型的量化发布或终端功能。"
+  },
+  "eventId": "event-167bc8a3aabb60a223d85cf3",
+  "occurrenceId": "occ-167bc8a3aabb60a223d85cf3",
+  "clusterId": "event-167bc8a3aabb60a223d85cf3",
+  "duplicateOf": null,
+  "relatedItems": []
+}

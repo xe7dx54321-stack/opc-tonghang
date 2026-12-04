@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-ash-edge-vla",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "publishedAt": "2026-12-04T15:30:06.171Z",
+  "fact": {
+    "subject": "Multiverse Computing",
+    "action": "披露端侧压缩 VLA 及自测结果",
+    "object": "Ash-Droid 和 Ash-Libero",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Multiverse Computing",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "160cd7f79e5869253c41d3ed88008f908f1ea618785569425bde934072e446ec",
+    "originalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "originalPublishedAt": "2026-12-04T15:30:06.171Z",
+    "checkedAt": "2026-12-04T23:39:13.081Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "160cd7f79e5869253c41d3ed88008f908f1ea618785569425bde934072e446ec",
+      "kind": "fact",
+      "quote": "Models: Ash-Droid and Ash-Libero."
+    },
+    {
+      "snapshotId": "160cd7f79e5869253c41d3ed88008f908f1ea618785569425bde934072e446ec",
+      "kind": "condition",
+      "quote": "Latency, Jetson Orin Nano Super, 8 GB | Did not fit* | 230 ms | 221 ms"
+    },
+    {
+      "snapshotId": "160cd7f79e5869253c41d3ed88008f908f1ea618785569425bde934072e446ec",
+      "kind": "condition",
+      "quote": "Benchmark scores are from our own runs of both models."
+    }
+  ],
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "hugging-face-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T15:39:16.497Z",
+  "topic": [
+    "embodied-ai",
+    "semiconductor"
+  ],
+  "score": 0.83,
+  "displayTitle": "Multiverse Computing 披露端侧 VLA，Ash 在 8GB Jetson 上推理",
+  "summary": "Multiverse Computing 发布 Ash-Droid 与 Ash-Libero 的压缩实测。团队称 8GB Jetson Orin Nano Super 可以运行两者，TensorRT 测得推理延迟分别为 230 和 221 毫秒。",
+  "investorNote": "要把端侧部署成立与操作表现成立分开验证，并把感知、控制、热设计和异常回退计入整机预算。",
+  "narrative": "Multiverse Computing 展示基于 π0.5 压缩的两款 Ash VLA。开发方称，它们可以在 8GB Jetson 模组上运行并在约 0.22 秒完成一次推理。这说明板载部署有了可测选项，但还不代表真实机器人能以同等延迟和成功率完成闭环操作。",
+  "entities": [
+    "Multiverse Computing",
+    "Ash-Droid 和 Ash-Libero"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "Ash 是从 π0.5 压缩出的端侧模型；与 Poke-Aurora 真机上榜不同，不因同为 VLA 归为一条。"
+  },
+  "eventId": "event-5105aa95dc9435750f6b9eff",
+  "occurrenceId": "occ-5105aa95dc9435750f6b9eff",
+  "clusterId": "event-5105aa95dc9435750f6b9eff",
+  "duplicateOf": null,
+  "relatedItems": []
+}

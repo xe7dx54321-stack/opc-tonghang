@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-05",
+  "itemCount": 11,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-05-tsmc-arizona-fab-five.json",
+    "2026-12-05-tsmc-arizona-cnbc.json",
+    "2026-12-05-qwen4-open-weights.json",
+    "2026-12-05-qwen4-decoder.json",
+    "2026-12-05-fujitsu-photon-trials.json",
+    "2026-12-05-sglang-one-zero.json",
+    "2026-12-05-poke-aurora-robocurve.json",
+    "2026-12-05-ash-edge-vla.json",
+    "2026-12-05-doubao-feishu-onboarding-test.json",
+    "2026-12-05-anthropic-pretraining-loss.json",
+    "2026-12-05-redtech-leto-harness.json"
+  ],
+  "representatives": [
+    "2026-12-05-tsmc-arizona-cnbc",
+    "2026-12-05-qwen4-open-weights",
+    "2026-12-05-fujitsu-photon-trials",
+    "2026-12-05-sglang-one-zero",
+    "2026-12-05-poke-aurora-robocurve",
+    "2026-12-05-ash-edge-vla",
+    "2026-12-05-doubao-feishu-onboarding-test",
+    "2026-12-05-anthropic-pretraining-loss",
+    "2026-12-05-redtech-leto-harness"
+  ]
+}

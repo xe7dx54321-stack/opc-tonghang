@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-doubao-feishu-onboarding-test",
+  "url": "https://www.qbitai.com/2026/12/514978.html",
+  "publishedAt": "2026-12-04T14:30:35+08:00",
+  "fact": {
+    "subject": "量子位",
+    "action": "发表飞书内团队 Agent 入职与协作的实测",
+    "object": "豆包工作 AI 同事",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ef5a35fbe072ce762603de78e9b9ddbbcf50ec8eef9afdde71587df02520ea4e",
+    "originalUrl": "https://www.qbitai.com/2026/12/514978.html",
+    "originalPublishedAt": "2026-12-04T14:30:35+08:00",
+    "checkedAt": "2026-12-04T23:39:13.117Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ef5a35fbe072ce762603de78e9b9ddbbcf50ec8eef9afdde71587df02520ea4e",
+      "kind": "fact",
+      "quote": "走完这套流程，先后经过我这个直属上级和部门负责人的双重确认"
+    },
+    {
+      "snapshotId": "ef5a35fbe072ce762603de78e9b9ddbbcf50ec8eef9afdde71587df02520ea4e",
+      "kind": "condition",
+      "quote": "这必须经过企业管理员同意与授权"
+    },
+    {
+      "snapshotId": "ef5a35fbe072ce762603de78e9b9ddbbcf50ec8eef9afdde71587df02520ea4e",
+      "kind": "background",
+      "quote": "就在12月3日，它正式面向所有飞书企业客户全量开放"
+    }
+  ],
+  "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T09:00:42.530Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.71,
+  "displayTitle": "量子位实测豆包工作 AI 同事：先过企业审批，再进飞书群",
+  "summary": "量子位在窗口内发表团队实测，演示管理员授权、建立组织身份、审批确认及 AI 同事进飞书群协作。文章称产品于 12 月 3 日已开放，本期不把开放本身写成当日新发生。",
+  "investorNote": "企业端能否落地更多取决于权限委派、责任归属和退出机制，不只看机器人能否回复群消息。",
+  "narrative": "量子位走了一遍豆包工作 AI 同事的企业入职流程：管理员同意并授权后，还需直属上级和部门负责人确认，才能进群接任务。本期的新信息是实测验证了部分组织流程，产品开放本身不是当日首发。",
+  "entities": [
+    "量子位",
+    "豆包工作 AI 同事"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "原始材料是媒体在窗口内发表的具体上手实测；未将于前一天开放的产品动作重新记为发布。"
+  },
+  "eventId": "event-5415a4e3d308a9800fc68955",
+  "occurrenceId": "occ-5415a4e3d308a9800fc68955",
+  "clusterId": "event-5415a4e3d308a9800fc68955",
+  "duplicateOf": null,
+  "relatedItems": []
+}

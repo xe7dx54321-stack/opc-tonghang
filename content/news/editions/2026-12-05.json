@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-05",
+  "window": {
+    "start": 1796340600000,
+    "end": 1796427000000
+  },
+  "digestHash": "3c29811022fcc4ace5c356a2601158a889a86335f41defcf7249ae477ebe1c34",
+  "stories": [
+    {
+      "heading": "台积电亚利桑那州第五座晶圆厂动工",
+      "itemId": "2026-12-05-tsmc-arizona-cnbc",
+      "eventId": "event-67cc083d1247a4fd8a29f9b5",
+      "occurrenceId": "occ-67cc083d1247a4fd8a29f9b5"
+    },
+    {
+      "heading": "阿里开放 Qwen4-35B-A3B 权重，端侧部署要重算内存账",
+      "itemId": "2026-12-05-qwen4-open-weights",
+      "eventId": "event-167bc8a3aabb60a223d85cf3",
+      "occurrenceId": "occ-167bc8a3aabb60a223d85cf3"
+    },
+    {
+      "heading": "富士通启动 PHOTON 客户试验，瞄准长文本推理",
+      "itemId": "2026-12-05-fujitsu-photon-trials",
+      "eventId": "event-84a13608f94bc7777aad4de5",
+      "occurrenceId": "occ-84a13608f94bc7777aad4de5"
+    },
+    {
+      "heading": "SGLang 发布 1.0，切换 Rust 路由器并明确升级规则",
+      "itemId": "2026-12-05-sglang-one-zero",
+      "eventId": "event-36542dbc1ab0c41f458bda1f",
+      "occurrenceId": "occ-36542dbc1ab0c41f458bda1f"
+    },
+    {
+      "heading": "破壳 Poke-Aurora 在 Robocurve 真机评测中完成 34 次任务",
+      "itemId": "2026-12-05-poke-aurora-robocurve",
+      "eventId": "event-3713af2d7bed2220395d2eaf",
+      "occurrenceId": "occ-3713af2d7bed2220395d2eaf"
+    },
+    {
+      "heading": "Multiverse Computing 披露端侧 VLA，Ash 在 8GB Jetson 上推理",
+      "itemId": "2026-12-05-ash-edge-vla",
+      "eventId": "event-5105aa95dc9435750f6b9eff",
+      "occurrenceId": "occ-5105aa95dc9435750f6b9eff"
+    },
+    {
+      "heading": "量子位实测豆包工作 AI 同事：先过企业审批，再进飞书群",
+      "itemId": "2026-12-05-doubao-feishu-onboarding-test",
+      "eventId": "event-5415a4e3d308a9800fc68955",
+      "occurrenceId": "occ-5415a4e3d308a9800fc68955"
+    },
+    {
+      "heading": "Anthropic 公布预训练损失曲线，反对用单一指标卡开发进度",
+      "itemId": "2026-12-05-anthropic-pretraining-loss",
+      "eventId": "event-9feebe22629198669e297ab8",
+      "occurrenceId": "occ-9feebe22629198669e297ab8"
+    },
+    {
+      "heading": "小红书披露 Leto 运行框架，拆解复杂 Agent 的取消与恢复",
+      "itemId": "2026-12-05-redtech-leto-harness",
+      "eventId": "event-7f09b8c3342e4703b9b6293b",
+      "occurrenceId": "occ-7f09b8c3342e4703b9b6293b"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-05-anthropic-pretraining-loss.json": "06128d9a34e3d21501da8c1f3912879483aa48d88c60e839c019f8fe1fb86768",
+    "2026-12-05-ash-edge-vla.json": "863a0f10cd5f39e26efc162a206ceee953c0178c8bc07e4158c98d005fb69840",
+    "2026-12-05-doubao-feishu-onboarding-test.json": "a39f72111e239520829c755d14ca353096373b355802526e01180e9e34e60e69",
+    "2026-12-05-fujitsu-photon-trials.json": "48b42b2998f8ebbc818efa7e25a0a0b27ee0ba026e1bb04961eaaec7ff9c92be",
+    "2026-12-05-poke-aurora-robocurve.json": "06775e0662b9a846adc3ceb143ecd96e261b900d54deefa3ad72aefbf16474d3",
+    "2026-12-05-qwen4-decoder.json": "fafb8c48dca99907a845d38ddfce12491ef8c1c2e2ba8b3f3a493386b98b3240",
+    "2026-12-05-qwen4-open-weights.json": "ab42e1a6cf2960d47befadac64150a223324e01bd19eb04d844e1a276bcd3c4c",
+    "2026-12-05-redtech-leto-harness.json": "f1cc9eb3b8ebc53d998a6d487ae7ddaedfe1edd7dd9eb1ffe501a261c8c5e28b",
+    "2026-12-05-sglang-one-zero.json": "47563769f518cb18d0139cbcde4c22f297cebf90321a998dd98c717a75fda9ad",
+    "2026-12-05-tsmc-arizona-cnbc.json": "361a397b60d51d9c927557fb3968d20bfe4ec063c57df85ab557c4cfd2442074",
+    "2026-12-05-tsmc-arizona-fab-five.json": "1bc3e4f8b7fc5ceeafa8e6cf98633b15cdf4350820dce2bc5f0d67bf761ab268"
+  },
+  "evidenceHashes": {
+    "160cd7f79e5869253c41d3ed88008f908f1ea618785569425bde934072e446ec.json": "bea8a65e176b74d7b68e24866e051c28dc0646f685092c519d32cfcc74c27d7d",
+    "19c8f211857412d867d684fb175af1b7eba23134973b68761669cac20cdaa744.json": "f18ffbe3b79f39412ecc35140eaf4cbc2e31da1a2d555d62032cba270be37438",
+    "20f1b689ee2c5c2bf82b49ded7ea4f4bcd6e4f91e7741964be9a6592014e7197.json": "cc4f8fda7bdcd5678e58f4d5bf748a6cccf945cb43ad250524e5b5448d382b17",
+    "2b55d9824a708c1e610254838279495100abbc89acf6fdf0e4a8b539bb2aa74f.json": "371a937aa9686acab5bc616a854bd3fe1d3c11ad525dafbc020c7ab33d8b3712",
+    "3d0708330be2094522b3bf5e66b2e1d62b78751d6c1b56a0748df48b36011f1d.json": "ae5a704865e943135c276d5e733dfd040c790acd850e4a8576bc8a163c1b0e32",
+    "593395aa31e9dfeaed65bb48cf71c4f434bf6f54adeb70306ca7323ba8acadc2.json": "03e517601691144881d54a429e6187073273566c1fbdc4f3002820a1ae8d8d55",
+    "c0c01438d29642e49a05947bde9d126354d9509487ec820106b94bd244b8d7dc.json": "1af9fedc2f0fc6754fb51d957ae36b05240fe58b7d91bb6b6d06ac2d8d149aa9",
+    "ce9e5f937d50fde6c09be7b97e060c62c734500bea2ecb8ed96a20e3c4e9bd26.json": "8c84a800e829d709cd17fc1a007778ab9fd11368e277fbe8e8e3986cc44450b0",
+    "e4ca365a1d355c80facb0d38271e70a2b5fa2ce1f5ab560490d1ab939cf96ba0.json": "f9f0fe351ed5c4df86dc13fa64bc0601fa2534799ed931c38081be34e329eea4",
+    "ef5a35fbe072ce762603de78e9b9ddbbcf50ec8eef9afdde71587df02520ea4e.json": "d3e7a65b64685e81e7dca7b68914fc6a7620919021a356629b6200d63ddf4275",
+    "f4f7c8cc81c1425aabcfd88a833c1210c4ce826d1fb8627ed9ad7ca607809481.json": "6ff102830d84f2b509322f85b52ce38d9abc2f69b1b1d3631ae51e83243e4412"
+  },
+  "eventsHashes": {
+    "event-167bc8a3aabb60a223d85cf3.json": "36a90725919d3217414792f05b4490e15abdbb6ec660edacabdc6907439aa745",
+    "event-36542dbc1ab0c41f458bda1f.json": "51d86f2a8cab171feff755c60bcee0577263b1d47f82dc21bb5c75c42b0fd65a",
+    "event-3713af2d7bed2220395d2eaf.json": "07f0d174ff3e66f0ea5d46acb50c3849435f63d47017c2909aaea2a0b99eff34",
+    "event-5105aa95dc9435750f6b9eff.json": "391eff1959326ed747a52902f6fd3d106cfa9c86d2a35d513ae652dab5666ff1",
+    "event-5415a4e3d308a9800fc68955.json": "d0509d32588e872afcc90e3aab2a216620bd70a4d04aab85d5e71772c86ed407",
+    "event-67cc083d1247a4fd8a29f9b5.json": "93477437e9a3082d6cf3abd5cb3cf1f5d073557395000114bfa356863dc9a0a9",
+    "event-7f09b8c3342e4703b9b6293b.json": "1bdeae5828a2b4b4b2fb680de1ea1e35ffb643b3ce130d89a39a0d73fc84e0f3",
+    "event-84a13608f94bc7777aad4de5.json": "a19285850469f8a69c90f34f41214f881e38a4f64e3a54c8f5b583287aba751f",
+    "event-9feebe22629198669e297ab8.json": "08948b83215e022e5cabe2953acde14e513daed36f7716557629a6aa181b0573"
+  }
+}

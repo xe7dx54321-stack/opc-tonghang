@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-84a13608f94bc7777aad4de5",
+  "title": "富士通启动 PHOTON 客户试验，瞄准长文本推理",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-84a13608f94bc7777aad4de5",
+      "fact": {
+        "subject": "Fujitsu",
+        "action": "披露模型转换实测并启动客户概念验证",
+        "object": "Kozuchi PHOTON",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-fujitsu-photon-trials",
+          "itemId": "2026-12-05-fujitsu-photon-trials",
+          "editionDate": "2026-12-05",
+          "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+          "source": "hacker-news",
+          "owner": "Fujitsu",
+          "role": "principal",
+          "publishedAt": "2026-12-04T00:00:01Z",
+          "title": "富士通启动 PHOTON 客户试验，瞄准长文本推理"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

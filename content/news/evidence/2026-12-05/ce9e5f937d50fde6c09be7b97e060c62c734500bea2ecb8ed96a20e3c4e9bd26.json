@@ -1,0 +1,14 @@
+{
+  "snapshotId": "ce9e5f937d50fde6c09be7b97e060c62c734500bea2ecb8ed96a20e3c4e9bd26",
+  "url": "https://huggingface.co/blog/qwen4",
+  "publishedAt": "2026-12-04T00:00:00.782Z",
+  "publishedAtQuote": "2026-12-04T00:00:00.782Z",
+  "retrievedAt": "2026-12-04T23:39:12.909Z",
+  "method": "agent-tool",
+  "contentHash": "ee4c2918bef619f8701f1843381cf7fbd3e7d36a185654e6b602c87edb31cf9b",
+  "quotations": [
+    "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!",
+    "~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total)",
+    "with a 1M token native context window."
+  ]
+}

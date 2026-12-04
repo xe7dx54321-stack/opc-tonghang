@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-qwen4-decoder",
+  "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+  "publishedAt": "2026-12-04T10:17:36+00:00",
+  "fact": {
+    "subject": "阿里巴巴通义千问",
+    "action": "发布开放权重模型",
+    "object": "Qwen4-35B-A3B",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "593395aa31e9dfeaed65bb48cf71c4f434bf6f54adeb70306ca7323ba8acadc2",
+    "originalUrl": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "originalPublishedAt": "2026-12-04T10:17:36+00:00",
+    "checkedAt": "2026-12-04T23:39:12.939Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "593395aa31e9dfeaed65bb48cf71c4f434bf6f54adeb70306ca7323ba8acadc2",
+      "kind": "fact",
+      "quote": "Qwen has released Qwen4-35B-A3B, an open AI model for longer agent tasks."
+    }
+  ],
+  "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T10:32:14.845Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.76,
+  "displayTitle": "阿里开放 Qwen4-35B-A3B 权重，端侧部署要重算内存账",
+  "summary": "The Decoder 报道阿里发布 Qwen4-35B-A3B 开放权重模型，并援引其他机构的成本和智能测试。本期不把单组测试的任务费用当成一般报价。",
+  "investorNote": "成本比较需要核查基准任务、实际调用价格、输出 Token 数量和统计口径是否一致。",
+  "narrative": "The Decoder 报道的模型也是本次开放权重的 Qwen4-35B-A3B。文章援引特定评测结果，不能把其中单任务花费外推为所有场景的降本幅度。",
+  "entities": [
+    "阿里巴巴通义千问",
+    "Qwen4-35B-A3B"
+  ],
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-05/2026-12-05-qwen4-open-weights",
+    "reason": "型号、开放权重、长上下文均指向同一发布；文章转述第三方评测，不增加独立首发来源。"
+  },
+  "eventId": "event-167bc8a3aabb60a223d85cf3",
+  "occurrenceId": "occ-167bc8a3aabb60a223d85cf3",
+  "clusterId": "event-167bc8a3aabb60a223d85cf3",
+  "duplicateOf": "2026-12-05-qwen4-open-weights"
+}

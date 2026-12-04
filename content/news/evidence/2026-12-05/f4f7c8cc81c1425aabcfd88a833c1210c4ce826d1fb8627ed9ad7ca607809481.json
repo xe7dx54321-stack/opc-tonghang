@@ -1,0 +1,14 @@
+{
+  "snapshotId": "f4f7c8cc81c1425aabcfd88a833c1210c4ce826d1fb8627ed9ad7ca607809481",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497310&idx=1&sn=3486fe7fcf94e0c54c3ce05a56777246",
+  "publishedAt": "2026-12-04T17:59:00+08:00",
+  "publishedAtQuote": "2026-12-04 17:59",
+  "retrievedAt": "2026-12-04T23:39:13.180Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/0f8c47df6fd304112518544776e0bbf1d98ba0b9.xml",
+  "contentHash": "1e51bcee806047cd15f043c6e91136ce1ec07ee9f78dc918048b72216103a357",
+  "quotations": [
+    "在 Leto 中，业务定义目标、权限和结果验收标准，Harness 组织模型与工具执行，管理上下文、会话状态和执行权。",
+    "Leto 基于 Java / Spring Boot，可嵌入已有业务服务，复用业务接口、流式输出和人工确认流程。"
+  ]
+}

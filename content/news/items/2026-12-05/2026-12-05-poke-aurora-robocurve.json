@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-poke-aurora-robocurve",
+  "url": "https://www.qbitai.com/2026/12/514914.html",
+  "publishedAt": "2026-12-04T11:23:36+08:00",
+  "fact": {
+    "subject": "Robocurve",
+    "action": "在真机榜单评测破壳机器人模型",
+    "object": "Poke-Aurora / RoboDojo-RC Tier 1",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "19c8f211857412d867d684fb175af1b7eba23134973b68761669cac20cdaa744",
+    "originalUrl": "https://www.qbitai.com/2026/12/514914.html",
+    "originalPublishedAt": "2026-12-04T11:23:36+08:00",
+    "checkedAt": "2026-12-04T23:39:13.047Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "19c8f211857412d867d684fb175af1b7eba23134973b68761669cac20cdaa744",
+      "kind": "fact",
+      "quote": "破壳的Poke-Aurora双臂模型有34次从头到尾完成任务，端到端完成率为28.3%"
+    },
+    {
+      "snapshotId": "19c8f211857412d867d684fb175af1b7eba23134973b68761669cac20cdaa744",
+      "kind": "condition",
+      "quote": "每个模型120次真实试验、依据统一评分规则逐次评分"
+    }
+  ],
+  "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T04:56:56.463Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.76,
+  "displayTitle": "破壳 Poke-Aurora 在 Robocurve 真机评测中完成 34 次任务",
+  "summary": "量子位报道，Robocurve 的 RoboDojo-RC Tier 1 用统一双臂机械臂评估六项任务；Poke-Aurora 在 120 次试验中完整完成 34 次，完成率 28.3%。",
+  "investorNote": "统一真机测试比演示更适合筛模型，但不到三成的完整完成率尚不足以支撑无人值守部署。",
+  "narrative": "量子位报道，破壳的 Poke-Aurora 在 Robocurve 的指定真机榜单上以 120 次完成 34 次的成绩领先。更值得关注的是端到端完成率仍不到三成：能拿到对照结果是一种进步，离产线考核的稳定性仍有距离。",
+  "entities": [
+    "Robocurve",
+    "Poke-Aurora / RoboDojo-RC Tier 1"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新材料是 Robocurve 真机评测结果，不把此前 RoboAPI 发布当作今日事件。"
+  },
+  "eventId": "event-3713af2d7bed2220395d2eaf",
+  "occurrenceId": "occ-3713af2d7bed2220395d2eaf",
+  "clusterId": "event-3713af2d7bed2220395d2eaf",
+  "duplicateOf": null,
+  "relatedItems": []
+}

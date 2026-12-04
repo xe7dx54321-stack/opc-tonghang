@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-9feebe22629198669e297ab8",
+  "title": "Anthropic 公布预训练损失曲线，反对用单一指标卡开发进度",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-9feebe22629198669e297ab8",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "公开预训练损失曲线并回应评估提议",
+        "object": "前沿模型能力与开发节奏",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-anthropic-pretraining-loss",
+          "itemId": "2026-12-05-anthropic-pretraining-loss",
+          "editionDate": "2026-12-05",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "anthropic-official",
+          "owner": "Anthropic",
+          "role": "principal",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "title": "Anthropic 公布预训练损失曲线，反对用单一指标卡开发进度"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

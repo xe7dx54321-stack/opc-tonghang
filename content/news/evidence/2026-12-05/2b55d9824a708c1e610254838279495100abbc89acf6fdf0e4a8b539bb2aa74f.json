@@ -1,0 +1,14 @@
+{
+  "snapshotId": "2b55d9824a708c1e610254838279495100abbc89acf6fdf0e4a8b539bb2aa74f",
+  "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+  "publishedAt": "2026-12-04T22:25:32Z",
+  "publishedAtQuote": "2026-12-04T22:25:32Z",
+  "retrievedAt": "2026-12-04T23:39:13.011Z",
+  "method": "agent-tool",
+  "contentHash": "00c3e374e3a59200049dd4e38c13e09fdffc1501221d229135e53657da005371",
+  "quotations": [
+    "sgl-router 0.1.0 replaces sgl-model-gateway",
+    "the experimental Rust frontend server covers nearly all of the HTTP API.",
+    "It is experimental and off by default"
+  ]
+}

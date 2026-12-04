@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-anthropic-pretraining-loss",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "公开预训练损失曲线并回应评估提议",
+    "object": "前沿模型能力与开发节奏",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3d0708330be2094522b3bf5e66b2e1d62b78751d6c1b56a0748df48b36011f1d",
+    "originalUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "originalPublishedAt": "2026-12-04T00:00:00.000Z",
+    "checkedAt": "2026-12-04T23:39:13.149Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3d0708330be2094522b3bf5e66b2e1d62b78751d6c1b56a0748df48b36011f1d",
+      "kind": "fact",
+      "quote": "I’m responding in kind by sharing Anthropic’s pretraining loss curve below."
+    },
+    {
+      "snapshotId": "3d0708330be2094522b3bf5e66b2e1d62b78751d6c1b56a0748df48b36011f1d",
+      "kind": "condition",
+      "quote": "A loss limit would push labs toward RL"
+    },
+    {
+      "snapshotId": "3d0708330be2094522b3bf5e66b2e1d62b78751d6c1b56a0748df48b36011f1d",
+      "kind": "condition",
+      "quote": "the scales cannot be compared, but the patterns can."
+    }
+  ],
+  "title": "Measuring model capabilities for pacing the frontier",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T19:43:40.059Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.86,
+  "displayTitle": "Anthropic 公布预训练损失曲线，反对用单一指标卡开发进度",
+  "summary": "Anthropic 首席科学家 Jared Kaplan 披露自家预训练损失曲线，回应 OpenAI 研究提议。文章指出两家按各自语料测量不能横比，且只设损失阈值会把研发激励转向强化学习。",
+  "investorNote": "评估机构的壁垒在能否跨阶段复核风险和能力变化，而不是只用一个榜单数字代替独立审计。",
+  "narrative": "Anthropic 将自家的预训练损失变化公开，但不支持用这个数字单独决定何时放慢开发。公司认为各家测量语料不同，后训练也可以在损失几乎不变时推高最终能力；更稳妥的提议是组合能力指标和独立评估。",
+  "entities": [
+    "Anthropic",
+    "前沿模型能力与开发节奏"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "既有历史没有同一篇损失曲线披露；这是对外部提议的公开回应，不是此前加密安全倡议的续报。"
+  },
+  "eventId": "event-9feebe22629198669e297ab8",
+  "occurrenceId": "occ-9feebe22629198669e297ab8",
+  "clusterId": "event-9feebe22629198669e297ab8",
+  "duplicateOf": null,
+  "relatedItems": []
+}

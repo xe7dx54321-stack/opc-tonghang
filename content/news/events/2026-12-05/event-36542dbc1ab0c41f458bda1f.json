@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-36542dbc1ab0c41f458bda1f",
+  "title": "SGLang 发布 1.0，切换 Rust 路由器并明确升级规则",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-36542dbc1ab0c41f458bda1f",
+      "fact": {
+        "subject": "SGLang",
+        "action": "正式发布推理框架主版本",
+        "object": "SGLang v1.0.0",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-sglang-one-zero",
+          "itemId": "2026-12-05-sglang-one-zero",
+          "editionDate": "2026-12-05",
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "source": "sglang-releases",
+          "owner": "SGLang",
+          "role": "principal",
+          "publishedAt": "2026-12-04T22:25:32Z",
+          "title": "SGLang 发布 1.0，切换 Rust 路由器并明确升级规则"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

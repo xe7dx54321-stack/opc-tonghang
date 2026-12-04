@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5105aa95dc9435750f6b9eff",
+  "title": "Multiverse Computing 披露端侧 VLA，Ash 在 8GB Jetson 上推理",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-5105aa95dc9435750f6b9eff",
+      "fact": {
+        "subject": "Multiverse Computing",
+        "action": "披露端侧压缩 VLA 及自测结果",
+        "object": "Ash-Droid 和 Ash-Libero",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-ash-edge-vla",
+          "itemId": "2026-12-05-ash-edge-vla",
+          "editionDate": "2026-12-05",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "source": "hugging-face-blog",
+          "owner": "Multiverse Computing",
+          "role": "principal",
+          "publishedAt": "2026-12-04T15:30:06.171Z",
+          "title": "Multiverse Computing 披露端侧 VLA，Ash 在 8GB Jetson 上推理"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

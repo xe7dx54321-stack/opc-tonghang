@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-redtech-leto-harness",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497310&idx=1&sn=3486fe7fcf94e0c54c3ce05a56777246",
+  "publishedAt": "2026-12-04T17:59:00+08:00",
+  "fact": {
+    "subject": "小红书",
+    "action": "披露自研 Agent 运行框架的生产实践",
+    "object": "Leto Agent Harness",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "小红书",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f4f7c8cc81c1425aabcfd88a833c1210c4ce826d1fb8627ed9ad7ca607809481",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497310&idx=1&sn=3486fe7fcf94e0c54c3ce05a56777246",
+    "originalPublishedAt": "2026-12-04T17:59:00+08:00",
+    "checkedAt": "2026-12-04T23:39:13.180Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "f4f7c8cc81c1425aabcfd88a833c1210c4ce826d1fb8627ed9ad7ca607809481",
+      "kind": "fact",
+      "quote": "在 Leto 中，业务定义目标、权限和结果验收标准，Harness 组织模型与工具执行，管理上下文、会话状态和执行权。"
+    },
+    {
+      "snapshotId": "f4f7c8cc81c1425aabcfd88a833c1210c4ce826d1fb8627ed9ad7ca607809481",
+      "kind": "condition",
+      "quote": "Leto 基于 Java / Spring Boot，可嵌入已有业务服务，复用业务接口、流式输出和人工确认流程。"
+    }
+  ],
+  "title": "小红书自研 Agent Harness 支撑复杂 C 端业务生产落地",
+  "source": "wechat-redtech",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T12:34:41.552Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.77,
+  "displayTitle": "小红书披露 Leto 运行框架，拆解复杂 Agent 的取消与恢复",
+  "summary": "小红书技术团队介绍自研 Leto 生产实践：业务定义目标、权限和验收标准，框架负责模型、工具和会话状态编排。框架基于 Java 与 Spring Boot，支持复用既有业务与人工确认流程。",
+  "investorNote": "面向复杂业务的 Agent 框架要证明可取消、可接管和副作用可追溯，模型调用只是其中一环。",
+  "narrative": "小红书在技术公众号拆解 Leto 的生产设计：业务仍掌握权限和验收，框架处理执行、状态和交互。对已经有大量 Java 业务的企业，这类方案的价值首先是让 Agent 可中止、可接管、可恢复，而不是增加一次模型调用。",
+  "entities": [
+    "小红书",
+    "Leto Agent Harness"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新信息是小红书披露生产架构设计，不把已有产品使用或新框架开源当成此次动作。"
+  },
+  "eventId": "event-7f09b8c3342e4703b9b6293b",
+  "occurrenceId": "occ-7f09b8c3342e4703b9b6293b",
+  "clusterId": "event-7f09b8c3342e4703b9b6293b",
+  "duplicateOf": null,
+  "relatedItems": []
+}

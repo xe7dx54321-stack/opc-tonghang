@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-67cc083d1247a4fd8a29f9b5",
+  "title": "台积电亚利桑那州第五座晶圆厂动工",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-67cc083d1247a4fd8a29f9b5",
+      "fact": {
+        "subject": "TSMC",
+        "action": "凤凰城举行第五座晶圆厂动工仪式",
+        "object": "亚利桑那州 Fab 5",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-tsmc-arizona-cnbc",
+          "itemId": "2026-12-05-tsmc-arizona-cnbc",
+          "editionDate": "2026-12-05",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "source": "web-search",
+          "owner": "CNBC",
+          "role": "observer",
+          "publishedAt": "2026-12-04T19:08:07+00:00",
+          "title": "台积电亚利桑那州第五座晶圆厂动工"
+        },
+        {
+          "ref": "2026-12-05/2026-12-05-tsmc-arizona-fab-five",
+          "itemId": "2026-12-05-tsmc-arizona-fab-five",
+          "editionDate": "2026-12-05",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "relayer",
+          "publishedAt": "2026-12-04T22:57:28+00:00",
+          "title": "台积电亚利桑那州第五座晶圆厂动工"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

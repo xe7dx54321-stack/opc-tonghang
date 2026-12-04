@@ -1,0 +1,12 @@
+{
+  "snapshotId": "593395aa31e9dfeaed65bb48cf71c4f434bf6f54adeb70306ca7323ba8acadc2",
+  "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+  "publishedAt": "2026-12-04T10:17:36+00:00",
+  "publishedAtQuote": "2026-12-04T10:17:36+00:00",
+  "retrievedAt": "2026-12-04T23:39:12.939Z",
+  "method": "agent-tool",
+  "contentHash": "bcb82c970d01acd888ca5db008df6533222557c34e58ebd5155be2a92b471d50",
+  "quotations": [
+    "Qwen has released Qwen4-35B-A3B, an open AI model for longer agent tasks."
+  ]
+}

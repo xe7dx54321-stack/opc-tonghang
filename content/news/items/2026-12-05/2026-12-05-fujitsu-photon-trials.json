@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-fujitsu-photon-trials",
+  "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+  "publishedAt": "2026-12-04T00:00:01Z",
+  "fact": {
+    "subject": "Fujitsu",
+    "action": "披露模型转换实测并启动客户概念验证",
+    "object": "Kozuchi PHOTON",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Fujitsu",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e4ca365a1d355c80facb0d38271e70a2b5fa2ce1f5ab560490d1ab939cf96ba0",
+    "originalUrl": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+    "originalPublishedAt": "2026-12-04T00:00:01Z",
+    "checkedAt": "2026-12-04T23:39:12.975Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e4ca365a1d355c80facb0d38271e70a2b5fa2ce1f5ab560490d1ab939cf96ba0",
+      "kind": "fact",
+      "quote": "Fujitsu has today begun proof-of-concept trials with customers on December 4, 2026"
+    },
+    {
+      "snapshotId": "e4ca365a1d355c80facb0d38271e70a2b5fa2ce1f5ab560490d1ab939cf96ba0",
+      "kind": "condition",
+      "quote": "Under conditions involving long documents of approximately one million tokens, it increased inference throughput"
+    },
+    {
+      "snapshotId": "e4ca365a1d355c80facb0d38271e70a2b5fa2ce1f5ab560490d1ab939cf96ba0",
+      "kind": "condition",
+      "quote": "by 11.4 times."
+    }
+  ],
+  "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture",
+  "source": "hacker-news",
+  "sourceTier": 1,
+  "fetchedAt": "2026-12-04T23:30:11.825Z",
+  "topic": [
+    "ai",
+    "semiconductor"
+  ],
+  "score": 0.88,
+  "displayTitle": "富士通启动 PHOTON 客户试验，瞄准长文本推理",
+  "summary": "富士通披露 Kozuchi PHOTON 架构转换结果并启动客户概念验证。其在约百万 Token 的长文本并发实验中，测得转换后 Laguna S 2.1 吞吐为原来的 11.4 倍。",
+  "investorNote": "选型时应拆开看转换成本、实际任务质量、延迟与吞吐，不能把特定测试外推为通用加速。",
+  "narrative": "富士通启动 PHOTON 客户概念验证，试图把现有开放权重 Transformer 转换为更省计算和内存的模型。厂商在特定长文本并发条件下测得 11.4 倍吞吐；真正的商业验证要看换到不同缓存命中率和生产负载后，质量与成本是否还能同时改善。",
+  "entities": [
+    "Fujitsu",
+    "Kozuchi PHOTON"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "当前事实是富士通针对既有开放权重模型披露转换测试并启动 POC，不与其他模型开源或推理框架发布合并。"
+  },
+  "eventId": "event-84a13608f94bc7777aad4de5",
+  "occurrenceId": "occ-84a13608f94bc7777aad4de5",
+  "clusterId": "event-84a13608f94bc7777aad4de5",
+  "duplicateOf": null,
+  "relatedItems": []
+}

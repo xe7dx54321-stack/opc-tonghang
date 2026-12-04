@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-tsmc-arizona-fab-five",
+  "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+  "publishedAt": "2026-12-04T22:57:28+00:00",
+  "fact": {
+    "subject": "TSMC",
+    "action": "凤凰城举行第五座晶圆厂动工仪式",
+    "object": "亚利桑那州 Fab 5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Vox Media",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "20f1b689ee2c5c2bf82b49ded7ea4f4bcd6e4f91e7741964be9a6592014e7197",
+    "originalUrl": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "originalPublishedAt": "2026-12-04T22:57:28+00:00",
+    "checkedAt": "2026-12-04T23:39:12.840Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "20f1b689ee2c5c2bf82b49ded7ea4f4bcd6e4f91e7741964be9a6592014e7197",
+      "kind": "fact",
+      "quote": "broke ground on its fifth chipmaking facility in Arizona on Friday"
+    },
+    {
+      "snapshotId": "20f1b689ee2c5c2bf82b49ded7ea4f4bcd6e4f91e7741964be9a6592014e7197",
+      "kind": "background",
+      "quote": "the company’s second Arizona factory will use 3nm technologies"
+    },
+    {
+      "snapshotId": "20f1b689ee2c5c2bf82b49ded7ea4f4bcd6e4f91e7741964be9a6592014e7197",
+      "kind": "background",
+      "quote": "which it first announced in July"
+    }
+  ],
+  "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T23:15:34.246Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.85,
+  "displayTitle": "台积电亚利桑那州第五座晶圆厂动工",
+  "summary": "The Verge 引述 CNBC 与美联社报道，台积电在凤凰城为亚利桑那州第五座晶圆厂举行奠基仪式。报道将第二座厂的 3 纳米计划另行描述，并称美国产能投资此前已经宣布。",
+  "investorNote": "把第五厂建造节点与第二厂的制程爬坡分开看，不能用同一场仪式推导新增产能。",
+  "narrative": "台积电在凤凰城为亚利桑那州第五座晶圆厂举行奠基仪式。此次可确认的是新厂进入现场建设节点，不能把当地另一个厂的 3 纳米计划或既有投资额算成第五厂新增承诺。",
+  "entities": [
+    "TSMC",
+    "亚利桑那州 Fab 5"
+  ],
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-05/2026-12-05-tsmc-arizona-cnbc",
+    "reason": "两家报道均指向 12 月 4 日凤凰城举行的同一场台积电第五厂奠基仪式。"
+  },
+  "eventId": "event-67cc083d1247a4fd8a29f9b5",
+  "occurrenceId": "occ-67cc083d1247a4fd8a29f9b5",
+  "clusterId": "event-67cc083d1247a4fd8a29f9b5",
+  "duplicateOf": "2026-12-05-tsmc-arizona-cnbc"
+}

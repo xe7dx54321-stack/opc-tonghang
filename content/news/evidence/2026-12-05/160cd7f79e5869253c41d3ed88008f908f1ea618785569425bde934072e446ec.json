@@ -1,0 +1,14 @@
+{
+  "snapshotId": "160cd7f79e5869253c41d3ed88008f908f1ea618785569425bde934072e446ec",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "publishedAt": "2026-12-04T15:30:06.171Z",
+  "publishedAtQuote": "2026-12-04T15:30:06.171Z",
+  "retrievedAt": "2026-12-04T23:39:13.081Z",
+  "method": "agent-tool",
+  "contentHash": "6a9d410a1257bc10b519faa86f57c76b7795b3b1bcf2b45ba236788aa2f8ef37",
+  "quotations": [
+    "Models: Ash-Droid and Ash-Libero.",
+    "Latency, Jetson Orin Nano Super, 8 GB | Did not fit* | 230 ms | 221 ms",
+    "Benchmark scores are from our own runs of both models."
+  ]
+}

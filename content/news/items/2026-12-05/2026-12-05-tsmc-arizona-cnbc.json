@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-05-tsmc-arizona-cnbc",
+  "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+  "publishedAt": "2026-12-04T19:08:07+00:00",
+  "fact": {
+    "subject": "TSMC",
+    "action": "凤凰城举行第五座晶圆厂动工仪式",
+    "object": "亚利桑那州 Fab 5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "CNBC",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c0c01438d29642e49a05947bde9d126354d9509487ec820106b94bd244b8d7dc",
+    "originalUrl": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "originalPublishedAt": "2026-12-04T19:08:07+00:00",
+    "checkedAt": "2026-12-04T23:39:12.875Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c0c01438d29642e49a05947bde9d126354d9509487ec820106b94bd244b8d7dc",
+      "kind": "fact",
+      "quote": "the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona"
+    },
+    {
+      "snapshotId": "c0c01438d29642e49a05947bde9d126354d9509487ec820106b94bd244b8d7dc",
+      "kind": "background",
+      "quote": "the fourth fab broke ground in March."
+    }
+  ],
+  "title": "TSMC Arizona groundbreaking: Tim Cook, Lisa Su, Trump",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-04T23:39:12.875Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.93,
+  "displayTitle": "台积电亚利桑那州第五座晶圆厂动工",
+  "summary": "CNBC 报道，台积电在凤凰城园区为第五座晶圆厂举行奠基仪式。该园区第四座厂已于三月动工；本次动工不等于第五厂已确认工艺与量产时间。",
+  "investorNote": "供应链判断应拆成建厂、设备进场、良率爬坡与客户认证，避免用仪式把几个周期一起提前。",
+  "narrative": "台积电在凤凰城为亚利桑那州第五座晶圆厂举行奠基仪式，这是美国扩产的施工节点，不是新产能已经可用。对设备和材料供应商来说，更有价值的后续是各厂工艺、机台进场以及客户认证进度。",
+  "entities": [
+    "TSMC",
+    "亚利桑那州 Fab 5"
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "第五厂从规划进入动工，与近两周得州选址、台湾 A14 设计导入及其他厂的既有产能计划不是同一动作。"
+  },
+  "eventId": "event-67cc083d1247a4fd8a29f9b5",
+  "occurrenceId": "occ-67cc083d1247a4fd8a29f9b5",
+  "clusterId": "event-67cc083d1247a4fd8a29f9b5",
+  "duplicateOf": null,
+  "relatedItems": []
+}

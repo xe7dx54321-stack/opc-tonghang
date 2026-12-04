@@ -1,0 +1,14 @@
+{
+  "snapshotId": "e4ca365a1d355c80facb0d38271e70a2b5fa2ce1f5ab560490d1ab939cf96ba0",
+  "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+  "publishedAt": "2026-12-04T00:00:01Z",
+  "publishedAtQuote": "2026-12-04T00:00:01Z",
+  "retrievedAt": "2026-12-04T23:39:12.975Z",
+  "method": "agent-tool",
+  "contentHash": "5734a09d2ca1d7393d0d9ab53cb595200ab7d1f00f7e4605a5e7221f53fb6b18",
+  "quotations": [
+    "Fujitsu has today begun proof-of-concept trials with customers on December 4, 2026",
+    "Under conditions involving long documents of approximately one million tokens, it increased inference throughput",
+    "by 11.4 times."
+  ]
+}

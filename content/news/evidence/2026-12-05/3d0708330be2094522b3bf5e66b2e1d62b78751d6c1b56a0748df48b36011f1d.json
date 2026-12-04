@@ -1,0 +1,14 @@
+{
+  "snapshotId": "3d0708330be2094522b3bf5e66b2e1d62b78751d6c1b56a0748df48b36011f1d",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "publishedAtQuote": "2026-12-04T00:00:00.000Z",
+  "retrievedAt": "2026-12-04T23:39:13.149Z",
+  "method": "agent-tool",
+  "contentHash": "ed709b59389761c5ed52fb01dc86dd75c215743b3de295932ae952863cf88f5d",
+  "quotations": [
+    "I’m responding in kind by sharing Anthropic’s pretraining loss curve below.",
+    "A loss limit would push labs toward RL",
+    "the scales cannot be compared, but the patterns can."
+  ]
+}

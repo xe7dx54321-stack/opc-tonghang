@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-3713af2d7bed2220395d2eaf",
+  "title": "破壳 Poke-Aurora 在 Robocurve 真机评测中完成 34 次任务",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-3713af2d7bed2220395d2eaf",
+      "fact": {
+        "subject": "Robocurve",
+        "action": "在真机榜单评测破壳机器人模型",
+        "object": "Poke-Aurora / RoboDojo-RC Tier 1",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-poke-aurora-robocurve",
+          "itemId": "2026-12-05-poke-aurora-robocurve",
+          "editionDate": "2026-12-05",
+          "url": "https://www.qbitai.com/2026/12/514914.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-04T11:23:36+08:00",
+          "title": "破壳 Poke-Aurora 在 Robocurve 真机评测中完成 34 次任务"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}

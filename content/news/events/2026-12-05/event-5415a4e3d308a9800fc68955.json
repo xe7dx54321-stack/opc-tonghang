@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5415a4e3d308a9800fc68955",
+  "title": "量子位实测豆包工作 AI 同事：先过企业审批，再进飞书群",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-05",
+  "occurrences": [
+    {
+      "id": "occ-5415a4e3d308a9800fc68955",
+      "fact": {
+        "subject": "量子位",
+        "action": "发表飞书内团队 Agent 入职与协作的实测",
+        "object": "豆包工作 AI 同事",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-doubao-feishu-onboarding-test",
+          "itemId": "2026-12-05-doubao-feishu-onboarding-test",
+          "editionDate": "2026-12-05",
+          "url": "https://www.qbitai.com/2026/12/514978.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-04T14:30:35+08:00",
+          "title": "量子位实测豆包工作 AI 同事：先过企业审批，再进飞书群"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-05"
+}
