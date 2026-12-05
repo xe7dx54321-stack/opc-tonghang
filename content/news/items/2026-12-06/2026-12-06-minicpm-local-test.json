@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-minicpm-local-test",
+  "url": "https://www.qbitai.com/2026/12/515458.html",
+  "publishedAt": "2026-12-05T07:43:14Z",
+  "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-05T08:56:41.104Z",
+  "fact": {
+    "subject": "量子位",
+    "action": "发表本地量化模型实测",
+    "object": "MiniCPM5-15B-A2.5B 的 4-bit 离线体验",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "8984e4a25ff657e80844ec942f6cd187df51b81fc75ba8e87dcf2d4f8aad4b66",
+    "originalUrl": "https://www.qbitai.com/2026/12/515458.html",
+    "originalPublishedAt": "2026-12-05T07:43:14Z",
+    "checkedAt": "2026-12-05T23:40:27.526Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "8984e4a25ff657e80844ec942f6cd187df51b81fc75ba8e87dcf2d4f8aad4b66",
+      "kind": "fact",
+      "quote": "这次，我们找来一台M4 Pro、24GB内存的MacBook Pro，用llama.cpp在本机跑起了MiniCPM5-15B-A2.5B的4-bit量化版。"
+    },
+    {
+      "snapshotId": "8984e4a25ff657e80844ec942f6cd187df51b81fc75ba8e87dcf2d4f8aad4b66",
+      "kind": "condition",
+      "quote": "所有实测都是在 断网 的情况下执行。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "面壁智能",
+    "MiniCPM5-15B-A2.5B",
+    "llama.cpp",
+    "OpenCode"
+  ],
+  "score": 0.67,
+  "displayTitle": "量子位在 24GB 笔记本上实测 MiniCPM5 离线运行",
+  "summary": "量子位用 M4 Pro、24GB 内存的 MacBook Pro 和 llama.cpp 实测 MiniCPM5-15B-A2.5B 的 4-bit 量化版，断网测试部分文件和代码任务，涉及工具调用的任务由 OpenCode 接入。",
+  "investorNote": "将本地可跑、工具调用能力和手机端可用性拆开评估，补测内存峰值、长时间功耗及量化后的失败率。",
+  "narrative": "量子位用 M4 Pro、24GB 内存的 MacBook Pro 和 llama.cpp 实测 MiniCPM5-15B-A2.5B 的 4-bit 量化版，断网测试部分文件和代码任务，涉及工具调用的任务由 OpenCode 接入。将本地可跑、工具调用能力和手机端可用性拆开评估，补测内存峰值、长时间功耗及量化后的失败率。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "原始媒体的当天离线测试有设备和量化配置，不把数学成绩或手机运行卖点写成这次实测。"
+  },
+  "eventId": "event-7faa192991caf39f2c1a293e",
+  "occurrenceId": "occ-7faa192991caf39f2c1a293e",
+  "clusterId": "event-7faa192991caf39f2c1a293e",
+  "duplicateOf": null,
+  "relatedItems": []
+}

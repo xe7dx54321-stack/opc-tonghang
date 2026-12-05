@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "itemCount": 9,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-06-tsmc-arizona-clarification.json",
+    "2026-12-06-joint-pqc-migration.json",
+    "2026-12-06-openai-four-sphere-manuscripts.json",
+    "2026-12-06-dualentry-minimax-m4-accounting.json",
+    "2026-12-06-limx-robot-net-value.json",
+    "2026-12-06-minicpm-local-test.json",
+    "2026-12-06-vivix-interview-inference.json",
+    "2026-12-06-epochal-time-portal.json",
+    "2026-12-06-chamberlain-myq-terms-report.json"
+  ],
+  "representatives": [
+    "2026-12-06-tsmc-arizona-clarification",
+    "2026-12-06-joint-pqc-migration",
+    "2026-12-06-openai-four-sphere-manuscripts",
+    "2026-12-06-dualentry-minimax-m4-accounting",
+    "2026-12-06-limx-robot-net-value",
+    "2026-12-06-minicpm-local-test",
+    "2026-12-06-vivix-interview-inference",
+    "2026-12-06-epochal-time-portal",
+    "2026-12-06-chamberlain-myq-terms-report"
+  ]
+}

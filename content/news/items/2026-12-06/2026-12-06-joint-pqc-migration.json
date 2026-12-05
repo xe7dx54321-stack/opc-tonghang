@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-joint-pqc-migration",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "publishedAt": "2026-12-05T00:00:00.000Z",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-05T17:37:13.841Z",
+  "fact": {
+    "subject": "Anthropic 与 OpenAI",
+    "action": "联合披露测试发现并提前自身迁移时间表",
+    "object": "后量子密码迁移",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic 与 OpenAI（联合声明）",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c54277f24c3ba98cc1e00a97ffcd4a612141bfb2e3d63933948b645b6cdc01ec",
+    "originalUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "originalPublishedAt": "2026-12-05T00:00:00.000Z",
+    "checkedAt": "2026-12-05T23:40:27.395Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c54277f24c3ba98cc1e00a97ffcd4a612141bfb2e3d63933948b645b6cdc01ec",
+      "kind": "fact",
+      "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+    },
+    {
+      "snapshotId": "c54277f24c3ba98cc1e00a97ffcd4a612141bfb2e3d63933948b645b6cdc01ec",
+      "kind": "condition",
+      "quote": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "OpenAI",
+    "NIST"
+  ],
+  "score": 0.87,
+  "displayTitle": "Anthropic 与 OpenAI 将自身后量子迁移提前至 2027 年上半年",
+  "summary": "两家公司披露，分别在测试未发布模型时发现了部分密码体系的弱点，并将各自系统的后量子迁移提前至 2027 年上半年，关键系统更早；声明说相关发现不影响 NIST 后量子标准。",
+  "investorNote": "迁移预算先看密钥及证书依赖的盘点、协议兼容和供应商支持，而不是从未公开的研究推断所有现有加密已失效。",
+  "narrative": "两家公司披露，分别在测试未发布模型时发现了部分密码体系的弱点，并将各自系统的后量子迁移提前至 2027 年上半年，关键系统更早；声明说相关发现不影响 NIST 后量子标准。迁移预算先看密钥及证书依赖的盘点、协议兼容和供应商支持，而不是从未公开的研究推断所有现有加密已失效。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-04/2026-12-04-pqc-coalition",
+    "reason": "对前期八家公司支持美国政府加快后量子迁移的公开倡议作直接跟进。",
+    "newInformation": "两家实验室把自己原定数年后的迁移提前到2027年上半年，并说关键系统更早。"
+  },
+  "eventId": "event-570aa1a5fb4b6c8619c4d86c",
+  "occurrenceId": "occ-1fd142281ae2cfd1c147ddcc",
+  "clusterId": "event-570aa1a5fb4b6c8619c4d86c",
+  "duplicateOf": null,
+  "relatedItems": []
+}

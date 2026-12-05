@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-acb03f9bcfafd26fe8704d10",
+  "title": "MiniMax M4 会计评测总分追平 GPT-6.2 Sol，应收账款落后",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-acb03f9bcfafd26fe8704d10",
+      "fact": {
+        "subject": "DualEntry",
+        "action": "公布模型在会计任务上的分项评测",
+        "object": "MiniMax M4 会计工作流评测",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-dualentry-minimax-m4-accounting",
+          "itemId": "2026-12-06-dualentry-minimax-m4-accounting",
+          "editionDate": "2026-12-06",
+          "url": "https://finance.yahoo.com/technology/ai/articles/minimax-m4-matches-openai-dualentry-133700843.html",
+          "source": "web-search",
+          "owner": "DualEntry（Business Wire 通稿，Yahoo 转载）",
+          "role": "principal",
+          "publishedAt": "2026-12-05T13:37:00+00:00",
+          "title": "MiniMax M4 会计评测总分追平 GPT-6.2 Sol，应收账款落后"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

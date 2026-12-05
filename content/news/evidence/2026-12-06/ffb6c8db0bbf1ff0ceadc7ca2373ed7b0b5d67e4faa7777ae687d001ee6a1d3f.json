@@ -1,0 +1,14 @@
+{
+  "snapshotId": "ffb6c8db0bbf1ff0ceadc7ca2373ed7b0b5d67e4faa7777ae687d001ee6a1d3f",
+  "url": "https://github.com/openai/math/pull/7",
+  "publishedAt": "2026-12-05T01:03:55Z",
+  "publishedAtQuote": "2026-12-05T01:03:55Z",
+  "retrievedAt": "2026-12-05T23:40:27.427Z",
+  "method": "agent-tool",
+  "contentHash": "686e5101c521b2c9f35c6afed47fa409b8a657dfdd8aa8a1fe5521bcbcaf7221",
+  "quotations": [
+    "Adds family 381 , with six manuscripts, their LaTeX sources and PDFs, and updates to the catalogue, overview and release history.",
+    "The new Comparator target is the negation of the smooth Poincaré conjecture in dimension four.",
+    "Lean and Comparator were not run as part of preparing this PR."
+  ]
+}

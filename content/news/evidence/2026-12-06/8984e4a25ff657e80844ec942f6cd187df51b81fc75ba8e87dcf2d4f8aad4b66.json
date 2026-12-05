@@ -1,0 +1,13 @@
+{
+  "snapshotId": "8984e4a25ff657e80844ec942f6cd187df51b81fc75ba8e87dcf2d4f8aad4b66",
+  "url": "https://www.qbitai.com/2026/12/515458.html",
+  "publishedAt": "2026-12-05T07:43:14Z",
+  "publishedAtQuote": "2026-12-05T07:43:14Z",
+  "retrievedAt": "2026-12-05T23:40:27.526Z",
+  "method": "agent-tool",
+  "contentHash": "c1e2bbca1ef8b34bb37b75adda1e37ddacaa301e2e4fa20b38e718d6e1013516",
+  "quotations": [
+    "这次，我们找来一台M4 Pro、24GB内存的MacBook Pro，用llama.cpp在本机跑起了MiniCPM5-15B-A2.5B的4-bit量化版。",
+    "所有实测都是在 断网 的情况下执行。"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7faa192991caf39f2c1a293e",
+  "title": "量子位在 24GB 笔记本上实测 MiniCPM5 离线运行",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-7faa192991caf39f2c1a293e",
+      "fact": {
+        "subject": "量子位",
+        "action": "发表本地量化模型实测",
+        "object": "MiniCPM5-15B-A2.5B 的 4-bit 离线体验",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-minicpm-local-test",
+          "itemId": "2026-12-06-minicpm-local-test",
+          "editionDate": "2026-12-06",
+          "url": "https://www.qbitai.com/2026/12/515458.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-05T07:43:14Z",
+          "title": "量子位在 24GB 笔记本上实测 MiniCPM5 离线运行"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-openai-four-sphere-manuscripts",
+  "url": "https://github.com/openai/math/pull/7",
+  "publishedAt": "2026-12-05T01:03:55Z",
+  "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-05T02:17:40.593Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "合并公开六份稿件与形式化材料",
+    "object": "四维光滑庞加莱猜想相关稿件",
+    "occurredAt": "2026-12-05T01:03:55Z"
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ffb6c8db0bbf1ff0ceadc7ca2373ed7b0b5d67e4faa7777ae687d001ee6a1d3f",
+    "originalUrl": "https://github.com/openai/math/pull/7",
+    "originalPublishedAt": "2026-12-05T01:03:55Z",
+    "checkedAt": "2026-12-05T23:40:27.427Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ffb6c8db0bbf1ff0ceadc7ca2373ed7b0b5d67e4faa7777ae687d001ee6a1d3f",
+      "kind": "fact",
+      "quote": "Adds family 381 , with six manuscripts, their LaTeX sources and PDFs, and updates to the catalogue, overview and release history."
+    },
+    {
+      "snapshotId": "ffb6c8db0bbf1ff0ceadc7ca2373ed7b0b5d67e4faa7777ae687d001ee6a1d3f",
+      "kind": "condition",
+      "quote": "The new Comparator target is the negation of the smooth Poincaré conjecture in dimension four."
+    },
+    {
+      "snapshotId": "ffb6c8db0bbf1ff0ceadc7ca2373ed7b0b5d67e4faa7777ae687d001ee6a1d3f",
+      "kind": "condition",
+      "quote": "Lean and Comparator were not run as part of preparing this PR."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "Lean"
+  ],
+  "score": 0.83,
+  "displayTitle": "OpenAI 公开四维光滑庞加莱猜想相关稿件，结论待独立复核",
+  "summary": "OpenAI 将六份数学稿件、LaTeX、PDF 和配套 Lean 形式化材料合并至公开仓库。项目说明将四维光滑庞加莱猜想的否定列为形式化目标，但称准备该 PR 时没有运行 Lean 或 Comparator。",
+  "investorNote": "将仓库材料公开和数学界确认分开；下一步看第三方能否按固定版本重跑并逐项审阅依赖、假设和形式化范围。",
+  "narrative": "OpenAI 将六份数学稿件、LaTeX、PDF 和配套 Lean 形式化材料合并至公开仓库。项目说明将四维光滑庞加莱猜想的否定列为形式化目标，但称准备该 PR 时没有运行 Lean 或 Comparator。将仓库材料公开和数学界确认分开；下一步看第三方能否按固定版本重跑并逐项审阅依赖、假设和形式化范围。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周没有收录同一批四维光滑猜想稿件；该稿件在窗口内合并入主分支，不以 HN 时间或论文文件夹名称为准。"
+  },
+  "eventId": "event-5f3f7619e833cfabce9371f0",
+  "occurrenceId": "occ-5f3f7619e833cfabce9371f0",
+  "clusterId": "event-5f3f7619e833cfabce9371f0",
+  "duplicateOf": null,
+  "relatedItems": []
+}

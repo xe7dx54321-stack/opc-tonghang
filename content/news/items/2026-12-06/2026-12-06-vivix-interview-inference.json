@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-vivix-interview-inference",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247517972&idx=1&sn=c0de54750d2acc4fb068ec867d30e90f",
+  "publishedAt": "2026-12-05T22:10:00+08:00",
+  "title": "对话 Vivix 刘宇：今天的视频模型，还在给上一个时代做工具",
+  "source": "wechat-founderpark",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-05T20:39:09.690Z",
+  "fact": {
+    "subject": "Vivix",
+    "action": "在创始人访谈披露实时视频的生成用时",
+    "object": "Vivix-W1 交互视频模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Founder Park（极客公园）",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d5dcddfc43968c914c02b2a59a3d77c0fa97e33ec3a5ec091635f2ff56ca3e03",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247517972&idx=1&sn=c0de54750d2acc4fb068ec867d30e90f",
+    "originalPublishedAt": "2026-12-05T22:10:00+08:00",
+    "checkedAt": "2026-12-05T23:40:27.561Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "d5dcddfc43968c914c02b2a59a3d77c0fa97e33ec3a5ec091635f2ff56ca3e03",
+      "kind": "fact",
+      "quote": "在总参数超百 B、激活参数 28.5B 的 Vivix-W1 模型上，一条 5 秒视频的核心生成时间仅为 3.5 秒，达到超实时的速度。"
+    },
+    {
+      "snapshotId": "d5dcddfc43968c914c02b2a59a3d77c0fa97e33ec3a5ec091635f2ff56ca3e03",
+      "kind": "condition",
+      "quote": "以下内容来自极客公园创新大会 2027 上，极客公园创始人&总裁张鹏与 Vivix 创始人&CEO 刘宇的对话。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Vivix",
+    "Vivix-W1",
+    "刘宇"
+  ],
+  "score": 0.69,
+  "displayTitle": "Vivix 披露 W1 生成用时：5 秒视频核心生成约 3.5 秒",
+  "summary": "Founder Park 发布对 Vivix 创始人刘宇的访谈。其称 Vivix-W1 总参数超 100B，激活参数 28.5B，5 秒视频的核心生成用时 3.5 秒。数据为团队口径，并非完整交互链路实测。",
+  "investorNote": "实时体验还要问输入到首帧的耗时、交互后稳定输出和峰值并发的单位成本；单段生成速度只回答其中一个问题。",
+  "narrative": "Founder Park 发布对 Vivix 创始人刘宇的访谈。其称 Vivix-W1 总参数超 100B，激活参数 28.5B，5 秒视频的核心生成用时 3.5 秒。数据为团队口径，并非完整交互链路实测。实时体验还要问输入到首帧的耗时、交互后稳定输出和峰值并发的单位成本；单段生成速度只回答其中一个问题。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "首次收录的是创始人访谈及核心生成时延披露，不将采访当作模型正式开放。"
+  },
+  "eventId": "event-3fae14c8fa5d97c78d7a1cd6",
+  "occurrenceId": "occ-3fae14c8fa5d97c78d7a1cd6",
+  "clusterId": "event-3fae14c8fa5d97c78d7a1cd6",
+  "duplicateOf": null,
+  "relatedItems": []
+}

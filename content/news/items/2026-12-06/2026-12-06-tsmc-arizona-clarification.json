@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-tsmc-arizona-clarification",
+  "url": "https://focustaiwan.tw/business/202612050002",
+  "publishedAt": "2026-12-05T10:33:00+08:00",
+  "title": "TSMC clarifies U.S. investment remains at US$265 billion",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-05T23:40:27.362Z",
+  "fact": {
+    "subject": "台积电",
+    "action": "向中央社澄清美国投资总额不变",
+    "object": "亚利桑那第五厂奠基仪式后的美国投资口径",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "中央通讯社",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "84e1bd1f2de7de94645e495e813fd2d5dea0910fca0cb99a5f28284785adaedf",
+    "originalUrl": "https://focustaiwan.tw/business/202612050002",
+    "originalPublishedAt": "2026-12-05T10:33:00+08:00",
+    "checkedAt": "2026-12-05T23:40:27.362Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "84e1bd1f2de7de94645e495e813fd2d5dea0910fca0cb99a5f28284785adaedf",
+      "kind": "fact",
+      "quote": "TSMC later told CNA its announced investment remained at US$265 billion."
+    },
+    {
+      "snapshotId": "84e1bd1f2de7de94645e495e813fd2d5dea0910fca0cb99a5f28284785adaedf",
+      "kind": "condition",
+      "quote": "TSMC had already announced another US$100 billion expansion on July 16, raising its planned investment to US$265 billion."
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "TSMC",
+    "Arizona"
+  ],
+  "score": 0.86,
+  "displayTitle": "台积电澄清：美国投资计划仍为 2650 亿美元",
+  "summary": "台积电在亚利桑那州第五座晶圆厂奠基后向中央社确认，美国投资计划仍为 2650 亿美元，未采用特朗普在仪式上提出的 3650 亿美元说法。",
+  "investorNote": "把第五厂进入施工和集团上调资本开支分开判断；对设备与服务供应商，仍应逐厂追踪工具订单和安装节奏。",
+  "narrative": "台积电在亚利桑那州第五座晶圆厂奠基后向中央社确认，美国投资计划仍为 2650 亿美元，未采用特朗普在仪式上提出的 3650 亿美元说法。把第五厂进入施工和集团上调资本开支分开判断；对设备与服务供应商，仍应逐厂追踪工具订单和安装节奏。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-05/2026-12-05-tsmc-arizona-cnbc",
+    "reason": "中央社直接向台积电核对前一版已收录的第五厂奠基仪式上的投资表述。",
+    "newInformation": "台积电向中央社确认已宣布美国投资合计仍为2650亿美元，仪式上的1000亿美元不再加一次。"
+  },
+  "eventId": "event-67cc083d1247a4fd8a29f9b5",
+  "occurrenceId": "occ-8a75ef6f49024cc248965178",
+  "clusterId": "event-67cc083d1247a4fd8a29f9b5",
+  "duplicateOf": null,
+  "relatedItems": []
+}

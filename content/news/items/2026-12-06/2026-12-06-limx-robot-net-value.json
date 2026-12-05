@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-limx-robot-net-value",
+  "url": "https://www.qbitai.com/2026/12/515122.html",
+  "publishedAt": "2026-12-05T05:13:53Z",
+  "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-05T08:56:41.104Z",
+  "fact": {
+    "subject": "逐际动力",
+    "action": "公开机器人净值指标并展示多岗位复用",
+    "object": "LIMX DAY 的 RNV 与 Luna 演示",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c38071f9e00c4e67e2bfb667dfa4aeea87f31ecdd83df8da978cd927bf159747",
+    "originalUrl": "https://www.qbitai.com/2026/12/515122.html",
+    "originalPublishedAt": "2026-12-05T05:13:53Z",
+    "checkedAt": "2026-12-05T23:40:27.492Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c38071f9e00c4e67e2bfb667dfa4aeea87f31ecdd83df8da978cd927bf159747",
+      "kind": "fact",
+      "quote": "逐际动力首次提出了一个新的衡量标准： 机器人净值RNV（Robot Net Value）。"
+    },
+    {
+      "snapshotId": "c38071f9e00c4e67e2bfb667dfa4aeea87f31ecdd83df8da978cd927bf159747",
+      "kind": "condition",
+      "quote": "RNV=Σ岗位（工作时长 × 岗位时薪）− 陪护人时 × 人力时薪"
+    },
+    {
+      "snapshotId": "c38071f9e00c4e67e2bfb667dfa4aeea87f31ecdd83df8da978cd927bf159747",
+      "kind": "condition",
+      "quote": "同样是 全尺寸交互人形机器人Luna ，在入口是迎宾员，到了网球机器人体验区又成了专业讲解员，还能担任互动接待员，主动邀请来宾猜拳。"
+    }
+  ],
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "逐际动力",
+    "Luna"
+  ],
+  "score": 0.74,
+  "displayTitle": "逐际动力给机器人算净值，把人工陪护计入部署账",
+  "summary": "量子位报道逐际动力在 LIMX DAY 提出 RNV，从岗位工作价值中扣除陪护工时成本，并用 Luna 展示迎宾、讲解和互动等角色。指标本身没有计入硬件折旧和运维。",
+  "investorNote": "判断一个机器人岗位能不能规模化，先看单位工时接管频率和跨岗位利用率，再把购置、维保、故障和停机加回模型。",
+  "narrative": "量子位报道逐际动力在 LIMX DAY 提出 RNV，从岗位工作价值中扣除陪护工时成本，并用 Luna 展示迎宾、讲解和互动等角色。指标本身没有计入硬件折旧和运维。判断一个机器人岗位能不能规模化，先看单位工时接管频率和跨岗位利用率，再把购置、维保、故障和停机加回模型。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期现场报道公开 RNV 口径与 Luna 多岗位演示；不是已有机器人发布的转载。"
+  },
+  "eventId": "event-82c72acde2884a3b0b725e9e",
+  "occurrenceId": "occ-82c72acde2884a3b0b725e9e",
+  "clusterId": "event-82c72acde2884a3b0b725e9e",
+  "duplicateOf": null,
+  "relatedItems": []
+}

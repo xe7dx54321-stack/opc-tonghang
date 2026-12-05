@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "event-67cc083d1247a4fd8a29f9b5",
+  "title": "台积电亚利桑那州第五座晶圆厂动工",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-67cc083d1247a4fd8a29f9b5",
+      "fact": {
+        "subject": "TSMC",
+        "action": "凤凰城举行第五座晶圆厂动工仪式",
+        "object": "亚利桑那州 Fab 5",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-tsmc-arizona-cnbc",
+          "itemId": "2026-12-05-tsmc-arizona-cnbc",
+          "editionDate": "2026-12-05",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "source": "web-search",
+          "owner": "CNBC",
+          "role": "observer",
+          "publishedAt": "2026-12-04T19:08:07+00:00",
+          "title": "台积电亚利桑那州第五座晶圆厂动工"
+        },
+        {
+          "ref": "2026-12-05/2026-12-05-tsmc-arizona-fab-five",
+          "itemId": "2026-12-05-tsmc-arizona-fab-five",
+          "editionDate": "2026-12-05",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "relayer",
+          "publishedAt": "2026-12-04T22:57:28+00:00",
+          "title": "台积电亚利桑那州第五座晶圆厂动工"
+        }
+      ]
+    },
+    {
+      "id": "occ-8a75ef6f49024cc248965178",
+      "fact": {
+        "subject": "台积电",
+        "action": "向中央社澄清美国投资总额不变",
+        "object": "亚利桑那第五厂奠基仪式后的美国投资口径",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-tsmc-arizona-clarification",
+          "itemId": "2026-12-06-tsmc-arizona-clarification",
+          "editionDate": "2026-12-06",
+          "url": "https://focustaiwan.tw/business/202612050002",
+          "source": "web-search",
+          "owner": "中央通讯社",
+          "role": "observer",
+          "publishedAt": "2026-12-05T10:33:00+08:00",
+          "title": "台积电澄清：美国投资计划仍为 2650 亿美元"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

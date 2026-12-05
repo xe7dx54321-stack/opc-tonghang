@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-epochal-time-portal",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=1&sn=ef7e448d4a1860fda38fd849599bbc93",
+  "publishedAt": "2026-12-05T11:16:00+08:00",
+  "title": "xAI华人联创创业：要让AI预测未来，先造个“时光机”出来",
+  "source": "wechat-silicon-star",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-05T10:59:14.082Z",
+  "fact": {
+    "subject": "硅星人",
+    "action": "报道 Epochal 的历史隔离产品设计",
+    "object": "Time Portal",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "硅星人",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "cfd2c2a83fbc1c8df705eb684d8df14e33e7d80512502b433a2ddd79cba60fb0",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=1&sn=ef7e448d4a1860fda38fd849599bbc93",
+    "originalPublishedAt": "2026-12-05T11:16:00+08:00",
+    "checkedAt": "2026-12-05T23:40:27.593Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "cfd2c2a83fbc1c8df705eb684d8df14e33e7d80512502b433a2ddd79cba60fb0",
+      "kind": "fact",
+      "quote": "Epochal 拿出了应对挑战的第一款产品，名为 Time Portal 的互联网时光机。"
+    },
+    {
+      "snapshotId": "cfd2c2a83fbc1c8df705eb684d8df14e33e7d80512502b433a2ddd79cba60fb0",
+      "kind": "condition",
+      "quote": "Time Portal 的作用，便是搭起一个封死未来信息的历史互联网环境。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Epochal",
+    "Time Portal",
+    "张国栋"
+  ],
+  "score": 0.66,
+  "displayTitle": "Epochal 用 Time Portal 限制预测评测里的事后信息",
+  "summary": "硅星人报道，Epochal 的 Time Portal 把历史网页搜索、抓取和隔离沙箱组合起来，给预测型 Agent 提供设定时间点之前的材料。报道本身不等于效果经过验证。",
+  "investorNote": "值钱的是可审计的历史可见性和持续更新的样本，而非档案规模；仍需排除模型在预训练中已经看过答案。",
+  "narrative": "硅星人报道，Epochal 的 Time Portal 把历史网页搜索、抓取和隔离沙箱组合起来，给预测型 Agent 提供设定时间点之前的材料。报道本身不等于效果经过验证。值钱的是可审计的历史可见性和持续更新的样本，而非档案规模；仍需排除模型在预训练中已经看过答案。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "当日原创报道给出具体工具及工作方式；未从当日文章时间反推官网上线或融资日期。"
+  },
+  "eventId": "event-2af0388cb97d469ceee5bf34",
+  "occurrenceId": "occ-2af0388cb97d469ceee5bf34",
+  "clusterId": "event-2af0388cb97d469ceee5bf34",
+  "duplicateOf": null,
+  "relatedItems": []
+}

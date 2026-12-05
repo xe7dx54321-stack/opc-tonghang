@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-dualentry-minimax-m4-accounting",
+  "url": "https://finance.yahoo.com/technology/ai/articles/minimax-m4-matches-openai-dualentry-133700843.html",
+  "publishedAt": "2026-12-05T13:37:00+00:00",
+  "title": "MiniMax M4 Matches OpenAI on the DualEntry Accounting AI Benchmark at a Third of the Cost",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-05T23:40:27.461Z",
+  "fact": {
+    "subject": "DualEntry",
+    "action": "公布模型在会计任务上的分项评测",
+    "object": "MiniMax M4 会计工作流评测",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "DualEntry（Business Wire 通稿，Yahoo 转载）",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "4ed2693749a2c341a609e110e1a7a9404fc2df40dfb750a41490f0ee09863e5c",
+    "originalUrl": "https://finance.yahoo.com/technology/ai/articles/minimax-m4-matches-openai-dualentry-133700843.html",
+    "originalPublishedAt": "2026-12-05T13:37:00+00:00",
+    "checkedAt": "2026-12-05T23:40:27.461Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "4ed2693749a2c341a609e110e1a7a9404fc2df40dfb750a41490f0ee09863e5c",
+      "kind": "fact",
+      "quote": "MiniMax M4 scored 84.2% overall, tied for eighth of 31 with GPT-6.2 Sol, DeepSeek V4.1 Flash and Kimi K3"
+    },
+    {
+      "snapshotId": "4ed2693749a2c341a609e110e1a7a9404fc2df40dfb750a41490f0ee09863e5c",
+      "kind": "condition",
+      "quote": "Its weakest area was accounts receivable at 50% (6 of 12), compared with 75% for GPT-6.2 Sol"
+    },
+    {
+      "snapshotId": "4ed2693749a2c341a609e110e1a7a9404fc2df40dfb750a41490f0ee09863e5c",
+      "kind": "condition",
+      "quote": "No customer data is used."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "DualEntry",
+    "MiniMax M4",
+    "GPT-6.2 Sol"
+  ],
+  "score": 0.76,
+  "displayTitle": "MiniMax M4 会计评测总分追平 GPT-6.2 Sol，应收账款落后",
+  "summary": "DualEntry 在 101 个合成会计案例中测得 M4 总分 84.2%，与 GPT-6.2 Sol 等并列第八，单任务成本约为 Sol 的三分之一；应收账款分项 M4 得 50%，Sol 得 75%。",
+  "investorNote": "企业采购应按工作流评估错误成本、人工复核和重试；总分与标价都不能替代分项准确率和重复运行稳定性。",
+  "narrative": "DualEntry 在 101 个合成会计案例中测得 M4 总分 84.2%，与 GPT-6.2 Sol 等并列第八，单任务成本约为 Sol 的三分之一；应收账款分项 M4 得 50%，Sol 得 75%。企业采购应按工作流评估错误成本、人工复核和重试；总分与标价都不能替代分项准确率和重复运行稳定性。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "原厂 M4 介绍页时间在窗外，今天收录的是第三方首次披露该项会计测试，不是重报模型发布。"
+  },
+  "eventId": "event-acb03f9bcfafd26fe8704d10",
+  "occurrenceId": "occ-acb03f9bcfafd26fe8704d10",
+  "clusterId": "event-acb03f9bcfafd26fe8704d10",
+  "duplicateOf": null,
+  "relatedItems": []
+}

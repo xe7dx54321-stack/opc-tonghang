@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "window": {
+    "start": 1796427000000,
+    "end": 1796513400000
+  },
+  "digestHash": "7237f5bab48b3a794408bf3940fefa558f79fa8df0e93e323248a23ce8f7e562",
+  "stories": [
+    {
+      "heading": "台积电澄清：美国投资计划仍为 2650 亿美元",
+      "itemId": "2026-12-06-tsmc-arizona-clarification",
+      "eventId": "event-67cc083d1247a4fd8a29f9b5",
+      "occurrenceId": "occ-8a75ef6f49024cc248965178"
+    },
+    {
+      "heading": "Anthropic 与 OpenAI 将自身后量子迁移提前至 2027 年上半年",
+      "itemId": "2026-12-06-joint-pqc-migration",
+      "eventId": "event-570aa1a5fb4b6c8619c4d86c",
+      "occurrenceId": "occ-1fd142281ae2cfd1c147ddcc"
+    },
+    {
+      "heading": "OpenAI 公开四维光滑庞加莱猜想相关稿件，结论待独立复核",
+      "itemId": "2026-12-06-openai-four-sphere-manuscripts",
+      "eventId": "event-5f3f7619e833cfabce9371f0",
+      "occurrenceId": "occ-5f3f7619e833cfabce9371f0"
+    },
+    {
+      "heading": "MiniMax M4 会计评测总分追平 GPT-6.2 Sol，应收账款落后",
+      "itemId": "2026-12-06-dualentry-minimax-m4-accounting",
+      "eventId": "event-acb03f9bcfafd26fe8704d10",
+      "occurrenceId": "occ-acb03f9bcfafd26fe8704d10"
+    },
+    {
+      "heading": "逐际动力给机器人算净值，把人工陪护计入部署账",
+      "itemId": "2026-12-06-limx-robot-net-value",
+      "eventId": "event-82c72acde2884a3b0b725e9e",
+      "occurrenceId": "occ-82c72acde2884a3b0b725e9e"
+    },
+    {
+      "heading": "Vivix 披露 W1 生成用时：5 秒视频核心生成约 3.5 秒",
+      "itemId": "2026-12-06-vivix-interview-inference",
+      "eventId": "event-3fae14c8fa5d97c78d7a1cd6",
+      "occurrenceId": "occ-3fae14c8fa5d97c78d7a1cd6"
+    },
+    {
+      "heading": "Epochal 用 Time Portal 限制预测评测里的事后信息",
+      "itemId": "2026-12-06-epochal-time-portal",
+      "eventId": "event-2af0388cb97d469ceee5bf34",
+      "occurrenceId": "occ-2af0388cb97d469ceee5bf34"
+    },
+    {
+      "heading": "量子位在 24GB 笔记本上实测 MiniCPM5 离线运行",
+      "itemId": "2026-12-06-minicpm-local-test",
+      "eventId": "event-7faa192991caf39f2c1a293e",
+      "occurrenceId": "occ-7faa192991caf39f2c1a293e"
+    },
+    {
+      "heading": "The Verge 披露 myQ 新条款：关掉 AI 功能不等于撤销数据授权",
+      "itemId": "2026-12-06-chamberlain-myq-terms-report",
+      "eventId": "event-b610f4b47191b337340de819",
+      "occurrenceId": "occ-b610f4b47191b337340de819"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-06-chamberlain-myq-terms-report.json": "0a7ab2ba32f83c2bd91e9a5af8a32964b73bd1c6098866b3187f307f894aa68f",
+    "2026-12-06-dualentry-minimax-m4-accounting.json": "84aa19f0c5fe376b33aa2b5f98c27639ae0f84203a750d6bea3bd0b64a0d4607",
+    "2026-12-06-epochal-time-portal.json": "7b5948aa15c640d3808c478bcce90d2102988f93b70294e28893f00a512890c7",
+    "2026-12-06-joint-pqc-migration.json": "f3c8878b9d507a53c83cb09bf8ea27bf52406ee27f1e279a000fd43496cf47f6",
+    "2026-12-06-limx-robot-net-value.json": "e591b723fe10ed03e5b36a8911539428a64cb4f3279b6e7970f4d68c6d0d3f9f",
+    "2026-12-06-minicpm-local-test.json": "b1a9a7afc14d039ef0fada36c1353d8545068d271c564ef105bd4e6c97b2cf12",
+    "2026-12-06-openai-four-sphere-manuscripts.json": "287184b155d7c78c499bc7191b7e76f3b364f229f379e41f6feadf7f2b5ea1d6",
+    "2026-12-06-tsmc-arizona-clarification.json": "fcbda2b5e125c57c7197d344344e5c1c703f049d56ef0c644aec7a5ee183905c",
+    "2026-12-06-vivix-interview-inference.json": "31df1f136e96fd1de40d768a40ccb3ad39497e23baae0843a5130eba6bd4c368"
+  },
+  "evidenceHashes": {
+    "4ed2693749a2c341a609e110e1a7a9404fc2df40dfb750a41490f0ee09863e5c.json": "86b0772589dbde242ca910365a4aee111bee6fcb35976baa6e471017d9a9a5b5",
+    "5ed122f90c59be5a2a21082359c315a92bf6820452816f65b9e0fa14c35d758d.json": "ff9e0fd2e9c04b09bece1761f7635350e2d39d877a3727da4245fee9517982fc",
+    "84e1bd1f2de7de94645e495e813fd2d5dea0910fca0cb99a5f28284785adaedf.json": "15dd1e74192f2d6b2f8ec0c61431f035af7d7a467c4ec606f5b5da34671f9961",
+    "8984e4a25ff657e80844ec942f6cd187df51b81fc75ba8e87dcf2d4f8aad4b66.json": "5d590758430439db724585b971d68b30ca8d3424515e253f3b693e919dc62421",
+    "c38071f9e00c4e67e2bfb667dfa4aeea87f31ecdd83df8da978cd927bf159747.json": "ba6502ad4fc4128c543602d01cd3e51ddc8108edde8208e6407c708cc5d82b14",
+    "c54277f24c3ba98cc1e00a97ffcd4a612141bfb2e3d63933948b645b6cdc01ec.json": "342bdaa92071a38accb9d75d81f3f649493d56fd4c642103f4ef6dc27161117e",
+    "cfd2c2a83fbc1c8df705eb684d8df14e33e7d80512502b433a2ddd79cba60fb0.json": "95860ad905f9b5b2ea61accf01223e921cabaa433f89821c1e553c5dff3f495f",
+    "d5dcddfc43968c914c02b2a59a3d77c0fa97e33ec3a5ec091635f2ff56ca3e03.json": "fe9692ba46688393c3b934ad4cb51504abb196f8a5945663cbbf84e1014e435c",
+    "ffb6c8db0bbf1ff0ceadc7ca2373ed7b0b5d67e4faa7777ae687d001ee6a1d3f.json": "a65225d812f9e288767ae0e840149be43cc3bde29730f9c6268cddaabd39f0b1"
+  },
+  "eventsHashes": {
+    "event-2af0388cb97d469ceee5bf34.json": "f37e58e37f8cdeff09c733ae78b899cba827e8e79beb7e376cc8d38e969f9414",
+    "event-3fae14c8fa5d97c78d7a1cd6.json": "ede8fc3b887de36ba3b154190f8db0d9dda87555819ed2abf457155b2084aa15",
+    "event-570aa1a5fb4b6c8619c4d86c.json": "0ed4e14d3fc53a59a48815fb70609e663c12ec40ff7ca831bc026f9d98091de4",
+    "event-5f3f7619e833cfabce9371f0.json": "fb6ee4d4f48ad90de0684e07c66f47d00adad279956d45738d1f137c9acbd512",
+    "event-67cc083d1247a4fd8a29f9b5.json": "f9989510d6ac5d0ca39c5985fe9f1d01fc454ac09fd6f4f287f8a5b8c7774ee5",
+    "event-7faa192991caf39f2c1a293e.json": "661312c06c3da7f843746666bb5e7327dc039c798f954ac363535b7ffacc914b",
+    "event-82c72acde2884a3b0b725e9e.json": "f72ef1c1cf906e64371fe67eb6f5ce9ff865ce8e810875c655a531b0ac49aa1e",
+    "event-acb03f9bcfafd26fe8704d10.json": "269fd4ecb50fa2e7c086a270cfb8d14bd5c2738243f5284ad0f6d15529e02215",
+    "event-b610f4b47191b337340de819.json": "1dda298eda5b4c64e5342305a55a31256c2e91ac9dcc7888599aea5011dc71e2"
+  }
+}

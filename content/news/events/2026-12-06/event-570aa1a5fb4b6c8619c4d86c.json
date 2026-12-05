@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "event-570aa1a5fb4b6c8619c4d86c",
+  "title": "八家科技公司呼吁加速迁移后量子加密",
+  "firstSeen": "2026-12-04",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-570aa1a5fb4b6c8619c4d86c",
+      "fact": {
+        "subject": "科技公司联盟",
+        "action": "联合呼吁加速迁移",
+        "object": "后量子密码标准",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-04",
+      "reports": [
+        {
+          "ref": "2026-12-04/2026-12-04-pqc-coalition",
+          "itemId": "2026-12-04-pqc-coalition",
+          "editionDate": "2026-12-04",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-03T10:28:30.000Z",
+          "title": "八家科技公司呼吁加速迁移后量子加密"
+        }
+      ]
+    },
+    {
+      "id": "occ-1fd142281ae2cfd1c147ddcc",
+      "fact": {
+        "subject": "Anthropic 与 OpenAI",
+        "action": "联合披露测试发现并提前自身迁移时间表",
+        "object": "后量子密码迁移",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-joint-pqc-migration",
+          "itemId": "2026-12-06-joint-pqc-migration",
+          "editionDate": "2026-12-06",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "anthropic-official",
+          "owner": "Anthropic 与 OpenAI（联合声明）",
+          "role": "principal",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "title": "Anthropic 与 OpenAI 将自身后量子迁移提前至 2027 年上半年"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

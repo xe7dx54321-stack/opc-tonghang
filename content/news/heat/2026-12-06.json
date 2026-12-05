@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-37a781ca254f74867984",
+      "title": "YouTube 宣布全 AI 音乐不参与订阅分账",
+      "summary": "YouTube 宣布在计算音乐订阅收入分账时排除完全由 AI 生成的音乐；这不等于下架。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts"
+        },
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+        "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists"
+      ]
+    }
+  ]
+}

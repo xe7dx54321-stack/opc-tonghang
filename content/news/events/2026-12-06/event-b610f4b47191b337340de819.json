@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-b610f4b47191b337340de819",
+  "title": "The Verge 披露 myQ 新条款：关掉 AI 功能不等于撤销数据授权",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-b610f4b47191b337340de819",
+      "fact": {
+        "subject": "The Verge",
+        "action": "披露将生效的家庭设备数据授权条款",
+        "object": "Chamberlain myQ 服务条款及 AI 数据使用",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-chamberlain-myq-terms-report",
+          "itemId": "2026-12-06-chamberlain-myq-terms-report",
+          "editionDate": "2026-12-06",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "source": "theverge",
+          "owner": "The Verge（Vox Media）",
+          "role": "observer",
+          "publishedAt": "2026-12-04T23:32:35+00:00",
+          "title": "The Verge 披露 myQ 新条款：关掉 AI 功能不等于撤销数据授权"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

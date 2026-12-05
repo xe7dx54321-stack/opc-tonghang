@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-06-chamberlain-myq-terms-report",
+  "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+  "publishedAt": "2026-12-04T23:32:35+00:00",
+  "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-04T23:45:52.272Z",
+  "fact": {
+    "subject": "The Verge",
+    "action": "披露将生效的家庭设备数据授权条款",
+    "object": "Chamberlain myQ 服务条款及 AI 数据使用",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge（Vox Media）",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5ed122f90c59be5a2a21082359c315a92bf6820452816f65b9e0fa14c35d758d",
+    "originalUrl": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "originalPublishedAt": "2026-12-04T23:32:35+00:00",
+    "checkedAt": "2026-12-05T23:40:27.627Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "5ed122f90c59be5a2a21082359c315a92bf6820452816f65b9e0fa14c35d758d",
+      "kind": "fact",
+      "quote": "On January 6th, 2027, it’s overhauling its Terms of Service"
+    },
+    {
+      "snapshotId": "5ed122f90c59be5a2a21082359c315a92bf6820452816f65b9e0fa14c35d758d",
+      "kind": "condition",
+      "quote": "disabling AI Processing Features will not revoke or otherwise impact the licenses you have granted hereunder."
+    }
+  ],
+  "topic": [
+    "other"
+  ],
+  "entities": [
+    "Chamberlain",
+    "myQ"
+  ],
+  "score": 0.65,
+  "displayTitle": "The Verge 披露 myQ 新条款：关掉 AI 功能不等于撤销数据授权",
+  "summary": "The Verge 报道将于 2027 年 1 月 6 日生效的 myQ 新条款。条款涉及长期内容使用许可，并称关闭部分 AI 功能不会撤销许可；不等于已证实所有视频都被用于训练。",
+  "investorNote": "消费硬件训练数据的估值需区分使用权限、实际数据访问与可持续用户授权；核对训练退出机制是否真正可用。",
+  "narrative": "The Verge 报道将于 2027 年 1 月 6 日生效的 myQ 新条款。条款涉及长期内容使用许可，并称关闭部分 AI 功能不会撤销许可；不等于已证实所有视频都被用于训练。消费硬件训练数据的估值需区分使用权限、实际数据访问与可持续用户授权；核对训练退出机制是否真正可用。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "同一期首次收录的条款报道，写生效日期和授权边界，不当作即时采集或已经训练的证据。"
+  },
+  "eventId": "event-b610f4b47191b337340de819",
+  "occurrenceId": "occ-b610f4b47191b337340de819",
+  "clusterId": "event-b610f4b47191b337340de819",
+  "duplicateOf": null,
+  "relatedItems": []
+}

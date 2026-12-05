@@ -1,0 +1,14 @@
+{
+  "snapshotId": "4ed2693749a2c341a609e110e1a7a9404fc2df40dfb750a41490f0ee09863e5c",
+  "url": "https://finance.yahoo.com/technology/ai/articles/minimax-m4-matches-openai-dualentry-133700843.html",
+  "publishedAt": "2026-12-05T13:37:00+00:00",
+  "publishedAtQuote": "2026-12-05T13:37:00+00:00",
+  "retrievedAt": "2026-12-05T23:40:27.461Z",
+  "method": "agent-tool",
+  "contentHash": "cf49fa7229c4cf8325904662b13074e4ca93e3fb4d89b626776013fda853d4e3",
+  "quotations": [
+    "MiniMax M4 scored 84.2% overall, tied for eighth of 31 with GPT-6.2 Sol, DeepSeek V4.1 Flash and Kimi K3",
+    "Its weakest area was accounts receivable at 50% (6 of 12), compared with 75% for GPT-6.2 Sol",
+    "No customer data is used."
+  ]
+}

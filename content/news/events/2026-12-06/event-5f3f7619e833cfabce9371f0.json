@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5f3f7619e833cfabce9371f0",
+  "title": "OpenAI 公开四维光滑庞加莱猜想相关稿件，结论待独立复核",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-5f3f7619e833cfabce9371f0",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "合并公开六份稿件与形式化材料",
+        "object": "四维光滑庞加莱猜想相关稿件",
+        "occurredAt": "2026-12-05T01:03:55Z"
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-openai-four-sphere-manuscripts",
+          "itemId": "2026-12-06-openai-four-sphere-manuscripts",
+          "editionDate": "2026-12-06",
+          "url": "https://github.com/openai/math/pull/7",
+          "source": "hnrss-frontpage",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-05T01:03:55Z",
+          "title": "OpenAI 公开四维光滑庞加莱猜想相关稿件，结论待独立复核"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

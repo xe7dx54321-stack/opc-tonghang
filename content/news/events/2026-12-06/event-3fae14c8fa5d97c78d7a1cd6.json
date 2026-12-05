@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-3fae14c8fa5d97c78d7a1cd6",
+  "title": "Vivix 披露 W1 生成用时：5 秒视频核心生成约 3.5 秒",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-3fae14c8fa5d97c78d7a1cd6",
+      "fact": {
+        "subject": "Vivix",
+        "action": "在创始人访谈披露实时视频的生成用时",
+        "object": "Vivix-W1 交互视频模型",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-vivix-interview-inference",
+          "itemId": "2026-12-06-vivix-interview-inference",
+          "editionDate": "2026-12-06",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247517972&idx=1&sn=c0de54750d2acc4fb068ec867d30e90f",
+          "source": "wechat-founderpark",
+          "owner": "Founder Park（极客公园）",
+          "role": "observer",
+          "publishedAt": "2026-12-05T22:10:00+08:00",
+          "title": "Vivix 披露 W1 生成用时：5 秒视频核心生成约 3.5 秒"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

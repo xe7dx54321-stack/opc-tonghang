@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-82c72acde2884a3b0b725e9e",
+  "title": "逐际动力给机器人算净值，把人工陪护计入部署账",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-82c72acde2884a3b0b725e9e",
+      "fact": {
+        "subject": "逐际动力",
+        "action": "公开机器人净值指标并展示多岗位复用",
+        "object": "LIMX DAY 的 RNV 与 Luna 演示",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-limx-robot-net-value",
+          "itemId": "2026-12-06-limx-robot-net-value",
+          "editionDate": "2026-12-06",
+          "url": "https://www.qbitai.com/2026/12/515122.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-05T05:13:53Z",
+          "title": "逐际动力给机器人算净值，把人工陪护计入部署账"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

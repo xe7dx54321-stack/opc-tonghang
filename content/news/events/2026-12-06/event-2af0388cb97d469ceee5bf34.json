@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-2af0388cb97d469ceee5bf34",
+  "title": "Epochal 用 Time Portal 限制预测评测里的事后信息",
+  "firstSeen": "2026-12-06",
+  "editionDate": "2026-12-06",
+  "occurrences": [
+    {
+      "id": "occ-2af0388cb97d469ceee5bf34",
+      "fact": {
+        "subject": "硅星人",
+        "action": "报道 Epochal 的历史隔离产品设计",
+        "object": "Time Portal",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-06",
+      "reports": [
+        {
+          "ref": "2026-12-06/2026-12-06-epochal-time-portal",
+          "itemId": "2026-12-06-epochal-time-portal",
+          "editionDate": "2026-12-06",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=1&sn=ef7e448d4a1860fda38fd849599bbc93",
+          "source": "wechat-silicon-star",
+          "owner": "硅星人",
+          "role": "observer",
+          "publishedAt": "2026-12-05T11:16:00+08:00",
+          "title": "Epochal 用 Time Portal 限制预测评测里的事后信息"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-06"
+}

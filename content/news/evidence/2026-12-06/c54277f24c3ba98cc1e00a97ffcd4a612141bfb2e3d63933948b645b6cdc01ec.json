@@ -1,0 +1,13 @@
+{
+  "snapshotId": "c54277f24c3ba98cc1e00a97ffcd4a612141bfb2e3d63933948b645b6cdc01ec",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "publishedAt": "2026-12-05T00:00:00.000Z",
+  "publishedAtQuote": "2026-12-05T00:00:00.000Z",
+  "retrievedAt": "2026-12-05T23:40:27.395Z",
+  "method": "agent-tool",
+  "contentHash": "895edc35f47fac4edca08ab42f71f04c3a15db014e20ac25249b6938cd9beb93",
+  "quotations": [
+    "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+    "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
+  ]
+}
