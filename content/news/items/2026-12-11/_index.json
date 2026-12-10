@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-11",
+  "itemCount": 10,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2026-12-11-nvidia-cloud-ownership-framework.json",
+    "2026-12-11-black-forest-labs-mimic-acquisition.json",
+    "2026-12-11-dji-agriculture-ground-automation.json",
+    "2026-12-11-google-gemini-transcribe-pair.json",
+    "2026-12-11-runlayer-series-b.json",
+    "2026-12-11-aws-agentcore-continuous-insights.json",
+    "2026-12-11-ant-digital-agentar-retail.json",
+    "2026-12-11-xinsheng-vision-angel-round.json",
+    "2026-12-11-decoder-bfl-mimic-coverage.json",
+    "2026-12-11-decoder-gemini-transcribe-coverage.json"
+  ],
+  "representatives": [
+    "2026-12-11-nvidia-cloud-ownership-framework",
+    "2026-12-11-black-forest-labs-mimic-acquisition",
+    "2026-12-11-dji-agriculture-ground-automation",
+    "2026-12-11-google-gemini-transcribe-pair",
+    "2026-12-11-runlayer-series-b",
+    "2026-12-11-aws-agentcore-continuous-insights",
+    "2026-12-11-ant-digital-agentar-retail",
+    "2026-12-11-xinsheng-vision-angel-round"
+  ]
+}

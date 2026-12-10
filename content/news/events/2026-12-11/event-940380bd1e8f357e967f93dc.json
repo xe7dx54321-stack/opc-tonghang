@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-940380bd1e8f357e967f93dc",
+  "title": "Black Forest Labs 收购 mimic robotics，补上机器人硬件与部署",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-940380bd1e8f357e967f93dc",
+      "fact": {
+        "subject": "Black Forest Labs",
+        "action": "宣布已收购",
+        "object": "mimic robotics",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-black-forest-labs-mimic-acquisition",
+          "itemId": "2026-12-11-black-forest-labs-mimic-acquisition",
+          "editionDate": "2026-12-11",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "source": "web-search",
+          "owner": "Black Forest Labs",
+          "role": "principal",
+          "publishedAt": "2026-12-10T08:00:00Z",
+          "title": "Black Forest Labs 收购 mimic robotics，补上机器人硬件与部署"
+        },
+        {
+          "ref": "2026-12-11/2026-12-11-decoder-bfl-mimic-coverage",
+          "itemId": "2026-12-11-decoder-bfl-mimic-coverage",
+          "editionDate": "2026-12-11",
+          "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-10T11:58:48Z",
+          "title": "The Decoder 报道 Black Forest Labs 收购 mimic robotics"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-decoder-bfl-mimic-coverage",
+  "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+  "publishedAt": "2026-12-10T11:58:48Z",
+  "fact": {
+    "subject": "Black Forest Labs",
+    "action": "宣布已收购",
+    "object": "mimic robotics",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "796d22535ed14dc6bb4ddae70dd7ad912048042df33b3e7626fb3761dc105fb9",
+    "originalUrl": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+    "originalPublishedAt": "2026-12-10T11:58:48Z",
+    "checkedAt": "2026-12-10T23:36:22.811Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "796d22535ed14dc6bb4ddae70dd7ad912048042df33b3e7626fb3761dc105fb9",
+      "kind": "fact",
+      "quote": "Black Forest Labs is buying Zurich-based startup mimic robotics and launching its own robotics division."
+    }
+  ],
+  "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+  "displayTitle": "The Decoder 报道 Black Forest Labs 收购 mimic robotics",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T12:29:37.142Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Black Forest Labs",
+    "mimic robotics"
+  ],
+  "score": 0.62,
+  "summary": "The Decoder 报道 Black Forest Labs 收购苏黎世机器人创业公司 mimic robotics，并设立自己的机器人业务。报道以 Black Forest Labs 公告为主要来源。",
+  "investorNote": "与收购方公告描述的是同一交易，留作背景，不作为独立来源证明或第二条新闻。",
+  "narrative": "The Decoder 报道 Black Forest Labs 收购苏黎世机器人创业公司 mimic robotics，并设立自己的机器人业务。报道以 Black Forest Labs 公告为主要来源。与收购方公告描述的是同一交易，留作背景，不作为独立来源证明或第二条新闻。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-11/2026-12-11-black-forest-labs-mimic-acquisition",
+    "reason": "两篇已读材料均为 Black Forest Labs 收购 mimic robotics 的同一次宣布。"
+  },
+  "eventId": "event-940380bd1e8f357e967f93dc",
+  "occurrenceId": "occ-940380bd1e8f357e967f93dc",
+  "clusterId": "event-940380bd1e8f357e967f93dc",
+  "duplicateOf": "2026-12-11-black-forest-labs-mimic-acquisition"
+}

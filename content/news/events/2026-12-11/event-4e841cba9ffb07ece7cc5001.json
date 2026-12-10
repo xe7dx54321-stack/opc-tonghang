@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-4e841cba9ffb07ece7cc5001",
+  "title": "AWS 为 AgentCore 加上持续故障归类，让同类失败可跨版本追踪",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-4e841cba9ffb07ece7cc5001",
+      "fact": {
+        "subject": "AWS",
+        "action": "宣布推出",
+        "object": "Bedrock AgentCore Continuous Insights",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-aws-agentcore-continuous-insights",
+          "itemId": "2026-12-11-aws-agentcore-continuous-insights",
+          "editionDate": "2026-12-11",
+          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+          "source": "aws-machine-learning",
+          "owner": "Amazon Web Services",
+          "role": "principal",
+          "publishedAt": "2026-12-10T11:11:01-08:00",
+          "title": "AWS 为 AgentCore 加上持续故障归类，让同类失败可跨版本追踪"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

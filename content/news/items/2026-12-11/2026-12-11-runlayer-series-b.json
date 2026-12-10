@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-runlayer-series-b",
+  "url": "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html",
+  "publishedAt": "2026-12-10T16:00:00Z",
+  "fact": {
+    "subject": "Runlayer",
+    "action": "宣布完成",
+    "object": "9000 万美元 B 轮融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Runlayer",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2dcdec1b959208b731f95feb4080f181c062923b3d9c97bf878481d9f429ee52",
+    "originalUrl": "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html",
+    "originalPublishedAt": "2026-12-10T16:00:00Z",
+    "checkedAt": "2026-12-10T23:36:22.674Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2dcdec1b959208b731f95feb4080f181c062923b3d9c97bf878481d9f429ee52",
+      "kind": "fact",
+      "quote": "today announced a $90 million Series B led by ICONIQ with Headline, Khosla Ventures, and Felicis."
+    },
+    {
+      "snapshotId": "2dcdec1b959208b731f95feb4080f181c062923b3d9c97bf878481d9f429ee52",
+      "kind": "condition",
+      "quote": "This is Runlayer's third financing round in 12 months, bringing its total funding to $132 million."
+    },
+    {
+      "snapshotId": "2dcdec1b959208b731f95feb4080f181c062923b3d9c97bf878481d9f429ee52",
+      "kind": "condition",
+      "quote": "Runlayer gives companies visibility and control over every AI agent, tool, and session"
+    },
+    {
+      "snapshotId": "2dcdec1b959208b731f95feb4080f181c062923b3d9c97bf878481d9f429ee52",
+      "kind": "condition",
+      "quote": "Runlayer makes company knowledge and context portable across AI models and tools"
+    }
+  ],
+  "title": "Runlayer, the Control Layer for Enterprise AI, Raises $90 Million Series B",
+  "displayTitle": "Runlayer 获 9000 万美元 B 轮融资，押注企业 Agent 的统一管控",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-10T23:36:22.674Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Runlayer",
+    "ICONIQ",
+    "Khosla Ventures",
+    "Felicis"
+  ],
+  "score": 0.78,
+  "summary": "企业 AI 管控平台 Runlayer 宣布获得由 ICONIQ 领投的 9000 万美元 B 轮融资，Headline、Khosla Ventures 和 Felicis 等参与。公司称，过去十二个月完成三轮融资，累计融资 1.32 亿美元。",
+  "investorNote": "独立平台值不值得续费，取决于跨模型、跨工具切换时，企业能否真正复用权限与审计，而不只是多出一个面板。",
+  "narrative": "企业 AI 管控平台 Runlayer 宣布获得由 ICONIQ 领投的 9000 万美元 B 轮融资，Headline、Khosla Ventures 和 Felicis 等参与。公司称，过去十二个月完成三轮融资，累计融资 1.32 亿美元。独立平台值不值得续费，取决于跨模型、跨工具切换时，企业能否真正复用权限与审计，而不只是多出一个面板。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「9000 万美元 B 轮融资」的同次或直接后续事件。"
+  },
+  "eventId": "event-7bac018c7d001ef84eb45f9c",
+  "occurrenceId": "occ-7bac018c7d001ef84eb45f9c",
+  "clusterId": "event-7bac018c7d001ef84eb45f9c",
+  "duplicateOf": null,
+  "relatedItems": []
+}

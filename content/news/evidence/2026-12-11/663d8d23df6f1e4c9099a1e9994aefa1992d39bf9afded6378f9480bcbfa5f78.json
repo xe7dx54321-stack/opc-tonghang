@@ -1,0 +1,15 @@
+{
+  "snapshotId": "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "publishedAt": "2026-12-10T21:28:16Z",
+  "publishedAtQuote": "Dec 10, 2026, 9:28 PM UTC",
+  "retrievedAt": "2026-12-10T23:36:22.497Z",
+  "method": "agent-tool",
+  "contentHash": "2a14a94c71a3c8d518c74b2923ffd8d7b78c213c9b692ddcc9a446ff82318993",
+  "quotations": [
+    "Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life,",
+    "Cloud providers will be required to disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access.",
+    "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework.",
+    "The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+  ]
+}

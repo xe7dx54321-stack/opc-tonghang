@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-a30a4b269ce4bad93d1b5382",
+  "title": "芯生视界获数亿元天使轮融资，资金投向视觉脑机接口研发及建厂",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-a30a4b269ce4bad93d1b5382",
+      "fact": {
+        "subject": "芯生视界",
+        "action": "据原创报道宣布完成",
+        "object": "数亿元人民币天使轮融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-xinsheng-vision-angel-round",
+          "itemId": "2026-12-11-xinsheng-vision-angel-round",
+          "editionDate": "2026-12-11",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247519909&idx=1&sn=3836af975bd869bd78dd37627863cb0e",
+          "source": "wechat-zpotentials",
+          "owner": "Z Potentials",
+          "role": "observer",
+          "publishedAt": "2026-12-10T10:00:00+08:00",
+          "title": "芯生视界获数亿元天使轮融资，资金投向视觉脑机接口研发及建厂"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

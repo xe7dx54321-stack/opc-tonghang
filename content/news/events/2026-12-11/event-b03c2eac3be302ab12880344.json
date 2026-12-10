@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-b03c2eac3be302ab12880344",
+  "title": "谷歌发布两款 Gemini 转写模型，分开做实时电话和长音频",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-b03c2eac3be302ab12880344",
+      "fact": {
+        "subject": "Google",
+        "action": "发布",
+        "object": "Gemini Transcribe Live 1 和 Gemini Transcribe 1",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-google-gemini-transcribe-pair",
+          "itemId": "2026-12-11-google-gemini-transcribe-pair",
+          "editionDate": "2026-12-11",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "source": "blog-google-ai",
+          "owner": "Google",
+          "role": "principal",
+          "publishedAt": "2026-12-10T17:00:00Z",
+          "title": "谷歌发布两款 Gemini 转写模型，分开做实时电话和长音频"
+        },
+        {
+          "ref": "2026-12-11/2026-12-11-decoder-gemini-transcribe-coverage",
+          "itemId": "2026-12-11-decoder-gemini-transcribe-coverage",
+          "editionDate": "2026-12-11",
+          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-10T20:55:33Z",
+          "title": "The Decoder 报道谷歌发布两款 Gemini 转写模型"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-ant-digital-agentar-retail",
+  "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+  "publishedAt": "2026-12-10T16:49:00+08:00",
+  "fact": {
+    "subject": "蚂蚁数科",
+    "action": "发布",
+    "object": "Agentar 零售版 OS",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "08c2a70a8f0e55a8145fc04f530bb8d5cfc027e74006cc4a3be6f070da61a0e3",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+    "originalPublishedAt": "2026-12-10T16:49:00+08:00",
+    "checkedAt": "2026-12-10T23:36:22.741Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "08c2a70a8f0e55a8145fc04f530bb8d5cfc027e74006cc4a3be6f070da61a0e3",
+      "kind": "fact",
+      "quote": "12月10日，在第二届蚂蚁数科生态伙伴大会期间，蚂蚁数科正式发布 Agentar零售版OS。"
+    },
+    {
+      "snapshotId": "08c2a70a8f0e55a8145fc04f530bb8d5cfc027e74006cc4a3be6f070da61a0e3",
+      "kind": "condition",
+      "quote": "可连接企业现有的ERP、POS、CRM、电子价签等数据系统和智能设备"
+    },
+    {
+      "snapshotId": "08c2a70a8f0e55a8145fc04f530bb8d5cfc027e74006cc4a3be6f070da61a0e3",
+      "kind": "condition",
+      "quote": "调度营销、客服、巡检、补货等多个智能体协同执行"
+    },
+    {
+      "snapshotId": "08c2a70a8f0e55a8145fc04f530bb8d5cfc027e74006cc4a3be6f070da61a0e3",
+      "kind": "condition",
+      "quote": "目前，该系统已在茶饮、商超、鞋服等多个业态落地。"
+    }
+  ],
+  "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
+  "displayTitle": "蚂蚁数科发布零售版 Agentar，把补货和巡检接进同一套流程",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T10:57:14.109Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "蚂蚁数科",
+    "Agentar"
+  ],
+  "score": 0.67,
+  "summary": "据雷峰网，蚂蚁数科在生态伙伴大会发布 Agentar 零售版 OS，面向连锁零售、餐饮等场景，对接 ERP、POS、CRM 和电子价签，调度补货、巡检等智能体；厂商称已在多个业态落地。",
+  "investorNote": "零售 Agent 的壁垒不只是模型效果，更在于能否接入老系统，让响应速度变化最终反映到账面损耗和缺货率。",
+  "narrative": "据雷峰网，蚂蚁数科在生态伙伴大会发布 Agentar 零售版 OS，面向连锁零售、餐饮等场景，对接 ERP、POS、CRM 和电子价签，调度补货、巡检等智能体；厂商称已在多个业态落地。零售 Agent 的壁垒不只是模型效果，更在于能否接入老系统，让响应速度变化最终反映到账面损耗和缺货率。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「Agentar 零售版 OS」的同次或直接后续事件。"
+  },
+  "eventId": "event-dccd1953583606d749ddc688",
+  "occurrenceId": "occ-dccd1953583606d749ddc688",
+  "clusterId": "event-dccd1953583606d749ddc688",
+  "duplicateOf": null,
+  "relatedItems": []
+}

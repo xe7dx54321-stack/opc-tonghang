@@ -1,0 +1,15 @@
+{
+  "snapshotId": "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076",
+  "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+  "publishedAt": "2026-12-10T11:11:01-08:00",
+  "publishedAtQuote": "2026-12-10T11:11:01-08:00",
+  "retrievedAt": "2026-12-10T23:36:22.709Z",
+  "method": "agent-tool",
+  "contentHash": "074ee37bf250e7fccc839c21289101a4cf936965f8557ab636419621a7da9942",
+  "quotations": [
+    "Today we are announcing continuous insights, a new capability in\nAmazon Bedrock AgentCore\noptimization.",
+    "Each insight keeps a consistent name and ID.",
+    "Continuous insights runs in the background on the sessions that your online evaluation scores with the built-in Failure Analysis evaluator.",
+    "There is no additional charge for insights at launch. The Failure Analysis evaluations that produce them are billed as AgentCore Evaluations usage"
+  ]
+}

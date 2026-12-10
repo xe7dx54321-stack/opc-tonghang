@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7bac018c7d001ef84eb45f9c",
+  "title": "Runlayer 获 9000 万美元 B 轮融资，押注企业 Agent 的统一管控",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-7bac018c7d001ef84eb45f9c",
+      "fact": {
+        "subject": "Runlayer",
+        "action": "宣布完成",
+        "object": "9000 万美元 B 轮融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-runlayer-series-b",
+          "itemId": "2026-12-11-runlayer-series-b",
+          "editionDate": "2026-12-11",
+          "url": "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html",
+          "source": "web-search",
+          "owner": "Runlayer",
+          "role": "principal",
+          "publishedAt": "2026-12-10T16:00:00Z",
+          "title": "Runlayer 获 9000 万美元 B 轮融资，押注企业 Agent 的统一管控"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-38a453725731bcd4cb1bbe32",
+  "title": "大疆农业发布 T120，无人机之外首推智能补给和灌溉",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-38a453725731bcd4cb1bbe32",
+      "fact": {
+        "subject": "大疆农业",
+        "action": "发布",
+        "object": "T120 农业无人机、智能补给站和 SV 智能灌溉系统",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-dji-agriculture-ground-automation",
+          "itemId": "2026-12-11-dji-agriculture-ground-automation",
+          "editionDate": "2026-12-11",
+          "url": "https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-10T16:47:00+08:00",
+          "title": "大疆农业发布 T120，无人机之外首推智能补给和灌溉"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

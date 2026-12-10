@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-nvidia-cloud-ownership-framework",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "publishedAt": "2026-12-10T21:28:16Z",
+  "fact": {
+    "subject": "NVIDIA",
+    "action": "在国会听证准备稿中提出",
+    "object": "区域云客户整机持有与出口合规框架",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Vox Media / The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78",
+    "originalUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "originalPublishedAt": "2026-12-10T21:28:16Z",
+    "checkedAt": "2026-12-10T23:36:22.497Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78",
+      "kind": "fact",
+      "quote": "Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life,"
+    },
+    {
+      "snapshotId": "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78",
+      "kind": "condition",
+      "quote": "Cloud providers will be required to disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access."
+    },
+    {
+      "snapshotId": "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78",
+      "kind": "condition",
+      "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+    },
+    {
+      "snapshotId": "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78",
+      "kind": "condition",
+      "quote": "The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+    }
+  ],
+  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "displayTitle": "英伟达拟保留区域云客户的整机所有权，新框架绑定 Vera Rubin",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T21:38:48.842Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Vera Rubin",
+    "Fleet Intelligence"
+  ],
+  "score": 0.9,
+  "summary": "黄仁勋为美国众议院情报委员会闭门听证准备的发言稿提出，英伟达向区域云商提供整机并保留全生命周期所有权，辅以巡检、GPU 身份及位置核验、最终用户披露和必要许可。英伟达计划仅按此框架向区域云商提供 Vera Rubin。",
+  "investorNote": "不同于前一轮加强追踪，如果供货不再转移所有权，区域云商的融资、抵押与设备退出安排都需要重算。",
+  "narrative": "黄仁勋为美国众议院情报委员会闭门听证准备的发言稿提出，英伟达向区域云商提供整机并保留全生命周期所有权，辅以巡检、GPU 身份及位置核验、最终用户披露和必要许可。英伟达计划仅按此框架向区域云商提供 Vera Rubin。不同于前一轮加强追踪，如果供货不再转移所有权，区域云商的融资、抵押与设备退出安排都需要重算。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-01/2026-12-01-nvidia-export-compliance-roles",
+    "reason": "同属 NVIDIA 针对区域云商的出口合规调整，12 月 1 日报道的是岗位与追踪安排。",
+    "newInformation": "本次听证准备稿新增全生命周期保留整机所有权、最终用户披露，并拟把区域云商取得 Vera Rubin 绑定于新框架。"
+  },
+  "eventId": "event-8a95f60940aa6333c3d5d9c7",
+  "occurrenceId": "occ-932619c2c5cca49e684e6c34",
+  "clusterId": "event-8a95f60940aa6333c3d5d9c7",
+  "duplicateOf": null,
+  "relatedItems": []
+}

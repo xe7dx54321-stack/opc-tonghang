@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-decoder-gemini-transcribe-coverage",
+  "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+  "publishedAt": "2026-12-10T20:55:33Z",
+  "fact": {
+    "subject": "Google",
+    "action": "发布",
+    "object": "Gemini Transcribe Live 1 和 Gemini Transcribe 1",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2ca9c49801fb4ccfd4b0457154bb216a64439cf1a572cb3ef50cef2a0019b2b7",
+    "originalUrl": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+    "originalPublishedAt": "2026-12-10T20:55:33Z",
+    "checkedAt": "2026-12-10T23:36:22.844Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2ca9c49801fb4ccfd4b0457154bb216a64439cf1a572cb3ef50cef2a0019b2b7",
+      "kind": "fact",
+      "quote": "Google has released two new speech recognition models."
+    }
+  ],
+  "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+  "displayTitle": "The Decoder 报道谷歌发布两款 Gemini 转写模型",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T21:08:32.670Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google",
+    "Gemini Transcribe 1",
+    "Gemini Transcribe Live 1"
+  ],
+  "score": 0.6,
+  "summary": "The Decoder 报道谷歌推出面向实时转写和离线批量转写的两款语音识别模型，明确指向同一对 Gemini 新型号。",
+  "investorNote": "此处作为同次产品发布的补充报道留存，不增加当事方公告的独立印证。",
+  "narrative": "The Decoder 报道谷歌推出面向实时转写和离线批量转写的两款语音识别模型，明确指向同一对 Gemini 新型号。此处作为同次产品发布的补充报道留存，不增加当事方公告的独立印证。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-11/2026-12-11-google-gemini-transcribe-pair",
+    "reason": "两篇已读材料均为 Google 同时发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1。"
+  },
+  "eventId": "event-b03c2eac3be302ab12880344",
+  "occurrenceId": "occ-b03c2eac3be302ab12880344",
+  "clusterId": "event-b03c2eac3be302ab12880344",
+  "duplicateOf": "2026-12-11-google-gemini-transcribe-pair"
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-xinsheng-vision-angel-round",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247519909&idx=1&sn=3836af975bd869bd78dd37627863cb0e",
+  "publishedAt": "2026-12-10T10:00:00+08:00",
+  "fact": {
+    "subject": "芯生视界",
+    "action": "据原创报道宣布完成",
+    "object": "数亿元人民币天使轮融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Z Potentials",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e47e6322d04eddd7cc7a83809ae0348872116e5c3c2264907d511f152a8e5df4",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247519909&idx=1&sn=3836af975bd869bd78dd37627863cb0e",
+    "originalPublishedAt": "2026-12-10T10:00:00+08:00",
+    "checkedAt": "2026-12-10T23:36:22.774Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e47e6322d04eddd7cc7a83809ae0348872116e5c3c2264907d511f152a8e5df4",
+      "kind": "fact",
+      "quote": "专注于植入式视觉脑机接口的芯生视界（北京）科技有限公司宣布完成数亿元天使轮融资。"
+    },
+    {
+      "snapshotId": "e47e6322d04eddd7cc7a83809ae0348872116e5c3c2264907d511f152a8e5df4",
+      "kind": "condition",
+      "quote": "本轮融资由国寿资本领投，复星锐正、昌发展集团及首发展创投等知名机构跟投。"
+    },
+    {
+      "snapshotId": "e47e6322d04eddd7cc7a83809ae0348872116e5c3c2264907d511f152a8e5df4",
+      "kind": "condition",
+      "quote": "本轮募集资金将主要用于产业团队建设、核心技术研发和昌平一期生产基地建设。"
+    }
+  ],
+  "title": "独家｜芯生视界完成数亿元天使轮融资， 从“神经显卡”到人类智能的终极形态",
+  "displayTitle": "芯生视界获数亿元天使轮融资，资金投向视觉脑机接口研发及建厂",
+  "source": "wechat-zpotentials",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T10:26:56.314Z",
+  "topic": [
+    "other"
+  ],
+  "entities": [
+    "芯生视界",
+    "国寿资本",
+    "复星锐正"
+  ],
+  "score": 0.64,
+  "summary": "据 Z Potentials 原创报道，植入式视觉脑机接口公司芯生视界宣布完成数亿元人民币天使轮，国寿资本领投，复星锐正、昌发展集团和首发展创投等跟投。融资拟用于团队、研发及昌平一期生产基地。",
+  "investorNote": "生产基地有助于验证制造能力，但融资与建厂计划本身不能证明临床进展或产品获批。",
+  "narrative": "据 Z Potentials 原创报道，植入式视觉脑机接口公司芯生视界宣布完成数亿元人民币天使轮，国寿资本领投，复星锐正、昌发展集团和首发展创投等跟投。融资拟用于团队、研发及昌平一期生产基地。生产基地有助于验证制造能力，但融资与建厂计划本身不能证明临床进展或产品获批。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「数亿元人民币天使轮融资」的同次或直接后续事件。"
+  },
+  "eventId": "event-a30a4b269ce4bad93d1b5382",
+  "occurrenceId": "occ-a30a4b269ce4bad93d1b5382",
+  "clusterId": "event-a30a4b269ce4bad93d1b5382",
+  "duplicateOf": null,
+  "relatedItems": []
+}

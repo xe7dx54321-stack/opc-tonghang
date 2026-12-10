@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-11",
+  "window": {
+    "start": 1796859000000,
+    "end": 1796945400000
+  },
+  "digestHash": "f1c39eb6b36985c5a44438fb5f5860e01ba69fde8d2689f1b4bb7ae94780bbec",
+  "stories": [
+    {
+      "heading": "英伟达拟保留区域云客户的整机所有权，新框架绑定 Vera Rubin",
+      "itemId": "2026-12-11-nvidia-cloud-ownership-framework",
+      "eventId": "event-8a95f60940aa6333c3d5d9c7",
+      "occurrenceId": "occ-932619c2c5cca49e684e6c34"
+    },
+    {
+      "heading": "Black Forest Labs 收购 mimic robotics，补上机器人硬件与部署",
+      "itemId": "2026-12-11-black-forest-labs-mimic-acquisition",
+      "eventId": "event-940380bd1e8f357e967f93dc",
+      "occurrenceId": "occ-940380bd1e8f357e967f93dc"
+    },
+    {
+      "heading": "大疆农业发布 T120，无人机之外首推智能补给和灌溉",
+      "itemId": "2026-12-11-dji-agriculture-ground-automation",
+      "eventId": "event-38a453725731bcd4cb1bbe32",
+      "occurrenceId": "occ-38a453725731bcd4cb1bbe32"
+    },
+    {
+      "heading": "谷歌发布两款 Gemini 转写模型，分开做实时电话和长音频",
+      "itemId": "2026-12-11-google-gemini-transcribe-pair",
+      "eventId": "event-b03c2eac3be302ab12880344",
+      "occurrenceId": "occ-b03c2eac3be302ab12880344"
+    },
+    {
+      "heading": "Runlayer 获 9000 万美元 B 轮融资，押注企业 Agent 的统一管控",
+      "itemId": "2026-12-11-runlayer-series-b",
+      "eventId": "event-7bac018c7d001ef84eb45f9c",
+      "occurrenceId": "occ-7bac018c7d001ef84eb45f9c"
+    },
+    {
+      "heading": "AWS 为 AgentCore 加上持续故障归类，让同类失败可跨版本追踪",
+      "itemId": "2026-12-11-aws-agentcore-continuous-insights",
+      "eventId": "event-4e841cba9ffb07ece7cc5001",
+      "occurrenceId": "occ-4e841cba9ffb07ece7cc5001"
+    },
+    {
+      "heading": "蚂蚁数科发布零售版 Agentar，把补货和巡检接进同一套流程",
+      "itemId": "2026-12-11-ant-digital-agentar-retail",
+      "eventId": "event-dccd1953583606d749ddc688",
+      "occurrenceId": "occ-dccd1953583606d749ddc688"
+    },
+    {
+      "heading": "芯生视界获数亿元天使轮融资，资金投向视觉脑机接口研发及建厂",
+      "itemId": "2026-12-11-xinsheng-vision-angel-round",
+      "eventId": "event-a30a4b269ce4bad93d1b5382",
+      "occurrenceId": "occ-a30a4b269ce4bad93d1b5382"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-11-ant-digital-agentar-retail.json": "6234ddc3db11f0cfb17ae020777efe7e3ffe37d11a40111ea4eb23579041de1b",
+    "2026-12-11-aws-agentcore-continuous-insights.json": "1030e2f6e083492aec16fe6b0ddc72d2f824035d55b23b664def5895c013aad4",
+    "2026-12-11-black-forest-labs-mimic-acquisition.json": "2c4e0433848c957dd7f9c461d08ce187414d533b9758f92466361df84ca4465d",
+    "2026-12-11-decoder-bfl-mimic-coverage.json": "df8011c0a7828878fec5dba688fa148490d96b327ddde0f279397fe24ed8ebab",
+    "2026-12-11-decoder-gemini-transcribe-coverage.json": "32a8116c74e6c69fff724761d6f9b73cfdfb535b37859ac90fa4716fcee7b59f",
+    "2026-12-11-dji-agriculture-ground-automation.json": "b49dc61acec1c9fe55481abf126da2118db85a78cb5c7744063ba53bc9a7880b",
+    "2026-12-11-google-gemini-transcribe-pair.json": "326f333d15da114c161b27bd798ec67de4ee064143f13af60c9c9d3ed896d5db",
+    "2026-12-11-nvidia-cloud-ownership-framework.json": "fdaf2ad1e7d7bbb035eb8cc4d5269d57a5ddbe37b3e292907b6ed932ef7c6331",
+    "2026-12-11-runlayer-series-b.json": "9eeb3fee27e36c60a26fe07923bb90f0c04d6afbe9f1bf553643de5a826893b3",
+    "2026-12-11-xinsheng-vision-angel-round.json": "7566b93a44ca9ab9127b4db1fad9c3a412f6c53b21f796350d191d91ccaff79e"
+  },
+  "evidenceHashes": {
+    "08c2a70a8f0e55a8145fc04f530bb8d5cfc027e74006cc4a3be6f070da61a0e3.json": "f559b2844faad0241dd71b313e514be83995bb474b43cd36ff21b82159a658b8",
+    "21744056f6fa5b1a3bb16442573eff5b05229329a80170f242a331ca23f8a3b1.json": "394d2370bbd729c52b3fd1975f0dcd954a285d7c20d54aac7f167960123a2425",
+    "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6.json": "ce1267b1c7c32878eda7b4e97d516d2fd9a216dbf4e5cb2c9b8d7ec305f9e357",
+    "2ca9c49801fb4ccfd4b0457154bb216a64439cf1a572cb3ef50cef2a0019b2b7.json": "b87c2f1714218ecf703134b7e4b29335259eb0281cd872163270df0d71e4c4e5",
+    "2dcdec1b959208b731f95feb4080f181c062923b3d9c97bf878481d9f429ee52.json": "6a517e5aae2c44799f63d01d2312f39863953c0db2e9fb6827a908351702c05f",
+    "663d8d23df6f1e4c9099a1e9994aefa1992d39bf9afded6378f9480bcbfa5f78.json": "82d9428368a8c27bc0d12f76b6ec49c62f165de9cb2e30d030a2d09bc00c17e1",
+    "796d22535ed14dc6bb4ddae70dd7ad912048042df33b3e7626fb3761dc105fb9.json": "cfd9a92a077c2cc26345189fce1c6ff9c026b6616eb3382583dab0a3d72463e9",
+    "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076.json": "5f02531037177f83438e11412ffb67b58d303098db9a227829e0a2068342957d",
+    "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4.json": "06e2f9b21d6bc35176096dc94a2c3421b6fef5e4477f3453097d22577ecb1c15",
+    "e47e6322d04eddd7cc7a83809ae0348872116e5c3c2264907d511f152a8e5df4.json": "674366f55009f76d4c8d24e48c4cab8ee3c6750f048f66044bf944964a543018"
+  },
+  "eventsHashes": {
+    "event-38a453725731bcd4cb1bbe32.json": "09dd5dc075a4af3811bf000589888576bb1d8f61ceb2d0189073168208861fc6",
+    "event-4e841cba9ffb07ece7cc5001.json": "a9e4e5b8814f2cbab2e4624e995bc97ecee71aee27d6c69f21c5e0b12b302743",
+    "event-7bac018c7d001ef84eb45f9c.json": "542423e2e8048859fbd2a496188664d54e01c4e878bb5efddd94ea678b7b1374",
+    "event-8a95f60940aa6333c3d5d9c7.json": "23da043b9eccc303e5ca0d846bb78fd18a9ce43be5a968ea70616c4bed931f2e",
+    "event-940380bd1e8f357e967f93dc.json": "27b03c67561b40175ee229887f922123cd27b063baaf7c9aefb64c3c050515e2",
+    "event-a30a4b269ce4bad93d1b5382.json": "20a3e564e984aca17b1467826bb4aa7c8118f6583a90a9043bb14bb0867483fd",
+    "event-b03c2eac3be302ab12880344.json": "fd167cec45005ec3cb32e1db7ba36288d1978561806278b1d601e0aab9f619d9",
+    "event-dccd1953583606d749ddc688.json": "ac13951fb8ebf51953f0ac82e9143206311305dacaf577903f0c2e3c1763662b"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-aws-agentcore-continuous-insights",
+  "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+  "publishedAt": "2026-12-10T11:11:01-08:00",
+  "fact": {
+    "subject": "AWS",
+    "action": "宣布推出",
+    "object": "Bedrock AgentCore Continuous Insights",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon Web Services",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076",
+    "originalUrl": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+    "originalPublishedAt": "2026-12-10T11:11:01-08:00",
+    "checkedAt": "2026-12-10T23:36:22.709Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076",
+      "kind": "fact",
+      "quote": "Today we are announcing continuous insights, a new capability in\nAmazon Bedrock AgentCore\noptimization."
+    },
+    {
+      "snapshotId": "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076",
+      "kind": "condition",
+      "quote": "Each insight keeps a consistent name and ID."
+    },
+    {
+      "snapshotId": "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076",
+      "kind": "condition",
+      "quote": "Continuous insights runs in the background on the sessions that your online evaluation scores with the built-in Failure Analysis evaluator."
+    },
+    {
+      "snapshotId": "8845bcc57f5a035c25f46c023925249bd9e597f95c383cf4a9d8195dafa2c076",
+      "kind": "condition",
+      "quote": "There is no additional charge for insights at launch. The Failure Analysis evaluations that produce them are billed as AgentCore Evaluations usage"
+    }
+  ],
+  "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+  "displayTitle": "AWS 为 AgentCore 加上持续故障归类，让同类失败可跨版本追踪",
+  "source": "aws-machine-learning",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T19:37:37.182Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "AWS",
+    "Amazon Bedrock AgentCore",
+    "Continuous Insights"
+  ],
+  "score": 0.69,
+  "summary": "AWS 宣布推出 AgentCore Continuous Insights，将线上会话中反复出现的失败持续归入同一问题，并为问题保留固定名称与 ID。功能依赖内置 Failure Analysis 评估；洞察本身不额外收费，产生洞察的评估仍计费。",
+  "investorNote": "用稳定的问题 ID 追踪上线前后，比反复重跑互不相干的批量评测更容易看出一次修复有没有带来回归。",
+  "narrative": "AWS 宣布推出 AgentCore Continuous Insights，将线上会话中反复出现的失败持续归入同一问题，并为问题保留固定名称与 ID。功能依赖内置 Failure Analysis 评估；洞察本身不额外收费，产生洞察的评估仍计费。用稳定的问题 ID 追踪上线前后，比反复重跑互不相干的批量评测更容易看出一次修复有没有带来回归。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「Bedrock AgentCore Continuous Insights」的同次或直接后续事件。"
+  },
+  "eventId": "event-4e841cba9ffb07ece7cc5001",
+  "occurrenceId": "occ-4e841cba9ffb07ece7cc5001",
+  "clusterId": "event-4e841cba9ffb07ece7cc5001",
+  "duplicateOf": null,
+  "relatedItems": []
+}

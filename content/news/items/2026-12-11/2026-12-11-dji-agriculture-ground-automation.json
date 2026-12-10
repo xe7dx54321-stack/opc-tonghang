@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-dji-agriculture-ground-automation",
+  "url": "https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html",
+  "publishedAt": "2026-12-10T16:47:00+08:00",
+  "fact": {
+    "subject": "大疆农业",
+    "action": "发布",
+    "object": "T120 农业无人机、智能补给站和 SV 智能灌溉系统",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "21744056f6fa5b1a3bb16442573eff5b05229329a80170f242a331ca23f8a3b1",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html",
+    "originalPublishedAt": "2026-12-10T16:47:00+08:00",
+    "checkedAt": "2026-12-10T23:36:22.602Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "21744056f6fa5b1a3bb16442573eff5b05229329a80170f242a331ca23f8a3b1",
+      "kind": "fact",
+      "quote": "12 月 10 日，大疆农业发布三款智能农机装备：旗舰农业无人飞机 T120、智能补给站和SV 智能灌溉系统，覆盖空中植保和田间灌溉。"
+    },
+    {
+      "snapshotId": "21744056f6fa5b1a3bb16442573eff5b05229329a80170f242a331ca23f8a3b1",
+      "kind": "condition",
+      "quote": "在适用工况下，充电 2 分钟即可极速开工，充电 3 分钟即可满载循环作业。"
+    },
+    {
+      "snapshotId": "21744056f6fa5b1a3bb16442573eff5b05229329a80170f242a331ca23f8a3b1",
+      "kind": "condition",
+      "quote": "实现田间水阀与泵房的统一调度。"
+    },
+    {
+      "snapshotId": "21744056f6fa5b1a3bb16442573eff5b05229329a80170f242a331ca23f8a3b1",
+      "kind": "condition",
+      "quote": "农户可自行安装，也可付费由当地代理商上门安装。"
+    }
+  ],
+  "title": "大疆农业发布多款智能农机装备 首次推出自动补给与田间灌溉系统",
+  "displayTitle": "大疆农业发布 T120，无人机之外首推智能补给和灌溉",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T10:57:14.109Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "DJI",
+    "T120",
+    "SV 智能灌溉系统"
+  ],
+  "score": 0.81,
+  "summary": "大疆农业发布 T120 农业无人机、配套智能补给站与 SV 智能灌溉系统。补给站为无人机自动充电、加药；SV 统一调度泵房和田间水阀。两类设备是大疆农业首次发布的无人机以外新品类。",
+  "investorNote": "采购决策要从单机参数转向整条作业链：旺季实际周转、存量设施改造和经销商维护能力更能决定回收期。",
+  "narrative": "大疆农业发布 T120 农业无人机、配套智能补给站与 SV 智能灌溉系统。补给站为无人机自动充电、加药；SV 统一调度泵房和田间水阀。两类设备是大疆农业首次发布的无人机以外新品类。采购决策要从单机参数转向整条作业链：旺季实际周转、存量设施改造和经销商维护能力更能决定回收期。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「T120 农业无人机、智能补给站和 SV 智能灌溉系统」的同次或直接后续事件。"
+  },
+  "eventId": "event-38a453725731bcd4cb1bbe32",
+  "occurrenceId": "occ-38a453725731bcd4cb1bbe32",
+  "clusterId": "event-38a453725731bcd4cb1bbe32",
+  "duplicateOf": null,
+  "relatedItems": []
+}

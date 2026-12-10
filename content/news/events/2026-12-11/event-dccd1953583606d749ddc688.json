@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-dccd1953583606d749ddc688",
+  "title": "蚂蚁数科发布零售版 Agentar，把补货和巡检接进同一套流程",
+  "firstSeen": "2026-12-11",
+  "editionDate": "2026-12-11",
+  "occurrences": [
+    {
+      "id": "occ-dccd1953583606d749ddc688",
+      "fact": {
+        "subject": "蚂蚁数科",
+        "action": "发布",
+        "object": "Agentar 零售版 OS",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-11",
+      "reports": [
+        {
+          "ref": "2026-12-11/2026-12-11-ant-digital-agentar-retail",
+          "itemId": "2026-12-11-ant-digital-agentar-retail",
+          "editionDate": "2026-12-11",
+          "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-10T16:49:00+08:00",
+          "title": "蚂蚁数科发布零售版 Agentar，把补货和巡检接进同一套流程"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-11"
+}

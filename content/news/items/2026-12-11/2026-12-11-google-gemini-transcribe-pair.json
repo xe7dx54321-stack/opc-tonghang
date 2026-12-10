@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-google-gemini-transcribe-pair",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "publishedAt": "2026-12-10T17:00:00Z",
+  "fact": {
+    "subject": "Google",
+    "action": "发布",
+    "object": "Gemini Transcribe Live 1 和 Gemini Transcribe 1",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+    "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "originalPublishedAt": "2026-12-10T17:00:00Z",
+    "checkedAt": "2026-12-10T23:36:22.640Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+      "kind": "fact",
+      "quote": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1"
+    },
+    {
+      "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+      "kind": "condition",
+      "quote": "Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony)"
+    },
+    {
+      "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+      "kind": "condition",
+      "quote": "Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes."
+    },
+    {
+      "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+      "kind": "condition",
+      "quote": "let you add up to 1,000 custom terms to improve recognition"
+    },
+    {
+      "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+      "kind": "condition",
+      "quote": "Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today:"
+    }
+  ],
+  "title": "Gemini Transcribe 1",
+  "displayTitle": "谷歌发布两款 Gemini 转写模型，分开做实时电话和长音频",
+  "source": "blog-google-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-10T17:36:31.048Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google",
+    "Gemini Transcribe 1",
+    "Gemini Transcribe Live 1"
+  ],
+  "score": 0.79,
+  "summary": "谷歌发布实时 Gemini Transcribe Live 1 与批处理 Gemini Transcribe 1。前者面向实时电话和语音 Agent，后者单次处理最长八小时音频，支持词级时间戳；最多区分八位说话人的条件是录音短于十五分钟。",
+  "investorNote": "语音产品可分别优化在线延迟与离线准确率；同一转写分数无法替代术语错误、延迟和回听成本的现场比较。",
+  "narrative": "谷歌发布实时 Gemini Transcribe Live 1 与批处理 Gemini Transcribe 1。前者面向实时电话和语音 Agent，后者单次处理最长八小时音频，支持词级时间戳；最多区分八位说话人的条件是录音短于十五分钟。语音产品可分别优化在线延迟与离线准确率；同一转写分数无法替代术语错误、延迟和回听成本的现场比较。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「Gemini Transcribe Live 1 和 Gemini Transcribe 1」的同次或直接后续事件。"
+  },
+  "eventId": "event-b03c2eac3be302ab12880344",
+  "occurrenceId": "occ-b03c2eac3be302ab12880344",
+  "clusterId": "event-b03c2eac3be302ab12880344",
+  "duplicateOf": null,
+  "relatedItems": []
+}

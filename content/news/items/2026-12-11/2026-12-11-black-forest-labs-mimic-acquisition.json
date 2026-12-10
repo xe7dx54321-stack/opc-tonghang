@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-11-black-forest-labs-mimic-acquisition",
+  "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+  "publishedAt": "2026-12-10T08:00:00Z",
+  "fact": {
+    "subject": "Black Forest Labs",
+    "action": "宣布已收购",
+    "object": "mimic robotics",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Black Forest Labs",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6",
+    "originalUrl": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "originalPublishedAt": "2026-12-10T08:00:00Z",
+    "checkedAt": "2026-12-10T23:36:22.535Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6",
+      "kind": "fact",
+      "quote": "Black Forest Labs has acquired mimic robotics"
+    },
+    {
+      "snapshotId": "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6",
+      "kind": "condition",
+      "quote": "including dexterous robotic hands and wearable data collection devices."
+    },
+    {
+      "snapshotId": "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6",
+      "kind": "background",
+      "quote": "now running robots that have been tested and deployed at Audi."
+    },
+    {
+      "snapshotId": "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6",
+      "kind": "condition",
+      "quote": "With mimic, we're extending this approach to robotic hardware, control systems and real-world deployments."
+    }
+  ],
+  "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+  "displayTitle": "Black Forest Labs 收购 mimic robotics，补上机器人硬件与部署",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-10T23:36:22.535Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Black Forest Labs",
+    "mimic robotics",
+    "FLUX-mimic"
+  ],
+  "score": 0.91,
+  "summary": "Black Forest Labs 宣布已收购苏黎世机器人学习公司 mimic robotics，纳入其灵巧手、可穿戴采集和控制系统。双方此前共同推出了 FLUX-mimic；按收购方说法，相关机器人已在奥迪测试和部署。",
+  "investorNote": "比模型榜单更值得跟踪的是能否把真实工厂变成可持续的数据来源，并把改进迁移到不同客户的工序。",
+  "narrative": "Black Forest Labs 宣布已收购苏黎世机器人学习公司 mimic robotics，纳入其灵巧手、可穿戴采集和控制系统。双方此前共同推出了 FLUX-mimic；按收购方说法，相关机器人已在奥迪测试和部署。比模型榜单更值得跟踪的是能否把真实工厂变成可持续的数据来源，并把改进迁移到不同客户的工序。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "近两周候选中未见关于「mimic robotics」的同次或直接后续事件。"
+  },
+  "eventId": "event-940380bd1e8f357e967f93dc",
+  "occurrenceId": "occ-940380bd1e8f357e967f93dc",
+  "clusterId": "event-940380bd1e8f357e967f93dc",
+  "duplicateOf": null,
+  "relatedItems": []
+}

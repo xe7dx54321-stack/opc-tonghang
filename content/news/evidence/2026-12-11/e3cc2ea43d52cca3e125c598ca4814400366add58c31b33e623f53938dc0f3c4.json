@@ -1,0 +1,16 @@
+{
+  "snapshotId": "e3cc2ea43d52cca3e125c598ca4814400366add58c31b33e623f53938dc0f3c4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "publishedAt": "2026-12-10T17:00:00Z",
+  "publishedAtQuote": "2026-12-10T17:00:00+00:00",
+  "retrievedAt": "2026-12-10T23:36:22.640Z",
+  "method": "agent-tool",
+  "contentHash": "3db8ae24ebf2693253d73f14580a3953053e13b5e4a3fa1004cf979013c0895c",
+  "quotations": [
+    "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1",
+    "Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony)",
+    "Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.",
+    "let you add up to 1,000 custom terms to improve recognition",
+    "Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today:"
+  ]
+}

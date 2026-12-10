@@ -1,0 +1,15 @@
+{
+  "snapshotId": "2b6b540c192a55b0a0d9605d3e7f23e3c1c913fdb090dc75a6fc52779b0154e6",
+  "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+  "publishedAt": "2026-12-10T08:00:00Z",
+  "publishedAtQuote": "2026-12-10T08:00:00.000Z",
+  "retrievedAt": "2026-12-10T23:36:22.535Z",
+  "method": "agent-tool",
+  "contentHash": "9057445b2d39638d2c5709bf3530642ab333af0f495be70b9b5c1f3639fdde24",
+  "quotations": [
+    "Black Forest Labs has acquired mimic robotics",
+    "including dexterous robotic hands and wearable data collection devices.",
+    "now running robots that have been tested and deployed at Audi.",
+    "With mimic, we're extending this approach to robotic hardware, control systems and real-world deployments."
+  ]
+}
