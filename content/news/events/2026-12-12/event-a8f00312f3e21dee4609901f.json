@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-a8f00312f3e21dee4609901f",
+  "title": "雷鸟发布第四代彩色光学系统，iO+ 首发搭载",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-a8f00312f3e21dee4609901f",
+      "fact": {
+        "subject": "雷鸟创新",
+        "action": "发布",
+        "object": "第四代彩色光学系统与 iO+",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-rayneo-color-optics",
+          "itemId": "2026-12-12-rayneo-color-optics",
+          "editionDate": "2026-12-12",
+          "url": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-11T20:22:00+08:00",
+          "title": "雷鸟发布第四代彩色光学系统，iO+ 首发搭载"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

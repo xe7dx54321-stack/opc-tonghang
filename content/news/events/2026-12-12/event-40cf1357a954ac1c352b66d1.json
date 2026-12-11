@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-40cf1357a954ac1c352b66d1",
+  "title": "华工博士团队布局仿生人脸，类颜科技瞄准商业展示",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-40cf1357a954ac1c352b66d1",
+      "fact": {
+        "subject": "雷峰网",
+        "action": "独家披露",
+        "object": "类颜科技仿生人脸创业项目",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-leiyan-robot-face",
+          "itemId": "2026-12-12-leiyan-robot-face",
+          "editionDate": "2026-12-12",
+          "url": "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-11T10:26:00+08:00",
+          "title": "华工博士团队布局仿生人脸，类颜科技瞄准商业展示"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

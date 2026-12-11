@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "itemCount": 9,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-12-gpt-63-astra.json",
+    "2026-12-12-anthropic-research-risk.json",
+    "2026-12-12-rayneo-color-optics.json",
+    "2026-12-12-hai-robotics-orders.json",
+    "2026-12-12-matic-droid-preview.json",
+    "2026-12-12-qwen-svg-code.json",
+    "2026-12-12-midjourney-v9.json",
+    "2026-12-12-zhijing-textile-startup.json",
+    "2026-12-12-leiyan-robot-face.json"
+  ],
+  "representatives": [
+    "2026-12-12-gpt-63-astra",
+    "2026-12-12-anthropic-research-risk",
+    "2026-12-12-rayneo-color-optics",
+    "2026-12-12-hai-robotics-orders",
+    "2026-12-12-matic-droid-preview",
+    "2026-12-12-qwen-svg-code",
+    "2026-12-12-midjourney-v9",
+    "2026-12-12-zhijing-textile-startup",
+    "2026-12-12-leiyan-robot-face"
+  ]
+}

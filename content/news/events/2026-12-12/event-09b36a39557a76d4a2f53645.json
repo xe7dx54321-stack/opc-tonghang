@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-09b36a39557a76d4a2f53645",
+  "title": "Anthropic 将自动化 AI 研发风险评级上调至“不确定”",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-09b36a39557a76d4a2f53645",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "更新",
+        "object": "自动化 AI 研发灾难风险评估",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-anthropic-research-risk",
+          "itemId": "2026-12-12-anthropic-research-risk",
+          "editionDate": "2026-12-12",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "observer",
+          "publishedAt": "2026-12-11T12:29:30+00:00",
+          "title": "Anthropic 将自动化 AI 研发风险评级上调至“不确定”"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

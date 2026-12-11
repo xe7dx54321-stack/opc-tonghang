@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5a75a50e6420b4f9f457bf26",
+  "title": "雷峰网披露织境创新瞄准消费级纺织机",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-5a75a50e6420b4f9f457bf26",
+      "fact": {
+        "subject": "雷峰网",
+        "action": "独家披露",
+        "object": "织境创新及其消费级纺织机方向",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-zhijing-textile-startup",
+          "itemId": "2026-12-12-zhijing-textile-startup",
+          "editionDate": "2026-12-12",
+          "url": "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-11T13:42:00+08:00",
+          "title": "雷峰网披露织境创新瞄准消费级纺织机"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

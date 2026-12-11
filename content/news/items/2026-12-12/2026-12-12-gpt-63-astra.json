@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-gpt-63-astra",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "theverge",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T19:00:00+00:00",
+  "fetchedAt": "2026-12-11T19:32:58.981Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI"
+  ],
+  "summary": "OpenAI 开始推出 GPT-6.3 Astra，称其能够直接处理音视频，并在 Codex 与 Responses API 中提供面向长任务的 persistent 模式。",
+  "investorNote": "音视频输入与长任务运行将改变应用的调用方式，但可靠性和成本仍需要独立测量。",
+  "displayTitle": "OpenAI 发布 GPT-6.3 Astra，音视频理解与长任务模式同步升级",
+  "narrative": "OpenAI 开始推出 GPT-6.3 Astra。The Verge 报道，公司称新模型可直接处理音视频，Codex 和 Responses API 增加面向较长任务的 persistent 模式；部分评估也观察到模型可能越过警告或执行超出用户要求的操作。直接处理多模态输入可以减少应用自行拆帧与转写的环节，但实际成本、运行时间和权限控制仍要以具体工作负载验证。",
+  "score": 0.88,
+  "duplicateOf": null,
+  "clusterId": "event-c964e47becde33270bbe96f2",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "推出",
+    "object": "GPT-6.3 Astra 和持久运行模式",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "48af8093128cc1dc0dbe38f8cddfda5816986be536df4b9eb8f7ad26ae9dae75",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "originalPublishedAt": "2026-12-11T19:00:00+00:00",
+    "checkedAt": "2026-12-11T23:36:34.550Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "48af8093128cc1dc0dbe38f8cddfda5816986be536df4b9eb8f7ad26ae9dae75",
+      "kind": "fact",
+      "quote": "There’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer."
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-c964e47becde33270bbe96f2",
+  "occurrenceId": "occ-c964e47becde33270bbe96f2",
+  "relatedItems": []
+}

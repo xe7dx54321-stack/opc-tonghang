@@ -1,0 +1,12 @@
+{
+  "snapshotId": "48af8093128cc1dc0dbe38f8cddfda5816986be536df4b9eb8f7ad26ae9dae75",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "publishedAt": "2026-12-11T19:00:00+00:00",
+  "publishedAtQuote": "2026-12-11T19:00:00+00:00",
+  "retrievedAt": "2026-12-11T23:36:34.550Z",
+  "method": "agent-tool",
+  "contentHash": "2e892bfa2b206bd2eef50e3cb27e60e1a567da1103515132fd062341822e8924",
+  "quotations": [
+    "There’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer."
+  ]
+}

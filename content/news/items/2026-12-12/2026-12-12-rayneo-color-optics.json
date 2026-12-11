@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-rayneo-color-optics",
+  "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
+  "url": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T20:22:00+08:00",
+  "fetchedAt": "2026-12-11T14:26:36.661Z",
+  "topic": [
+    "embodied-ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "雷鸟创新"
+  ],
+  "summary": "雷峰网报道雷鸟创新发布第四代彩色光学系统和 iO+，光引擎标称体积 0.15 立方厘米，并使用 DUV 光刻制造光波导。",
+  "investorNote": "产品化需要同时验证光机、波导和装调良率，单一微型化指标不能替代交付数据。",
+  "displayTitle": "雷鸟发布第四代彩色光学系统，iO+ 首发搭载",
+  "narrative": "雷鸟创新发布第四代彩色光学系统，iO+ 首发搭载。雷峰网报道，其光引擎标称体积为 0.15 立方厘米，配套光波导引入深紫外光刻和干法刻蚀；这些性能数据来自发布资料。对于 AR 硬件，光机缩小只是第一步，镜片透过率、装调良率和规模化成本能否同时达标，才决定眼镜能否成为可持续交付的产品。",
+  "score": 0.76,
+  "duplicateOf": null,
+  "clusterId": "event-a8f00312f3e21dee4609901f",
+  "fact": {
+    "subject": "雷鸟创新",
+    "action": "发布",
+    "object": "第四代彩色光学系统与 iO+",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "961f40030d8d50a4d1fe41ae9124c40c80d9688b083287441b5782252614df62",
+    "originalUrl": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+    "originalPublishedAt": "2026-12-11T20:22:00+08:00",
+    "checkedAt": "2026-12-11T23:36:34.632Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "961f40030d8d50a4d1fe41ae9124c40c80d9688b083287441b5782252614df62",
+      "kind": "fact",
+      "quote": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。"
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-a8f00312f3e21dee4609901f",
+  "occurrenceId": "occ-a8f00312f3e21dee4609901f",
+  "relatedItems": []
+}

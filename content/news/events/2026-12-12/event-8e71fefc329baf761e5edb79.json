@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8e71fefc329baf761e5edb79",
+  "title": "Midjourney 推出 V9 图像模型，增加复杂提示与编辑能力",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-8e71fefc329baf761e5edb79",
+      "fact": {
+        "subject": "Midjourney",
+        "action": "推出",
+        "object": "V9 图像生成模型",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-midjourney-v9",
+          "itemId": "2026-12-12-midjourney-v9",
+          "editionDate": "2026-12-12",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "observer",
+          "publishedAt": "2026-12-11T19:43:33+00:00",
+          "title": "Midjourney 推出 V9 图像模型，增加复杂提示与编辑能力"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

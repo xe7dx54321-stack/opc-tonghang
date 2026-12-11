@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-zhijing-textile-startup",
+  "title": "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机",
+  "url": "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T13:42:00+08:00",
+  "fetchedAt": "2026-12-11T07:46:29.760Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "雷峰网"
+  ],
+  "summary": "雷峰网独家报道大疆、影石背景团队创立织境创新，瞄准消费级纺织机；融资情况仅来自消息人士。",
+  "investorNote": "消费级制造设备的关键验证是产品成本、耗材和真实用户需求，而不是履历或融资传闻。",
+  "displayTitle": "雷峰网披露织境创新瞄准消费级纺织机",
+  "narrative": "雷峰网独家披露，具有大疆、影石背景的团队创立织境创新，瞄准消费级纺织机。报道提及融资但援引匿名消息人士，尚不能视为公司确认；也没有说明具体成立日期，因此不把公司成立写成当天事件。消费级设备需要同时解决机器售价、操作门槛、耗材供应和售后，项目是否有持续需求应等产品与客户数据。",
+  "score": 0.62,
+  "duplicateOf": null,
+  "clusterId": "event-5a75a50e6420b4f9f457bf26",
+  "fact": {
+    "subject": "雷峰网",
+    "action": "独家披露",
+    "object": "织境创新及其消费级纺织机方向",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e0bf451db965ec40651811da887b7430ceb67bc28dabca7a88195deeda8cfabd",
+    "originalUrl": "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html",
+    "originalPublishedAt": "2026-12-11T13:42:00+08:00",
+    "checkedAt": "2026-12-11T23:36:34.812Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e0bf451db965ec40651811da887b7430ceb67bc28dabca7a88195deeda8cfabd",
+      "kind": "fact",
+      "quote": "雷峰网·鲸犀独家获悉，大疆、影石背景团队创业，成立织境创新（深圳）科技有限公司，瞄准消费级纺织机赛道。"
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-5a75a50e6420b4f9f457bf26",
+  "occurrenceId": "occ-5a75a50e6420b4f9f457bf26",
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6c4ee248735938478faa0e5b",
+  "title": "Qwen 展示以代码生成图像、动画与声音的 Qwen-SVG",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-6c4ee248735938478faa0e5b",
+      "fact": {
+        "subject": "Qwen",
+        "action": "展示",
+        "object": "Qwen-SVG 代码生成多模态内容",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-qwen-svg-code",
+          "itemId": "2026-12-12-qwen-svg-code",
+          "editionDate": "2026-12-12",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "observer",
+          "publishedAt": "2026-12-11T17:47:29+00:00",
+          "title": "Qwen 展示以代码生成图像、动画与声音的 Qwen-SVG"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

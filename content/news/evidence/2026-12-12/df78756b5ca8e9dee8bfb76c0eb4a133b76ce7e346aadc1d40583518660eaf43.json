@@ -1,0 +1,12 @@
+{
+  "snapshotId": "df78756b5ca8e9dee8bfb76c0eb4a133b76ce7e346aadc1d40583518660eaf43",
+  "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+  "publishedAt": "2026-12-11T12:29:30+00:00",
+  "publishedAtQuote": "2026-12-11T12:29:30+00:00",
+  "retrievedAt": "2026-12-11T23:36:34.591Z",
+  "method": "agent-tool",
+  "contentHash": "2e0257639064c0b9c228de37d625e244feb6589b97d1a9d6f15962bc06c084ee",
+  "quotations": [
+    "Anthropic now rates the catastrophic risk from automated AI research as \"uncertain\" after Model 7 crossed its internal warning threshold."
+  ]
+}

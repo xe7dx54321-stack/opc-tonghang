@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-anthropic-research-risk",
+  "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+  "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T12:29:30+00:00",
+  "fetchedAt": "2026-12-11T12:53:36.139Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "summary": "The Decoder 报道，Anthropic 在风险报告中将自动化 AI 研发的灾难风险由低调至不确定，称内部 Model 7 已跨过预警阈值。",
+  "investorNote": "风险评级是公司自身评估而非事故证明，安全评测与模型保护成本值得持续跟踪。",
+  "displayTitle": "Anthropic 将自动化 AI 研发风险评级上调至“不确定”",
+  "narrative": "Anthropic 在更新的风险报告中将自动化 AI 研发的灾难风险从“低”调整为“不确定”。据 The Decoder 报道，公司称内部 Model 7 已触及预警阈值；这一评级表示现有证据不足以确认风险仍低，并不等于模型已经能够独立开发下一代模型。评测、权重保护和研发节奏因此成为需要同时权衡的工程问题。",
+  "score": 0.8,
+  "duplicateOf": null,
+  "clusterId": "event-09b36a39557a76d4a2f53645",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "更新",
+    "object": "自动化 AI 研发灾难风险评估",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "df78756b5ca8e9dee8bfb76c0eb4a133b76ce7e346aadc1d40583518660eaf43",
+    "originalUrl": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+    "originalPublishedAt": "2026-12-11T12:29:30+00:00",
+    "checkedAt": "2026-12-11T23:36:34.591Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "df78756b5ca8e9dee8bfb76c0eb4a133b76ce7e346aadc1d40583518660eaf43",
+      "kind": "fact",
+      "quote": "Anthropic now rates the catastrophic risk from automated AI research as \"uncertain\" after Model 7 crossed its internal warning threshold."
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-09b36a39557a76d4a2f53645",
+  "occurrenceId": "occ-09b36a39557a76d4a2f53645",
+  "relatedItems": []
+}

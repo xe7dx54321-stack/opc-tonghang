@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-16852f4bba6ebd5eba5598fe",
+  "title": "Matic 预告带机械臂的家务机器人，完整展示定于明春",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-16852f4bba6ebd5eba5598fe",
+      "fact": {
+        "subject": "Matic Robots",
+        "action": "预告",
+        "object": "带机械臂的家务机器人 Droid",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-matic-droid-preview",
+          "itemId": "2026-12-12-matic-droid-preview",
+          "editionDate": "2026-12-12",
+          "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-11T20:46:00+00:00",
+          "title": "Matic 预告带机械臂的家务机器人，完整展示定于明春"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

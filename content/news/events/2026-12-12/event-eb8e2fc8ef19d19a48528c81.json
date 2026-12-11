@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-eb8e2fc8ef19d19a48528c81",
+  "title": "海柔创新披露 HaiClimber 签约超两万台，三个月翻倍",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-eb8e2fc8ef19d19a48528c81",
+      "fact": {
+        "subject": "Hai Robotics",
+        "action": "披露",
+        "object": "HaiClimber 累计签约规模",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-hai-robotics-orders",
+          "itemId": "2026-12-12-hai-robotics-orders",
+          "editionDate": "2026-12-12",
+          "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+          "source": "robot-report",
+          "owner": "The Robot Report",
+          "role": "observer",
+          "publishedAt": "2026-12-10T23:49:12+00:00",
+          "title": "海柔创新披露 HaiClimber 签约超两万台，三个月翻倍"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

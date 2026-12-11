@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-hai-robotics-orders",
+  "title": "How Hai Robotics doubled its contracted robots in three months",
+  "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+  "source": "robot-report",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-10T23:49:12+00:00",
+  "fetchedAt": "2026-12-11T00:10:27.976Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Hai Robotics"
+  ],
+  "summary": "The Robot Report 报道海柔创新称，截至 2026 年 11 月底 HaiClimber 累计签约超过两万台，是 8 月里程碑的两倍。",
+  "investorNote": "签约数量不是交付量或收入，项目部署速度及复购更能说明仓储自动化需求质量。",
+  "displayTitle": "海柔创新披露 HaiClimber 签约超两万台，三个月翻倍",
+  "narrative": "海柔创新称，截至 11 月底，全球客户项目中累计签约的 HaiClimber 机器人超过两万台，较 8 月披露的万台里程碑翻倍。The Robot Report 同时提到大型项目和原有客户扩容；签约不等于已交付，更不能直接换算成收入。判断增长质量，要看项目验收、机器人实际开机率以及老客户扩容能否持续。",
+  "score": 0.73,
+  "duplicateOf": null,
+  "clusterId": "event-eb8e2fc8ef19d19a48528c81",
+  "fact": {
+    "subject": "Hai Robotics",
+    "action": "披露",
+    "object": "HaiClimber 累计签约规模",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Robot Report",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c899672d662a57d2b50962068c79eb5d4e8073772774cfd80a0e90cac5b67e63",
+    "originalUrl": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+    "originalPublishedAt": "2026-12-10T23:49:12+00:00",
+    "checkedAt": "2026-12-11T23:36:34.668Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c899672d662a57d2b50962068c79eb5d4e8073772774cfd80a0e90cac5b67e63",
+      "kind": "fact",
+      "quote": "Hai Robotics announced this week that more than 20,000 HaiClimber robots had been contracted for customer projects worldwide as of the end of November 2026."
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-eb8e2fc8ef19d19a48528c81",
+  "occurrenceId": "occ-eb8e2fc8ef19d19a48528c81",
+  "relatedItems": []
+}

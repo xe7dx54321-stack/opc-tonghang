@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-matic-droid-preview",
+  "title": "Matic is making a robot with arms",
+  "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+  "source": "theverge",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T20:46:00+00:00",
+  "fetchedAt": "2026-12-11T21:04:03.023Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Matic Robots"
+  ],
+  "summary": "The Verge 报道扫地机器人公司 Matic 预告代号 Droid 的家务机器人，可见双臂设计，完整展示预计在 2027 年春季。",
+  "investorNote": "从导航转向抓取增加了对可靠操作和家庭安全的要求，现阶段不能将预告视为量产。",
+  "displayTitle": "Matic 预告带机械臂的家务机器人，完整展示定于明春",
+  "narrative": "扫地机器人公司 Matic 放出代号 Droid 的家务机器人预告。The Verge 看到的展示包括双臂和拾取杂物的设想，完整展示与正式名称预计于 2027 年春季公布；目前没有足够信息证明它已经进入量产。家庭导航与杂物抓取是不同难题，投资判断应等待可重复任务、失败恢复和家庭环境安全的数据，而非仅看演示视频。",
+  "score": 0.68,
+  "duplicateOf": null,
+  "clusterId": "event-16852f4bba6ebd5eba5598fe",
+  "fact": {
+    "subject": "Matic Robots",
+    "action": "预告",
+    "object": "带机械臂的家务机器人 Droid",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9fb607ff7e2bbb7f3ea539fd2029056711e87d9604c92b8e1d7215afc6fcb22d",
+    "originalUrl": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+    "originalPublishedAt": "2026-12-11T20:46:00+00:00",
+    "checkedAt": "2026-12-11T23:36:34.701Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "9fb607ff7e2bbb7f3ea539fd2029056711e87d9604c92b8e1d7215afc6fcb22d",
+      "kind": "fact",
+      "quote": "Codenamed Droid, a full reveal, along with a new name, is promised in spring 2027."
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-16852f4bba6ebd5eba5598fe",
+  "occurrenceId": "occ-16852f4bba6ebd5eba5598fe",
+  "relatedItems": []
+}

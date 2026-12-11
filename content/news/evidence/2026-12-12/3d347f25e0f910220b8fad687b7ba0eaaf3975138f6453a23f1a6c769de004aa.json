@@ -1,0 +1,12 @@
+{
+  "snapshotId": "3d347f25e0f910220b8fad687b7ba0eaaf3975138f6453a23f1a6c769de004aa",
+  "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+  "publishedAt": "2026-12-11T17:47:29+00:00",
+  "publishedAtQuote": "2026-12-11T17:47:29+00:00",
+  "retrievedAt": "2026-12-11T23:36:34.740Z",
+  "method": "agent-tool",
+  "contentHash": "7f9f4b0546721c3fd01c8c7ab41a2eea7b8b98df36af4a8852c11954ab7dd27a",
+  "quotations": [
+    "Alibaba's Qwen-SVG generates images, animation, subtitles, and sound as code in a single file that plays directly in a browser."
+  ]
+}

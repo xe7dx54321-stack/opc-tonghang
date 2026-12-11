@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "window": {
+    "start": 1796945400000,
+    "end": 1797031800000
+  },
+  "digestHash": "c5f18e7f16fa0c9e0f64ba6cd2de5b174e7c1fc278e4fa13b2688ba13b7cbc66",
+  "stories": [
+    {
+      "heading": "OpenAI 发布 GPT-6.3 Astra，音视频理解与长任务模式同步升级",
+      "itemId": "2026-12-12-gpt-63-astra",
+      "eventId": "event-c964e47becde33270bbe96f2",
+      "occurrenceId": "occ-c964e47becde33270bbe96f2"
+    },
+    {
+      "heading": "Anthropic 将自动化 AI 研发风险评级上调至“不确定”",
+      "itemId": "2026-12-12-anthropic-research-risk",
+      "eventId": "event-09b36a39557a76d4a2f53645",
+      "occurrenceId": "occ-09b36a39557a76d4a2f53645"
+    },
+    {
+      "heading": "雷鸟发布第四代彩色光学系统，iO+ 首发搭载",
+      "itemId": "2026-12-12-rayneo-color-optics",
+      "eventId": "event-a8f00312f3e21dee4609901f",
+      "occurrenceId": "occ-a8f00312f3e21dee4609901f"
+    },
+    {
+      "heading": "海柔创新披露 HaiClimber 签约超两万台，三个月翻倍",
+      "itemId": "2026-12-12-hai-robotics-orders",
+      "eventId": "event-eb8e2fc8ef19d19a48528c81",
+      "occurrenceId": "occ-eb8e2fc8ef19d19a48528c81"
+    },
+    {
+      "heading": "Matic 预告带机械臂的家务机器人，完整展示定于明春",
+      "itemId": "2026-12-12-matic-droid-preview",
+      "eventId": "event-16852f4bba6ebd5eba5598fe",
+      "occurrenceId": "occ-16852f4bba6ebd5eba5598fe"
+    },
+    {
+      "heading": "Qwen 展示以代码生成图像、动画与声音的 Qwen-SVG",
+      "itemId": "2026-12-12-qwen-svg-code",
+      "eventId": "event-6c4ee248735938478faa0e5b",
+      "occurrenceId": "occ-6c4ee248735938478faa0e5b"
+    },
+    {
+      "heading": "Midjourney 推出 V9 图像模型，增加复杂提示与编辑能力",
+      "itemId": "2026-12-12-midjourney-v9",
+      "eventId": "event-8e71fefc329baf761e5edb79",
+      "occurrenceId": "occ-8e71fefc329baf761e5edb79"
+    },
+    {
+      "heading": "雷峰网披露织境创新瞄准消费级纺织机",
+      "itemId": "2026-12-12-zhijing-textile-startup",
+      "eventId": "event-5a75a50e6420b4f9f457bf26",
+      "occurrenceId": "occ-5a75a50e6420b4f9f457bf26"
+    },
+    {
+      "heading": "华工博士团队布局仿生人脸，类颜科技瞄准商业展示",
+      "itemId": "2026-12-12-leiyan-robot-face",
+      "eventId": "event-40cf1357a954ac1c352b66d1",
+      "occurrenceId": "occ-40cf1357a954ac1c352b66d1"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-12-anthropic-research-risk.json": "683aee54b226106cb906ecd0bf60cd6a5e63042d5b9d066d97da5eb8ea9e8d54",
+    "2026-12-12-gpt-63-astra.json": "2a7d4210cf9cf4a61873f367469f8aff9273fce8e95162cc7f090650957be487",
+    "2026-12-12-hai-robotics-orders.json": "3524619ac3a5404ea8336c18bbdc23d78d215c71223e82402976fedecbd81c2d",
+    "2026-12-12-leiyan-robot-face.json": "de2af004e42fdbc8237c17ac255dd353f1dc53bb94287e873b216cb54f69f954",
+    "2026-12-12-matic-droid-preview.json": "82fb75c0744f7fff0951890439bbe6a178d7f149673806b7f25325f8bf2fc35e",
+    "2026-12-12-midjourney-v9.json": "825ac6319b647273832e9f28875fddc2d6e53260f04599da7cfc575160bd8aea",
+    "2026-12-12-qwen-svg-code.json": "e322225e8f99e805f4d67acfdc903b3c38ef90ead6d55a41c28a86bc655e30b6",
+    "2026-12-12-rayneo-color-optics.json": "c3c292221bd3eb33024e57adf81ab6d88979468be9db7619dea73d0b2891c087",
+    "2026-12-12-zhijing-textile-startup.json": "d0760a8e16e5458319551b436a9e06afa48487964592efe59b0bc36353a2582f"
+  },
+  "evidenceHashes": {
+    "3ca7f761360b3c2baedcea41f4e2a1e3d274f7fa64fef343f9339818694e5e7f.json": "cf8de46709f12ee98e4c403d312de774c613714a3f4bd7f68ed98518cc65fd0f",
+    "3d347f25e0f910220b8fad687b7ba0eaaf3975138f6453a23f1a6c769de004aa.json": "b77dfb1b3f25d07c3a4b8415e141bda3a5feb426476f0a49a81524700036e3a0",
+    "48af8093128cc1dc0dbe38f8cddfda5816986be536df4b9eb8f7ad26ae9dae75.json": "52860541d62dac8848e0cfb09130435aee2b038123f01a29df9ea6048079c714",
+    "663e08852cc5f6a0698bdf66b8e20e119484e3276ff79c7f8abc456dadb96ef0.json": "ba4ffde7815d6f15efa63d3adcefd0b4ce0a59b059e2bbc22bdc8dcf46b66ddc",
+    "961f40030d8d50a4d1fe41ae9124c40c80d9688b083287441b5782252614df62.json": "916a39ccdfa495296467e279e08489fac3ab02543841ef0cec7eb6450b15b1e6",
+    "9fb607ff7e2bbb7f3ea539fd2029056711e87d9604c92b8e1d7215afc6fcb22d.json": "a09cdf48db2b2b8e66dc3bd7ee02bd4c9c68226c41c7a63ad807aed5503a62a4",
+    "c899672d662a57d2b50962068c79eb5d4e8073772774cfd80a0e90cac5b67e63.json": "0005185d9a48465d6ad0363d5085ef9684faf805bb1b1a9e103422587ec73431",
+    "df78756b5ca8e9dee8bfb76c0eb4a133b76ce7e346aadc1d40583518660eaf43.json": "70b8f916bfb6cb093213d4f2fbfd31aebd8a6fd46dec55d208dfc8d73d1e34ba",
+    "e0bf451db965ec40651811da887b7430ceb67bc28dabca7a88195deeda8cfabd.json": "348da465bbc7f0df8349f7cb1e0e0d8d6dbeee9979f580e38380753b6ca1b2b0"
+  },
+  "eventsHashes": {
+    "event-09b36a39557a76d4a2f53645.json": "aa40e7cd20efbf1d5a273c3c56936af65256c4cc876a90d34de001c3d27d4d42",
+    "event-16852f4bba6ebd5eba5598fe.json": "c0b3ff640e7f9b1fbbd3d51a9e7e333108b39e4a16dc3cd9b5d2bb30eef027b5",
+    "event-40cf1357a954ac1c352b66d1.json": "af2ea6cff787279ff2145018b8e6bf2bdd6f183d39bede276e5b4edbb83a0411",
+    "event-5a75a50e6420b4f9f457bf26.json": "c02dc31cfe80ffec24940eab572fdf49ee3d7001aeb559ce3d8acb15a9ae10b2",
+    "event-6c4ee248735938478faa0e5b.json": "9862b8bb22f35b31fb0fdae1ee8f1a1070007c78982822fab8ea6fc15b6ca696",
+    "event-8e71fefc329baf761e5edb79.json": "9b5a4605ab3fa16d662a24fd7947e5679c9529a3dd11f66ee8cf002b25edf8ec",
+    "event-a8f00312f3e21dee4609901f.json": "2d7ecdb40043bd78cccc6b848f955a79de870435edd2ec008534d13987e94f8f",
+    "event-c964e47becde33270bbe96f2.json": "042cdbb81d4623a0c273b1f07b7a95dd73829dbb607817bdf0e8fd7a6120d379",
+    "event-eb8e2fc8ef19d19a48528c81.json": "d519e961085aa3a419fdc9e2433d1658c92bf77b3dde5c565addbbae50bb1e27"
+  }
+}

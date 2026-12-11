@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-qwen-svg-code",
+  "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+  "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T17:47:29+00:00",
+  "fetchedAt": "2026-12-11T18:02:02.149Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Qwen"
+  ],
+  "summary": "The Decoder 报道 Qwen-SVG 将图像、动画、字幕和声音编码到可在浏览器运行的文件中，报道未见模型规模和评测对照。",
+  "investorNote": "代码表示便于局部编辑，但缺少基准和模型细节，尚不能推断生产表现。",
+  "displayTitle": "Qwen 展示以代码生成图像、动画与声音的 Qwen-SVG",
+  "narrative": "Qwen 团队展示 Qwen-SVG，将图像、动画、字幕与声音表示为可在浏览器运行的代码文件。The Decoder 报道，路径和关键帧分别承担视觉与运动表达，但公开材料未提供模型规模、训练数据或性能对照。可编辑的代码比一段封装好的视频更适合修改单个对象，代价是生成结果要经过浏览器兼容性和代码安全检查。",
+  "score": 0.7,
+  "duplicateOf": null,
+  "clusterId": "event-6c4ee248735938478faa0e5b",
+  "fact": {
+    "subject": "Qwen",
+    "action": "展示",
+    "object": "Qwen-SVG 代码生成多模态内容",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3d347f25e0f910220b8fad687b7ba0eaaf3975138f6453a23f1a6c769de004aa",
+    "originalUrl": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+    "originalPublishedAt": "2026-12-11T17:47:29+00:00",
+    "checkedAt": "2026-12-11T23:36:34.740Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3d347f25e0f910220b8fad687b7ba0eaaf3975138f6453a23f1a6c769de004aa",
+      "kind": "fact",
+      "quote": "Alibaba's Qwen-SVG generates images, animation, subtitles, and sound as code in a single file that plays directly in a browser."
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-6c4ee248735938478faa0e5b",
+  "occurrenceId": "occ-6c4ee248735938478faa0e5b",
+  "relatedItems": []
+}

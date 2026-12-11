@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c964e47becde33270bbe96f2",
+  "title": "OpenAI 发布 GPT-6.3 Astra，音视频理解与长任务模式同步升级",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-12",
+  "occurrences": [
+    {
+      "id": "occ-c964e47becde33270bbe96f2",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "推出",
+        "object": "GPT-6.3 Astra 和持久运行模式",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-gpt-63-astra",
+          "itemId": "2026-12-12-gpt-63-astra",
+          "editionDate": "2026-12-12",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-11T19:00:00+00:00",
+          "title": "OpenAI 发布 GPT-6.3 Astra，音视频理解与长任务模式同步升级"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-12"
+}

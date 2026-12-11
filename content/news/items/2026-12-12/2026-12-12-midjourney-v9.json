@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-12-midjourney-v9",
+  "title": "Midjourney is back with a major V9 update to its AI image generator",
+  "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-11T19:43:33+00:00",
+  "fetchedAt": "2026-12-11T20:03:19.095Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Midjourney"
+  ],
+  "summary": "The Decoder 报道 Midjourney 将用户迁移至 V9，称其改进复杂提示、文字和编辑表现，并更新网页工作区。",
+  "investorNote": "图像生成竞争不只在首图质量，还包括文字可用性、人物一致性与编辑流程。",
+  "displayTitle": "Midjourney 推出 V9 图像模型，增加复杂提示与编辑能力",
+  "narrative": "Midjourney 正将用户迁移至 V9 图像模型并改版网页工作区。The Decoder 援引公司介绍，新版面向更复杂的提示、文字排版和场景间人物一致性，也提供更高分辨率的放大工具；这些效果仍是厂商描述。对商业设计团队，评价重点不只是一张图好不好看，还包括修改后是否保持角色一致、文字能否直接用于成稿，以及协作资产是否方便管理。",
+  "score": 0.65,
+  "duplicateOf": null,
+  "clusterId": "event-8e71fefc329baf761e5edb79",
+  "fact": {
+    "subject": "Midjourney",
+    "action": "推出",
+    "object": "V9 图像生成模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3ca7f761360b3c2baedcea41f4e2a1e3d274f7fa64fef343f9339818694e5e7f",
+    "originalUrl": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+    "originalPublishedAt": "2026-12-11T19:43:33+00:00",
+    "checkedAt": "2026-12-11T23:36:34.778Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3ca7f761360b3c2baedcea41f4e2a1e3d274f7fa64fef343f9339818694e5e7f",
+      "kind": "fact",
+      "quote": "The company is moving everyone to its new V9 image model and revamping its website."
+    }
+  ],
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期独立动作或首次披露，未找到已核实的同次历史记录。"
+  },
+  "eventId": "event-8e71fefc329baf761e5edb79",
+  "occurrenceId": "occ-8e71fefc329baf761e5edb79",
+  "relatedItems": []
+}
