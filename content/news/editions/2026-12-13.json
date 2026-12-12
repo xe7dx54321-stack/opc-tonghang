@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-13",
+  "window": {
+    "start": 1797031800000,
+    "end": 1797118200000
+  },
+  "digestHash": "9d3af6003bba8f926dec055cab0e9bb82150fc155231c470d8343356371dc745",
+  "stories": [
+    {
+      "heading": "ATEC 机器人决赛在香港开幕：山地赛道考验移动与操作",
+      "itemId": "2026-12-13-atec-robotics-final",
+      "eventId": "event-e001b9f051247a08753154b9",
+      "occurrenceId": "occ-e001b9f051247a08753154b9"
+    },
+    {
+      "heading": "GPT-6.3 Astra 获中文媒体初测，基准评估尚未跑完",
+      "itemId": "2026-12-13-astra-independent-review",
+      "eventId": "event-c964e47becde33270bbe96f2",
+      "occurrenceId": "occ-1aaed2dfa8e0aa4e8ec90bb0"
+    },
+    {
+      "heading": "Datasette 将 Agent 接入 GraphQL 查询构造",
+      "itemId": "2026-12-13-datasette-graphql-agent",
+      "eventId": "event-fdf5abe59967ab1308ee5b57",
+      "occurrenceId": "occ-fdf5abe59967ab1308ee5b57"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-13-astra-independent-review.json": "830befb2a2c15f11eac710169547452676d434f9befa3337593d6fd77233d533",
+    "2026-12-13-atec-robotics-final.json": "64a585d6e53582c3a5d6a3d9fce56e7ca6f903b8b3c186174f6cb402b37721c1",
+    "2026-12-13-datasette-graphql-agent.json": "7f135ff9fe9031832745f0bfabb0ee8d4a5899e5b358f13f63a55ceddce30121"
+  },
+  "evidenceHashes": {
+    "7336445393c367972accf6888a08391cebfd34527738d0ac6805d830a242c957.json": "1de3dc7a34b8cbc9954b036e7df851f7805c80b6f98e0412350327626d124848",
+    "74ebeedae0cf75b25e57f87baafbf19e432d18318950e10e14823047d7f9e972.json": "9cbbb95ae84397520d5c62e9b6afdce82ffb05677d4a466245580cfa28fba465",
+    "d48744f9bc805434106e7f06b2754fb8b2fceb359ba8231c1175d06f3b4ad86b.json": "e77290f93a82a4cb063dce8c81be2e4be689b78806025c9302c63f6fb07ca419"
+  },
+  "eventsHashes": {
+    "event-c964e47becde33270bbe96f2.json": "b39938e66f5be0b801c982e1f98baa56707b8f2d9a99c206da1de86822ef3fa0",
+    "event-e001b9f051247a08753154b9.json": "291ebd51b18ef88e6805cc8c474218019b1df949512650c1db63c672c80129a8",
+    "event-fdf5abe59967ab1308ee5b57.json": "dfe678fc0b7de1c063896b43f5724e6e844622ce76b6462b47c2199876f30677"
+  }
+}

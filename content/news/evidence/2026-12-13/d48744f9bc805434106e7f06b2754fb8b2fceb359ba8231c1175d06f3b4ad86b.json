@@ -1,0 +1,12 @@
+{
+  "snapshotId": "d48744f9bc805434106e7f06b2754fb8b2fceb359ba8231c1175d06f3b4ad86b",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "publishedAt": "2026-12-11T23:52:35Z",
+  "publishedAtQuote": "11th December 2026 at 11:52 pm",
+  "retrievedAt": "2026-12-12T23:36:09.428Z",
+  "method": "agent-tool",
+  "contentHash": "dee1b3e417657b7d7b26740c315bef0e74e03ee9f51804ffb5b56ebed8260c43",
+  "quotations": [
+    "The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries."
+  ]
+}

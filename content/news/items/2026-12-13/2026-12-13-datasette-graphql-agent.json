@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-13-datasette-graphql-agent",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "publishedAt": "2026-12-11T23:52:35Z",
+  "fact": {
+    "subject": "Simon Willison",
+    "action": "介绍",
+    "object": "Datasette GraphQL 插件与 Datasette Agent 集成",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Simon Willison",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d48744f9bc805434106e7f06b2754fb8b2fceb359ba8231c1175d06f3b4ad86b",
+    "originalUrl": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "originalPublishedAt": "2026-12-11T23:52:35Z",
+    "checkedAt": "2026-12-12T23:36:09.428Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "d48744f9bc805434106e7f06b2754fb8b2fceb359ba8231c1175d06f3b4ad86b",
+      "kind": "fact",
+      "quote": "The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries."
+    }
+  ],
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "source": "simon-willison",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Datasette",
+    "GraphQL"
+  ],
+  "score": 0.52,
+  "summary": "Datasette 作者介绍其 GraphQL 插件的新版本与 Datasette Agent 集成，可用 AI 辅助构造 SQLite 数据查询。",
+  "investorNote": "把自然语言查询连接到结构化数据接口有助于降低使用门槛，生产落地仍需权限约束与结果验证。",
+  "displayTitle": "Datasette 将 Agent 接入 GraphQL 查询构造",
+  "narrative": "Datasette 作者 Simon Willison 介绍，datasette-graphql 插件的新版本增加对 Datasette Agent 的支持，用户可以借助 AI 构造面向 SQLite 数据的 GraphQL 查询。这个小型开发者工具更新展示了 Agent 与既有数据接口结合的路径，但演示不等于复杂企业数据环境已经可安全自动查询，权限控制和结果核验仍需由应用负责。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "作者新介绍的 GraphQL 插件集成，未找到已收录同次事件。"
+  },
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-12T23:36:09.428Z",
+  "duplicateOf": null,
+  "clusterId": "event-fdf5abe59967ab1308ee5b57",
+  "eventId": "event-fdf5abe59967ab1308ee5b57",
+  "occurrenceId": "occ-fdf5abe59967ab1308ee5b57",
+  "relatedItems": []
+}

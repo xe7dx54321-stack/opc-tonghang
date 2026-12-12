@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-13",
+  "itemCount": 3,
+  "storyCount": 3,
+  "clusterCount": 3,
+  "files": [
+    "2026-12-13-atec-robotics-final.json",
+    "2026-12-13-datasette-graphql-agent.json",
+    "2026-12-13-astra-independent-review.json"
+  ],
+  "representatives": [
+    "2026-12-13-atec-robotics-final",
+    "2026-12-13-datasette-graphql-agent",
+    "2026-12-13-astra-independent-review"
+  ]
+}

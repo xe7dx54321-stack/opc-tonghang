@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-13-astra-independent-review",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=1&sn=e81a668aefc1992f52b59c1ffbd46cb1",
+  "publishedAt": "2026-12-12T16:12:00+08:00",
+  "fact": {
+    "subject": "硅星人",
+    "action": "发布初步测试",
+    "object": "GPT-6.3 Astra",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "硅星人",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7336445393c367972accf6888a08391cebfd34527738d0ac6805d830a242c957",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=1&sn=e81a668aefc1992f52b59c1ffbd46cb1",
+    "originalPublishedAt": "2026-12-12T16:12:00+08:00",
+    "checkedAt": "2026-12-12T23:35:40.224Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7336445393c367972accf6888a08391cebfd34527738d0ac6805d830a242c957",
+      "kind": "fact",
+      "quote": "我们第一时间拿我们的bench测了它。"
+    },
+    {
+      "snapshotId": "7336445393c367972accf6888a08391cebfd34527738d0ac6805d830a242c957",
+      "kind": "condition",
+      "quote": "时间有限，我们还没完整跑完，但它回答的几个题以及给我们的体感大概是这样式的。"
+    }
+  ],
+  "title": "全面评测GPT-6.3 Astra：和AGI的第一次亲密接触",
+  "source": "wechat-silicon-star",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "GPT-6.3 Astra"
+  ],
+  "score": 0.65,
+  "summary": "硅星人披露对 GPT-6.3 Astra 的初步自建测试，并表示数学与哲学测试尚未完整跑完。",
+  "investorNote": "早期测评提供不同任务样例，但未完成的自建测试不能证明模型达到通用人工智能。",
+  "displayTitle": "GPT-6.3 Astra 获中文媒体初测，基准评估尚未跑完",
+  "narrative": "硅星人发布对 GPT-6.3 Astra 的初步测试，覆盖自建数学与哲学题及网页生成等任务。作者强调数学测试尚未完整跑完，因此文章中的主观感受不能视作完整基准成绩，也不能证明模型达到通用人工智能。对使用者而言，更有价值的是继续追踪完整测试方法、比较对象和重复结果，而非把早期演示当成稳定生产能力。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-12/2026-12-12-gpt-63-astra",
+    "reason": "针对昨日收录的同一模型发布了独立初步测评。",
+    "newInformation": "中文媒体披露自建数学与哲学测试及网页生成体验，同时说明测试尚未完整跑完。"
+  },
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-12T23:35:40.224Z",
+  "duplicateOf": null,
+  "clusterId": "event-c964e47becde33270bbe96f2",
+  "eventId": "event-c964e47becde33270bbe96f2",
+  "occurrenceId": "occ-1aaed2dfa8e0aa4e8ec90bb0",
+  "relatedItems": []
+}

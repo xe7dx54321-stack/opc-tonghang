@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-fdf5abe59967ab1308ee5b57",
+  "title": "Datasette 将 Agent 接入 GraphQL 查询构造",
+  "firstSeen": "2026-12-13",
+  "editionDate": "2026-12-13",
+  "occurrences": [
+    {
+      "id": "occ-fdf5abe59967ab1308ee5b57",
+      "fact": {
+        "subject": "Simon Willison",
+        "action": "介绍",
+        "object": "Datasette GraphQL 插件与 Datasette Agent 集成",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-13",
+      "reports": [
+        {
+          "ref": "2026-12-13/2026-12-13-datasette-graphql-agent",
+          "itemId": "2026-12-13-datasette-graphql-agent",
+          "editionDate": "2026-12-13",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "simon-willison",
+          "owner": "Simon Willison",
+          "role": "principal",
+          "publishedAt": "2026-12-11T23:52:35Z",
+          "title": "Datasette 将 Agent 接入 GraphQL 查询构造"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-13"
+}

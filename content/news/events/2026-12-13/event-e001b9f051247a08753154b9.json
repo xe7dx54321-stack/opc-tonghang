@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e001b9f051247a08753154b9",
+  "title": "ATEC 机器人决赛在香港开幕：山地赛道考验移动与操作",
+  "firstSeen": "2026-12-13",
+  "editionDate": "2026-12-13",
+  "occurrences": [
+    {
+      "id": "occ-e001b9f051247a08753154b9",
+      "fact": {
+        "subject": "ATEC2026",
+        "action": "举行",
+        "object": "香港山地机器人赛线下决赛",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-13",
+      "reports": [
+        {
+          "ref": "2026-12-13/2026-12-13-atec-robotics-final",
+          "itemId": "2026-12-13-atec-robotics-final",
+          "editionDate": "2026-12-13",
+          "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-12T18:25:00+08:00",
+          "title": "ATEC 机器人决赛在香港开幕：山地赛道考验移动与操作"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-13"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-13-atec-robotics-final",
+  "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+  "publishedAt": "2026-12-12T18:25:00+08:00",
+  "fact": {
+    "subject": "ATEC2026",
+    "action": "举行",
+    "object": "香港山地机器人赛线下决赛",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "74ebeedae0cf75b25e57f87baafbf19e432d18318950e10e14823047d7f9e972",
+    "originalUrl": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+    "originalPublishedAt": "2026-12-12T18:25:00+08:00",
+    "checkedAt": "2026-12-12T23:36:09.394Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "74ebeedae0cf75b25e57f87baafbf19e432d18318950e10e14823047d7f9e972",
+      "kind": "fact",
+      "quote": "12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。"
+    },
+    {
+      "snapshotId": "74ebeedae0cf75b25e57f87baafbf19e432d18318950e10e14823047d7f9e972",
+      "kind": "condition",
+      "quote": "越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。"
+    }
+  ],
+  "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
+  "source": "leiphone",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "ATEC2026"
+  ],
+  "score": 0.7,
+  "summary": "ATEC2026 机器人线下决赛在香港开幕，20 支队伍、131 名选手入围；赛道设置山地行进、拾取分类与越障等连续任务。",
+  "investorNote": "连续户外任务有助于观察机器人跨地形移动与操作的系统能力，赛事规则不能替代实际商业部署指标。",
+  "displayTitle": "ATEC 机器人决赛在香港开幕：山地赛道考验移动与操作",
+  "narrative": "ATEC2026 线下决赛在香港开幕，雷峰网报道共有 20 支队伍、131 名选手入围；约一公里的山地赛道要求机器人在 60 分钟内连续完成行进、垃圾拾取分类和越障。比赛把移动与操作串成任务链，比单独展示某个动作更接近真实环境，但开幕与任务设置不等于全部参赛机器人已完成任务，更不能据此推断商业部署成本或可靠性。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "12月12日实际开幕的山地机器人决赛，未见历史同次发生。"
+  },
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-12T23:36:09.394Z",
+  "duplicateOf": null,
+  "clusterId": "event-e001b9f051247a08753154b9",
+  "eventId": "event-e001b9f051247a08753154b9",
+  "occurrenceId": "occ-e001b9f051247a08753154b9",
+  "relatedItems": []
+}
