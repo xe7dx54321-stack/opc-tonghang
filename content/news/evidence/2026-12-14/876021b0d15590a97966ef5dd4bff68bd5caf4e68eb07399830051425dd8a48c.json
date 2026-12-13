@@ -1,0 +1,15 @@
+{
+  "snapshotId": "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c",
+  "url": "https://github.com/zach0028/oxil/releases/tag/v0.1.2",
+  "publishedAt": "2026-12-13T20:56:22Z",
+  "publishedAtQuote": "2026-12-13T20:56:22Z",
+  "retrievedAt": "2026-12-13T23:38:06.060Z",
+  "method": "agent-tool",
+  "contentHash": "c7e7913cdd1a94eac2340d1717811bdaf132763a9995f7c1b53f8b5dc43f2ea8",
+  "quotations": [
+    "oxil v0.1.2: 32-36 GB & 24 GB Macs, PLE NVMe Offload & Setup Advisor",
+    "Offloads Qwen4's ~11.5-12.8 GB PLE n-gram table out of GPU RAM via lock-free parallel POSIX pread ( QD=8 , 0 unsafe , intra-batch dedup, F_RDAHEAD=0 on macOS) + compact 32 MiB quantized LRU row cache.",
+    "Verified on M1 Max 64 GB ( Swift-Qwen4-35B-A3B-MLX-4bit + DFlash2 + TQ4 ): boot RAM 21.31 GiB (vs 32.05 GiB ), boot time 4.82 s (vs 6.86 s ), 693 / 693 tokens 100% bit-exact ( KL = 0.000 ) , 86-102.6 tok/s warm / 65.3 tok/s cold.",
+    "Auto-enabled by default on Macs with <= 40 GiB unified RAM ( --ple-offload auto|ram|mmap , --ple-cache-mb 32 ), exposed on /health and oxil status --watch ."
+  ]
+}

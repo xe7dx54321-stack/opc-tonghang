@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-0a033c5c2dd4c3e626c3",
+      "title": "Anthropic 调查 Claude 用户如何看待 AI",
+      "summary": "两篇报道分别讨论了同一份用户访谈中的安全诉求和依赖问题。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
+        },
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds"
+      ]
+    },
+    {
+      "id": "candidate-52b29e3a368094f253ea",
+      "title": "Tracebit 测试游戏对智能体任务的干扰",
+      "summary": "两篇报道讨论了同一组测试中智能体的耗时与任务完成情况。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+        },
+        {
+          "name": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+      ]
+    }
+  ]
+}

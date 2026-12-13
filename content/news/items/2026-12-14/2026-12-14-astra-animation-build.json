@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-astra-animation-build",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "simon-willison",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-13T22:16:51Z",
+  "fetchedAt": "2026-12-13T22:24:42.437Z",
+  "fact": {
+    "subject": "Simon Willison",
+    "action": "公开 GPT-6.3 Astra Ultra 动画实测及构建脚本",
+    "object": "静态图像、C++ 动画引擎和配音配乐工具的组合",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Simon Willison",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+    "originalUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "originalPublishedAt": "2026-12-13T22:16:51Z",
+    "checkedAt": "2026-12-13T23:38:05.919Z"
+  },
+  "evidence": [
+    {
+      "kind": "condition",
+      "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+      "quote": "I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+      "quote": "Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+      "quote": "I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+      "quote": "I had it provide me a zip file with all of the build scripts, which I’ve pushed to this GitHub repository . It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+      "quote": "CMU’s Flite speech synthesis engine, driven by Python ctypes in speech.py . The musical score is composed using Python, with FluidSynth (again via ctypes ) and the TimGM6mb.sf2 sound font providing the instruments. The captions are rendered by this type.js Node script"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+      "quote": "from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature ."
+    }
+  ],
+  "displayTitle": "Simon Willison 公开 Astra 动画脚本，六张静态图做成半分钟短片",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Simon Willison",
+    "GPT-6.3 Astra",
+    "ChatGPT Work"
+  ],
+  "score": 0.743,
+  "summary": "Simon Willison 公布了用 GPT-6.3 Astra Ultra 生成动画的构建脚本。模型调用静态图像工具，编写 C++ 动画引擎，并用其他工具完成配音、配乐和字幕。",
+  "investorNote": "评估视频工具时应把首次成片和修改成本分开，脚本是否能局部重跑比单个样片更有用。",
+  "narrative": "Simon Willison 在 ChatGPT Work 中用 Astra Ultra 做出一段 30 秒动画，随后公开了构建脚本。模型把六张静态图交给自己编写的 C++ 引擎处理，再调用语音、配乐和字幕工具。样片展示的是工具编排能力。对内容团队，下一项实测可以很具体：能否只改一句旁白，保留原来的画面和节奏。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "reason": "直接实测已发布的 Astra，区别于此前中文媒体的综合初测。",
+    "targetRef": "2026-12-12/2026-12-12-gpt-63-astra",
+    "newInformation": "作者公开可查看的动画构建脚本，展示图像工具、渲染代码、配音与字幕的具体分工。"
+  },
+  "eventId": "event-c964e47becde33270bbe96f2",
+  "occurrenceId": "occ-36089a39ecc0d0acfa6d5e9e",
+  "clusterId": "event-c964e47becde33270bbe96f2",
+  "duplicateOf": null,
+  "relatedItems": []
+}

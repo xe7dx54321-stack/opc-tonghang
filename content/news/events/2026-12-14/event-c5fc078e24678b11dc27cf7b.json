@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c5fc078e24678b11dc27cf7b",
+  "title": "Magnitude 修复 12 GB 独显运行 MoE 模型时的解码停顿",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-c5fc078e24678b11dc27cf7b",
+      "fact": {
+        "subject": "Magnitude",
+        "action": "发布 CLI 0.3.29",
+        "object": "修复 12 GB 独显流式 MoE 解码时的 CPU 等待与 GPU 空转",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-magnitude-streamed-moe",
+          "itemId": "2026-12-14-magnitude-streamed-moe",
+          "editionDate": "2026-12-14",
+          "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.29",
+          "source": "web-search",
+          "owner": "Magnitude",
+          "role": "principal",
+          "publishedAt": "2026-12-13T05:25:08Z",
+          "title": "Magnitude 修复 12 GB 独显运行 MoE 模型时的解码停顿"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

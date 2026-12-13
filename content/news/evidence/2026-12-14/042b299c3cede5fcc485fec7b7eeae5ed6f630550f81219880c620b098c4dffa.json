@@ -1,0 +1,15 @@
+{
+  "snapshotId": "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa",
+  "url": "https://gravitylinux.org/blog/m4-release/",
+  "publishedAt": "2026-12-13T00:00:00Z",
+  "publishedAtQuote": "Sun, 13 Dec 2026 00:00:00 +0000",
+  "retrievedAt": "2026-12-13T23:38:06.094Z",
+  "method": "agent-tool",
+  "contentHash": "13a9bbab48138dcfc4830566e1f7dabe625bf4d9baa74b463d2fb2e0bd35a1c3",
+  "quotations": [
+    "We are proud to announce the Alpha release of Gravity Linux for all M4 Class Macs and the MacBook Neo. There are some limitations (listed below). Notably, all devices not tested by a member of our core team are temporarily gated behind a togglable Developer Mode flag in our installer. That said, on the devices we do own, all major features, including display out and Thunderbolt, work and have been tested.",
+    "This is the result of extensive work, notably, adding support for Vulkan 1.4 and D3D12 to our GPU driver. In our testing, we found that most modern AAA games run with more than acceptable speeds. For example, Elden Ring consistently runs around 40-45fps at 1080p on the M4 Mac mini.",
+    "Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices). HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate this problem.",
+    "All M5 RE work is done including the GPU driver with full Vulkan 1.4 support with raytracing and mesh shading. However, our release is currently blocked on lack of hardware. No member of our team owns a laptop with a M5 Pro or Max, and thus we cannot reasonably support these machines. We do not feel comfortable shipping a release with no hardware testing. An alpha release for the 13in M5 Macbook Air should come once macOS 27.3 releases, possibly in under a week. We"
+  ]
+}

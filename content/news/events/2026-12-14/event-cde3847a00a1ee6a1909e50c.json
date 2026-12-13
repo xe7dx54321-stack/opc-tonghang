@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-cde3847a00a1ee6a1909e50c",
+  "title": "oxil 把 Qwen4 的一张大表移到 SSD，启动内存少用 10.74 GiB",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-cde3847a00a1ee6a1909e50c",
+      "fact": {
+        "subject": "oxil",
+        "action": "发布 v0.1.2",
+        "object": "在 Mac 上按需从 NVMe 读取 Qwen4 的 PLE 表",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-oxil-ple-offload",
+          "itemId": "2026-12-14-oxil-ple-offload",
+          "editionDate": "2026-12-14",
+          "url": "https://github.com/zach0028/oxil/releases/tag/v0.1.2",
+          "source": "hacker-news",
+          "owner": "zach0028/oxil",
+          "role": "principal",
+          "publishedAt": "2026-12-13T20:56:22Z",
+          "title": "oxil 把 Qwen4 的一张大表移到 SSD，启动内存少用 10.74 GiB"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

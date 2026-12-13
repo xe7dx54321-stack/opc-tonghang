@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-oxil-ple-offload",
+  "title": "oxil v0.1.2: 32-36 GB & 24 GB Macs, PLE NVMe Offload & Setup Advisor",
+  "url": "https://github.com/zach0028/oxil/releases/tag/v0.1.2",
+  "source": "hacker-news",
+  "sourceTier": 1,
+  "publishedAt": "2026-12-13T20:56:22Z",
+  "fetchedAt": "2026-12-13T23:38:06.060Z",
+  "fact": {
+    "subject": "oxil",
+    "action": "发布 v0.1.2",
+    "object": "在 Mac 上按需从 NVMe 读取 Qwen4 的 PLE 表",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "zach0028/oxil",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c",
+    "originalUrl": "https://github.com/zach0028/oxil/releases/tag/v0.1.2",
+    "originalPublishedAt": "2026-12-13T20:56:22Z",
+    "checkedAt": "2026-12-13T23:38:06.060Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c",
+      "quote": "oxil v0.1.2: 32-36 GB & 24 GB Macs, PLE NVMe Offload & Setup Advisor"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c",
+      "quote": "Offloads Qwen4's ~11.5-12.8 GB PLE n-gram table out of GPU RAM via lock-free parallel POSIX pread ( QD=8 , 0 unsafe , intra-batch dedup, F_RDAHEAD=0 on macOS) + compact 32 MiB quantized LRU row cache."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c",
+      "quote": "Verified on M1 Max 64 GB ( Swift-Qwen4-35B-A3B-MLX-4bit + DFlash2 + TQ4 ): boot RAM 21.31 GiB (vs 32.05 GiB ), boot time 4.82 s (vs 6.86 s ), 693 / 693 tokens 100% bit-exact ( KL = 0.000 ) , 86-102.6 tok/s warm / 65.3 tok/s cold."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c",
+      "quote": "Auto-enabled by default on Macs with <= 40 GiB unified RAM ( --ple-offload auto|ram|mmap , --ple-cache-mb 32 ), exposed on /health and oxil status --watch ."
+    }
+  ],
+  "displayTitle": "oxil 把 Qwen4 的一张大表移到 SSD，启动内存少用 10.74 GiB",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "oxil",
+    "Swift-Qwen4-35B-A3B",
+    "Apple Silicon"
+  ],
+  "score": 0.68,
+  "summary": "oxil v0.1.2 支持从 NVMe 按需读取 Qwen4 的 PLE 表。在 64 GB M1 Max 自测中，指定 4 位模型的启动内存从 32.05 GiB 降到 21.31 GiB。",
+  "investorNote": "结果来自大内存机器，低配机型的持续速度和冷启动延迟仍须在目标设备上测量。",
+  "narrative": "oxil v0.1.2 让 Qwen4 的 PLE 表按需从 SSD 读取，内存只缓存部分行。项目在 64 GB M1 Max 上运行指定 4 位模型，报告启动内存少用 10.74 GiB。这个数字描述的是启动占用，不能直接拿来预测低配 Mac 的长对话体验。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "独立推理引擎新增存储功能，与通义开放权重、Magnitude 修复解码等待都是不同的产品动作。"
+  },
+  "eventId": "event-cde3847a00a1ee6a1909e50c",
+  "occurrenceId": "occ-cde3847a00a1ee6a1909e50c",
+  "clusterId": "event-cde3847a00a1ee6a1909e50c",
+  "duplicateOf": null,
+  "relatedItems": []
+}

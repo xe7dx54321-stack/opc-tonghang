@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-671175194b5950635632219a",
+  "title": "ACE Music 新增按转录谱生成翻唱的功能",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-671175194b5950635632219a",
+      "fact": {
+        "subject": "ACE-Music",
+        "action": "发布 ACE Music v0.1.2",
+        "object": "支持以歌曲转录谱生成翻唱，调整 Turing GPU 默认精度",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-ace-music-score-cover",
+          "itemId": "2026-12-14-ace-music-score-cover",
+          "editionDate": "2026-12-14",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.2",
+          "source": "hnrss-frontpage",
+          "owner": "ACE-Music",
+          "role": "principal",
+          "publishedAt": "2026-12-13T08:16:37Z",
+          "title": "ACE Music 新增按转录谱生成翻唱的功能"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e001b9f051247a08753154b9",
+  "title": "ATEC 机器人决赛在香港开幕：山地赛道考验移动与操作",
+  "firstSeen": "2026-12-13",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-e001b9f051247a08753154b9",
+      "fact": {
+        "subject": "ATEC2026",
+        "action": "举行",
+        "object": "香港山地机器人赛线下决赛",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-13",
+      "reports": [
+        {
+          "ref": "2026-12-13/2026-12-13-atec-robotics-final",
+          "itemId": "2026-12-13-atec-robotics-final",
+          "editionDate": "2026-12-13",
+          "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-12T18:25:00+08:00",
+          "title": "ATEC 机器人决赛在香港开幕：山地赛道考验移动与操作"
+        }
+      ]
+    },
+    {
+      "id": "occ-c003b0d28082a9fc33623f93",
+      "fact": {
+        "subject": "香港中文大学",
+        "action": "公布 ATEC2026 总决赛结果",
+        "object": "青岚战队夺冠及山径导航、拾取与灭火赛题",
+        "occurredAt": "2026-12-13"
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-atec-final-results",
+          "itemId": "2026-12-14-atec-final-results",
+          "editionDate": "2026-12-14",
+          "url": "https://www.cpr.cuhk.edu.hk/tc/press/cuhks-atec2026-ai-and-robotics-real-world-extreme-challenge-concludes/",
+          "source": "web-search",
+          "owner": "香港中文大学",
+          "role": "principal",
+          "publishedAt": "2026-12-13T13:09:53Z",
+          "title": "ATEC 机器人决赛落幕，青岚战队夺冠"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

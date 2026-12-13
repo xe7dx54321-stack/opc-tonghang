@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-ace-music-score-cover",
+  "title": "v0.1.2",
+  "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.2",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-13T08:16:37Z",
+  "fetchedAt": "2026-12-13T23:38:06.131Z",
+  "fact": {
+    "subject": "ACE-Music",
+    "action": "发布 ACE Music v0.1.2",
+    "object": "支持以歌曲转录谱生成翻唱，调整 Turing GPU 默认精度",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "ACE-Music",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3",
+    "originalUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.2",
+    "originalPublishedAt": "2026-12-13T08:16:37Z",
+    "checkedAt": "2026-12-13T23:38:06.131Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3",
+      "quote": "Download ACE Music v0.1.2"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3",
+      "quote": "Create a cover from an uploaded song’s transcribed score. Playback controls follow the selected song, and you can delete stranded queue entries after a restart."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3",
+      "quote": "Turing GPUs such as the T4 and RTX 20 series default to FP16. The Transformers backend now uses the cache argument supported by the installed version."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3",
+      "quote": "See the active backend, hardware and memory limits in Settings. Adjust the audio budget and vLLM cache without losing manual drafter or audio compilation choices. Run acemusic profile --save report.json to save benchmark results with the launch settings. CUDA memory reporting now handles GPU identifiers without a prefix."
+    }
+  ],
+  "displayTitle": "ACE Music 新增按转录谱生成翻唱的功能",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "ACE-Music",
+    "ACE Music V1 Flash",
+    "Turing"
+  ],
+  "score": 0.609,
+  "summary": "ACE Music v0.1.2 支持根据上传歌曲的转录谱生成翻唱，设置页可查看运行后端和内存限制，T4 等 Turing 架构 GPU 默认采用 FP16。",
+  "investorNote": "保留原曲结构给创作者多了一个控制入口，实际价值取决于转录准确度和后续修改成本。",
+  "narrative": "ACE Music v0.1.2 允许从上传歌曲的转录谱生成翻唱。相比只用文字描述风格，这给已有旋律的创作者一个更明确的起点。衡量这个功能，不妨听听翻唱在副歌和变速处能否跟住原曲。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "入选的是 0.1.2 新增的转录谱翻唱功能，不重复报道早先的首版模型。"
+  },
+  "eventId": "event-671175194b5950635632219a",
+  "occurrenceId": "occ-671175194b5950635632219a",
+  "clusterId": "event-671175194b5950635632219a",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+  "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+  "publishedAt": "2026-12-13T13:05:00Z",
+  "publishedAtQuote": "2026-12-13T13:05:00+00:00",
+  "retrievedAt": "2026-12-13T23:38:05.813Z",
+  "method": "agent-tool",
+  "contentHash": "75bced5531e5548412ab301da50b5965489d0f07afd538560b2ba9a3f82b19e5",
+  "quotations": [
+    "Huawei has developed a custom HBM device that features a 4,096-bit interface, integrated memory controllers, and a five-layer structure that relies on wafer-on-wafer hybrid bonds.",
+    "Huawei plans to present its paper titled 'A 64-Channel 4096-DQ Custom HBM with Memory Controllers and 5-Layer Wafer-on-Wafer Hybrid Bonding' at the International Solid-State Circuits Conference (ISSCC) 2027 in February. Unfortunately, the advance program of the conference does not disclose the capacity, data transfer rates, bandwidth, power consumption, or process technologies used to produce the device.",
+    "One of the key challenges that Chinese DRAM makers face with industry-standard HBM is the need to achieve high data transfer rates per pin without using advanced process technologies that are in the possession of leading DRAM and logic makers. By using a 4,096-bit I/O with its custom HBM, Huawei could achieve the same peak bandwidth as HBM4 with two times lower data transfer rate (e.g., HBM4 needs 8 GT/s to achieve 2 TB/s, while Huawei’s solution needs 4 GT/s).",
+    "Of course, a wider memory interface requires considerably more physical connections between dies, which is where wafer-on-wafer hybrid bonds come into play. Hybrid bonds enable much higher interconnect densities than conventional microbumps and therefore make extremely wide interfaces more practical. However, wafer-on-wafer integration requires sufficiently high yields of individual dies as defective dies on any of the five wafers could render an entire memory stack unusable.",
+    ". Whether the custom HBM device that Huawei plans to detail at ISSCC 2027 has anything to do with either of these technologies remains unclear. Also, while the ISSCC paper suggests that Huawei has functional silicon, the commercial prospects of the device remain unknown at this point."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-45bbe2a16646a0642d3aac4b",
+  "title": "C4ADS 负责人谈 Megaspeed 调查：股权线索能证明什么",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-45bbe2a16646a0642d3aac4b",
+      "fact": {
+        "subject": "TechCrunch",
+        "action": "刊发对 C4ADS 执行董事 Varun Vira 的采访",
+        "object": "Megaspeed 调查分工、股权材料及其证明边界",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-c4ads-megaspeed-interview",
+          "itemId": "2026-12-14-c4ads-megaspeed-interview",
+          "editionDate": "2026-12-14",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-13T18:46:34Z",
+          "title": "C4ADS 负责人谈 Megaspeed 调查：股权线索能证明什么"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

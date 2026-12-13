@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-sensetime-mixed-inference",
+  "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+  "url": "https://www.qbitai.com/2026/12/516849.html",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-13T06:52:53Z",
+  "fetchedAt": "2026-12-13T17:51:54.405Z",
+  "fact": {
+    "subject": "量子位",
+    "action": "刊出商汤宣善明的大会技术分享",
+    "object": "临港异构推理集群的上下文分级、30P1D 配置和故障切换",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f3f403f9a456702871f84b3387126033bfd13de1e5cf42bb67fa51f52a82068f",
+    "originalUrl": "https://www.qbitai.com/2026/12/516849.html",
+    "originalPublishedAt": "2026-12-13T06:52:53Z",
+    "checkedAt": "2026-12-13T23:38:05.847Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "f3f403f9a456702871f84b3387126033bfd13de1e5cf42bb67fa51f52a82068f",
+      "quote": "在量子位主办的MEET2027智能未来大会上，商汤科技大装置事业群副总裁、CTO宣善明分享了商汤在万卡级“Token工厂”上的实战经验与架构演进："
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "f3f403f9a456702871f84b3387126033bfd13de1e5cf42bb67fa51f52a82068f",
+      "quote": "在Token工厂的基本架构上，我们在临港数据中心落地了一套“混合异构”方案，将算力划分为高阶算力、中阶算力和低阶算力。 集群按请求的上下文长度分级调度算力：200K以内的请求由低阶异构算力处理，超过200K且不超过300K的请求由中阶异构算力承接，超过300K的超长请求则交由高阶同构算力处理，通过分级调度与系统优化，集群能够在满足推理性能和服务等级协议 （SLA） 要求的同时，提升整体吞吐量。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "f3f403f9a456702871f84b3387126033bfd13de1e5cf42bb67fa51f52a82068f",
+      "quote": "国产卡具备显著的性价比与产能扩展优势：在海外高阶卡增量受限且市场溢价高企的背景下，宣善明以一种国产卡为例，按市场实际采购价格测算，其性价比可达海外主流算力方案的2至3倍。 以混合异构PD分离架构实现“算力杠杆”：宣善明以30P1D为例，Prefill主要用国产卡，Decode用高阶卡。在这个异构混推方案中，可以仅用原来20%的高阶算力，即可实现同等规模的Token产能。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "f3f403f9a456702871f84b3387126033bfd13de1e5cf42bb67fa51f52a82068f",
+      "quote": "比如在一个30P1D的推理集群里，一旦负责Decode的高阶卡节点出现硬件故障，对应的30个国产卡Prefill节点就会闲下来，导致整个单元瘫痪。 为了解决这一痛点，我们在Prefill集群里也会预留一部分高阶卡型。 平时正常运行时，这些部署在Prefill侧的高阶卡可以用来处理超长上下文；一旦Decode集群中有高阶卡出现故障，我们就能立刻把预埋在Prefill侧的高阶卡动态划转过去，确保Decode集群始终稳定高效地工作。"
+    }
+  ],
+  "displayTitle": "商汤披露临港混合推理方案：按上下文长度分配算力，预留解码备用卡",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "商汤科技",
+    "宣善明",
+    "MEET2027"
+  ],
+  "score": 0.807,
+  "summary": "量子位刊出商汤宣善明的演讲，介绍临港数据中心的推理调度。以 30P1D 为例，商汤称同等 Token 产能只需原方案两成高阶算力，并在预填充集群保留可切换的高阶卡。",
+  "investorNote": "先看长请求占比与切换时的服务表现，再估算能省下多少高阶卡和总成本。",
+  "narrative": "商汤在临港按输入长度分派请求，把预填充和逐字生成交给不同档位的卡。宣善明在量子位刊出的演讲中说，30P1D 示例只需原方案两成高阶算力就能维持同等 Token 产能。这个比例仅指高阶算力。为防一个解码节点出故障拖累其余 30 个节点，商汤还在预填充一侧留了能随时调过去的高阶卡。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "主办方刊出临港集群具体的分级策略和故障切换设计，未发现同一部署的历史代表稿。"
+  },
+  "eventId": "event-f4a554d1b14b2fa41cc4c480",
+  "occurrenceId": "occ-f4a554d1b14b2fa41cc4c480",
+  "clusterId": "event-f4a554d1b14b2fa41cc4c480",
+  "duplicateOf": null,
+  "relatedItems": []
+}

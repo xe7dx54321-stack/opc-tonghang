@@ -1,0 +1,15 @@
+{
+  "snapshotId": "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3",
+  "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.2",
+  "publishedAt": "2026-12-13T08:16:37Z",
+  "publishedAtQuote": "2026-12-13T08:16:37Z",
+  "retrievedAt": "2026-12-13T23:38:06.131Z",
+  "method": "agent-tool",
+  "contentHash": "93465db2af4a46fae0aebe93f1683132f0a0f65c1a0504328cd5ad3ea014043c",
+  "quotations": [
+    "Download ACE Music v0.1.2",
+    "Create a cover from an uploaded song’s transcribed score. Playback controls follow the selected song, and you can delete stranded queue entries after a restart.",
+    "Turing GPUs such as the T4 and RTX 20 series default to FP16. The Transformers backend now uses the cache argument supported by the installed version.",
+    "See the active backend, hardware and memory limits in Settings. Adjust the audio budget and vLLM cache without losing manual drafter or audio compilation choices. Run acemusic profile --save report.json to save benchmark results with the launch settings. CUDA memory reporting now handles GPU identifiers without a prefix."
+  ]
+}

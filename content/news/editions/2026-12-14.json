@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "window": {
+    "start": 1797118200000,
+    "end": 1797204600000
+  },
+  "digestHash": "c18496d938c326caba8b992d373a0aa2cc431d1b3546cf4e8dad814180207903",
+  "stories": [
+    {
+      "heading": "华为定制 HBM 设计曝光：64 通道、4096 位接口，采用五层混合键合",
+      "itemId": "2026-12-14-huawei-custom-hbm",
+      "eventId": "event-2e8831aa3a55bb2c2809e24f",
+      "occurrenceId": "occ-2e8831aa3a55bb2c2809e24f"
+    },
+    {
+      "heading": "商汤披露临港混合推理方案：按上下文长度分配算力，预留解码备用卡",
+      "itemId": "2026-12-14-sensetime-mixed-inference",
+      "eventId": "event-f4a554d1b14b2fa41cc4c480",
+      "occurrenceId": "occ-f4a554d1b14b2fa41cc4c480"
+    },
+    {
+      "heading": "ATEC 机器人决赛落幕，青岚战队夺冠",
+      "itemId": "2026-12-14-atec-final-results",
+      "eventId": "event-e001b9f051247a08753154b9",
+      "occurrenceId": "occ-c003b0d28082a9fc33623f93"
+    },
+    {
+      "heading": "Simon Willison 公开 Astra 动画脚本，六张静态图做成半分钟短片",
+      "itemId": "2026-12-14-astra-animation-build",
+      "eventId": "event-c964e47becde33270bbe96f2",
+      "occurrenceId": "occ-36089a39ecc0d0acfa6d5e9e"
+    },
+    {
+      "heading": "Magnitude 修复 12 GB 独显运行 MoE 模型时的解码停顿",
+      "itemId": "2026-12-14-magnitude-streamed-moe",
+      "eventId": "event-c5fc078e24678b11dc27cf7b",
+      "occurrenceId": "occ-c5fc078e24678b11dc27cf7b"
+    },
+    {
+      "heading": "oxil 把 Qwen4 的一张大表移到 SSD，启动内存少用 10.74 GiB",
+      "itemId": "2026-12-14-oxil-ple-offload",
+      "eventId": "event-cde3847a00a1ee6a1909e50c",
+      "occurrenceId": "occ-cde3847a00a1ee6a1909e50c"
+    },
+    {
+      "heading": "C4ADS 负责人谈 Megaspeed 调查：股权线索能证明什么",
+      "itemId": "2026-12-14-c4ads-megaspeed-interview",
+      "eventId": "event-45bbe2a16646a0642d3aac4b",
+      "occurrenceId": "occ-45bbe2a16646a0642d3aac4b"
+    },
+    {
+      "heading": "Gravity Linux 推出 M4 Mac 测试版，GPU 驱动支持 Vulkan 1.4",
+      "itemId": "2026-12-14-gravity-linux-m4",
+      "eventId": "event-95b9ed9ccbdba6bc6f8ab48d",
+      "occurrenceId": "occ-95b9ed9ccbdba6bc6f8ab48d"
+    },
+    {
+      "heading": "ACE Music 新增按转录谱生成翻唱的功能",
+      "itemId": "2026-12-14-ace-music-score-cover",
+      "eventId": "event-671175194b5950635632219a",
+      "occurrenceId": "occ-671175194b5950635632219a"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-14-ace-music-score-cover.json": "7f828bd0df55c14678ecbc9f9a50aa5983b748094ec9632047d5a472194009da",
+    "2026-12-14-astra-animation-build.json": "025681e1d5a0029579e1a6884a7f2f1dd54effa004f63a5481a461afb0587e22",
+    "2026-12-14-atec-final-results.json": "2af27c1b28195e794823b4e834fb41eed6730842f8dbb57821b472403767d48c",
+    "2026-12-14-c4ads-megaspeed-interview.json": "1aed48ff86d3c87d5be52632fa6b07015cb7346b9de11de48e18137e1d8ccfeb",
+    "2026-12-14-gravity-linux-m4.json": "8f2106fe2ed7d7d1f98eabb6afc85a5c6aaad2b548cb039953747f0b204dbb61",
+    "2026-12-14-huawei-custom-hbm.json": "9b0a3abbad6f0e7ad8190f1131c81972202c53dbdb928857c23b8b838b3017d5",
+    "2026-12-14-magnitude-streamed-moe.json": "776c43b2e1f09d467715e66405505cf27e172ab29a3870f55cdaaf16c8dcac41",
+    "2026-12-14-oxil-ple-offload.json": "c6a4e004f1a7357644d221806758180cfa5683b8a170a0f4e6b6b72e6b5c0110",
+    "2026-12-14-sensetime-mixed-inference.json": "9186c864dc601ff3022087decdbb17dd605ba0dabf061361fb3c89af3aa44e23"
+  },
+  "evidenceHashes": {
+    "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa.json": "f3c16d0865d2b3892959219450752ce3332cdc13d835e6f140ceb7fb5c8e27a6",
+    "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a.json": "d270504ed840d8114c3f699e62ed87fcf0a8be2815629b8cc0ec4e8c0dc31dc9",
+    "32865b991705eecc16d9c734aa8e1967c18ff1af6dbd275e0a90feeb761d9af8.json": "866b131ef002cad2b98918ec47e72e7d80fe7fb54cef0c81ed65a21f03d8d9fb",
+    "564b2427c84eb2fadf6627cac93a66f5f9c3d983ca5af6be8b5b7d6bae204ba3.json": "b025ecf26afad100d89a93d6b9d4b8e55fe44f9cf5ab4608b88d633e8cae1a44",
+    "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd.json": "22ca35dcb2e062043723d8325353d44974f45d0457f1b95cecd125f5a9ed9adf",
+    "876021b0d15590a97966ef5dd4bff68bd5caf4e68eb07399830051425dd8a48c.json": "c10a5d50fbb1f5027c58b6e09cde299a6200aba1547df74115245c0d5a183880",
+    "d6371bec2a0da7b9a7f9cea6e120449889fb0e3065ad4e55ae8227fdaa546af4.json": "6694d3a4a41881011ece6e77d64a5de167b9d76ab7d10012b42c59402c1520af",
+    "eb9f6bb2f5305963f9413a7ec2e06abdd3975a4ab7317307802ab892b2f1a310.json": "17d4ae20a4b870ccd7208449eb56c21296f8b460b016e41bda82d7093535f9df",
+    "f3e31aac174101365ee294858146936481899536b9f5c1aae3dd24786fcc855d.json": "212b58b332d1d2d0adfc545dd5dd6df4ac21e96afa84081aab06aa948d1b960c",
+    "f3f403f9a456702871f84b3387126033bfd13de1e5cf42bb67fa51f52a82068f.json": "ac2ebb897193542f85e4fe9fe77d8e665857fa3f546dc6e28adeff71628c198b"
+  },
+  "eventsHashes": {
+    "event-2e8831aa3a55bb2c2809e24f.json": "81fc8be60c3749521537dbfbbc8c71906a6a96b264485d919521cb3b29ea8444",
+    "event-45bbe2a16646a0642d3aac4b.json": "2e48df8fac35eacaff24db0e7deec61230843ed8d03e4dd9ef20add0b14a716d",
+    "event-671175194b5950635632219a.json": "090433b7ef536b554cedd1bd1f7012e97b0295e520b43650aea3cc758e628f23",
+    "event-95b9ed9ccbdba6bc6f8ab48d.json": "537eb89cb7f72bb9680416df51103fb6b510ca06d0241617a4cd21192d4ba9e4",
+    "event-c5fc078e24678b11dc27cf7b.json": "8e8d10376d6e3c286fb5e118656ba39ae19277e65aeed673de425bc7f44ae978",
+    "event-c964e47becde33270bbe96f2.json": "23aef09f7d001e6fa8c64a4ae3367a351dc8411e990adb90a8c0a85aa2c6c8c3",
+    "event-cde3847a00a1ee6a1909e50c.json": "d02e5f6915ffdabaf8236614f6c5382f16821c2dcc5bf689738d6af37bbfcbaa",
+    "event-e001b9f051247a08753154b9.json": "2f8ea92b18eece679a1cf5196793ca1914eb3eb59f7e6c7b2c7d4fdc2bb6b23c",
+    "event-f4a554d1b14b2fa41cc4c480.json": "95250196357668f8370b4e83ef42a0c842dc6652d06b0c68b6e07b92d570d29e"
+  }
+}

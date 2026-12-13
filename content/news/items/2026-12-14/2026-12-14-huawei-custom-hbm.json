@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-huawei-custom-hbm",
+  "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+  "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-13T13:05:00Z",
+  "fetchedAt": "2026-12-13T13:16:34.013Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "据 ISSCC 2027 预告解析",
+    "object": "华为 64 通道、4096 位定制 HBM 与五层晶圆混合键合设计",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+    "originalUrl": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+    "originalPublishedAt": "2026-12-13T13:05:00Z",
+    "checkedAt": "2026-12-13T23:38:05.813Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+      "quote": "Huawei has developed a custom HBM device that features a 4,096-bit interface, integrated memory controllers, and a five-layer structure that relies on wafer-on-wafer hybrid bonds."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+      "quote": "Huawei plans to present its paper titled 'A 64-Channel 4096-DQ Custom HBM with Memory Controllers and 5-Layer Wafer-on-Wafer Hybrid Bonding' at the International Solid-State Circuits Conference (ISSCC) 2027 in February. Unfortunately, the advance program of the conference does not disclose the capacity, data transfer rates, bandwidth, power consumption, or process technologies used to produce the device."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+      "quote": "One of the key challenges that Chinese DRAM makers face with industry-standard HBM is the need to achieve high data transfer rates per pin without using advanced process technologies that are in the possession of leading DRAM and logic makers. By using a 4,096-bit I/O with its custom HBM, Huawei could achieve the same peak bandwidth as HBM4 with two times lower data transfer rate (e.g., HBM4 needs 8 GT/s to achieve 2 TB/s, while Huawei’s solution needs 4 GT/s)."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+      "quote": "Of course, a wider memory interface requires considerably more physical connections between dies, which is where wafer-on-wafer hybrid bonds come into play. Hybrid bonds enable much higher interconnect densities than conventional microbumps and therefore make extremely wide interfaces more practical. However, wafer-on-wafer integration requires sufficiently high yields of individual dies as defective dies on any of the five wafers could render an entire memory stack unusable."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "7a6c56f58bb40298c851540ee0439a9b780dce976683e39968f37c23bb4588bd",
+      "quote": ". Whether the custom HBM device that Huawei plans to detail at ISSCC 2027 has anything to do with either of these technologies remains unclear. Also, while the ISSCC paper suggests that Huawei has functional silicon, the commercial prospects of the device remain unknown at this point."
+    }
+  ],
+  "displayTitle": "华为定制 HBM 设计曝光：64 通道、4096 位接口，采用五层混合键合",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "华为",
+    "HBM4",
+    "ISSCC 2027"
+  ],
+  "score": 0.82,
+  "summary": "Tom’s Hardware 据 ISSCC 2027 预告报道，华为拟介绍一款集成存储控制器的定制 HBM，采用 64 通道、4096 位接口与五层晶圆对晶圆混合键合。预告没有给出实测带宽、功耗或容量。",
+  "investorNote": "更宽的接口缓解单线速率压力，商业可行性仍要看键合良率和每个合格堆栈的成本。",
+  "narrative": "据 Tom’s Hardware 对 ISSCC 2027 预告的解读，华为计划展示一款 64 通道、4096 位接口的定制 HBM，集成存储控制器，采用五层晶圆对晶圆混合键合。接口宽度是 HBM4 的两倍，达到相同理论带宽所需的单线速率可以减半。代价是更密的连接和更严格的良率要求。预告没列实际带宽、功耗及容量，还不能据此判断量产成本。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这次披露的是华为定制 HBM 的互连架构，与三星此前预告的 NAND 论文产品和技术均不同。"
+  },
+  "eventId": "event-2e8831aa3a55bb2c2809e24f",
+  "occurrenceId": "occ-2e8831aa3a55bb2c2809e24f",
+  "clusterId": "event-2e8831aa3a55bb2c2809e24f",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-gravity-linux-m4",
+  "title": "Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update",
+  "url": "https://gravitylinux.org/blog/m4-release/",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-13T00:00:00Z",
+  "fetchedAt": "2026-12-13T20:23:39.171Z",
+  "fact": {
+    "subject": "Gravity Linux",
+    "action": "推出 M4 系列 Mac 和 MacBook Neo 的 Alpha 版",
+    "object": "GPU 驱动支持 Vulkan 1.4 与 D3D12，部分机型需开发者模式",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Gravity Linux",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa",
+    "originalUrl": "https://gravitylinux.org/blog/m4-release/",
+    "originalPublishedAt": "2026-12-13T00:00:00Z",
+    "checkedAt": "2026-12-13T23:38:06.094Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa",
+      "quote": "We are proud to announce the Alpha release of Gravity Linux for all M4 Class Macs and the MacBook Neo. There are some limitations (listed below). Notably, all devices not tested by a member of our core team are temporarily gated behind a togglable Developer Mode flag in our installer. That said, on the devices we do own, all major features, including display out and Thunderbolt, work and have been tested."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa",
+      "quote": "This is the result of extensive work, notably, adding support for Vulkan 1.4 and D3D12 to our GPU driver. In our testing, we found that most modern AAA games run with more than acceptable speeds. For example, Elden Ring consistently runs around 40-45fps at 1080p on the M4 Mac mini."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa",
+      "quote": "Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices). HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate this problem."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "042b299c3cede5fcc485fec7b7eeae5ed6f630550f81219880c620b098c4dffa",
+      "quote": "All M5 RE work is done including the GPU driver with full Vulkan 1.4 support with raytracing and mesh shading. However, our release is currently blocked on lack of hardware. No member of our team owns a laptop with a M5 Pro or Max, and thus we cannot reasonably support these machines. We do not feel comfortable shipping a release with no hardware testing. An alpha release for the 13in M5 Macbook Air should come once macOS 27.3 releases, possibly in under a week. We"
+    }
+  ],
+  "displayTitle": "Gravity Linux 推出 M4 Mac 测试版，GPU 驱动支持 Vulkan 1.4",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "Gravity Linux",
+    "Apple M4",
+    "Vulkan 1.4"
+  ],
+  "score": 0.68,
+  "summary": "Gravity Linux 面向 M4 系列 Mac 和 MacBook Neo 推出 Alpha 版，GPU 驱动加入 Vulkan 1.4 和 D3D12 支持。未经核心团队实机测试的设备须开启开发者模式。",
+  "investorNote": "评估新平台的驱动成熟度，关键是逐机型测试覆盖，不能只对照图形接口版本。",
+  "narrative": "Gravity Linux 的 M4 系列 Mac 测试版带来了 Vulkan 1.4 和 D3D12 支持。安装器把核心团队未亲测的机型放在开发者模式下，部分雷雳功能也只在基础款 M4 上可用。图形接口版本相同，外设兼容性仍有区别。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "M4 系列的 Linux GPU 驱动及系统测试版首次记入，未把 M5 开发进度写成正式交付。"
+  },
+  "eventId": "event-95b9ed9ccbdba6bc6f8ab48d",
+  "occurrenceId": "occ-95b9ed9ccbdba6bc6f8ab48d",
+  "clusterId": "event-95b9ed9ccbdba6bc6f8ab48d",
+  "duplicateOf": null,
+  "relatedItems": []
+}

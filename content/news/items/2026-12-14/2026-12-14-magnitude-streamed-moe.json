@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-14-magnitude-streamed-moe",
+  "title": "@magnitudedev/cli@0.3.29",
+  "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.29",
+  "source": "web-search",
+  "sourceTier": 3,
+  "publishedAt": "2026-12-13T05:25:08Z",
+  "fetchedAt": "2026-12-13T23:38:05.991Z",
+  "fact": {
+    "subject": "Magnitude",
+    "action": "发布 CLI 0.3.29",
+    "object": "修复 12 GB 独显流式 MoE 解码时的 CPU 等待与 GPU 空转",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Magnitude",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "eb9f6bb2f5305963f9413a7ec2e06abdd3975a4ab7317307802ab892b2f1a310",
+    "originalUrl": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.29",
+    "originalPublishedAt": "2026-12-13T05:25:08Z",
+    "checkedAt": "2026-12-13T23:38:05.991Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "eb9f6bb2f5305963f9413a7ec2e06abdd3975a4ab7317307802ab892b2f1a310",
+      "quote": "@magnitudedev/cli@0.3.29"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "eb9f6bb2f5305963f9413a7ec2e06abdd3975a4ab7317307802ab892b2f1a310",
+      "quote": "! - Fix severe streamed MoE decode throughput degradation and GPU idle/spin stalls on 12 GB discrete GPUs (such as Ada sm_89 RTX 4070 SUPER + 32 GB RAM running Qwen4-35B-A3B NVFP4 , #382 ):"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "eb9f6bb2f5305963f9413a7ec2e06abdd3975a4ab7317307802ab892b2f1a310",
+      "quote": "Eliminate ~17 ms/step of host CPU stall in ExecutorDomain::value_cache() and StreamedLayers::step_seconds() : add a closed-form PeriodKind::NoFile fast path in magnitude-cost-model for zero-file-miss holdings and short-circuit value_cache() marginal pricing when no evictable device or host victim cache exists."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "eb9f6bb2f5305963f9413a7ec2e06abdd3975a4ab7317307802ab892b2f1a310",
+      "quote": "Eliminate per-layer CPU-GPU serialization stalls and 500 µs sleep bubbles in DecodeReactor::prepare_flight() : track per-flight"
+    },
+    {
+      "kind": "background",
+      "snapshotId": "32865b991705eecc16d9c734aa8e1967c18ff1af6dbd275e0a90feeb761d9af8",
+      "quote": "它将模型权重分成不同层级： GPU 显存存放共享层和最常用的专家；系统内存保存下一层需要频繁调用的专家；暂时不需要的权重则留在 NVMe SSD 中。"
+    }
+  ],
+  "displayTitle": "Magnitude 修复 12 GB 独显运行 MoE 模型时的解码停顿",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Magnitude",
+    "Qwen4-35B-A3B",
+    "RTX 4070 SUPER"
+  ],
+  "score": 0.711,
+  "summary": "Magnitude CLI 0.3.29 修复了流式 MoE 解码时的等待问题。项目以 RTX 4070 SUPER、32 GB 系统内存和 Qwen4-35B-A3B NVFP4 为例，列出了 CPU 缓存计算与逐层同步两处开销。",
+  "investorNote": "排查端侧速度时先拆开主机等待、数据搬运和 GPU 计算时间，避免将软件空转误判为硬件不足。",
+  "narrative": "Magnitude CLI 0.3.29 修复了 12 GB 独显流式运行 MoE 模型时的停顿。项目列出的 RTX 4070 SUPER 案例里，CPU 光是为缓存做计算，每步就有约 17 毫秒等待。把这部分时间单独列出来，才能判断推理到底慢在存储、计算，还是调度软件本身。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "版本记录修复具体的主机等待和同步问题，不把公众号介绍的项目旧跑分算作当天发布。"
+  },
+  "eventId": "event-c5fc078e24678b11dc27cf7b",
+  "occurrenceId": "occ-c5fc078e24678b11dc27cf7b",
+  "clusterId": "event-c5fc078e24678b11dc27cf7b",
+  "duplicateOf": null,
+  "relatedItems": []
+}

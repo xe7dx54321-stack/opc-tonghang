@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c964e47becde33270bbe96f2",
+  "title": "OpenAI 发布 GPT-6.3 Astra，音视频理解与长任务模式同步升级",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-c964e47becde33270bbe96f2",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "推出",
+        "object": "GPT-6.3 Astra 和持久运行模式",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-gpt-63-astra",
+          "itemId": "2026-12-12-gpt-63-astra",
+          "editionDate": "2026-12-12",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-11T19:00:00+00:00",
+          "title": "OpenAI 发布 GPT-6.3 Astra，音视频理解与长任务模式同步升级"
+        }
+      ]
+    },
+    {
+      "id": "occ-1aaed2dfa8e0aa4e8ec90bb0",
+      "fact": {
+        "subject": "硅星人",
+        "action": "发布初步测试",
+        "object": "GPT-6.3 Astra",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-13",
+      "reports": [
+        {
+          "ref": "2026-12-13/2026-12-13-astra-independent-review",
+          "itemId": "2026-12-13-astra-independent-review",
+          "editionDate": "2026-12-13",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=1&sn=e81a668aefc1992f52b59c1ffbd46cb1",
+          "source": "wechat-silicon-star",
+          "owner": "硅星人",
+          "role": "observer",
+          "publishedAt": "2026-12-12T16:12:00+08:00",
+          "title": "GPT-6.3 Astra 获中文媒体初测，基准评估尚未跑完"
+        }
+      ]
+    },
+    {
+      "id": "occ-36089a39ecc0d0acfa6d5e9e",
+      "fact": {
+        "subject": "Simon Willison",
+        "action": "公开 GPT-6.3 Astra Ultra 动画实测及构建脚本",
+        "object": "静态图像、C++ 动画引擎和配音配乐工具的组合",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-astra-animation-build",
+          "itemId": "2026-12-14-astra-animation-build",
+          "editionDate": "2026-12-14",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "simon-willison",
+          "owner": "Simon Willison",
+          "role": "observer",
+          "publishedAt": "2026-12-13T22:16:51Z",
+          "title": "Simon Willison 公开 Astra 动画脚本，六张静态图做成半分钟短片"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

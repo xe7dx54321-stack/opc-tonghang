@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-2e8831aa3a55bb2c2809e24f",
+  "title": "华为定制 HBM 设计曝光：64 通道、4096 位接口，采用五层混合键合",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-2e8831aa3a55bb2c2809e24f",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "据 ISSCC 2027 预告解析",
+        "object": "华为 64 通道、4096 位定制 HBM 与五层晶圆混合键合设计",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-huawei-custom-hbm",
+          "itemId": "2026-12-14-huawei-custom-hbm",
+          "editionDate": "2026-12-14",
+          "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "observer",
+          "publishedAt": "2026-12-13T13:05:00Z",
+          "title": "华为定制 HBM 设计曝光：64 通道、4096 位接口，采用五层混合键合"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

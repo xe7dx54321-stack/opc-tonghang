@@ -1,0 +1,13 @@
+{
+  "snapshotId": "32865b991705eecc16d9c734aa8e1967c18ff1af6dbd275e0a90feeb761d9af8",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=2&sn=3cf8c21b75d590c01786a27da71f525a",
+  "publishedAt": "2026-12-13T12:00:00+08:00",
+  "publishedAtQuote": "2026-12-13 12:00",
+  "retrievedAt": "2026-12-13T23:38:06.025Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/8d97af31b0de9e48da74558af128a4673d78c9a3.xml",
+  "contentHash": "6eb8fd37c70ccc00d8a87adb4edaee1e38baab30f51af59e7e61edb261df419d",
+  "quotations": [
+    "它将模型权重分成不同层级： GPU 显存存放共享层和最常用的专家；系统内存保存下一层需要频繁调用的专家；暂时不需要的权重则留在 NVMe SSD 中。"
+  ]
+}

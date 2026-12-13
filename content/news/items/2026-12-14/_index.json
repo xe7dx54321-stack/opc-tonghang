@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "itemCount": 9,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-14-huawei-custom-hbm.json",
+    "2026-12-14-sensetime-mixed-inference.json",
+    "2026-12-14-atec-final-results.json",
+    "2026-12-14-astra-animation-build.json",
+    "2026-12-14-c4ads-megaspeed-interview.json",
+    "2026-12-14-magnitude-streamed-moe.json",
+    "2026-12-14-oxil-ple-offload.json",
+    "2026-12-14-gravity-linux-m4.json",
+    "2026-12-14-ace-music-score-cover.json"
+  ],
+  "representatives": [
+    "2026-12-14-huawei-custom-hbm",
+    "2026-12-14-sensetime-mixed-inference",
+    "2026-12-14-atec-final-results",
+    "2026-12-14-astra-animation-build",
+    "2026-12-14-c4ads-megaspeed-interview",
+    "2026-12-14-magnitude-streamed-moe",
+    "2026-12-14-oxil-ple-offload",
+    "2026-12-14-gravity-linux-m4",
+    "2026-12-14-ace-music-score-cover"
+  ]
+}

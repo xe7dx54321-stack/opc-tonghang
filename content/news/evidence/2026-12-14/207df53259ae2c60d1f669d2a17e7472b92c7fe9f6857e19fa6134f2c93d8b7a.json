@@ -1,0 +1,17 @@
+{
+  "snapshotId": "207df53259ae2c60d1f669d2a17e7472b92c7fe9f6857e19fa6134f2c93d8b7a",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "publishedAt": "2026-12-13T22:16:51Z",
+  "publishedAtQuote": "2026-12-13T22:16:51+00:00",
+  "retrievedAt": "2026-12-13T23:38:05.919Z",
+  "method": "agent-tool",
+  "contentHash": "bc859fdfe6fc98b552486b4b14aab586a92e6717fec1179d4f17f83fc47d7a47",
+  "quotations": [
+    "I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:",
+    "Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen",
+    "I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.",
+    "I had it provide me a zip file with all of the build scripts, which I’ve pushed to this GitHub repository . It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.",
+    "CMU’s Flite speech synthesis engine, driven by Python ctypes in speech.py . The musical score is composed using Python, with FluidSynth (again via ctypes ) and the TimGM6mb.sf2 sound font providing the instruments. The captions are rendered by this type.js Node script",
+    "from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature ."
+  ]
+}

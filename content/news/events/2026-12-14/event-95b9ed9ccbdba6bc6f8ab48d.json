@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-95b9ed9ccbdba6bc6f8ab48d",
+  "title": "Gravity Linux 推出 M4 Mac 测试版，GPU 驱动支持 Vulkan 1.4",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-95b9ed9ccbdba6bc6f8ab48d",
+      "fact": {
+        "subject": "Gravity Linux",
+        "action": "推出 M4 系列 Mac 和 MacBook Neo 的 Alpha 版",
+        "object": "GPU 驱动支持 Vulkan 1.4 与 D3D12，部分机型需开发者模式",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-gravity-linux-m4",
+          "itemId": "2026-12-14-gravity-linux-m4",
+          "editionDate": "2026-12-14",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "source": "hnrss-frontpage",
+          "owner": "Gravity Linux",
+          "role": "principal",
+          "publishedAt": "2026-12-13T00:00:00Z",
+          "title": "Gravity Linux 推出 M4 Mac 测试版，GPU 驱动支持 Vulkan 1.4"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}

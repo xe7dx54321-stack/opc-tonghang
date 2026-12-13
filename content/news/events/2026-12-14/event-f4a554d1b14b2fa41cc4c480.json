@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f4a554d1b14b2fa41cc4c480",
+  "title": "商汤披露临港混合推理方案：按上下文长度分配算力，预留解码备用卡",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-14",
+  "occurrences": [
+    {
+      "id": "occ-f4a554d1b14b2fa41cc4c480",
+      "fact": {
+        "subject": "量子位",
+        "action": "刊出商汤宣善明的大会技术分享",
+        "object": "临港异构推理集群的上下文分级、30P1D 配置和故障切换",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-sensetime-mixed-inference",
+          "itemId": "2026-12-14-sensetime-mixed-inference",
+          "editionDate": "2026-12-14",
+          "url": "https://www.qbitai.com/2026/12/516849.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-13T06:52:53Z",
+          "title": "商汤披露临港混合推理方案：按上下文长度分配算力，预留解码备用卡"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-14"
+}
