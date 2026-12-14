@@ -1,0 +1,14 @@
+{
+  "snapshotId": "5d1958785f928cbfdedd169ec2b414e6343b95d0c6469340523f18f839803211",
+  "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "publishedAt": "2026-12-14T17:00:00.000Z",
+  "publishedAtQuote": "2026-12-14T17:00:00+00:00",
+  "retrievedAt": "2026-12-14T23:37:17.815Z",
+  "method": "agent-tool",
+  "contentHash": "19a8e17ab9dfb968d8bf1cc5dba13c3c42ef8e1d0444f768173af274fba0103e",
+  "quotations": [
+    "Google is launching yet another AI agent, adding to its growing list of agentic products designed for consumers and enterprises . And this time it is trying to take on Instinct and Muse.",
+    "The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages. The feature, which brings users to one tab and conversation thread, is similar to what Instinct or OpenAI’s Dot offer.",
+    "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, with plans to make it available in more countries next year."
+  ]
+}

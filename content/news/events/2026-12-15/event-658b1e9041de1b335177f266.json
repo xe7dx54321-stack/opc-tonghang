@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-658b1e9041de1b335177f266",
+  "title": "Perplexity 披露新一轮估值 350 亿美元，英伟达参投",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-658b1e9041de1b335177f266",
+      "fact": {
+        "subject": "Perplexity",
+        "action": "由 CEO 披露新一轮融资估值和投资方",
+        "object": "英伟达参与的 350 亿美元估值融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-perplexity-funding",
+          "itemId": "2026-12-15-perplexity-funding",
+          "editionDate": "2026-12-15",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "relayer",
+          "publishedAt": "2026-12-14T20:41:52.000Z",
+          "title": "Perplexity 披露新一轮估值 350 亿美元，英伟达参投"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

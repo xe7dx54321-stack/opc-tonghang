@@ -1,0 +1,15 @@
+{
+  "snapshotId": "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae",
+  "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+  "publishedAt": "2026-12-14T22:00:00.000Z",
+  "publishedAtQuote": "2026-12-14T22:00:00+00:00",
+  "retrievedAt": "2026-12-14T23:37:17.869Z",
+  "method": "agent-tool",
+  "contentHash": "537f641679f8ecef31d34e474bb4bcf70c662d43fb27a3a290463a4cf05e1aa3",
+  "quotations": [
+    "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.",
+    "The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, Kodiak aims to close the gap with Aurora, Gatik, and other better-capitalized rivals in the autonomous trucking race.",
+    "After four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Houston.",
+    "Burnette, a veteran of Google’s pioneering self-driving team, said Kodiak and Ikea opted to start with overnight runs, though not because they are easier. Night driving, he explained, trades heavy daytime traffic for more active construction zones. The company wanted to master one operational profile at a time before expanding to 24/7 operations in 2027."
+  ]
+}

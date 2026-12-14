@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-953036bf65c51322f4e13ddf",
+  "title": "元材新界完成近亿元种子加轮融资，从复合材料切入工业研发",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-953036bf65c51322f4e13ddf",
+      "fact": {
+        "subject": "元材新界",
+        "action": "披露完成近亿元种子加轮融资",
+        "object": "跨尺度材料基础模型与产业试点",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-mataria-seed-plus",
+          "itemId": "2026-12-15-mataria-seed-plus",
+          "editionDate": "2026-12-15",
+          "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-14T04:35:00.000Z",
+          "title": "元材新界完成近亿元种子加轮融资，从复合材料切入工业研发"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

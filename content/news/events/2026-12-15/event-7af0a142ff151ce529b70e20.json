@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7af0a142ff151ce529b70e20",
+  "title": "台积电描绘 2029 年封装路线：单个 CoWoS 封装瞄准 24 组 HBM5E",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-7af0a142ff151ce529b70e20",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "披露台积电欧洲 OIP 研讨会的封装带宽预测",
+        "object": "2024 至 2029 年 CoWoS、3D DRAM 与 3D SRAM 路线图",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-tsmc-cowos-bandwidth",
+          "itemId": "2026-12-15-tsmc-cowos-bandwidth",
+          "editionDate": "2026-12-15",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "observer",
+          "publishedAt": "2026-12-14T15:37:18.000Z",
+          "title": "台积电描绘 2029 年封装路线：单个 CoWoS 封装瞄准 24 组 HBM5E"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

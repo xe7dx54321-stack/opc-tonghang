@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-gemini-agent-techcrunch",
+  "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "publishedAt": "2026-12-14T17:00:00.000Z",
+  "fact": {
+    "subject": "Google",
+    "action": "推出持续对话式助理",
+    "object": "Gemini Agent",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5d1958785f928cbfdedd169ec2b414e6343b95d0c6469340523f18f839803211",
+    "originalUrl": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "originalPublishedAt": "2026-12-14T17:00:00.000Z",
+    "checkedAt": "2026-12-14T23:37:17.815Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "Google is launching yet another AI agent, adding to its growing list of agentic products designed for consumers and enterprises . And this time it is trying to take on Instinct and Muse.",
+      "snapshotId": "5d1958785f928cbfdedd169ec2b414e6343b95d0c6469340523f18f839803211"
+    },
+    {
+      "kind": "fact",
+      "quote": "The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages. The feature, which brings users to one tab and conversation thread, is similar to what Instinct or OpenAI’s Dot offer.",
+      "snapshotId": "5d1958785f928cbfdedd169ec2b414e6343b95d0c6469340523f18f839803211"
+    },
+    {
+      "kind": "condition",
+      "quote": "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, with plans to make it available in more countries next year.",
+      "snapshotId": "5d1958785f928cbfdedd169ec2b414e6343b95d0c6469340523f18f839803211"
+    }
+  ],
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T17:14:31.250Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google",
+    "Gemini Agent",
+    "Gemini Live"
+  ],
+  "displayTitle": "Google 在四国免费推送 Gemini Agent，把待办留在同一段对话里",
+  "summary": "TechCrunch 报道，新版 Gemini Agent 在一个对话线程中延续上下文，首发覆盖四国的手机、网页和电脑端。",
+  "investorNote": "跨端连续的任务记录，比再增加一个单次问答窗口更容易形成重复使用。",
+  "narrative": "TechCrunch 报道，新版 Gemini Agent 在一个对话线程中延续上下文，首发覆盖四国的手机、网页和电脑端。跨端连续的任务记录，比再增加一个单次问答窗口更容易形成重复使用。",
+  "score": 0.935,
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-15/2026-12-15-gemini-agent",
+    "reason": "Google 宣布在美国、加拿大、澳大利亚和韩国推出采用持续对话的 Gemini Agent。"
+  },
+  "eventId": "event-95b57307b3a9597d3cd66cdf",
+  "occurrenceId": "occ-95b57307b3a9597d3cd66cdf",
+  "clusterId": "event-95b57307b3a9597d3cd66cdf",
+  "duplicateOf": "2026-12-15-gemini-agent"
+}

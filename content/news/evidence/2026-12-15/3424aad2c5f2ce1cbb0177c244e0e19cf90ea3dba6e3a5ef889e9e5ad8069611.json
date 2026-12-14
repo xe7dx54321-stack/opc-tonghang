@@ -1,0 +1,15 @@
+{
+  "snapshotId": "3424aad2c5f2ce1cbb0177c244e0e19cf90ea3dba6e3a5ef889e9e5ad8069611",
+  "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
+  "publishedAt": "2026-12-14T10:35:00.000Z",
+  "publishedAtQuote": "2026-12-14T10:35:00Z",
+  "retrievedAt": "2026-12-14T23:37:17.924Z",
+  "method": "agent-tool",
+  "contentHash": "adf636e0f98f42a405a3dd32bf7dc5c9250de29c60f8e60509256e94d1c9b4b9",
+  "quotations": [
+    "We could not believe our ears when a Solidigm VP told us in an interview that the company was actively working on penta-level cell (PLC) 3D NAND products and even shared some details about its vision on storage featuring 5 bits-per-cell (5bpc) NAND memory. Yet, here we are: Solidigm is set to disclose its PLC 3D NAND memory device at the International Solid-State Circuits Conference (ISSCC) next February. The device features an unprecedented 2.5 Tb capacity using just 240 layers and will be used for hyperscale SSDs to provide industry-leading storage density.",
+    "Solidigm's 2.5 Tb 3D NAND device relies on the company's proprietary floating-gate cell architecture to store five bits per cell. The chip has an estimated die size of around 83 mm² and provides a bit density of 31 Gb/mm², which is comparable to that of the latest 3D TLC NAND devices from other manufacturers that feature considerably more layers. Furthermore, Kioxia and SanDisk's 332-layer BiCS10 3D QLC NAND device boasts a bit density of 37.6 Gb/mm², but has a lower capacity of 2 Tb, which means that Solidigm's devices enable a +20% capacity per package and this is likely going to be the main selling point of these units. At a cost.",
+    "PLC NAND cells store 32 distinct threshold voltage states, twice as many as quad-level cell (QLC) NAND and four times as many as triple-level cell (TLC) NAND. Since these states must fit within a limited voltage window, the margins between them are considerably narrower. As a result, even relatively small changes in the amount of charge stored in a cell due to wear or charge leakage can cause data errors. Therefore, PLC NAND poses considerable challenges as far as endurance, data retention, and read and write latencies are concerned, making PLC NAND-based storage adequate for read-intensive applications and useless for write-intensive ones. Yet, a 240-layer structure can accommodate larger cells, which in turn enables Solidigm to store 32 voltage states and five bits per cell.",
+    "Of course, Solidigm has yet to disclose performance, endurance, and data retention characteristics of its 2.5 Tb PLC NAND device. However, given the company's focus on ultra-high-capacity SSDs for read-intensive hyperscale workloads, it does not necessarily need its PLC memory to match QLC NAND across all metrics. What it needs is a lower cost per terabyte at the SSD level with adequate performance and reliability."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-tsmc-cowos-bandwidth",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+  "publishedAt": "2026-12-14T15:37:18.000Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "披露台积电欧洲 OIP 研讨会的封装带宽预测",
+    "object": "2024 至 2029 年 CoWoS、3D DRAM 与 3D SRAM 路线图",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053",
+    "originalUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+    "originalPublishedAt": "2026-12-14T15:37:18.000Z",
+    "checkedAt": "2026-12-14T23:37:17.896Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "At its recent European OIP Ecosystem Workshop, TSMC revealed that it expects aggregate HBM bandwidth per system-in-package (SiP) to increase by 34 times between 2024 and 2029. Meanwhile, the company's 3D integration technologies promise to enable considerably more dramatic improvements: 115 times for 3D-stacked DRAM and a whopping 830 times for 3D-stacked SRAM.",
+      "snapshotId": "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053"
+    },
+    {
+      "kind": "fact",
+      "quote": "By 2029, TSMC expects to offer CoWoS interposers that exceed 14 reticle sizes (over 12,000 mm²) and can accommodate as many as 24 SoIC-based stacked compute units and 24 HBM5E stacks. To put these numbers into context, TSMC's reference high-end SiP from 2024 featured two compute units and eight HBM3 stacks on a 3.3-reticle-sized interposer. Yet, a threefold increase in the number of HBM stacks accounts for only a fraction of the projected 34-fold increase in aggregate memory bandwidth.",
+      "snapshotId": "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053"
+    },
+    {
+      "kind": "condition",
+      "quote": "However, even a 34-fold increase in aggregate HBM bandwidth may not be enough for upcoming bandwidth-hungry AI workloads. To further increase memory bandwidth and reduce the amount of energy required to transfer data between memory and compute units, TSMC intends to use its 3D integration technologies to place memory dies directly on top of logic dies. According to the company, 3D DRAM and 3D SRAM technologies could enable bandwidth improvements of 115 times and 830 times, respectively, by 2029 compared to 2024.",
+      "snapshotId": "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053"
+    },
+    {
+      "kind": "condition",
+      "quote": "\"The immediate gain is that AI memory bandwidth will scale,\" Chang said. \"[…] It is not only [enabled] by CoWoS, but also by the progress of memory, the memory base die, as I mentioned, with advanced technologies, and, last but not least, the CoWoS size. In five years, HBM bandwidth at the CoWoS level will increase 34x, and 3D DRAM and SRAM will reach 115x and 830x compared to where we were in 2024.\"",
+      "snapshotId": "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053"
+    }
+  ],
+  "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T15:43:08.472Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "TSMC",
+    "CoWoS",
+    "HBM5E"
+  ],
+  "displayTitle": "台积电描绘 2029 年封装路线：单个 CoWoS 封装瞄准 24 组 HBM5E",
+  "summary": "据 Tom’s Hardware 对台积电欧洲 OIP 研讨会的报道，台积电预计到 2029 年，单封装 HBM 总带宽可达 2024 年的 34 倍。830 倍对应另一条堆叠 SRAM 路线。",
+  "investorNote": "两条路线的存储容量和用途有别，封装带宽预测也不能直接换算成模型吞吐。",
+  "narrative": "据 Tom’s Hardware 对台积电欧洲 OIP 研讨会的报道，台积电预计到 2029 年，单封装 HBM 总带宽可达 2024 年的 34 倍。830 倍对应另一条堆叠 SRAM 路线。两条路线的存储容量和用途有别，封装带宽预测也不能直接换算成模型吞吐。",
+  "score": 0.777,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新增报道给出 CoWoS 封装尺寸和不同存储路线的比较基准，非亚利桑那建厂或华为 HBM 设计的后续。"
+  },
+  "eventId": "event-7af0a142ff151ce529b70e20",
+  "occurrenceId": "occ-7af0a142ff151ce529b70e20",
+  "clusterId": "event-7af0a142ff151ce529b70e20",
+  "duplicateOf": null,
+  "relatedItems": []
+}

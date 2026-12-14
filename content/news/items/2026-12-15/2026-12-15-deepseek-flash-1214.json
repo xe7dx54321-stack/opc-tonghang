@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-deepseek-flash-1214",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080703&idx=1&sn=5678453959baf6b3e93d3e929016a92e",
+  "publishedAt": "2026-12-14T12:52:00.000Z",
+  "fact": {
+    "subject": "DeepSeek",
+    "action": "更新网页端、App 和 API 并开放权重",
+    "object": "DeepSeek-V4.1-Flash-1214",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "机器之心",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080703&idx=1&sn=5678453959baf6b3e93d3e929016a92e",
+    "originalPublishedAt": "2026-12-14T20:52:00+08:00",
+    "checkedAt": "2026-12-14T23:37:17.648Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "官方表示，新模型通过英伟达GPU与昇腾950DT联合训练，目前已上线DeepSeek Web端、App端和API平台。",
+      "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a"
+    },
+    {
+      "kind": "fact",
+      "quote": "此次更新不仅带来了Agent能力提升，模型权重也同步开放，开发者可以通过Hugging Face和ModelScope获取。",
+      "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a"
+    },
+    {
+      "kind": "fact",
+      "quote": "新版本重点增强了长程任务执行、并行工具调用、电脑自主操作（Computer Use）和复杂项目构建能力。",
+      "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a"
+    },
+    {
+      "kind": "fact",
+      "quote": "DeepSeek表示，与1017版本相比，新模型在完成任务时的总输出长度基本相当，但工具调用的往返次数和等待时间显著减少，端到端任务耗时也随之缩短。",
+      "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a"
+    },
+    {
+      "kind": "condition",
+      "quote": "API调用方式和价格保持不变，开发者仍然使用 deepseek-flash 即可调用最新模型。",
+      "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a"
+    }
+  ],
+  "title": "刚刚，DeepSeek更新V4.1-Flash-1214",
+  "source": "wechat-jiqizhixin",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T20:47:04.681Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "DeepSeek",
+    "NVIDIA",
+    "昇腾950DT"
+  ],
+  "displayTitle": "DeepSeek 更新 V4.1-Flash：并行调用工具，API 价格不变",
+  "summary": "DeepSeek 已把网页、App 和 API 切换到 V4.1-Flash-1214，沿用 deepseek-flash。团队称新版由英伟达 GPU 和昇腾 950DT 联合训练，输出长度与上版相近，但能同时发出多项工具请求。",
+  "investorNote": "用旧接口重跑一批真实任务，分别记录等待时间和失败重试，比单看每秒输出多少字更能说明这次更新值多少钱。",
+  "narrative": "DeepSeek 已把网页、App 和 API 切换到 V4.1-Flash-1214，沿用 deepseek-flash。团队称新版由英伟达 GPU 和昇腾 950DT 联合训练，输出长度与上版相近，但能同时发出多项工具请求。用旧接口重跑一批真实任务，分别记录等待时间和失败重试，比单看每秒输出多少字更能说明这次更新值多少钱。",
+  "score": 0.93,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "1214 是一次具体模型换版，近两周没有该版本的发布记录。"
+  },
+  "eventId": "event-800172da2c22029261bb67ad",
+  "occurrenceId": "occ-800172da2c22029261bb67ad",
+  "clusterId": "event-800172da2c22029261bb67ad",
+  "duplicateOf": null,
+  "relatedItems": []
+}

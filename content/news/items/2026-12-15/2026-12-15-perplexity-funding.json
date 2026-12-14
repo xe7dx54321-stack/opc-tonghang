@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-perplexity-funding",
+  "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+  "publishedAt": "2026-12-14T20:41:52.000Z",
+  "fact": {
+    "subject": "Perplexity",
+    "action": "由 CEO 披露新一轮融资估值和投资方",
+    "object": "英伟达参与的 350 亿美元估值融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d1a509e2c004ae7d695e2153dbffb4409062efaf26415a963ef2a8f5ffc8712f",
+    "originalUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "originalPublishedAt": "2026-12-14T20:41:52.000Z",
+    "checkedAt": "2026-12-14T23:37:18.032Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round.",
+      "snapshotId": "d1a509e2c004ae7d695e2153dbffb4409062efaf26415a963ef2a8f5ffc8712f"
+    },
+    {
+      "kind": "condition",
+      "quote": "It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift towards FDE-driven Enterprise work.",
+      "snapshotId": "d1a509e2c004ae7d695e2153dbffb4409062efaf26415a963ef2a8f5ffc8712f"
+    },
+    {
+      "kind": "condition",
+      "quote": "“Enterprise is 48% of revenue, including 52 of F100,” Srinivas wrote in the post. “We’ve processed 1+ quadrillion tokens [year-to-date], 74% are agent tasks in Computer or Teammates.”",
+      "snapshotId": "d1a509e2c004ae7d695e2153dbffb4409062efaf26415a963ef2a8f5ffc8712f"
+    }
+  ],
+  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T20:46:59.048Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Perplexity",
+    "NVIDIA",
+    "Aravind Srinivas"
+  ],
+  "displayTitle": "Perplexity 披露新一轮估值 350 亿美元，英伟达参投",
+  "summary": "据 TechCrunch 报道，Perplexity CEO 称公司近期已完成新一轮融资，未披露金额。按他的口径，企业业务占收入的 48%。",
+  "investorNote": "估值给不出现金能用多久的答案，企业收入中有多少依赖工程师驻场，也会影响这笔业务的毛利。",
+  "narrative": "据 TechCrunch 报道，Perplexity CEO 称公司近期已完成新一轮融资，未披露金额。按他的口径，企业业务占收入的 48%。估值给不出现金能用多久的答案，企业收入中有多少依赖工程师驻场，也会影响这笔业务的毛利。",
+  "score": 0.78,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是 CEO 新披露的融资估值，与十二月初的账户事件无直接关系。"
+  },
+  "eventId": "event-658b1e9041de1b335177f266",
+  "occurrenceId": "occ-658b1e9041de1b335177f266",
+  "clusterId": "event-658b1e9041de1b335177f266",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6f30864d7b74caa722ef98a2",
+  "title": "Solidigm 将披露 240 层闪存设计，每个单元存 5 比特",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-6f30864d7b74caa722ef98a2",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "报道 Solidigm 预定在 ISSCC 介绍的器件",
+        "object": "240 层 2.5 Tb PLC 3D NAND",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-solidigm-plc",
+          "itemId": "2026-12-15-solidigm-plc",
+          "editionDate": "2026-12-15",
+          "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "observer",
+          "publishedAt": "2026-12-14T10:35:00.000Z",
+          "title": "Solidigm 将披露 240 层闪存设计，每个单元存 5 比特"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

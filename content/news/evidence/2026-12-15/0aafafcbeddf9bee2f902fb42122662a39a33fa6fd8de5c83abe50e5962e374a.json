@@ -1,0 +1,17 @@
+{
+  "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a",
+  "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+  "publishedAt": "2026-12-14T20:08:32.000Z",
+  "publishedAtQuote": "2026-12-14T20:08:32+00:00",
+  "retrievedAt": "2026-12-14T23:37:17.707Z",
+  "method": "agent-tool",
+  "contentHash": "4d711a7003dffd084c548a6a4e5eb52fd40388b2556bdeef21535a814883e57c",
+  "quotations": [
+    "OpenAI has introduced Skydive, an interface designed to let ChatGPT control a computer in real time using voice or text instructions. It recognizes what's on the screen, moves the pointer, clicks, types, and switches between apps. Users can watch each step, take over, or redirect it.",
+    "For complete workflows, the gain is smaller but still substantial. On OSWorld 2.1 , a benchmark for real-world tasks in desktop software, OpenAI says Skydive took about two minutes per task, down from 11, more than five times as fast. For humans, the company cites a reported average of 1.6 hours.",
+    "Skydive is available now in the ChatGPT desktop app for macOS , though users need to update the app. At launch, all Business Premium users worldwide have access, as do all Pro subscribers outside the European Economic Area, Switzerland, and the UK. OpenAI says support for Windows and for Pro users in those European regions should follow soon.",
+    "Everyone with access to Skydive gets the \"Default\" speed. Only ChatGPT Pro 500 also offers \"Fastest,\" which uses up the allowance more quickly. Skydive draws on the same allowance as ChatGPT and Codex, even when it's just listening. For users who devote their entire weekly allowance to Skydive, OpenAI lists these maximum usage times in its Help Center :",
+    "Pro 500 (Default): 25 hours per week",
+    "Pro 500 (Fastest): 2.7 hours per week"
+  ]
+}

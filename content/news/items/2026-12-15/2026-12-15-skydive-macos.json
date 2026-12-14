@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-skydive-macos",
+  "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+  "publishedAt": "2026-12-14T20:08:32.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "在 Mac 客户端推出实时电脑操作界面",
+    "object": "ChatGPT Skydive",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a",
+    "originalUrl": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "originalPublishedAt": "2026-12-14T20:08:32.000Z",
+    "checkedAt": "2026-12-14T23:37:17.707Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "OpenAI has introduced Skydive, an interface designed to let ChatGPT control a computer in real time using voice or text instructions. It recognizes what's on the screen, moves the pointer, clicks, types, and switches between apps. Users can watch each step, take over, or redirect it.",
+      "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a"
+    },
+    {
+      "kind": "fact",
+      "quote": "For complete workflows, the gain is smaller but still substantial. On OSWorld 2.1 , a benchmark for real-world tasks in desktop software, OpenAI says Skydive took about two minutes per task, down from 11, more than five times as fast. For humans, the company cites a reported average of 1.6 hours.",
+      "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a"
+    },
+    {
+      "kind": "condition",
+      "quote": "Skydive is available now in the ChatGPT desktop app for macOS , though users need to update the app. At launch, all Business Premium users worldwide have access, as do all Pro subscribers outside the European Economic Area, Switzerland, and the UK. OpenAI says support for Windows and for Pro users in those European regions should follow soon.",
+      "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a"
+    },
+    {
+      "kind": "condition",
+      "quote": "Everyone with access to Skydive gets the \"Default\" speed. Only ChatGPT Pro 500 also offers \"Fastest,\" which uses up the allowance more quickly. Skydive draws on the same allowance as ChatGPT and Codex, even when it's just listening. For users who devote their entire weekly allowance to Skydive, OpenAI lists these maximum usage times in its Help Center :",
+      "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a"
+    },
+    {
+      "kind": "condition",
+      "quote": "Pro 500 (Default): 25 hours per week",
+      "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a"
+    },
+    {
+      "kind": "condition",
+      "quote": "Pro 500 (Fastest): 2.7 hours per week",
+      "snapshotId": "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a"
+    }
+  ],
+  "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T20:16:41.390Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "ChatGPT",
+    "Skydive"
+  ],
+  "displayTitle": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑",
+  "summary": "Skydive 可按指令在应用间操作，首批面向全球 Business Premium 及欧洲经济区、英国和瑞士以外的 Pro 用户。按 OpenAI 估算，Pro 500 全部周额度用于它，默认档约 25 小时，最快档约 2.7 小时。",
+  "investorNote": "同一笔额度还要分给 ChatGPT 和 Codex，只有在缩短等待确实能多完成工作时，最快档才划算。",
+  "narrative": "Skydive 可按指令在应用间操作，首批面向全球 Business Premium 及欧洲经济区、英国和瑞士以外的 Pro 用户。按 OpenAI 估算，Pro 500 全部周额度用于它，默认档约 25 小时，最快档约 2.7 小时。同一笔额度还要分给 ChatGPT 和 Codex，只有在缩短等待确实能多完成工作时，最快档才划算。",
+  "score": 0.915,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是 macOS 的新实时操作界面，与此前 Dots 和 Astra 模型发布分开。"
+  },
+  "eventId": "event-4bad80ec33bfa275f5858668",
+  "occurrenceId": "occ-4bad80ec33bfa275f5858668",
+  "clusterId": "event-4bad80ec33bfa275f5858668",
+  "duplicateOf": null,
+  "relatedItems": []
+}

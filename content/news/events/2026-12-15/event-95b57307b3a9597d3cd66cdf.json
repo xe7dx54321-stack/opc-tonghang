@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-95b57307b3a9597d3cd66cdf",
+  "title": "Google 在四国免费推送 Gemini Agent，把待办留在同一段对话里",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-95b57307b3a9597d3cd66cdf",
+      "fact": {
+        "subject": "Google",
+        "action": "在四国开始免费推送主动助理",
+        "object": "Gemini Agent 标签页与 Gemini Live 更新",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-gemini-agent",
+          "itemId": "2026-12-15-gemini-agent",
+          "editionDate": "2026-12-15",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "source": "hnrss-newest",
+          "owner": "Google",
+          "role": "principal",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "title": "Google 在四国免费推送 Gemini Agent，把待办留在同一段对话里"
+        },
+        {
+          "ref": "2026-12-15/2026-12-15-gemini-agent-techcrunch",
+          "itemId": "2026-12-15-gemini-agent-techcrunch",
+          "editionDate": "2026-12-15",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "title": "Google 在四国免费推送 Gemini Agent，把待办留在同一段对话里"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

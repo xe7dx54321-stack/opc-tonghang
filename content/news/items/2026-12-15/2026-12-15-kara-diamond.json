@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-kara-diamond",
+  "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+  "publishedAt": "2026-12-14T17:00:00.000Z",
+  "fact": {
+    "subject": "Kara",
+    "action": "完成种子轮融资",
+    "object": "用于 AI 芯片的金刚石散热片及键合工艺",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20",
+    "originalUrl": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "originalPublishedAt": "2026-12-14T17:00:00.000Z",
+    "checkedAt": "2026-12-14T23:37:17.950Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "Y Combinator startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. The round was led by Initialized Capital, with backing from angels Paul Graham, Matt Bellamy, and Jason Miller.",
+      "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20"
+    },
+    {
+      "kind": "fact",
+      "quote": "Kara’s approach is simpler: Instead of rebuilding the whole data center, swap out the copper wrapped around the chip for diamond. When a tiny spot on the chip gets dangerously hot, thin pieces of diamond spread the heat out fast so normal air or liquid cooling can clear it away.",
+      "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20"
+    },
+    {
+      "kind": "fact",
+      "quote": "Growing the diamond is only half the battle. Because diamond and silicon expand at different rates, getting the two to stay attached is its own headache.",
+      "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20"
+    },
+    {
+      "kind": "fact",
+      "quote": "Even a tiny gap between them traps heat, so Kara is building both the diamond layers and the bonding process to seal them cleanly. The goal is to let chipmakers pack more power into tighter spaces without changing how the rest of the server stays cool.",
+      "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20"
+    },
+    {
+      "kind": "condition",
+      "quote": "For now, Kara is shipping samples (ranging from tiny, centimeter-wide plates to wafers several inches across) and has lined up pilot agreements and purchase orders.",
+      "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20"
+    },
+    {
+      "kind": "condition",
+      "quote": "With the new funding, Kara plans to expand its team and set up a U.S. facility where it can grow diamonds and attach them to chips in-house.",
+      "snapshotId": "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20"
+    }
+  ],
+  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T17:14:32.027Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "Kara",
+    "Initialized Capital"
+  ],
+  "displayTitle": "Kara 获 820 万美元种子融资，为 AI 芯片做金刚石散热片",
+  "summary": "据 TechCrunch 报道，Initialized Capital 领投 Kara 种子轮。公司已送样，计划在美国把金刚石生长和芯片键合放到同一处设施。",
+  "investorNote": "材料能迅速摊开热点，金刚石和硅受热时膨胀不同，客户验证还要看反复冷热循环后界面能否保持贴合。",
+  "narrative": "据 TechCrunch 报道，Initialized Capital 领投 Kara 种子轮。公司已送样，计划在美国把金刚石生长和芯片键合放到同一处设施。材料能迅速摊开热点，金刚石和硅受热时膨胀不同，客户验证还要看反复冷热循环后界面能否保持贴合。",
+  "score": 0.748,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本轮融资与金刚石样品进度在历史中无同次记录。"
+  },
+  "eventId": "event-077e4dfc696e0dd6ed41a292",
+  "occurrenceId": "occ-077e4dfc696e0dd6ed41a292",
+  "clusterId": "event-077e4dfc696e0dd6ed41a292",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-26b3643c69da327f2a4f",
+      "title": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑",
+      "summary": "OpenAI 在 ChatGPT 桌面端推出 Skydive，让用户通过语音指挥电脑操作。",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video"
+        },
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+        },
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "memberUrls": [
+        "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      ]
+    },
+    {
+      "id": "candidate-1b606af12032ffa9b790",
+      "title": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员",
+      "summary": "Kodiak 披露已在达拉斯与休斯敦之间为宜家每日承运货物，高速路段不配车内安全员。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways"
+        },
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
+        "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+      ]
+    },
+    {
+      "id": "candidate-b28f16a086e69559590c",
+      "title": "DeepSeek 更新 V4.1-Flash：并行调用工具，API 价格不变",
+      "summary": "DeepSeek 发布 V4.1-Flash-1214，为同一版模型加入并行工具调用和长程电脑操作能力。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "mp.weixin.qq.com",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651080703&sn=5678453959baf6b3e93d3e929016a92e"
+        },
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control"
+        }
+      ],
+      "memberUrls": [
+        "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651080703&sn=5678453959baf6b3e93d3e929016a92e",
+        "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control"
+      ]
+    }
+  ]
+}

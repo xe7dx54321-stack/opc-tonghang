@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-gemini-agent",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "publishedAt": "2026-12-14T17:00:00.000Z",
+  "fact": {
+    "subject": "Google",
+    "action": "在四国开始免费推送主动助理",
+    "object": "Gemini Agent 标签页与 Gemini Live 更新",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af",
+    "originalUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "originalPublishedAt": "2026-12-14T17:00:00.000Z",
+    "checkedAt": "2026-12-14T23:37:17.788Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "One ongoing thread that remembers where you left off: Instead of starting from scratch or switching modes as your day unfolds, quick questions, ongoing plans, and background errands now live together in one continuous conversation in the new \"Agent\" tab. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork behind the scenes.",
+      "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af"
+    },
+    {
+      "kind": "fact",
+      "quote": "Proactive help, only when it counts: Each morning, wake up to a tailored rundown right in your conversation, pulling together top priorities, schedule clashes, and key updates from your inbox and calendar. Throughout the day, Gemini stays quiet unless something is worth the nudge: flagging an unpaid invoice before a late fee hits, catching a double-booking, surfacing an urgent email that needs a reply, or spotting an unfinished to-do like a rental car you still need for an upcoming hotel stay. Want Gemini to focus on different updates? Tell it in plain language, and it adjusts.",
+      "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af"
+    },
+    {
+      "kind": "fact",
+      "quote": "Progress that continues after you hang up: Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off, notifying you when your Doc, Sheet, draft email, or research is ready to review.",
+      "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af"
+    },
+    {
+      "kind": "condition",
+      "quote": "Everything is backed by the privacy and security safeguards you expect from Google. You can check live progress anytime in Activity, jump in to take over the screen yourself, and confirm important actions like sending messages or completing purchases with a quick voice or 1-tap approval. Background web work runs inside dedicated, hardware-isolated virtual machines powered by Google Cloud's Agent Compute Engine , and our updated privacy controls give you clear, independent control over your history and connected apps.",
+      "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af"
+    },
+    {
+      "kind": "condition",
+      "quote": "The new Gemini agent: Rolling out today and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, expanding to more countries early next year. Open the Gemini app and select the new \"Agent\" tab from the left menu (or tap the prompt on your home screen) to jump in.",
+      "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af"
+    },
+    {
+      "kind": "condition",
+      "quote": "Upgraded Gemini Live on mobile: Rolling out globally today at no cost on Android and iOS across 70+ languages where Gemini Live is available. Tap the Live icon in the Gemini app to start talking, sharing your camera or screen, and handing off errands hands-free.",
+      "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af"
+    }
+  ],
+  "title": "Meet the new Gemini agent, built to stay steps ahead",
+  "source": "hnrss-newest",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T17:14:36.020Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google",
+    "Gemini Agent",
+    "Gemini Live"
+  ],
+  "displayTitle": "Google 在四国免费推送 Gemini Agent，把待办留在同一段对话里",
+  "summary": "Google 向美国、加拿大、澳大利亚和韩国的符合条件用户逐步开放 Agent 标签页。它能根据邮件和日历提示冲突、在后台处理事务，发送消息或完成购买等关键动作需用户确认。",
+  "investorNote": "提醒能否直接接上原任务、又不反复打扰用户，决定这个入口能否成为每天打开的收件箱。",
+  "narrative": "Google 向美国、加拿大、澳大利亚和韩国的符合条件用户逐步开放 Agent 标签页。它能根据邮件和日历提示冲突、在后台处理事务，发送消息或完成购买等关键动作需用户确认。提醒能否直接接上原任务、又不反复打扰用户，决定这个入口能否成为每天打开的收件箱。",
+  "score": 0.965,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "此次是消费应用内的持续对话和主动提醒，并非此前语音转写模型或开发者接口更新。"
+  },
+  "eventId": "event-95b57307b3a9597d3cd66cdf",
+  "occurrenceId": "occ-95b57307b3a9597d3cd66cdf",
+  "clusterId": "event-95b57307b3a9597d3cd66cdf",
+  "duplicateOf": null,
+  "relatedItems": []
+}

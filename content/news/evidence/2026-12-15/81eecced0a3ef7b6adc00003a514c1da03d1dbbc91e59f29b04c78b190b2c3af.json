@@ -1,0 +1,17 @@
+{
+  "snapshotId": "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "publishedAt": "2026-12-14T17:00:00.000Z",
+  "publishedAtQuote": "2026-12-14T17:00:00+00:00",
+  "retrievedAt": "2026-12-14T23:37:17.788Z",
+  "method": "agent-tool",
+  "contentHash": "781b9a334eb233dae2458743e11df808fb87b3915bfd98dbdc6679ca57f8e24b",
+  "quotations": [
+    "One ongoing thread that remembers where you left off: Instead of starting from scratch or switching modes as your day unfolds, quick questions, ongoing plans, and background errands now live together in one continuous conversation in the new \"Agent\" tab. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork behind the scenes.",
+    "Proactive help, only when it counts: Each morning, wake up to a tailored rundown right in your conversation, pulling together top priorities, schedule clashes, and key updates from your inbox and calendar. Throughout the day, Gemini stays quiet unless something is worth the nudge: flagging an unpaid invoice before a late fee hits, catching a double-booking, surfacing an urgent email that needs a reply, or spotting an unfinished to-do like a rental car you still need for an upcoming hotel stay. Want Gemini to focus on different updates? Tell it in plain language, and it adjusts.",
+    "Progress that continues after you hang up: Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off, notifying you when your Doc, Sheet, draft email, or research is ready to review.",
+    "Everything is backed by the privacy and security safeguards you expect from Google. You can check live progress anytime in Activity, jump in to take over the screen yourself, and confirm important actions like sending messages or completing purchases with a quick voice or 1-tap approval. Background web work runs inside dedicated, hardware-isolated virtual machines powered by Google Cloud's Agent Compute Engine , and our updated privacy controls give you clear, independent control over your history and connected apps.",
+    "The new Gemini agent: Rolling out today and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, expanding to more countries early next year. Open the Gemini app and select the new \"Agent\" tab from the left menu (or tap the prompt on your home screen) to jump in.",
+    "Upgraded Gemini Live on mobile: Rolling out globally today at no cost on Android and iOS across 70+ languages where Gemini Live is available. Tap the Live icon in the Gemini app to start talking, sharing your camera or screen, and handing off errands hands-free."
+  ]
+}

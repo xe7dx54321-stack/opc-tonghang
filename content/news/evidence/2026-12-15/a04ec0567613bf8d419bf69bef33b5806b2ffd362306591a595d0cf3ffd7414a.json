@@ -1,0 +1,14 @@
+{
+  "snapshotId": "a04ec0567613bf8d419bf69bef33b5806b2ffd362306591a595d0cf3ffd7414a",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "publishedAt": "2026-12-14T19:00:00.000Z",
+  "publishedAtQuote": "2026-12-14T19:00:00+00:00",
+  "retrievedAt": "2026-12-14T23:37:17.760Z",
+  "method": "agent-tool",
+  "contentHash": "588c13fef9dffdaa5e5abd7ed709d7fd07b207e0017ee9becb89d2ed3458dc2e",
+  "quotations": [
+    "In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.",
+    "Unlike ChatGPT’s previous computer-controlling feature , Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI says Skydive might circle where you need to click. You can watch Skydive while it uses apps and browsers on your computer, provide feedback or instructions, adjust the speed of its cursor, as well as turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well.",
+    "Though Skydive may be much faster than ChatGPT’s previous computer-controlling capabilities, OpenAI notes that it will still have to wait for apps and websites to respond, which may slow it down. OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users."
+  ]
+}

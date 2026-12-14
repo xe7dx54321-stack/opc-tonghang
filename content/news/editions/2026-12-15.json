@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-15",
+  "window": {
+    "start": 1797204600000,
+    "end": 1797291000000
+  },
+  "digestHash": "51493c64415f350db970e517857c9034dd5e56807133a09193af20454158ebb8",
+  "stories": [
+    {
+      "heading": "DeepSeek 更新 V4.1-Flash：并行调用工具，API 价格不变",
+      "itemId": "2026-12-15-deepseek-flash-1214",
+      "eventId": "event-800172da2c22029261bb67ad",
+      "occurrenceId": "occ-800172da2c22029261bb67ad"
+    },
+    {
+      "heading": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑",
+      "itemId": "2026-12-15-skydive-macos",
+      "eventId": "event-4bad80ec33bfa275f5858668",
+      "occurrenceId": "occ-4bad80ec33bfa275f5858668"
+    },
+    {
+      "heading": "Google 在四国免费推送 Gemini Agent，把待办留在同一段对话里",
+      "itemId": "2026-12-15-gemini-agent",
+      "eventId": "event-95b57307b3a9597d3cd66cdf",
+      "occurrenceId": "occ-95b57307b3a9597d3cd66cdf"
+    },
+    {
+      "heading": "Perplexity 披露新一轮估值 350 亿美元，英伟达参投",
+      "itemId": "2026-12-15-perplexity-funding",
+      "eventId": "event-658b1e9041de1b335177f266",
+      "occurrenceId": "occ-658b1e9041de1b335177f266"
+    },
+    {
+      "heading": "台积电描绘 2029 年封装路线：单个 CoWoS 封装瞄准 24 组 HBM5E",
+      "itemId": "2026-12-15-tsmc-cowos-bandwidth",
+      "eventId": "event-7af0a142ff151ce529b70e20",
+      "occurrenceId": "occ-7af0a142ff151ce529b70e20"
+    },
+    {
+      "heading": "Solidigm 将披露 240 层闪存设计，每个单元存 5 比特",
+      "itemId": "2026-12-15-solidigm-plc",
+      "eventId": "event-6f30864d7b74caa722ef98a2",
+      "occurrenceId": "occ-6f30864d7b74caa722ef98a2"
+    },
+    {
+      "heading": "Kara 获 820 万美元种子融资，为 AI 芯片做金刚石散热片",
+      "itemId": "2026-12-15-kara-diamond",
+      "eventId": "event-077e4dfc696e0dd6ed41a292",
+      "occurrenceId": "occ-077e4dfc696e0dd6ed41a292"
+    },
+    {
+      "heading": "光鉴科技发布 Nova，用头环和双腕环同步记录机器人训练示范",
+      "itemId": "2026-12-15-deptrum-nova",
+      "eventId": "event-d18a55874aa8f43bd6c5f744",
+      "occurrenceId": "occ-d18a55874aa8f43bd6c5f744"
+    },
+    {
+      "heading": "元材新界完成近亿元种子加轮融资，从复合材料切入工业研发",
+      "itemId": "2026-12-15-mataria-seed-plus",
+      "eventId": "event-953036bf65c51322f4e13ddf",
+      "occurrenceId": "occ-953036bf65c51322f4e13ddf"
+    },
+    {
+      "heading": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员",
+      "itemId": "2026-12-15-kodiak-ikea",
+      "eventId": "event-315907115c00ce44db498477",
+      "occurrenceId": "occ-315907115c00ce44db498477"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-15-deepseek-flash-1214.json": "46f2f946bd09a25e427a1839bbad74eae1150729bb12e389803e20d9adc3f555",
+    "2026-12-15-deepseek-flash-decoder.json": "20c67526e911c999959b72aa53781cbd6a80ec2dd470bc141f4cd2e9c285c8a5",
+    "2026-12-15-deptrum-nova.json": "a8af9e9204490442040a11982df6255109d3e71e9ce4d1cabc75d506c8d502b8",
+    "2026-12-15-gemini-agent-techcrunch.json": "df52806456aedcd2019a76d52b14a8021cc30ff585854fc8e85283ecbcfa21b9",
+    "2026-12-15-gemini-agent.json": "e7d2111834d9ad8c0f1c735a2a1568cecb135e2efdb0fa08ccc0dd35fab5bb3a",
+    "2026-12-15-kara-diamond.json": "e835b13594f3ee1de4bf4787d1641eace6b9243467fa1b3fdc24c9747f7b2174",
+    "2026-12-15-kodiak-ikea-verge.json": "29e23231f2a1dbd563761554dbbe35d64e80f8d7cda53e538530bda033f3c4f8",
+    "2026-12-15-kodiak-ikea.json": "7f78e47a95e2d37432471ad8ca8d111d7a8bfef4ef122cd1121a626c4def5ca6",
+    "2026-12-15-mataria-seed-plus.json": "76103c8f1ac3e4a1508f3d68e0482a18e18e66c67b8da5c79e10637fb11b3798",
+    "2026-12-15-perplexity-funding.json": "37165892df9b6972bb7b1f353e791812a8e0aad0b27aef245a2a9fcefcd35512",
+    "2026-12-15-skydive-macos.json": "78522213534f05da2fecf82131cd6e73dd45035be630e435d170c6673267d494",
+    "2026-12-15-skydive-techcrunch.json": "42be29b47e4fb808354ce9c592e22fc11e0d091cadbd04eb30cb36031748573e",
+    "2026-12-15-skydive-verge.json": "05fff2c96a6fa16e418ac05ca13e233e1db2954cda2e27acc1e1981a0138018b",
+    "2026-12-15-solidigm-plc.json": "3735c8361a0c86d9beac70509ff7c7c4a48acec2f00582323799056a554886fa",
+    "2026-12-15-tsmc-cowos-bandwidth.json": "2c7041b10dab6ae4455861243abdccf20cbdd95ab546f124870d08845d476e32"
+  },
+  "evidenceHashes": {
+    "036dfd40bb5cf2142b36883184d1f64ffc2af660e3168e278fbba14361520fe5.json": "0876ad83eba6a47ae3bc16118368cfba45a705fb986baa6503d964c187d998b9",
+    "0aafafcbeddf9bee2f902fb42122662a39a33fa6fd8de5c83abe50e5962e374a.json": "13b4596247196f700034d659b3ca372d13c992af144efdbd55eee55a9d230be3",
+    "3424aad2c5f2ce1cbb0177c244e0e19cf90ea3dba6e3a5ef889e9e5ad8069611.json": "8e39659cdb41db081d71821a2550fc684f7054a0043e883205cb05061437f580",
+    "5d1958785f928cbfdedd169ec2b414e6343b95d0c6469340523f18f839803211.json": "ac6f5ad16febe65cc1eb4059886d8b9f14d37d79bea612f0cdfc2a123cc88d96",
+    "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae.json": "b0fb2a73cb65279577ed9e6c0c1536a302ccab69c71f569e3107a1200227842b",
+    "81eecced0a3ef7b6adc00003a514c1da03d1dbbc91e59f29b04c78b190b2c3af.json": "bbd0a983f03ff4d777d0c7cc1c4c749c1746725ea1a535dffb8e836a919a513f",
+    "8c63e69ff8502a4678fc5f00b03d6cee668fddf55172fcbe742b92a94e29f17e.json": "008f5f3c19ccd398867b75824c99d97dcfe8d9697ff3e69d864e4c66e3786364",
+    "a04ec0567613bf8d419bf69bef33b5806b2ffd362306591a595d0cf3ffd7414a.json": "9bfc74a3b559068d30a6a001f719c21d6203ad9a0eb04822e89f694260daca32",
+    "a23de783ef92758ab3520ba53a437eb5a0e3e6e628291b0af14fc8b8e91d3370.json": "d2ed5867aa89bcf3b1abda8649be4b29ec2ae4c47a59d4ad980ce85ee2eeef0a",
+    "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1.json": "6688af1710b415026245f70c39478e1570939e167cda1cc1a896b96a5b1475d2",
+    "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a.json": "32fd79a6d42b2ce2e75872a5870668ca4b4c37f31e6867804bb845b4b96fa1be",
+    "cebbc550d2c1cd0abc4c980947249a58f68241cdb5cbc9409ffb27742a664c20.json": "c2bfb8a5ef6676995b61b3ab79c90e61d6eaf1d31be35c97dbb383bac25fcced",
+    "d1a509e2c004ae7d695e2153dbffb4409062efaf26415a963ef2a8f5ffc8712f.json": "17cd01933fb6068e18f780caa0b0515cc28feaae83370b8b2656c24c7bf53d90",
+    "de172b0c04be62b85983d3d796bab39a07bc43b8ce26302df3ad2f1ea57101d6.json": "e1d56eafed6d25d431b8d04cc9ae9f7a25c2d6c028b36abfc180aa23bdec835c",
+    "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053.json": "f5df23af8b6882e98565284f0f640bf4f88cc1fd9678b118ba657ab89042deee"
+  },
+  "eventsHashes": {
+    "event-077e4dfc696e0dd6ed41a292.json": "9d44e8cd2e79263b0559fdbf01b3fafde1365d9165ce03867682c47a74875e23",
+    "event-315907115c00ce44db498477.json": "80ed8b672e089a6ea582a6e19fc2ef2d6e255f867651013f129a3946713a3dfe",
+    "event-4bad80ec33bfa275f5858668.json": "48e996e8ae4ad154da1d154ce1924ed9a5e2058039fb3fe070a48b4d68330f2e",
+    "event-658b1e9041de1b335177f266.json": "f4e1fc7ba78773f1793e4c485075edef2fa53d8c7a830757cd77dd527e406edb",
+    "event-6f30864d7b74caa722ef98a2.json": "832668c945540cf5e6f9ff761f544bbd793bbe62543be651348f283bcfbef0df",
+    "event-7af0a142ff151ce529b70e20.json": "22690306c86c991159d7b5ebddb378300f75850d612074825150bc582bedd401",
+    "event-800172da2c22029261bb67ad.json": "b6154e23ef067427f3ebd077f7ec0460b7ca5183ad675116e3a7e5bed51b21a2",
+    "event-953036bf65c51322f4e13ddf.json": "c092bdc2b9b7733a87cdc57aeca249e34e4c6a61129893fd39897715dd71138a",
+    "event-95b57307b3a9597d3cd66cdf.json": "3486164efb86818728ffbfe113d2f28f24f51f374146d51dbcf1c6e381aeec93",
+    "event-d18a55874aa8f43bd6c5f744.json": "bc0618bb980541e063521c1c302e35c8f256d6eddc518563a0de33a2667de10d"
+  }
+}

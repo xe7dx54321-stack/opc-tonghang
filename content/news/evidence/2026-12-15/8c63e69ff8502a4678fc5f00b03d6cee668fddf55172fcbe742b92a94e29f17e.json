@@ -1,0 +1,15 @@
+{
+  "snapshotId": "8c63e69ff8502a4678fc5f00b03d6cee668fddf55172fcbe742b92a94e29f17e",
+  "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+  "publishedAt": "2026-12-14T16:07:19.000Z",
+  "publishedAtQuote": "2026-12-14T16:07:19+00:00",
+  "retrievedAt": "2026-12-14T23:37:17.680Z",
+  "method": "agent-tool",
+  "contentHash": "176a3fa5ee08dc883e2133a5af5ff0787ca60679617a4ec1a6ca5dcec0aab036",
+  "quotations": [
+    "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+    "The main change is speed. Deepseek says the model can call several tools at once instead of one after another, which should cut down on intermediate steps and wait times. The company says the model's total output is about the same length as its predecessor's.",
+    "Deepseek says the new model is available now on the web, in the app, and through the API. According to the model card on Hugging Face , the release builds on Deepseek-V4.1-Flash and Deepseek-V4.1-Flash-1017 . The weights are available on Hugging Face and ModelScope . Both the repository and the weights are released under the MIT license .",
+    "In its announcement, Deepseek says V4.1-Flash-1214 is much better at controlling a computer over longer periods. With a suitable agent framework, the necessary permissions, and clear instructions, the company says the model can read the screen, operate the computer in the background, and complete complex tasks. Deepseek refers users to a setup guide."
+  ]
+}

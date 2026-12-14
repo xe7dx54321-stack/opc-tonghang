@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-15",
+  "itemCount": 15,
+  "storyCount": 10,
+  "clusterCount": 10,
+  "files": [
+    "2026-12-15-deepseek-flash-1214.json",
+    "2026-12-15-deepseek-flash-decoder.json",
+    "2026-12-15-skydive-macos.json",
+    "2026-12-15-skydive-techcrunch.json",
+    "2026-12-15-skydive-verge.json",
+    "2026-12-15-gemini-agent.json",
+    "2026-12-15-gemini-agent-techcrunch.json",
+    "2026-12-15-kodiak-ikea.json",
+    "2026-12-15-kodiak-ikea-verge.json",
+    "2026-12-15-tsmc-cowos-bandwidth.json",
+    "2026-12-15-solidigm-plc.json",
+    "2026-12-15-kara-diamond.json",
+    "2026-12-15-deptrum-nova.json",
+    "2026-12-15-perplexity-funding.json",
+    "2026-12-15-mataria-seed-plus.json"
+  ],
+  "representatives": [
+    "2026-12-15-deepseek-flash-1214",
+    "2026-12-15-skydive-macos",
+    "2026-12-15-gemini-agent",
+    "2026-12-15-kodiak-ikea",
+    "2026-12-15-tsmc-cowos-bandwidth",
+    "2026-12-15-solidigm-plc",
+    "2026-12-15-kara-diamond",
+    "2026-12-15-deptrum-nova",
+    "2026-12-15-perplexity-funding",
+    "2026-12-15-mataria-seed-plus"
+  ]
+}

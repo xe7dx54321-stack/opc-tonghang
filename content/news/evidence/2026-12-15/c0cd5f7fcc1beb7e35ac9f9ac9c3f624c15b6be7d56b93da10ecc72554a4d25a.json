@@ -1,0 +1,17 @@
+{
+  "snapshotId": "c0cd5f7fcc1beb7e35ac9f9ac9c3f624c15b6be7d56b93da10ecc72554a4d25a",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080703&idx=1&sn=5678453959baf6b3e93d3e929016a92e",
+  "publishedAt": "2026-12-14T20:52:00+08:00",
+  "publishedAtQuote": "2026-12-14 20:52 北京",
+  "retrievedAt": "2026-12-14T23:37:17.648Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/8d97af31b0de9e48da74558af128a4673d78c9a3.xml",
+  "contentHash": "c9e50e0c80a61440d1653a9b4eba24baa97fa69443bf1f2f45b7705f0402d1ef",
+  "quotations": [
+    "官方表示，新模型通过英伟达GPU与昇腾950DT联合训练，目前已上线DeepSeek Web端、App端和API平台。",
+    "此次更新不仅带来了Agent能力提升，模型权重也同步开放，开发者可以通过Hugging Face和ModelScope获取。",
+    "新版本重点增强了长程任务执行、并行工具调用、电脑自主操作（Computer Use）和复杂项目构建能力。",
+    "DeepSeek表示，与1017版本相比，新模型在完成任务时的总输出长度基本相当，但工具调用的往返次数和等待时间显著减少，端到端任务耗时也随之缩短。",
+    "API调用方式和价格保持不变，开发者仍然使用 deepseek-flash 即可调用最新模型。"
+  ]
+}

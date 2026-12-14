@@ -1,0 +1,15 @@
+{
+  "snapshotId": "e0dc01cff3bcd19611fdfc9845c8758ef1809dcb135e4ac7c0a66b239c7c5053",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+  "publishedAt": "2026-12-14T15:37:18.000Z",
+  "publishedAtQuote": "2026-12-14T15:37:18Z",
+  "retrievedAt": "2026-12-14T23:37:17.896Z",
+  "method": "agent-tool",
+  "contentHash": "b66430ed452c45c6b6a6b31ea5fb9d093d00134cc33c33a06b26e108e0d81967",
+  "quotations": [
+    "At its recent European OIP Ecosystem Workshop, TSMC revealed that it expects aggregate HBM bandwidth per system-in-package (SiP) to increase by 34 times between 2024 and 2029. Meanwhile, the company's 3D integration technologies promise to enable considerably more dramatic improvements: 115 times for 3D-stacked DRAM and a whopping 830 times for 3D-stacked SRAM.",
+    "By 2029, TSMC expects to offer CoWoS interposers that exceed 14 reticle sizes (over 12,000 mm²) and can accommodate as many as 24 SoIC-based stacked compute units and 24 HBM5E stacks. To put these numbers into context, TSMC's reference high-end SiP from 2024 featured two compute units and eight HBM3 stacks on a 3.3-reticle-sized interposer. Yet, a threefold increase in the number of HBM stacks accounts for only a fraction of the projected 34-fold increase in aggregate memory bandwidth.",
+    "However, even a 34-fold increase in aggregate HBM bandwidth may not be enough for upcoming bandwidth-hungry AI workloads. To further increase memory bandwidth and reduce the amount of energy required to transfer data between memory and compute units, TSMC intends to use its 3D integration technologies to place memory dies directly on top of logic dies. According to the company, 3D DRAM and 3D SRAM technologies could enable bandwidth improvements of 115 times and 830 times, respectively, by 2029 compared to 2024.",
+    "\"The immediate gain is that AI memory bandwidth will scale,\" Chang said. \"[…] It is not only [enabled] by CoWoS, but also by the progress of memory, the memory base die, as I mentioned, with advanced technologies, and, last but not least, the CoWoS size. In five years, HBM bandwidth at the CoWoS level will increase 34x, and 3D DRAM and SRAM will reach 115x and 830x compared to where we were in 2024.\""
+  ]
+}

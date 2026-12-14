@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-800172da2c22029261bb67ad",
+  "title": "DeepSeek 更新 V4.1-Flash：并行调用工具，API 价格不变",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-800172da2c22029261bb67ad",
+      "fact": {
+        "subject": "DeepSeek",
+        "action": "更新网页端、App 和 API 并开放权重",
+        "object": "DeepSeek-V4.1-Flash-1214",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-deepseek-flash-1214",
+          "itemId": "2026-12-15-deepseek-flash-1214",
+          "editionDate": "2026-12-15",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080703&idx=1&sn=5678453959baf6b3e93d3e929016a92e",
+          "source": "wechat-jiqizhixin",
+          "owner": "机器之心",
+          "role": "relayer",
+          "publishedAt": "2026-12-14T12:52:00.000Z",
+          "title": "DeepSeek 更新 V4.1-Flash：并行调用工具，API 价格不变"
+        },
+        {
+          "ref": "2026-12-15/2026-12-15-deepseek-flash-decoder",
+          "itemId": "2026-12-15-deepseek-flash-decoder",
+          "editionDate": "2026-12-15",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-14T16:07:19.000Z",
+          "title": "DeepSeek 更新 V4.1-Flash：并行调用工具，API 价格不变"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

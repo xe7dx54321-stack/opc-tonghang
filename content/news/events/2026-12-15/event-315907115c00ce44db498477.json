@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-315907115c00ce44db498477",
+  "title": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-315907115c00ce44db498477",
+      "fact": {
+        "subject": "Kodiak AI",
+        "action": "披露已为宜家开通常态化无人高速货运",
+        "object": "达拉斯至休斯敦 I-45 线路",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-kodiak-ikea",
+          "itemId": "2026-12-15-kodiak-ikea",
+          "editionDate": "2026-12-15",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-14T23:13:28.000Z",
+          "title": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员"
+        },
+        {
+          "ref": "2026-12-15/2026-12-15-kodiak-ikea-verge",
+          "itemId": "2026-12-15-kodiak-ikea-verge",
+          "editionDate": "2026-12-15",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "observer",
+          "publishedAt": "2026-12-14T22:00:00.000Z",
+          "title": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

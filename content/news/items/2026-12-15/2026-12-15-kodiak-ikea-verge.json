@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-kodiak-ikea-verge",
+  "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+  "publishedAt": "2026-12-14T22:00:00.000Z",
+  "fact": {
+    "subject": "Kodiak AI",
+    "action": "公布宜家无人夜间货运进展",
+    "object": "达拉斯至休斯敦公路货运",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Vox Media",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae",
+    "originalUrl": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+    "originalPublishedAt": "2026-12-14T22:00:00.000Z",
+    "checkedAt": "2026-12-14T23:37:17.869Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.",
+      "snapshotId": "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae"
+    },
+    {
+      "kind": "fact",
+      "quote": "The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, Kodiak aims to close the gap with Aurora, Gatik, and other better-capitalized rivals in the autonomous trucking race.",
+      "snapshotId": "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae"
+    },
+    {
+      "kind": "condition",
+      "quote": "After four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Houston.",
+      "snapshotId": "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae"
+    },
+    {
+      "kind": "condition",
+      "quote": "Burnette, a veteran of Google’s pioneering self-driving team, said Kodiak and Ikea opted to start with overnight runs, though not because they are easier. Night driving, he explained, trades heavy daytime traffic for more active construction zones. The company wanted to master one operational profile at a time before expanding to 24/7 operations in 2027.",
+      "snapshotId": "76bfa046b126ccbc1a92b57bd9e7c9456b2d38206e412be1347e633674b199ae"
+    }
+  ],
+  "title": "Kodiak launches daily driverless freight runs in Texas",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T22:17:57.551Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Kodiak AI",
+    "IKEA"
+  ],
+  "displayTitle": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员",
+  "summary": "The Verge 报道，宜家与 Kodiak 的得州夜间货运在四年有人监督的测试后撤下安全员，首趟在 12 月 5 日。",
+  "investorNote": "固定班次是观察持续运营的起点，不能据此推断整个车队已经无人化。",
+  "narrative": "The Verge 报道，宜家与 Kodiak 的得州夜间货运在四年有人监督的测试后撤下安全员，首趟在 12 月 5 日。固定班次是观察持续运营的起点，不能据此推断整个车队已经无人化。",
+  "score": 0.845,
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-15/2026-12-15-kodiak-ikea",
+    "reason": "Kodiak 披露已在达拉斯与休斯敦之间为宜家每日承运货物，高速路段不配车内安全员。"
+  },
+  "eventId": "event-315907115c00ce44db498477",
+  "occurrenceId": "occ-315907115c00ce44db498477",
+  "clusterId": "event-315907115c00ce44db498477",
+  "duplicateOf": "2026-12-15-kodiak-ikea"
+}

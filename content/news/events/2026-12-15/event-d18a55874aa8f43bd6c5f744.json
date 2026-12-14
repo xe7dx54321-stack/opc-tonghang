@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-d18a55874aa8f43bd6c5f744",
+  "title": "光鉴科技发布 Nova，用头环和双腕环同步记录机器人训练示范",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-15",
+  "occurrences": [
+    {
+      "id": "occ-d18a55874aa8f43bd6c5f744",
+      "fact": {
+        "subject": "光鉴科技",
+        "action": "发布可穿戴采集设备",
+        "object": "Nova 第一人称具身数据系统",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-deptrum-nova",
+          "itemId": "2026-12-15-deptrum-nova",
+          "editionDate": "2026-12-15",
+          "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-14T06:41:00.000Z",
+          "title": "光鉴科技发布 Nova，用头环和双腕环同步记录机器人训练示范"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-15"
+}

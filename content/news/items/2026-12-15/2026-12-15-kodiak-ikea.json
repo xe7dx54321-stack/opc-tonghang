@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-15-kodiak-ikea",
+  "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+  "publishedAt": "2026-12-14T23:13:28.000Z",
+  "fact": {
+    "subject": "Kodiak AI",
+    "action": "披露已为宜家开通常态化无人高速货运",
+    "object": "达拉斯至休斯敦 I-45 线路",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1",
+    "originalUrl": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+    "originalPublishedAt": "2026-12-14T23:13:28.000Z",
+    "checkedAt": "2026-12-14T23:37:17.842Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "Self-driving trucks startup Kodiak AI has entered an exclusive club in the autonomous vehicle industry. The company said Monday that one of its driverless big rigs is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "snapshotId": "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1"
+    },
+    {
+      "kind": "fact",
+      "quote": "For now, Kodiak has just one driverless truck carrying freight for Ikea on Interstate 45 between Dallas and Houston. The company told TechCrunch it plans to have five driverless trucks operating on highways by the end of 2026, although some may carry freight for other customers.",
+      "snapshotId": "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1"
+    },
+    {
+      "kind": "fact",
+      "quote": "Ikea isn’t a driver-as-a-service customer. Instead, its one of Kodiak’s many trucking-as-a-service (TaaS) customers, a list that includes Charger USA, Roehl Transport, and Werner Enterprises. Under this business model, Kodiak owns and operates the self-driving trucks as a third-party carrier on behalf of other companies. Kodiak currently generates revenue by carrying freight daily for these companies on three active routes in Texas.",
+      "snapshotId": "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1"
+    },
+    {
+      "kind": "condition",
+      "quote": "Kodiak, which went public in September 2025, has been working toward this moment with Ikea for four years. During that time, Kodiak delivered nearly 1,400 loads and drove more than 800,000 miles while carrying Ikea products in its self-driving trucks. Until December 5, those trucks always had a human safety operator behind the wheel.",
+      "snapshotId": "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1"
+    },
+    {
+      "kind": "condition",
+      "quote": "Burnette said its commercial contract with Atlas Energy Solutions, which uses its trucks for off-highway operations in the Permian Basin, was critical to reaching this new on-highway milestone. Atlas bought 37 of Kodiak’s driverless trucks for use in the Permian Basin. Under this ownership model, which Kodiak calls driver-as-a-service, the company licenses its technology, charging customers by the mile for the duration of the contract.",
+      "snapshotId": "b82e7edbea785b20e8fd8efb28d10d7e4b79964a786087ab152f30fa013abcb1"
+    }
+  ],
+  "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-14T23:18:34.803Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Kodiak AI",
+    "IKEA"
+  ],
+  "displayTitle": "Kodiak 披露宜家得州货运进展：每天跑高速，驾驶座不再配安全员",
+  "summary": "Kodiak 披露，达拉斯与休斯敦之间的宜家货运已开始每天无人运行。The Verge 将首次运行日期列为 12 月 5 日。TechCrunch 采访确认，这条线由 Kodiak 持车并承运。",
+  "investorNote": "宜家买的是运输服务，车队利用率、回程货源和停运损失都要算进 Kodiak 的单趟成本。",
+  "narrative": "Kodiak 披露，达拉斯与休斯敦之间的宜家货运已开始每天无人运行。The Verge 将首次运行日期列为 12 月 5 日。TechCrunch 采访确认，这条线由 Kodiak 持车并承运。宜家买的是运输服务，车队利用率、回程货源和停运损失都要算进 Kodiak 的单趟成本。",
+  "score": 0.875,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期新增的是公司披露宜家日常商业运输安排，不把 12 月 5 日的首趟写成本日试车。"
+  },
+  "eventId": "event-315907115c00ce44db498477",
+  "occurrenceId": "occ-315907115c00ce44db498477",
+  "clusterId": "event-315907115c00ce44db498477",
+  "duplicateOf": null,
+  "relatedItems": []
+}
