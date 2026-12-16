@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-234116fefa8f52e0e3072df7",
+  "title": "火山引擎发布 Seedance 2.6，旗舰版和 Flash 版将开放 API",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-234116fefa8f52e0e3072df7",
+      "fact": {
+        "subject": "火山引擎",
+        "action": "发布旗舰版及 Flash 版",
+        "object": "Seedance 2.6 视频生成模型",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-seedance-26-force",
+          "itemId": "2026-12-17-seedance-26-force",
+          "editionDate": "2026-12-17",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670302&idx=1&sn=1adaccf930f31a2888f7ccd6622442fb",
+          "source": "wechat-aifrontline",
+          "owner": "AI前线",
+          "role": "observer",
+          "publishedAt": "2026-12-16T07:25:00.000Z",
+          "title": "火山引擎发布 Seedance 2.6，旗舰版和 Flash 版将开放 API"
+        },
+        {
+          "ref": "2026-12-17/2026-12-17-seedance-26-qbitai",
+          "itemId": "2026-12-17-seedance-26-qbitai",
+          "editionDate": "2026-12-17",
+          "url": "https://www.qbitai.com/2026/12/517567.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-16T10:43:47.000Z",
+          "title": "量子位报道 Seedance 2.6 亮相，李连杰入驻火山方舟 IP 版权中心"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

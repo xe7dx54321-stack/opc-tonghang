@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-4e7e1a5184961bbd21c12d94",
+  "title": "Anthropic 披露 Arm 参与 MHS 联网开发，智能体可跨设备协作",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-4e7e1a5184961bbd21c12d94",
+      "fact": {
+        "subject": "Anthropic、Arm 与 HHMI Janelia",
+        "action": "披露设备联网和厂商接入进展",
+        "object": "Model Hardware Standard 研究预览",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-anthropic-arm-mhs",
+          "itemId": "2026-12-17-anthropic-arm-mhs",
+          "editionDate": "2026-12-17",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "source": "anthropic-official",
+          "owner": "Anthropic",
+          "role": "principal",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "title": "Anthropic 披露 Arm 参与 MHS 联网开发，智能体可跨设备协作"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

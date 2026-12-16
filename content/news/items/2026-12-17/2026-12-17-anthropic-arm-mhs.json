@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-anthropic-arm-mhs",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fact": {
+    "subject": "Anthropic、Arm 与 HHMI Janelia",
+    "action": "披露设备联网和厂商接入进展",
+    "object": "Model Hardware Standard 研究预览",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+    "originalUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "originalPublishedAt": "2026-12-16T00:00:00.000Z",
+    "checkedAt": "2026-12-16T23:38:31.178Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+      "kind": "fact",
+      "quote": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS."
+    },
+    {
+      "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+      "kind": "condition",
+      "quote": "MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment."
+    },
+    {
+      "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+      "kind": "fact",
+      "quote": "Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them."
+    },
+    {
+      "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+      "kind": "condition",
+      "quote": "Chips: Infineon is making its chips compatible with MHS, and NXP Semiconductors is exploring how to build the standard into the AI software it provides to device makers."
+    },
+    {
+      "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+      "kind": "condition",
+      "quote": "Robots: Universal Robots, a maker of collaborative robot arms used in factories, has used MHS to let AI agents program its robots, with each robot’s own safety limits in place. It is working toward making MHS available in the software its customers use to run their robots."
+    },
+    {
+      "snapshotId": "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db",
+      "kind": "condition",
+      "quote": "Cloud computing: AWS is adding MHS support to Strands Agents, its open-source toolkit for building AI agents, so businesses can connect their agents to robots and factory machines. Oracle is exploring how MHS could let agents running on its cloud platform coordinate robots in data centers and automated labs."
+    }
+  ],
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T16:05:09.160Z",
+  "topic": [
+    "embodied-ai",
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Arm",
+    "HHMI Janelia",
+    "MHS",
+    "Universal Robots"
+  ],
+  "displayTitle": "Anthropic 披露 Arm 参与 MHS 联网开发，智能体可跨设备协作",
+  "summary": "Anthropic 披露，Arm 参与开发设备标准 MHS 的联网功能，授权智能体可发现和操作多台设备。优傲机器人已用它给机械臂编程，客户软件仍在集成中，标准处于研究预览。",
+  "investorNote": "工厂能否省下集成费用，取决于换设备后有多少程序与验收工作可以复用。",
+  "narrative": "Anthropic 披露，Arm 参与开发设备标准 MHS 的联网功能，授权智能体可发现和操作多台设备。优傲机器人已用它给机械臂编程，客户软件仍在集成中，标准处于研究预览。工厂能否省下集成费用，取决于换设备后有多少程序与验收工作可以复用。",
+  "score": 0.89,
+  "duplicateOf": null,
+  "clusterId": "event-4e7e1a5184961bbd21c12d94",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露硬件联网能力及芯片、机械臂和云端适配进度，不是首次提出 MHS。"
+  },
+  "eventId": "event-4e7e1a5184961bbd21c12d94",
+  "occurrenceId": "occ-4e7e1a5184961bbd21c12d94",
+  "relatedItems": []
+}

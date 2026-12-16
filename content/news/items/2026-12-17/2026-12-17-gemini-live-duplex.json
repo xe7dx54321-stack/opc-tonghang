@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-gemini-live-duplex",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "publishedAt": "2026-12-16T20:00:00.000Z",
+  "fact": {
+    "subject": "Google DeepMind",
+    "action": "发布并开放开发接口",
+    "object": "Gemini Live 1 与 Gemini Live Duplex 1",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google DeepMind",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+    "originalUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "originalPublishedAt": "2026-12-16T20:00:00.000Z",
+    "checkedAt": "2026-12-16T23:38:31.175Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "fact",
+      "quote": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1 , pushing the frontier of natural, real-time audio and video conversation."
+    },
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "fact",
+      "quote": "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls."
+    },
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "condition",
+      "quote": "Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices."
+    },
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "fact",
+      "quote": "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API . Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app."
+    },
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "condition",
+      "quote": "Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions."
+    },
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "fact",
+      "quote": "Under the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down."
+    },
+    {
+      "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+      "kind": "condition",
+      "quote": "LiveAV-Bench tests whether spoken turn-taking and interruption handling hold up while live video is streaming. It also measures real-time visual Q&A, screen understanding, and how well models avoid visual hallucinations as scenes change. By sharing this work, we want to give researchers and developers a shared standard for measuring and advancing full-duplex audio-visual AI. Read the research paper for the full methodology and results."
+    }
+  ],
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "source": "deepmind",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T20:08:00.853Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google DeepMind",
+    "Gemini Live 1",
+    "Gemini Live Duplex 1"
+  ],
+  "displayTitle": "谷歌开放两款 Gemini Live 模型，Duplex 1 能边说边看边听",
+  "summary": "Google DeepMind 在 AI Studio 和 Live Interactions API 开放两款实时对话模型。Live 1 覆盖逾 70 种语言，Duplex 1 主攻英语，能在说话时继续处理视频和声音。",
+  "investorNote": "选型时要把多语种办事能力与被打断后能否及时改口分开测。",
+  "narrative": "Google DeepMind 在 AI Studio 和 Live Interactions API 开放两款实时对话模型。Live 1 覆盖逾 70 种语言，Duplex 1 主攻英语，能在说话时继续处理视频和声音。选型时要把多语种办事能力与被打断后能否及时改口分开测。",
+  "score": 0.99,
+  "duplicateOf": null,
+  "clusterId": "event-e2bf565cbc83d538672297e3",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新发布的是实时视听对话模型，区别于此前的语音转写和会话中途改指令功能。"
+  },
+  "eventId": "event-e2bf565cbc83d538672297e3",
+  "occurrenceId": "occ-e2bf565cbc83d538672297e3",
+  "relatedItems": []
+}

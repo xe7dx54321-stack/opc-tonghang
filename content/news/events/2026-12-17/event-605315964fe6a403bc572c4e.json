@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-605315964fe6a403bc572c4e",
+  "title": "Cyera 融资 10 亿美元，估值升至 200 亿美元",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-605315964fe6a403bc572c4e",
+      "fact": {
+        "subject": "Cyera",
+        "action": "宣布完成由 Cyberstarts 领投的新融资",
+        "object": "10 亿美元融资与 200 亿美元估值",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-cyera-agent-funding",
+          "itemId": "2026-12-17-cyera-agent-funding",
+          "editionDate": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-16T19:13:34.000Z",
+          "title": "Cyera 融资 10 亿美元，估值升至 200 亿美元"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

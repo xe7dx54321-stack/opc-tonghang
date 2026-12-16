@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-85f61d1c27be5c43a5af9c0d",
+  "title": "Goodfire 获 NEA 领投的 2 亿美元 C 轮融资",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-85f61d1c27be5c43a5af9c0d",
+      "fact": {
+        "subject": "Goodfire",
+        "action": "披露由 NEA 领投的 C 轮融资",
+        "object": "2 亿美元模型可解释性融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-goodfire-series-c",
+          "itemId": "2026-12-17-goodfire-series-c",
+          "editionDate": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "relayer",
+          "publishedAt": "2026-12-15T23:35:00.000Z",
+          "title": "Goodfire 获 NEA 领投的 2 亿美元 C 轮融资"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

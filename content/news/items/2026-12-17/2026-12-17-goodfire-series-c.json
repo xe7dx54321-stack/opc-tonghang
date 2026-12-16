@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-goodfire-series-c",
+  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "publishedAt": "2026-12-15T23:35:00.000Z",
+  "fact": {
+    "subject": "Goodfire",
+    "action": "披露由 NEA 领投的 C 轮融资",
+    "object": "2 亿美元模型可解释性融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599",
+    "originalUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "originalPublishedAt": "2026-12-15T23:35:00.000Z",
+    "checkedAt": "2026-12-16T23:38:31.185Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599",
+      "kind": "fact",
+      "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . The round was led by NEA."
+    },
+    {
+      "snapshotId": "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599",
+      "kind": "condition",
+      "quote": "Investors valued the company at $2.1 billion, Semafor reports ."
+    },
+    {
+      "snapshotId": "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599",
+      "kind": "condition",
+      "quote": "Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does."
+    },
+    {
+      "snapshotId": "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599",
+      "kind": "condition",
+      "quote": "In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures. (OpenAI is also working with safety organizations Apollo Research, METR, and Transluce, the AI lab said .) Both OpenAI and Anthropic, who have published report after report on AI safety incidents, have proposed embedded auditors as one part of their solutions."
+    }
+  ],
+  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T00:46:19.972Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Goodfire",
+    "NEA",
+    "OpenAI"
+  ],
+  "displayTitle": "Goodfire 获 NEA 领投的 2 亿美元 C 轮融资",
+  "summary": "TechCrunch 报道，模型可解释性公司 Goodfire 完成 2 亿美元 C 轮融资。该公司派人进入模型实验室，检查模型内部构成与行为，11 月已披露获 OpenAI 聘用。",
+  "investorNote": "若审计方法能跨模型版本复用，收入才有机会摆脱按项目投入专家工时的限制。",
+  "narrative": "TechCrunch 报道，模型可解释性公司 Goodfire 完成 2 亿美元 C 轮融资。该公司派人进入模型实验室，检查模型内部构成与行为，11 月已披露获 OpenAI 聘用。若审计方法能跨模型版本复用，收入才有机会摆脱按项目投入专家工时的限制。",
+  "score": 0.82,
+  "duplicateOf": null,
+  "clusterId": "event-85f61d1c27be5c43a5af9c0d",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "融资是当前动作，11 月的审计委托是背景，也没有证据表明该公司获法院委任。"
+  },
+  "eventId": "event-85f61d1c27be5c43a5af9c0d",
+  "occurrenceId": "occ-85f61d1c27be5c43a5af9c0d",
+  "relatedItems": []
+}

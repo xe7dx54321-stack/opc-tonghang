@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-seedance-26-force",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670302&idx=1&sn=1adaccf930f31a2888f7ccd6622442fb",
+  "publishedAt": "2026-12-16T07:25:00.000Z",
+  "fact": {
+    "subject": "火山引擎",
+    "action": "发布旗舰版及 Flash 版",
+    "object": "Seedance 2.6 视频生成模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "AI前线",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670302&idx=1&sn=1adaccf930f31a2888f7ccd6622442fb",
+    "originalPublishedAt": "2026-12-16T07:25:00.000Z",
+    "checkedAt": "2026-12-16T23:38:31.180Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79",
+      "kind": "fact",
+      "quote": "12 月 16 日消息，在上海举办的火山引擎 FORCE 原动力大会上，火山引擎正式发布 视频生成模型 Seedance 2.6、世界模型 Seed-World 1.0 Preview、Seed3D 3.0 等多款模型 ，以及面向企业级智能体的 全托管平台 Managed Agents 。"
+    },
+    {
+      "snapshotId": "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79",
+      "kind": "fact",
+      "quote": "据现场介绍，相较上一代模型，Seedance 2.6 能够更准确地理解导演意图 ，在运镜、场景布局、人物表演、参考素材遵循及视频编辑、延长等方面进一步提升。"
+    },
+    {
+      "snapshotId": "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79",
+      "kind": "condition",
+      "quote": "此次共推出旗舰版和 Flash 版两个版本，API 将于近期上线。"
+    },
+    {
+      "snapshotId": "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79",
+      "kind": "fact",
+      "quote": "与此同时， 李连杰已正式入驻火山方舟 IP 版权中心，并与 Seedance 展开武侠影像共创。"
+    },
+    {
+      "snapshotId": "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79",
+      "kind": "condition",
+      "quote": "不过截至上午主论坛结束，火山引擎尚未在官方资料中披露具体参数上限、定价及横向评测成绩。"
+    }
+  ],
+  "title": "阿里快手围攻，字节Seedance 2.6今日应战！CEO梁汝波亮出30美元的算力底牌",
+  "source": "wechat-aifrontline",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T21:39:09.307Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "字节跳动",
+    "火山引擎",
+    "Seedance 2.6"
+  ],
+  "displayTitle": "火山引擎发布 Seedance 2.6，旗舰版和 Flash 版将开放 API",
+  "summary": "据 AI 前线，Seedance 2.6 加强了运镜、参考素材遵循和视频编辑。火山引擎发布旗舰版与 Flash 版，会上预告将开放接口，未给出正式定价和参数上限。",
+  "investorNote": "同一镜头只改一处时能否保留其余细节，比单次演示更能说明制作成本。",
+  "narrative": "据 AI 前线，Seedance 2.6 加强了运镜、参考素材遵循和视频编辑。火山引擎发布旗舰版与 Flash 版，会上预告将开放接口，未给出正式定价和参数上限。同一镜头只改一处时能否保留其余细节，比单次演示更能说明制作成本。",
+  "score": 0.935,
+  "duplicateOf": null,
+  "clusterId": "event-234116fefa8f52e0e3072df7",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "视频模型有独立的版本和开放计划，不与同一场大会的企业收入披露合并。"
+  },
+  "eventId": "event-234116fefa8f52e0e3072df7",
+  "occurrenceId": "occ-234116fefa8f52e0e3072df7",
+  "relatedItems": []
+}

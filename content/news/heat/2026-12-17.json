@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-d0ae8eb508a5ff11c77c",
+      "title": "美国四州就高风险 AI 开发提起诉讼",
+      "summary": "四州总检察长要求法院限制高风险新模型开发。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+        },
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+        "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      ]
+    },
+    {
+      "id": "candidate-5b36becda38c0f6152fe",
+      "title": "火山引擎发布 Seedance 2.6",
+      "summary": "火山引擎在 FORCE 大会上推出旗舰版与 Flash 版。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "mp.weixin.qq.com",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&idx=1&mid=2247670302&sn=1adaccf930f31a2888f7ccd6622442fb"
+        },
+        {
+          "name": "qbitai.com",
+          "url": "https://www.qbitai.com/2026/12/517567.html"
+        }
+      ],
+      "memberUrls": [
+        "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&idx=1&mid=2247670302&sn=1adaccf930f31a2888f7ccd6622442fb",
+        "https://www.qbitai.com/2026/12/517567.html"
+      ]
+    }
+  ]
+}

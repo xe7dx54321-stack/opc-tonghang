@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-four-states-ai-suit",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "publishedAt": "2026-12-16T20:48:54.000Z",
+  "fact": {
+    "subject": "美国四州总检察长",
+    "action": "提起诉讼并申请暂停新高风险 AI 系统开发和发布",
+    "object": "针对 OpenAI、Anthropic 等公司的独立安全核验诉求",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+    "originalUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "originalPublishedAt": "2026-12-16T20:48:54.000Z",
+    "checkedAt": "2026-12-16T23:38:31.184Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+      "kind": "fact",
+      "quote": "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX and Chinese companies, Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist."
+    },
+    {
+      "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+      "kind": "fact",
+      "quote": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified."
+    },
+    {
+      "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+      "kind": "fact",
+      "quote": "Rather than waiting for new AI safety legislation to pass, the attorneys general are leaning on decades-old legal doctrines governing public nuisance, negligence, inherently dangerous activities, and the federal Children’s Online Privacy Protection Act."
+    },
+    {
+      "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+      "kind": "condition",
+      "quote": "In addition to halting the continued training and release of new high-risk AI until the companies can independently verify their safety, the lawsuit is asking the courts to force AI companies to appoint court-approved, company-funded safety evaluators with employee-like access."
+    },
+    {
+      "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+      "kind": "condition",
+      "quote": "The AGs are also asking that companies be mandated to disclose safety incidents and near misses to independent auditors and the public, spend at least 10% of their computing power for safety research, and allocate no more than 10% to R&D aimed at advancing model capabilities."
+    },
+    {
+      "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+      "kind": "condition",
+      "quote": "Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work."
+    }
+  ],
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T21:08:38.164Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "DeepSeek",
+    "美国四州总检察长"
+  ],
+  "displayTitle": "美国四州起诉多家 AI 企业，请求法院暂停高风险新模型开发和发布",
+  "summary": "据 TechCrunch，美国四州总检察长要求在独立安全核验前暂停开发和发布新的高风险 AI 系统，并申请由法院认可、企业付费的评估人员进场。以上是原告诉求。",
+  "investorNote": "只有法院明确第三方能查什么、何时能放行，企业才有依据改动发布排期。",
+  "narrative": "据 TechCrunch，美国四州总检察长要求在独立安全核验前暂停开发和发布新的高风险 AI 系统，并申请由法院认可、企业付费的评估人员进场。以上是原告诉求。只有法院明确第三方能查什么、何时能放行，企业才有依据改动发布排期。",
+  "score": 0.94,
+  "duplicateOf": null,
+  "clusterId": "event-91fc5145d6c51f37b1758068",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "四州联合提起的具体诉讼，与厂商自愿发布安全报告及其他监管案件不同。"
+  },
+  "eventId": "event-91fc5145d6c51f37b1758068",
+  "occurrenceId": "occ-91fc5145d6c51f37b1758068",
+  "relatedItems": []
+}

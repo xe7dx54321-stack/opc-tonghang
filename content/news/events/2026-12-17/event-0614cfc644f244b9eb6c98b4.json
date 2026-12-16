@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-0614cfc644f244b9eb6c98b4",
+  "title": "Avride 配送机器人覆盖泽西市全市，车队超过 100 台",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-0614cfc644f244b9eb6c98b4",
+      "fact": {
+        "subject": "Avride",
+        "action": "将人行道机器人配送范围扩展至全市",
+        "object": "美国新泽西州泽西市配送服务",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-avride-jersey-city",
+          "itemId": "2026-12-17-avride-jersey-city",
+          "editionDate": "2026-12-17",
+          "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "observer",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "title": "Avride 配送机器人覆盖泽西市全市，车队超过 100 台"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

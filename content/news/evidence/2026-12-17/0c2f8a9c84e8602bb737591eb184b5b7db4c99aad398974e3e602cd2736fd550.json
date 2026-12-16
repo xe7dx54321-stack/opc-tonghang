@@ -1,0 +1,18 @@
+{
+  "snapshotId": "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "publishedAt": "2026-12-16T20:00:00.000Z",
+  "publishedAtQuote": "2026-12-16T20:00:00+00:00",
+  "retrievedAt": "2026-12-16T23:38:31.175Z",
+  "method": "agent-tool",
+  "contentHash": "bfec87df99cd31a69de9801e285ae4ecf862b5cc71f569b0b4adced88bace650",
+  "quotations": [
+    "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1 , pushing the frontier of natural, real-time audio and video conversation.",
+    "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls.",
+    "Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices.",
+    "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API . Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.",
+    "Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions.",
+    "Under the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down.",
+    "LiveAV-Bench tests whether spoken turn-taking and interruption handling hold up while live video is streaming. It also measures real-time visual Q&A, screen understanding, and how well models avoid visual hallucinations as scenes change. By sharing this work, we want to give researchers and developers a shared standard for measuring and advancing full-duplex audio-visual AI. Read the research paper for the full methodology and results."
+  ]
+}

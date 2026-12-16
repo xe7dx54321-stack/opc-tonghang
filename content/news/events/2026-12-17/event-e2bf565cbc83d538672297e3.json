@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e2bf565cbc83d538672297e3",
+  "title": "谷歌开放两款 Gemini Live 模型，Duplex 1 能边说边看边听",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-e2bf565cbc83d538672297e3",
+      "fact": {
+        "subject": "Google DeepMind",
+        "action": "发布并开放开发接口",
+        "object": "Gemini Live 1 与 Gemini Live Duplex 1",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-gemini-live-duplex",
+          "itemId": "2026-12-17-gemini-live-duplex",
+          "editionDate": "2026-12-17",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "deepmind",
+          "owner": "Google DeepMind",
+          "role": "principal",
+          "publishedAt": "2026-12-16T20:00:00.000Z",
+          "title": "谷歌开放两款 Gemini Live 模型，Duplex 1 能边说边看边听"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

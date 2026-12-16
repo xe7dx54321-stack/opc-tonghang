@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-dec3f5da58e3e23c6472caeb",
+  "title": "豆包工作日活超 1200 万，与飞书合计企业客户 ARR 超 65 亿元",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-dec3f5da58e3e23c6472caeb",
+      "fact": {
+        "subject": "字节跳动",
+        "action": "公布豆包工作日活和与飞书合计的企业客户 ARR",
+        "object": "火山引擎 FORCE 大会经营数据",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-doubao-work-arr",
+          "itemId": "2026-12-17-doubao-work-arr",
+          "editionDate": "2026-12-17",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519349&idx=1&sn=3b94efa138313e73472756924ac6e88e",
+          "source": "wechat-zhinengyongxian",
+          "owner": "智能涌现",
+          "role": "relayer",
+          "publishedAt": "2026-12-16T07:26:00.000Z",
+          "title": "豆包工作日活超 1200 万，与飞书合计企业客户 ARR 超 65 亿元"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-91fc5145d6c51f37b1758068",
+  "title": "美国四州起诉多家 AI 企业，请求法院暂停高风险新模型开发和发布",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-91fc5145d6c51f37b1758068",
+      "fact": {
+        "subject": "美国四州总检察长",
+        "action": "提起诉讼并申请暂停新高风险 AI 系统开发和发布",
+        "object": "针对 OpenAI、Anthropic 等公司的独立安全核验诉求",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-four-states-ai-suit",
+          "itemId": "2026-12-17-four-states-ai-suit",
+          "editionDate": "2026-12-17",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-16T20:48:54.000Z",
+          "title": "美国四州起诉多家 AI 企业，请求法院暂停高风险新模型开发和发布"
+        },
+        {
+          "ref": "2026-12-17/2026-12-17-four-states-verge",
+          "itemId": "2026-12-17-four-states-verge",
+          "editionDate": "2026-12-17",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "relayer",
+          "publishedAt": "2026-12-16T13:13:06.000Z",
+          "title": "美国四州向罗得岛联邦地区法院申请高风险 AI 临时禁令"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

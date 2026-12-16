@@ -1,0 +1,14 @@
+{
+  "snapshotId": "ab49a2561b14c39e90f4286da907be0a368eaffb384041efdc8bdbd8067407c9",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "publishedAt": "2026-12-16T13:13:06.000Z",
+  "publishedAtQuote": "2026-12-16T13:13:06+00:00",
+  "retrievedAt": "2026-12-16T23:38:31.184Z",
+  "method": "agent-tool",
+  "contentHash": "7590950d735c9a70aa6b9addaaeb19c66d3721bba83f5bdf4178795c3b920f5b",
+  "quotations": [
+    "Four states are suing some of the world’s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.",
+    "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times .",
+    "The four states ask a judge to issue a nationwide preliminary injunction that would halt the further development and testing of the most dangerous AI models, defining advanced AI models as “those that have the capacity to cause or materially facilitate large-scale harm, whether through autonomous action, malfunction or intentional misuse.” The lawsuit also asks that a judge force AI companies to submit to independently enforceable standards before deploying or testing new models."
+  ]
+}

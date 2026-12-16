@@ -1,0 +1,15 @@
+{
+  "snapshotId": "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599",
+  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "publishedAt": "2026-12-15T23:35:00.000Z",
+  "publishedAtQuote": "2026-12-15T23:35:00+00:00",
+  "retrievedAt": "2026-12-16T23:38:31.185Z",
+  "method": "agent-tool",
+  "contentHash": "e124fa607e938cd2bba1f314956aac5f5ee31994c44ab352f69ce2305ada75b5",
+  "quotations": [
+    "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . The round was led by NEA.",
+    "Investors valued the company at $2.1 billion, Semafor reports .",
+    "Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does.",
+    "In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures. (OpenAI is also working with safety organizations Apollo Research, METR, and Transluce, the AI lab said .) Both OpenAI and Anthropic, who have published report after report on AI safety incidents, have proposed embedded auditors as one part of their solutions."
+  ]
+}

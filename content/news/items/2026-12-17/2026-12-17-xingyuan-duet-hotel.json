@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-xingyuan-duet-hotel",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652816786&idx=1&sn=84e2c71034c1131ee6e6739d977dffa3",
+  "publishedAt": "2026-12-16T02:42:00.000Z",
+  "fact": {
+    "subject": "智东西",
+    "action": "披露行元智能酒店部署与远程接管流程",
+    "object": "Duet 在南京大学（苏州）酒店的摆桌和擦盘作业",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "智东西",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652816786&idx=1&sn=84e2c71034c1131ee6e6739d977dffa3",
+    "originalPublishedAt": "2026-12-16T02:42:00.000Z",
+    "checkedAt": "2026-12-16T23:38:31.182Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "fact",
+      "quote": "智东西12月16日报道，昨天，机器人基础模型企业行元智能发布了 “人机共驾”机器人部署系统Duet，意为“同行”。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "fact",
+      "quote": "在南京大学（苏州）酒店的实际部署中，行元智能验证了这套作业与学习机制，仅需4天完成新场景部署准备，第5天机器人投入实际作业中，10天后工程师即可退场，转入常态化共驾运营。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "condition",
+      "quote": "在运营端，也验证了一名接管员可同时看护6台不同类型的机器人。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "fact",
+      "quote": "01. 4天上岗、10天常态化运营， 机器人的交付方式变了 行元智能此次选择的部署场景，是南京大学（苏州）酒店，涉及 餐厅摆桌、餐盘擦拭 等日常工作。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "fact",
+      "quote": "第3至4天，工程团队结合机器人的操作特点，调整并确认标准作业流程（SOP），同时采集初始示教数据，开展初始模型训练。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "condition",
+      "quote": "第5天，机器人就开始在人机共驾模式下参与酒店的实际工作。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "fact",
+      "quote": "比如，当机器人未能成功抓取餐盘时，人可以短暂接管，纠正抓取动作；当机器人已经完成餐盘擦拭，但盘面仍有水渍残留时，人也可以介入，进一步提升作业质量。"
+    },
+    {
+      "snapshotId": "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7",
+      "kind": "condition",
+      "quote": "人工完成纠正后，机器人可以基于当前实际状态恢复自主作业，而不必重新开始整个任务。"
+    }
+  ],
+  "title": "4天上岗新场景，具身落地开始拼部署效率了",
+  "source": "wechat-zhidongxi",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T23:30:15.485Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "智东西",
+    "行元智能",
+    "Duet",
+    "南京大学（苏州）酒店"
+  ],
+  "displayTitle": "行元智能披露酒店机器人部署案例，第五天开始人机共驾",
+  "summary": "据智东西，行元智能在南京大学（苏州）酒店用 Duet 让机器人参与摆桌、擦盘。前四天准备，第五天开始实际作业，第十天交接后仍有远程接管员。",
+  "investorNote": "部署工程师退场节省的是驻场工时，长期成本还取决于高峰时段的接管频率。",
+  "narrative": "据智东西，行元智能在南京大学（苏州）酒店用 Duet 让机器人参与摆桌、擦盘。前四天准备，第五天开始实际作业，第十天交接后仍有远程接管员。部署工程师退场节省的是驻场工时，长期成本还取决于高峰时段的接管频率。",
+  "score": 0.795,
+  "duplicateOf": null,
+  "clusterId": "event-5dc6fa02f30887e7e75db895",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新报道具体披露酒店试点过程和运营分工，不将前一天的系统发布算作本日首发。"
+  },
+  "eventId": "event-5dc6fa02f30887e7e75db895",
+  "occurrenceId": "occ-5dc6fa02f30887e7e75db895",
+  "relatedItems": []
+}

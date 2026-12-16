@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5dc6fa02f30887e7e75db895",
+  "title": "行元智能披露酒店机器人部署案例，第五天开始人机共驾",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-5dc6fa02f30887e7e75db895",
+      "fact": {
+        "subject": "智东西",
+        "action": "披露行元智能酒店部署与远程接管流程",
+        "object": "Duet 在南京大学（苏州）酒店的摆桌和擦盘作业",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-xingyuan-duet-hotel",
+          "itemId": "2026-12-17-xingyuan-duet-hotel",
+          "editionDate": "2026-12-17",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652816786&idx=1&sn=84e2c71034c1131ee6e6739d977dffa3",
+          "source": "wechat-zhidongxi",
+          "owner": "智东西",
+          "role": "observer",
+          "publishedAt": "2026-12-16T02:42:00.000Z",
+          "title": "行元智能披露酒店机器人部署案例，第五天开始人机共驾"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

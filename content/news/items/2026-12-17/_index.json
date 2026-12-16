@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "itemCount": 12,
+  "storyCount": 10,
+  "clusterCount": 10,
+  "files": [
+    "2026-12-17-gemini-live-duplex.json",
+    "2026-12-17-apple-micron-lpddr5x.json",
+    "2026-12-17-anthropic-arm-mhs.json",
+    "2026-12-17-doubao-work-arr.json",
+    "2026-12-17-seedance-26-force.json",
+    "2026-12-17-seedance-26-qbitai.json",
+    "2026-12-17-xingyuan-duet-hotel.json",
+    "2026-12-17-avride-jersey-city.json",
+    "2026-12-17-four-states-ai-suit.json",
+    "2026-12-17-four-states-verge.json",
+    "2026-12-17-cyera-agent-funding.json",
+    "2026-12-17-goodfire-series-c.json"
+  ],
+  "representatives": [
+    "2026-12-17-gemini-live-duplex",
+    "2026-12-17-apple-micron-lpddr5x",
+    "2026-12-17-anthropic-arm-mhs",
+    "2026-12-17-doubao-work-arr",
+    "2026-12-17-seedance-26-force",
+    "2026-12-17-xingyuan-duet-hotel",
+    "2026-12-17-avride-jersey-city",
+    "2026-12-17-four-states-ai-suit",
+    "2026-12-17-cyera-agent-funding",
+    "2026-12-17-goodfire-series-c"
+  ]
+}

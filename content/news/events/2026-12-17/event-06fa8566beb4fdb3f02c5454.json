@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-06fa8566beb4fdb3f02c5454",
+  "title": "苹果与美光达成约 85 亿美元协议，定制内存拟于 2028 年在美国投产",
+  "firstSeen": "2026-12-17",
+  "editionDate": "2026-12-17",
+  "occurrences": [
+    {
+      "id": "occ-06fa8566beb4fdb3f02c5454",
+      "fact": {
+        "subject": "苹果与美光",
+        "action": "公布涉及美国制造内存采购和联合开发的多项协议",
+        "object": "弗吉尼亚州生产的定制 LPDDR5X 与约 85 亿美元合作",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-17",
+      "reports": [
+        {
+          "ref": "2026-12-17/2026-12-17-apple-micron-lpddr5x",
+          "itemId": "2026-12-17-apple-micron-lpddr5x",
+          "editionDate": "2026-12-17",
+          "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+          "source": "tomshardware",
+          "owner": "Tom’s Hardware",
+          "role": "relayer",
+          "publishedAt": "2026-12-16T15:50:06.000Z",
+          "title": "苹果与美光达成约 85 亿美元协议，定制内存拟于 2028 年在美国投产"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-17"
+}

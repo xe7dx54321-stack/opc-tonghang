@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-seedance-26-qbitai",
+  "url": "https://www.qbitai.com/2026/12/517567.html",
+  "publishedAt": "2026-12-16T10:43:47.000Z",
+  "fact": {
+    "subject": "火山引擎",
+    "action": "在 FORCE 大会发布视频模型",
+    "object": "Seedance 2.6 旗舰版及 Flash 版",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "099e8f5a3925d62fb692235c4750454e196dfd42993630faa3c6cfb39238d67f",
+    "originalUrl": "https://www.qbitai.com/2026/12/517567.html",
+    "originalPublishedAt": "2026-12-16T10:43:47.000Z",
+    "checkedAt": "2026-12-16T23:38:31.181Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "099e8f5a3925d62fb692235c4750454e196dfd42993630faa3c6cfb39238d67f",
+      "kind": "fact",
+      "quote": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型—— Seedance 2.6 。"
+    },
+    {
+      "snapshotId": "099e8f5a3925d62fb692235c4750454e196dfd42993630faa3c6cfb39238d67f",
+      "kind": "fact",
+      "quote": "而且据火山引擎总裁 谭待 透露，李连杰已经正式入驻了火山方舟IP版权中心。"
+    },
+    {
+      "snapshotId": "099e8f5a3925d62fb692235c4750454e196dfd42993630faa3c6cfb39238d67f",
+      "kind": "condition",
+      "quote": "也就是说，以后想请李连杰来演戏，又多了一种方式（当然，得先拿到授权）。"
+    },
+    {
+      "snapshotId": "099e8f5a3925d62fb692235c4750454e196dfd42993630faa3c6cfb39238d67f",
+      "kind": "fact",
+      "quote": "字节这次一口气带来了 旗舰版 和 Flash版 两个版本。"
+    }
+  ],
+  "title": "李连杰，已经在用Seedance 2.6了！",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T18:36:55.530Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "量子位",
+    "火山引擎",
+    "Seedance 2.6",
+    "李连杰"
+  ],
+  "displayTitle": "量子位报道 Seedance 2.6 亮相，李连杰入驻火山方舟 IP 版权中心",
+  "summary": "量子位报道，火山引擎在 FORCE 大会上推出 Seedance 2.6 旗舰版与 Flash 版。谭待还披露李连杰已入驻火山方舟 IP 版权中心，使用相关形象仍需授权。",
+  "investorNote": "模型可用与项目取得演员授权是两道手续，影视客户需分别确认。",
+  "narrative": "量子位报道，火山引擎在 FORCE 大会上推出 Seedance 2.6 旗舰版与 Flash 版。谭待还披露李连杰已入驻火山方舟 IP 版权中心，使用相关形象仍需授权。模型可用与项目取得演员授权是两道手续，影视客户需分别确认。",
+  "score": 0.78,
+  "duplicateOf": "2026-12-17-seedance-26-force",
+  "clusterId": "event-234116fefa8f52e0e3072df7",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-17/2026-12-17-seedance-26-force",
+    "reason": "两篇均报道同一场 FORCE 大会发布的 Seedance 2.6，版本和嘉宾授权信息相符。"
+  },
+  "eventId": "event-234116fefa8f52e0e3072df7",
+  "occurrenceId": "occ-234116fefa8f52e0e3072df7"
+}

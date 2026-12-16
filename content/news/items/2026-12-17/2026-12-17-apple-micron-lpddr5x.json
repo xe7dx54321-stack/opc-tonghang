@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-apple-micron-lpddr5x",
+  "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+  "publishedAt": "2026-12-16T15:50:06.000Z",
+  "fact": {
+    "subject": "苹果与美光",
+    "action": "公布涉及美国制造内存采购和联合开发的多项协议",
+    "object": "弗吉尼亚州生产的定制 LPDDR5X 与约 85 亿美元合作",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Tom’s Hardware",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "08597abaf873a848c538733b1089c9f929e3bbb6028558c2a1225a509d106a30",
+    "originalUrl": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+    "originalPublishedAt": "2026-12-16T15:50:06.000Z",
+    "checkedAt": "2026-12-16T23:38:31.178Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "08597abaf873a848c538733b1089c9f929e3bbb6028558c2a1225a509d106a30",
+      "kind": "fact",
+      "quote": "Apple and Micron on Wednesday announced a series of agreements worth approximately $8.5 billion under which the latter is set to produce memory for Apple's products at its fab in Manassas, Virginia. At the center of the agreement is production of custom LPDDR5X memory using a mature process technology for Apple's in-house 5G modems. The production of set to begin in 2028 and last beyond 2030."
+    },
+    {
+      "snapshotId": "08597abaf873a848c538733b1089c9f929e3bbb6028558c2a1225a509d106a30",
+      "kind": "condition",
+      "quote": "The two companies will jointly develop custom LPDDR5X memory devices for integration into Apple's in-house cellular modems. The new memory will be produced at Micron's Fab 6 in Manassas using the company's time-proven 1α (1-alpha) fabrication process, which debuted in 2021 and is now two generations behind Micron's most advanced DRAM production node, 1γ (1-gamma). While 1α is a rather outdated process technology by today's standards, it is apparently advanced enough to produce relatively modern LPDDR5X memory for Apple's applications."
+    },
+    {
+      "snapshotId": "08597abaf873a848c538733b1089c9f929e3bbb6028558c2a1225a509d106a30",
+      "kind": "condition",
+      "quote": "Furthermore, to accommodate additional demand, Micron will spend over $1 billion to increase the production capacity of its Virginia facility, which will bring the company's aggregate investment in the facility and adjacent infrastructure to over $3.5 billion"
+    },
+    {
+      "snapshotId": "08597abaf873a848c538733b1089c9f929e3bbb6028558c2a1225a509d106a30",
+      "kind": "condition",
+      "quote": "Neither Apple nor Micron disclosed capacity, data transfer rates, or power consumption of the custom memory devices that the latter will produce for the former, nor did they elaborate on how exactly the DRAM will be integrated with Apple's cellular modems (modern modems pack DRAM devices into their package). The two companies also did not specify whether the entire $8.5 billion sum is attributable to LPDDR5X devices or whether the agreement covers other types of DRAM as well."
+    }
+  ],
+  "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T16:05:01.702Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "Apple",
+    "Micron",
+    "LPDDR5X"
+  ],
+  "displayTitle": "苹果与美光达成约 85 亿美元协议，定制内存拟于 2028 年在美国投产",
+  "summary": "苹果与美光将联合开发供苹果自研 5G 基带使用的 LPDDR5X，在弗吉尼亚州马纳萨斯采用 1α 工艺生产。约 85 亿美元是多项协议的总额，未披露这款内存的单独金额。",
+  "investorNote": "对美光来说，成熟产线能锁定多长的客户需求，比制程排名更影响扩产回报。",
+  "narrative": "苹果与美光将联合开发供苹果自研 5G 基带使用的 LPDDR5X，在弗吉尼亚州马纳萨斯采用 1α 工艺生产。约 85 亿美元是多项协议的总额，未披露这款内存的单独金额。对美光来说，成熟产线能锁定多长的客户需求，比制程排名更影响扩产回报。",
+  "score": 0.94,
+  "duplicateOf": null,
+  "clusterId": "event-06fa8566beb4fdb3f02c5454",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新协议针对基带内存和马纳萨斯产能，与此前其他厂商的 HBM、闪存项目无关。"
+  },
+  "eventId": "event-06fa8566beb4fdb3f02c5454",
+  "occurrenceId": "occ-06fa8566beb4fdb3f02c5454",
+  "relatedItems": []
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-doubao-work-arr",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519349&idx=1&sn=3b94efa138313e73472756924ac6e88e",
+  "publishedAt": "2026-12-16T07:26:00.000Z",
+  "fact": {
+    "subject": "字节跳动",
+    "action": "公布豆包工作日活和与飞书合计的企业客户 ARR",
+    "object": "火山引擎 FORCE 大会经营数据",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "智能涌现",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "6acbd2809bb9d94a0f50673a1ce70e07757bdcbdf945bf05d997c35d64ed7424",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519349&idx=1&sn=3b94efa138313e73472756924ac6e88e",
+    "originalPublishedAt": "2026-12-16T07:26:00.000Z",
+    "checkedAt": "2026-12-16T23:38:31.179Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "6acbd2809bb9d94a0f50673a1ce70e07757bdcbdf945bf05d997c35d64ed7424",
+      "kind": "fact",
+      "quote": "12月16日，字节跳动CEO梁汝波在火山引擎FORCE大会上披露， 豆包工作日活跃用户突破1200万，飞书与豆包工作的企业客户ARR合计超过65亿元。"
+    },
+    {
+      "snapshotId": "6acbd2809bb9d94a0f50673a1ce70e07757bdcbdf945bf05d997c35d64ed7424",
+      "kind": "condition",
+      "quote": "与绑定在个人账号上的AI助手不一样，AI同事在企业里有一个具体的身份：企业要给它设定部门、直属上级和工作权限，它会成为企业通讯录里的一个团队成员。"
+    },
+    {
+      "snapshotId": "6acbd2809bb9d94a0f50673a1ce70e07757bdcbdf945bf05d997c35d64ed7424",
+      "kind": "condition",
+      "quote": "10月30日，豆包工作先一步向企业客户开放了第三方模型的调用，陆续接入Kimi、GLM、DeepSeek等厂商的模型，早于个人用户近两周。"
+    }
+  ],
+  "title": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题",
+  "source": "wechat-zhinengyongxian",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T17:36:22.184Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "字节跳动",
+    "豆包工作",
+    "飞书",
+    "梁汝波"
+  ],
+  "displayTitle": "豆包工作日活超 1200 万，与飞书合计企业客户 ARR 超 65 亿元",
+  "summary": "据智能涌现，梁汝波在火山引擎 FORCE 大会上公布豆包工作日活和企业收入数据。日活只指豆包工作，年度经常性收入合计超过 65 亿元的口径则包含飞书。",
+  "investorNote": "两组数字不能直接相除；衡量新增收入还需要老客户增购与独立付费数据。",
+  "narrative": "据智能涌现，梁汝波在火山引擎 FORCE 大会上公布豆包工作日活和企业收入数据。日活只指豆包工作，年度经常性收入合计超过 65 亿元的口径则包含飞书。两组数字不能直接相除；衡量新增收入还需要老客户增购与独立付费数据。",
+  "score": 0.88,
+  "duplicateOf": null,
+  "clusterId": "event-dec3f5da58e3e23c6472caeb",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期是经营指标披露，12 月 5 日量子位测的是 AI 同事入群流程，非该实测的续测或回应。"
+  },
+  "eventId": "event-dec3f5da58e3e23c6472caeb",
+  "occurrenceId": "occ-dec3f5da58e3e23c6472caeb",
+  "relatedItems": []
+}

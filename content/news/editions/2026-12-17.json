@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "window": {
+    "start": 1797377400000,
+    "end": 1797463800000
+  },
+  "digestHash": "f83e6fdff500246f3be953a977c38663876e608eb0b2b713928f762b0ab16bf4",
+  "stories": [
+    {
+      "heading": "谷歌开放两款 Gemini Live 模型，Duplex 1 能边说边看边听",
+      "itemId": "2026-12-17-gemini-live-duplex",
+      "eventId": "event-e2bf565cbc83d538672297e3",
+      "occurrenceId": "occ-e2bf565cbc83d538672297e3"
+    },
+    {
+      "heading": "Anthropic 披露 Arm 参与 MHS 联网开发，智能体可跨设备协作",
+      "itemId": "2026-12-17-anthropic-arm-mhs",
+      "eventId": "event-4e7e1a5184961bbd21c12d94",
+      "occurrenceId": "occ-4e7e1a5184961bbd21c12d94"
+    },
+    {
+      "heading": "行元智能披露酒店机器人部署案例，第五天开始人机共驾",
+      "itemId": "2026-12-17-xingyuan-duet-hotel",
+      "eventId": "event-5dc6fa02f30887e7e75db895",
+      "occurrenceId": "occ-5dc6fa02f30887e7e75db895"
+    },
+    {
+      "heading": "Avride 配送机器人覆盖泽西市全市，车队超过 100 台",
+      "itemId": "2026-12-17-avride-jersey-city",
+      "eventId": "event-0614cfc644f244b9eb6c98b4",
+      "occurrenceId": "occ-0614cfc644f244b9eb6c98b4"
+    },
+    {
+      "heading": "苹果与美光达成约 85 亿美元协议，定制内存拟于 2028 年在美国投产",
+      "itemId": "2026-12-17-apple-micron-lpddr5x",
+      "eventId": "event-06fa8566beb4fdb3f02c5454",
+      "occurrenceId": "occ-06fa8566beb4fdb3f02c5454"
+    },
+    {
+      "heading": "火山引擎发布 Seedance 2.6，旗舰版和 Flash 版将开放 API",
+      "itemId": "2026-12-17-seedance-26-force",
+      "eventId": "event-234116fefa8f52e0e3072df7",
+      "occurrenceId": "occ-234116fefa8f52e0e3072df7"
+    },
+    {
+      "heading": "豆包工作日活超 1200 万，与飞书合计企业客户 ARR 超 65 亿元",
+      "itemId": "2026-12-17-doubao-work-arr",
+      "eventId": "event-dec3f5da58e3e23c6472caeb",
+      "occurrenceId": "occ-dec3f5da58e3e23c6472caeb"
+    },
+    {
+      "heading": "美国四州起诉多家 AI 企业，请求法院暂停高风险新模型开发和发布",
+      "itemId": "2026-12-17-four-states-ai-suit",
+      "eventId": "event-91fc5145d6c51f37b1758068",
+      "occurrenceId": "occ-91fc5145d6c51f37b1758068"
+    },
+    {
+      "heading": "Goodfire 获 NEA 领投的 2 亿美元 C 轮融资",
+      "itemId": "2026-12-17-goodfire-series-c",
+      "eventId": "event-85f61d1c27be5c43a5af9c0d",
+      "occurrenceId": "occ-85f61d1c27be5c43a5af9c0d"
+    },
+    {
+      "heading": "Cyera 融资 10 亿美元，估值升至 200 亿美元",
+      "itemId": "2026-12-17-cyera-agent-funding",
+      "eventId": "event-605315964fe6a403bc572c4e",
+      "occurrenceId": "occ-605315964fe6a403bc572c4e"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-17-anthropic-arm-mhs.json": "c901064352e75655184dcd6c57673ecccf7624fe1f11f77505bdb806de5debf2",
+    "2026-12-17-apple-micron-lpddr5x.json": "19424328255f872d429b84588b1e30be258fc47e730420615bb401e82879378c",
+    "2026-12-17-avride-jersey-city.json": "5f7fa9a7f783d417012a9139f00dbaf082cded41a119fda73556cfe5bd65a829",
+    "2026-12-17-cyera-agent-funding.json": "886d1674ebb66a55b48f9ca8a2031cbd56ac556afe2dc26f92adaa80268c5191",
+    "2026-12-17-doubao-work-arr.json": "bd27e3df8f48eb7b9040bc544075960cc578975e096b260a734240849e58793a",
+    "2026-12-17-four-states-ai-suit.json": "d25d2c7265e1b9fd218dd6142e142555e9f065e775133567d249903c35fe5178",
+    "2026-12-17-four-states-verge.json": "cf979f67f9a4bd9496fcb894accab53ed8c4a017c57f60492b265a94116c3b73",
+    "2026-12-17-gemini-live-duplex.json": "ce0200a7dd568e7b763b867fe48a06989bdf4a4b3877629f62e79d5860d5e9ad",
+    "2026-12-17-goodfire-series-c.json": "fa3832da1659d6b6500db5e33c0a877c60904133077b118c464a16e1a3372106",
+    "2026-12-17-seedance-26-force.json": "199c7dc1484eceb4b599c3b84be2a922858e1d43be262bae5c712ccd4f01feff",
+    "2026-12-17-seedance-26-qbitai.json": "1513a889f3a49cdae38db83bee888217ae8e789635d54737b9d5f7d3e58687c1",
+    "2026-12-17-xingyuan-duet-hotel.json": "15f63acd095e882fdf914f8af4b918640dc6caead62376ac5ca40af51543ca02"
+  },
+  "evidenceHashes": {
+    "08597abaf873a848c538733b1089c9f929e3bbb6028558c2a1225a509d106a30.json": "74ea35660a4aeceabdb6c93700d3d54e2d594571f691dcbefe6690d85bc76ec7",
+    "099e8f5a3925d62fb692235c4750454e196dfd42993630faa3c6cfb39238d67f.json": "d5219d38685867a799986a40ff8e4b6cafd714ef9695c68ce37cbec5d87ab95d",
+    "0c2f8a9c84e8602bb737591eb184b5b7db4c99aad398974e3e602cd2736fd550.json": "335858c01980b7e113ddaf93099f8b29ace26916ae3680a6d614c51d40c9babb",
+    "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f.json": "d7b40c4b5bf342405e070a4fcd8a15a19dfd8e04aea5f5cb9ebcb19affce729f",
+    "41c35e5a13df9839f18fc41ca07ad0e1e9be311788db7e74348672ef596f4ca7.json": "02bf3e1dc2b7e3c07452a824d32626d6a5bf6433599baffa29520783d3ec4373",
+    "5d51f10e9d7d234a918467789a8ee81019d79556a77e96cf6ad647961aeebf2b.json": "5c77236c4d027792eeef3a7c21040d22da7d06c022aff0c76408f84d160fa1f1",
+    "6acbd2809bb9d94a0f50673a1ce70e07757bdcbdf945bf05d997c35d64ed7424.json": "8848cd76951eefb39ff00af7f5ccf0bd69da4d20eb61659111290b3b0dbd5c8d",
+    "7747ff7a05e29b98ff0da9b3733a664ac651061519644cb6f035168ad2229599.json": "a55fe69cbf931f60961f882d4324461d1ef7153811e65f2c06d937cf6d95a5d2",
+    "a93aaf1f04e0578289ebdde8c25cdaa10f5a1d8a5996e17604d7ba959ae669db.json": "431bd8fe2a47b47ccb0f1ad59fe38925b205820331c9433d29547dbd143fe6ce",
+    "ab49a2561b14c39e90f4286da907be0a368eaffb384041efdc8bdbd8067407c9.json": "74fb59ee74321e9aa31fad49ed822d9bc7b9d3f93b424d980c00dcc70ade669f",
+    "c67c447d26274c7e9a58d51610fae37c732d6def155875621127adc95877e4b7.json": "75ca76b42aef762d35a9beb91bbf8185041d45db9589aebf1a656d18294bd999",
+    "f1ad5007c9f6f0a54b6a916563906d798baaa390d9c6f0de90852a27734d1e79.json": "100d187cf17e26f98316c739aea6bee95709a83b44d77a92d0e22f197aea4070"
+  },
+  "eventsHashes": {
+    "event-0614cfc644f244b9eb6c98b4.json": "d8b42ee68d236a16d70b0202c50300904a6c0e6e70d582c5decdb20a074c80db",
+    "event-06fa8566beb4fdb3f02c5454.json": "3f7f40f590f9d92dd94976f224a6ce4868c31bae1b86abaa1490273d0edd0406",
+    "event-234116fefa8f52e0e3072df7.json": "a09442363a9a2d25bb8e978e3eb864b720723929d21a0c0b1b3a6a8f7a70d042",
+    "event-4e7e1a5184961bbd21c12d94.json": "19f4b1b7a7fc626eaff08730aa99a7e4bf6a64a65be89acdecaf4cc68616c29e",
+    "event-5dc6fa02f30887e7e75db895.json": "936cd7e7645524cd14ec930bfe77c95ad45cd6ea50cb25c7663b8af838d44092",
+    "event-605315964fe6a403bc572c4e.json": "b760c51eb2b50dcd726125b904a5cd01106ba5dc94a039b5432f5c7ded0e3745",
+    "event-85f61d1c27be5c43a5af9c0d.json": "ced7220aaedbe2ea771a4efa46d831a88bcbc632ce3e28d93cf179185ddd810c",
+    "event-91fc5145d6c51f37b1758068.json": "efce8ba56a99256e38a6ed47a64f2e90681f1b24f737136f594f4c61929d849d",
+    "event-dec3f5da58e3e23c6472caeb.json": "44e02faa8c475da0d83e210ecc0ccdc536b6dfc9d38b5be239fd2cd31a6718d6",
+    "event-e2bf565cbc83d538672297e3.json": "f3b1d81cd4613596733c26c2c3f5c0c3684c93b90d4b4d0982b1250cc5912dc5"
+  }
+}

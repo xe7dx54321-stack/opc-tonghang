@@ -1,0 +1,17 @@
+{
+  "snapshotId": "3d38972b35a5873fd9f15ddffb44fd3862aa5672707457be258c1a1e5ed20d5f",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "publishedAt": "2026-12-16T20:48:54.000Z",
+  "publishedAtQuote": "2026-12-16T20:48:54+00:00",
+  "retrievedAt": "2026-12-16T23:38:31.184Z",
+  "method": "agent-tool",
+  "contentHash": "c950769c14b78cd5862bdd5f2ced1d76d98e0825cd4900c23fe03e91b4f60105",
+  "quotations": [
+    "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX and Chinese companies, Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist.",
+    "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified.",
+    "Rather than waiting for new AI safety legislation to pass, the attorneys general are leaning on decades-old legal doctrines governing public nuisance, negligence, inherently dangerous activities, and the federal Children’s Online Privacy Protection Act.",
+    "In addition to halting the continued training and release of new high-risk AI until the companies can independently verify their safety, the lawsuit is asking the courts to force AI companies to appoint court-approved, company-funded safety evaluators with employee-like access.",
+    "The AGs are also asking that companies be mandated to disclose safety incidents and near misses to independent auditors and the public, spend at least 10% of their computing power for safety research, and allocate no more than 10% to R&D aimed at advancing model capabilities.",
+    "Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work."
+  ]
+}

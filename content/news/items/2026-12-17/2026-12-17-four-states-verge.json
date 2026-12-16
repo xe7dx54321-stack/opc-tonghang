@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-17-four-states-verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "publishedAt": "2026-12-16T13:13:06.000Z",
+  "fact": {
+    "subject": "美国四州总检察长",
+    "action": "向罗得岛联邦地区法院提起诉讼并请求禁令",
+    "object": "针对多家前沿 AI 企业的开发限制",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ab49a2561b14c39e90f4286da907be0a368eaffb384041efdc8bdbd8067407c9",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "originalPublishedAt": "2026-12-16T13:13:06.000Z",
+    "checkedAt": "2026-12-16T23:38:31.184Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ab49a2561b14c39e90f4286da907be0a368eaffb384041efdc8bdbd8067407c9",
+      "kind": "fact",
+      "quote": "Four states are suing some of the world’s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety."
+    },
+    {
+      "snapshotId": "ab49a2561b14c39e90f4286da907be0a368eaffb384041efdc8bdbd8067407c9",
+      "kind": "fact",
+      "quote": "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times ."
+    },
+    {
+      "snapshotId": "ab49a2561b14c39e90f4286da907be0a368eaffb384041efdc8bdbd8067407c9",
+      "kind": "condition",
+      "quote": "The four states ask a judge to issue a nationwide preliminary injunction that would halt the further development and testing of the most dangerous AI models, defining advanced AI models as “those that have the capacity to cause or materially facilitate large-scale harm, whether through autonomous action, malfunction or intentional misuse.” The lawsuit also asks that a judge force AI companies to submit to independently enforceable standards before deploying or testing new models."
+    }
+  ],
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-16T14:01:08.906Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "The Verge",
+    "OpenAI",
+    "Anthropic",
+    "DeepSeek"
+  ],
+  "displayTitle": "美国四州向罗得岛联邦地区法院申请高风险 AI 临时禁令",
+  "summary": "The Verge 援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基和新罕布什尔四州总检察长在罗得岛提起联邦诉讼，寻求全国适用的临时禁令。",
+  "investorNote": "申请覆盖的地域不代表法院已经裁定的适用范围，仍需等待裁决。",
+  "narrative": "The Verge 援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基和新罕布什尔四州总检察长在罗得岛提起联邦诉讼，寻求全国适用的临时禁令。申请覆盖的地域不代表法院已经裁定的适用范围，仍需等待裁决。",
+  "score": 0.8,
+  "duplicateOf": "2026-12-17-four-states-ai-suit",
+  "clusterId": "event-91fc5145d6c51f37b1758068",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-17/2026-12-17-four-states-ai-suit",
+    "reason": "原告四州、针对的模型开发商和所求暂停措施与 TechCrunch 报道一致。"
+  },
+  "eventId": "event-91fc5145d6c51f37b1758068",
+  "occurrenceId": "occ-91fc5145d6c51f37b1758068"
+}
