@@ -1,0 +1,18 @@
+{
+  "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "publishedAt": "2026-12-15T15:47:52.998Z",
+  "publishedAtQuote": "2026-12-15T15:47:52.998Z",
+  "retrievedAt": "2026-12-16T00:49:00.415Z",
+  "method": "agent-tool",
+  "contentHash": "ce5091f3b6ba2ba5658ebc69b42d5b7c0915ec8b960eb30ea678dbd45e709313",
+  "quotations": [
+    "Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.",
+    "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person.",
+    "We built a custom simulation on MuJoCo, an open-source physics engine, that reproduces the arm, the mat, the objects and the front camera. We calibrated the simulated camera against real frames so the two views match.",
+    "In the simulator, a program that knows the exact position of every object performs each task. It also performs the messy parts: re-placing a pen after a bad grasp, retrying a missed pinch, waiting when there is nothing to do.",
+    "The final checkpoint saw 160 simulated episodes per task plus 240 Cosmos-rendered ones, a few hundred in total.",
+    "The starting point: before the simulation stage, the model went through a general SO-101 fine-tune that included public community SO-100/101 datasets. That gave it the basic geometry of the arm. Everything specific to the pen and the bar came from simulation.",
+    "This post shows two tasks on one arm and one desk. The Jetson latency and power figures are from the benchmark in our first post. Next we are measuring the success rate over many trials on the real arm, and working on smoother motion and more robust grasping."
+  ]
+}

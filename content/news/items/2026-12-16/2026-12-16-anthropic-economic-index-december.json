@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-anthropic-economic-index-december",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "发布美国行业劳动生产率比较与归因估计",
+    "object": "12 月经济指数报告 Undercurrents",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Anthropic",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+    "originalUrl": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "originalPublishedAt": "2026-12-15T00:00:00.000Z",
+    "checkedAt": "2026-12-16T00:49:00.409Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+      "kind": "fact",
+      "quote": "Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks. In the quarter of industries most exposed to AI, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although AI is likely not the only cause."
+    },
+    {
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+      "kind": "fact",
+      "quote": "Weighing the evidence, we arrive at a cautious estimate of 0.3–1 percentage points per year in additional US labor productivity growth due to AI since 2025 (see Appendix A)."
+    },
+    {
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+      "kind": "condition",
+      "quote": "We measured an industry’s exposure to AI by calculating how often Claude is used for tasks typically performed by workers in that industry."
+    },
+    {
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+      "kind": "condition",
+      "quote": "Where has this productivity growth come from? In Figure 2, we subtract each industry’s 2020–2024 productivity growth rate from its rate since 2025 and plot the result against AI exposure. This lets us compare recent productivity speedups between more and less AI-exposed industries using a difference-in-differences framework."
+    },
+    {
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+      "kind": "condition",
+      "quote": "AI’s rise has overlapped with other changes to the economy—most notably remote work and shocks to interest rates and trade."
+    },
+    {
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+      "kind": "condition",
+      "quote": "Differences in unemployment and pay between workers in more and less AI-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys."
+    },
+    {
+      "kind": "condition",
+      "quote": "One caveat with this analysis is that we chose to focus on growth since 2025 in part by looking at the data; earlier start dates show smaller breaks from trend (Appendix A).",
+      "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097"
+    }
+  ],
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "source": "anthropic-official",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T10:29:51.353Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Anthropic Economic Index"
+  ],
+  "displayTitle": "Anthropic 估计，AI 每年为美国劳动生产率增速贡献 0.3 至 1 个百分点",
+  "summary": "Anthropic 的 12 月经济指数报告比较了美国不同行业的劳动生产率。自 2025 年以来，AI 暴露度最高的四分之一行业增速提速更明显；作者认为，组间差异不能全部归因于 AI。",
+  "investorNote": "行业对比和全国归因估计回答不同问题，项目回报仍应以同类任务的净工时变化衡量。",
+  "narrative": "Anthropic 的 12 月经济指数报告比较了美国不同行业的劳动生产率。自 2025 年以来，AI 暴露度最高的四分之一行业增速提速更明显；作者认为，组间差异不能全部归因于 AI。行业对比和全国归因估计回答不同问题，项目回报仍应以同类任务的净工时变化衡量。",
+  "score": 0.86,
+  "duplicateOf": null,
+  "clusterId": "event-2ffe2003cdd84eb248fd7651",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "同日数据附件随报告理解，未另计一条；本期研究不同于产品使用量排名。"
+  },
+  "eventId": "event-2ffe2003cdd84eb248fd7651",
+  "occurrenceId": "occ-2ffe2003cdd84eb248fd7651",
+  "relatedItems": []
+}

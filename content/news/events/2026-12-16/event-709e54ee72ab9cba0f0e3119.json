@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-709e54ee72ab9cba0f0e3119",
+  "title": "英国要求 Meta 在调查期间允许第三方智能体接入 WhatsApp",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-709e54ee72ab9cba0f0e3119",
+      "fact": {
+        "subject": "英国竞争与市场管理局",
+        "action": "要求 Meta 在调查期间允许接入",
+        "object": "WhatsApp 上的第三方 AI 智能体",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-cma-whatsapp-agents",
+          "itemId": "2026-12-16-cma-whatsapp-agents",
+          "editionDate": "2026-12-16",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-15T12:41:58.000Z",
+          "title": "英国要求 Meta 在调查期间允许第三方智能体接入 WhatsApp"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

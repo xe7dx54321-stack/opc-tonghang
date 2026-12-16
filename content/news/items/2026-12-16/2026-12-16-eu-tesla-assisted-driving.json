@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-eu-tesla-assisted-driving",
+  "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+  "publishedAt": "2026-12-15T17:25:56.000Z",
+  "fact": {
+    "subject": "欧盟成员国",
+    "action": "投票批准",
+    "object": "Tesla Assisted Driving 驾驶辅助系统",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458",
+    "originalUrl": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+    "originalPublishedAt": "2026-12-15T17:25:56.000Z",
+    "checkedAt": "2026-12-16T00:49:00.416Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458",
+      "kind": "fact",
+      "quote": "European Union countries voted to approve Tesla’s advanced driving system, a decision that will give the automaker access to another source of revenue in the region."
+    },
+    {
+      "snapshotId": "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458",
+      "kind": "condition",
+      "quote": "Tesla posted on X that the automated driving system will begin rolling out the advanced driver-assistance system software to customers once the European Commission publishes its approval."
+    },
+    {
+      "snapshotId": "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458",
+      "kind": "condition",
+      "quote": "The decision by the 27-member European Bloc came after “intensive technical consultations” between Tesla, the Dutch approval authority RDW, and the EU member states, the German Federal Ministry of Transport said in its announcement Tuesday. Tesla agreed to make several adjustments to the system to gain approval, including limits to speed, the name change, and improved driver monitoring, according to the transport ministry."
+    },
+    {
+      "snapshotId": "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458",
+      "kind": "condition",
+      "quote": "It still uses the self-driving name in the United States but in Europe the feature is now called Tesla Assisted Driving."
+    },
+    {
+      "kind": "condition",
+      "quote": "The system, which requires a monthly subscription and active driver supervision, has steadily improved over the past six years through regular software updates.",
+      "snapshotId": "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458"
+    }
+  ],
+  "title": "Tesla gets green light to sell its assisted driving software across the EU",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T17:40:53.294Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "欧盟成员国",
+    "欧盟",
+    "Tesla",
+    "Tesla Assisted Driving"
+  ],
+  "displayTitle": "欧盟成员国投票批准特斯拉辅助驾驶系统，推送仍待欧委会公布批准文件",
+  "summary": "据 TechCrunch，欧盟成员国投票通过 Tesla Assisted Driving。德国交通部门称，特斯拉同意调整速度限制、名称和驾驶员监测。公司称将在欧委会公布批准文件后开始推送。",
+  "investorNote": "获准销售扩大了软件覆盖范围，用户仍须主动监督驾驶，不能据此推算无人运营收入。",
+  "narrative": "据 TechCrunch，欧盟成员国投票通过 Tesla Assisted Driving。德国交通部门称，特斯拉同意调整速度限制、名称和驾驶员监测。公司称将在欧委会公布批准文件后开始推送。获准销售扩大了软件覆盖范围，用户仍须主动监督驾驶，不能据此推算无人运营收入。",
+  "score": 0.86,
+  "duplicateOf": null,
+  "clusterId": "event-f1314e999afd7b7ef0b518b8",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次是欧盟范围的驾驶辅助政策进展，不是早先成员国单独批准或整车销售。"
+  },
+  "eventId": "event-f1314e999afd7b7ef0b518b8",
+  "occurrenceId": "occ-f1314e999afd7b7ef0b518b8",
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-baebd2d3d65e5661f0d6bb71",
+  "title": "OpenAI：高用量企业人均输出的 token 达到中位组的 8.1 倍",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-baebd2d3d65e5661f0d6bb71",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "披露企业使用分布与智能体产品占比",
+        "object": "2026 年企业 AI 使用报告",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-openai-enterprise-usage",
+          "itemId": "2026-12-16-openai-enterprise-usage",
+          "editionDate": "2026-12-16",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "title": "OpenAI：高用量企业人均输出的 token 达到中位组的 8.1 倍"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-apple-intelligence-qwen-china",
+  "url": "https://www.leiphone.com/category/industrynews/QzNbD9sqA54NRIlW.html",
+  "publishedAt": "2026-12-15T01:48:00.000Z",
+  "fact": {
+    "subject": "苹果",
+    "action": "在中国上线并接入千问",
+    "object": "Apple 智能的 Siri 和写作工具",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f692ad1f8bea06d257b4ec9f516d1b29894f8e60aa5b3421d9bd9c6a6a012891",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/QzNbD9sqA54NRIlW.html",
+    "originalPublishedAt": "2026-12-15T01:48:00.000Z",
+    "checkedAt": "2026-12-16T00:49:00.401Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "f692ad1f8bea06d257b4ec9f516d1b29894f8e60aa5b3421d9bd9c6a6a012891",
+      "kind": "fact",
+      "quote": "12月15日，Apple在中国正式上线 Apple 智能，支持符合条件的 iPhone、iPad 和 Mac 机型。"
+    },
+    {
+      "snapshotId": "f692ad1f8bea06d257b4ec9f516d1b29894f8e60aa5b3421d9bd9c6a6a012891",
+      "kind": "condition",
+      "quote": "用户可通过Siri调用千问，针对照片或文档内容提问，也可使用系统写作工具中的“千问创作”。如需完成商品查询、资料整理等复杂任务，可跳转至千问APP内继续处理。"
+    }
+  ],
+  "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T03:51:55.291Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "苹果",
+    "Siri",
+    "千问",
+    "Apple 智能"
+  ],
+  "displayTitle": "Apple 智能在中国上线，Siri 和写作工具接入千问",
+  "summary": "据雷峰网，符合条件的 iPhone、iPad 和 Mac 可通过 Siri 调用千问，询问照片或文档内容，也能在写作工具中使用千问创作。商品查询等复杂任务可转到千问 App。",
+  "investorNote": "系统内完成的问答与跳转后继续办事的用户，应分开衡量，前者不能直接折算成应用新增。",
+  "narrative": "据雷峰网，符合条件的 iPhone、iPad 和 Mac 可通过 Siri 调用千问，询问照片或文档内容，也能在写作工具中使用千问创作。商品查询等复杂任务可转到千问 App。系统内完成的问答与跳转后继续办事的用户，应分开衡量，前者不能直接折算成应用新增。",
+  "score": 0.84,
+  "duplicateOf": null,
+  "clusterId": "event-cb9ebffa86a60d76e2a95cbc",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期是中国区千问入口上线，区别于此前的 Siri 新闻内容授权；雷峰网同题只保留一份。"
+  },
+  "eventId": "event-cb9ebffa86a60d76e2a95cbc",
+  "occurrenceId": "occ-cb9ebffa86a60d76e2a95cbc",
+  "relatedItems": []
+}

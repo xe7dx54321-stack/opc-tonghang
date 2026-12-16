@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-fe67d48f9a2b0c2a65e4ff9b",
+  "title": "阿里发布 HappyOyster 1.5，视频生成中途可用文字改变场景",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-fe67d48f9a2b0c2a65e4ff9b",
+      "fact": {
+        "subject": "阿里巴巴",
+        "action": "发布支持实时文字干预的世界模型",
+        "object": "HappyOyster 1.5",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-alibaba-happyoyster-15",
+          "itemId": "2026-12-16-alibaba-happyoyster-15",
+          "editionDate": "2026-12-16",
+          "url": "https://www.qbitai.com/2026/12/517377.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-15T09:41:45.000Z",
+          "title": "阿里发布 HappyOyster 1.5，视频生成中途可用文字改变场景"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

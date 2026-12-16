@@ -1,0 +1,19 @@
+{
+  "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "publishedAt": "2026-12-15T06:00:00.000Z",
+  "publishedAtQuote": "Tue, 15 Dec 2026 06:00:00 GMT",
+  "retrievedAt": "2026-12-16T00:49:00.405Z",
+  "method": "article+publisher-rss",
+  "retrievedFrom": "https://openai.com/news/rss.xml",
+  "contentHash": "541e8adb9235f23beeb73c0f8e5e97f9fe5042cc92b035e61bff9011fbcffdec",
+  "quotations": [
+    "AI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.",
+    "By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months.",
+    "We use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT.",
+    "Each month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025). Frontier firms are the top 10% of enterprises and typical firms are the middle 10% of enterprises.",
+    "Typical firms are ChatGPT Enterprise organizations between the 45th and 55th percentiles of monthly output tokens generated per active user.",
+    "For the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks. 2",
+    "Available to selected ChatGPT Enterprise users with admin-approved access to Enterprise Signals"
+  ]
+}

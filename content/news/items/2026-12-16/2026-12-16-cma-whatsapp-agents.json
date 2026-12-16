@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-cma-whatsapp-agents",
+  "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "publishedAt": "2026-12-15T12:41:58.000Z",
+  "fact": {
+    "subject": "英国竞争与市场管理局",
+    "action": "要求 Meta 在调查期间允许接入",
+    "object": "WhatsApp 上的第三方 AI 智能体",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "97803d6f718b89f06cd44dc4ca5655769986cd7ee4aeedcaf3e745e77d88bc92",
+    "originalUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "originalPublishedAt": "2026-12-15T12:41:58.000Z",
+    "checkedAt": "2026-12-16T00:49:00.403Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "97803d6f718b89f06cd44dc4ca5655769986cd7ee4aeedcaf3e745e77d88bc92",
+      "kind": "fact",
+      "quote": "In response, the U.K.’s Competition and Markets Authority (CMA) has told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe into the company."
+    },
+    {
+      "snapshotId": "97803d6f718b89f06cd44dc4ca5655769986cd7ee4aeedcaf3e745e77d88bc92",
+      "kind": "background",
+      "quote": "The U.K.’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14."
+    },
+    {
+      "snapshotId": "97803d6f718b89f06cd44dc4ca5655769986cd7ee4aeedcaf3e745e77d88bc92",
+      "kind": "condition",
+      "quote": "A Meta spokesperson said its policy banning AI companies from using WhatsApp’s Business API applies to all AI assistants and that Muse itself doesn’t use that API to serve customers."
+    }
+  ],
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T13:03:44.846Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "英国竞争与市场管理局",
+    "WhatsApp",
+    "Meta",
+    "Instinct"
+  ],
+  "displayTitle": "英国要求 Meta 在调查期间允许第三方智能体接入 WhatsApp",
+  "summary": "据 TechCrunch，英国竞争与市场管理局要求 Meta 在调查期间允许其他公司的 AI 智能体使用 WhatsApp。Meta 回应称，商业接口的限制适用于所有 AI 助手，自家 Muse 也不用该接口。",
+  "investorNote": "对独立助手来说，保住原有对话入口的价值在于用户不必迁移，临时措施仍有期限。",
+  "narrative": "据 TechCrunch，英国竞争与市场管理局要求 Meta 在调查期间允许其他公司的 AI 智能体使用 WhatsApp。Meta 回应称，商业接口的限制适用于所有 AI 助手，自家 Muse 也不用该接口。对独立助手来说，保住原有对话入口的价值在于用户不必迁移，临时措施仍有期限。",
+  "score": 0.84,
+  "duplicateOf": null,
+  "clusterId": "event-709e54ee72ab9cba0f0e3119",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "英国监管机构干预消息平台接入，不是苹果的系统集成或其他市场的监管措施。"
+  },
+  "eventId": "event-709e54ee72ab9cba0f0e3119",
+  "occurrenceId": "occ-709e54ee72ab9cba0f0e3119",
+  "relatedItems": []
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-alibaba-happyoyster-15",
+  "url": "https://www.qbitai.com/2026/12/517377.html",
+  "publishedAt": "2026-12-15T09:41:45.000Z",
+  "fact": {
+    "subject": "阿里巴巴",
+    "action": "发布支持实时文字干预的世界模型",
+    "object": "HappyOyster 1.5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d",
+    "originalUrl": "https://www.qbitai.com/2026/12/517377.html",
+    "originalPublishedAt": "2026-12-15T09:41:45.000Z",
+    "checkedAt": "2026-12-16T00:49:00.413Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d",
+      "kind": "fact",
+      "quote": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。新版本提升了实时生成视频的画质与动态表现，长程空间记忆能力也显著增强；同时，新增实时文本指令功能，画面1秒响应，用户可以一边观看数字世界生成，一边用文本指令改变角色、行为、剧情或场景，实时交互生成更沉浸。"
+    },
+    {
+      "snapshotId": "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d",
+      "kind": "condition",
+      "quote": "HappyOyster 1.5 支持文本、图像和语音输入，模型可持续实时生成 3 分钟以上的 720p 视频，音画同出。"
+    },
+    {
+      "snapshotId": "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d",
+      "kind": "condition",
+      "quote": "HappyOyster 1.5在这三道难题上交出了业界领先的答卷：从输入文本指令到画面响应约1秒，角色移动、视角转换等控制指令的响应速度约0.5秒，和Genie4相当；一次性可连续稳定生成长达3分钟的高画质视频，处于世界领先水平；在时空一致性上，HappyOyster 1.5 将不同视角下观测到的场景结构、物体与空间关系，统一沉淀并锚定在相同的三维坐标系中，形成持久的时空记忆。"
+    },
+    {
+      "snapshotId": "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d",
+      "kind": "background",
+      "quote": "HappyOyster 1.5新增的实时文本指令控制，让用户能够随时通过文本指令来改变剧情和场景，如“从天上掉下一个贝果”、“水中出现鱼”、“伸手接住同伴抛来的钥匙”，或用一句“将前方的雪地变成沙漠”来改变整个环境。"
+    },
+    {
+      "snapshotId": "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d",
+      "kind": "condition",
+      "quote": "在更底层的世界模拟能力上，HappyOyster 1.5 凭借新引入的“3D 增强型时空记忆”，赋予了模型长程空间记忆力，让世界模型生成的不再是“边画边忘”的拼贴片段，而是一个稳定、持续的三维世界。当角色大幅转身或视角移动时，模型依然牢记既有场景布局与物体间的相对位置；当角色被遮挡甚至暂离画面又再次入镜时，也能精准唤回其原有外观与所在方位。"
+    }
+  ],
+  "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T17:10:24.104Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "阿里巴巴",
+    "HappyOyster 1.5"
+  ],
+  "displayTitle": "阿里发布 HappyOyster 1.5，视频生成中途可用文字改变场景",
+  "summary": "据量子位，阿里的世界模型 HappyOyster 1.5 新增实时文本控制。按发布方口径，文字指令约一秒反映在画面上，角色移动或视角变化约半秒，支持连续生成 720p 视频。",
+  "investorNote": "交互生成的实用性还取决于改动场景后，模型能否让没有被指令提及的物体保持原状。",
+  "narrative": "据量子位，阿里的世界模型 HappyOyster 1.5 新增实时文本控制。按发布方口径，文字指令约一秒反映在画面上，角色移动或视角变化约半秒，支持连续生成 720p 视频。交互生成的实用性还取决于改动场景后，模型能否让没有被指令提及的物体保持原状。",
+  "score": 0.81,
+  "duplicateOf": null,
+  "clusterId": "event-fe67d48f9a2b0c2a65e4ff9b",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "实时交互世界模型与阿里云视频解决方案的产品对象不同，不按同品牌合并。"
+  },
+  "eventId": "event-fe67d48f9a2b0c2a65e4ff9b",
+  "occurrenceId": "occ-fe67d48f9a2b0c2a65e4ff9b",
+  "relatedItems": []
+}

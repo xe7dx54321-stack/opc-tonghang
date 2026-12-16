@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-neuralwatt-seed",
+  "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "fact": {
+    "subject": "Neuralwatt",
+    "action": "向 TechCrunch 披露种子轮融资与机房测试",
+    "object": "Blue Bear Capital 领投的 700 万美元融资和 Optimize 功耗调节软件",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff",
+    "originalUrl": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "originalPublishedAt": "2026-12-15T12:00:00.000Z",
+    "checkedAt": "2026-12-16T00:49:00.399Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff",
+      "kind": "fact",
+      "quote": "To get its software installed more widely, Neuralwatt has raised $7 million in seed funding, the startup told TechCrunch exclusively. The round was led by Blue Bear Capital, with participation from Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital, and Banyan Ventures."
+    },
+    {
+      "snapshotId": "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff",
+      "kind": "fact",
+      "quote": "The key is a product called Optimize, a set of custom “power governors” that adjust, every 100 milliseconds, how much electricity GPUs draw while working."
+    },
+    {
+      "snapshotId": "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff",
+      "kind": "condition",
+      "quote": "Because the volume of AI requests tends to be uneven, and because users don’t always need immediate results, Neuralwatt can slow down a GPU to save power and still keep response times within promised limits."
+    },
+    {
+      "snapshotId": "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff",
+      "kind": "condition",
+      "quote": "In a recent real-world trial, Neuralwatt worked with Mercury Computing and a large U.S. utility to test its power-management software. The entire group of servers used 23.3% less power without slowing service, the startup said."
+    }
+  ],
+  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T12:01:53.607Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Neuralwatt",
+    "Blue Bear Capital",
+    "Optimize",
+    "Mercury Computing"
+  ],
+  "displayTitle": "Neuralwatt 获 700 万美元种子融资，每 100 毫秒调一次 GPU 功耗",
+  "summary": "Neuralwatt 向 TechCrunch 披露，Blue Bear Capital 领投了这轮融资。公司称，Optimize 在一次联合测试中让整组服务器功耗降低 23.3%，服务没有变慢。",
+  "investorNote": "机房节省多少可用电力，要看最忙时段还能否压低峰值功耗，同时守住响应时间。",
+  "narrative": "Neuralwatt 向 TechCrunch 披露，Blue Bear Capital 领投了这轮融资。公司称，Optimize 在一次联合测试中让整组服务器功耗降低 23.3%，服务没有变慢。机房节省多少可用电力，要看最忙时段还能否压低峰值功耗，同时守住响应时间。",
+  "score": 0.86,
+  "duplicateOf": null,
+  "clusterId": "event-77e713924cf5ec8cea9ffa78",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "独立融资及同期测试披露，没有与其他厂商的算力扩建合并。"
+  },
+  "eventId": "event-77e713924cf5ec8cea9ffa78",
+  "occurrenceId": "occ-77e713924cf5ec8cea9ffa78",
+  "relatedItems": []
+}

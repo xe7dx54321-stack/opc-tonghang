@@ -1,0 +1,20 @@
+{
+  "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+  "url": "https://www.qbitai.com/2026/12/517388.html",
+  "publishedAt": "2026-12-15T10:59:50.000Z",
+  "publishedAtQuote": "Tue, 15 Dec 2026 10:59:50 +0000",
+  "retrievedAt": "2026-12-16T00:49:00.397Z",
+  "method": "article+publisher-rss",
+  "retrievedFrom": "https://qbitai.com/rss",
+  "contentHash": "be3732e68624bec99f5c4bd35c4f538d72813d454b98a6ed99b7aadbfb23436e",
+  "quotations": [
+    "12月15日，光合组织2026人工智能创新大会（HAIC 2026）在北京举行。中科曙光发布新一代系列超节点，旗舰产品scaleX96、scaleX192尤为引人关注。",
+    "单柜192卡一级全互连；",
+    "55.3TB显存统一编址；",
+    "1.38PB/s聚合显存带宽；",
+    "与此同时，中科曙光还展示出了基于超节点的新一代训推一体十万卡AI超集群设计方案。",
+    "MoE模型通过按需激活专家网络控制计算开销，但在大规模专家并行（EP）过程中，Token需要在不同加速卡之间频繁交换，对通信带宽和时延极为敏感。",
+    "大模型推理的预填充（Prefill）和解码（Decode）阶段，分别对计算能力和显存带宽有不同侧重。",
+    "同场发布的scaleX96，也具备96卡一级全互连、27.65TB统一编址显存以及690TB/s聚合显存带宽。"
+  ]
+}

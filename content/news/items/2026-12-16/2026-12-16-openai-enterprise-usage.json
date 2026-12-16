@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-openai-enterprise-usage",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "publishedAt": "2026-12-15T06:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "披露企业使用分布与智能体产品占比",
+    "object": "2026 年企业 AI 使用报告",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+    "originalUrl": "https://openai.com/index/enterprise-ai-in-2027",
+    "originalPublishedAt": "2026-12-15T06:00:00.000Z",
+    "checkedAt": "2026-12-16T00:49:00.405Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "fact",
+      "quote": "AI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November."
+    },
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "fact",
+      "quote": "By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months."
+    },
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "condition",
+      "quote": "We use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT."
+    },
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "condition",
+      "quote": "Each month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025). Frontier firms are the top 10% of enterprises and typical firms are the middle 10% of enterprises."
+    },
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "condition",
+      "quote": "Typical firms are ChatGPT Enterprise organizations between the 45th and 55th percentiles of monthly output tokens generated per active user."
+    },
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "fact",
+      "quote": "For the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks. 2"
+    },
+    {
+      "snapshotId": "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94",
+      "kind": "condition",
+      "quote": "Available to selected ChatGPT Enterprise users with admin-approved access to Enterprise Signals"
+    }
+  ],
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T14:36:38.325Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "ChatGPT Enterprise",
+    "Codex",
+    "Dots"
+  ],
+  "displayTitle": "OpenAI：高用量企业人均输出的 token 达到中位组的 8.1 倍",
+  "summary": "OpenAI 按每名活跃用户月输出的 token 数给企业分组。前一成企业与中间一成的比值从 5 月的 4.9 倍升至 11 月的 8.1 倍。智能体产品贡献的输出占比在半年内从 38% 升至 76%。",
+  "investorNote": "企业内应把模型输出和验收通过的任务配对，否则多轮重试也会被误读为使用成效。",
+  "narrative": "OpenAI 按每名活跃用户月输出的 token 数给企业分组。前一成企业与中间一成的比值从 5 月的 4.9 倍升至 11 月的 8.1 倍。智能体产品贡献的输出占比在半年内从 38% 升至 76%。企业内应把模型输出和验收通过的任务配对，否则多轮重试也会被误读为使用成效。",
+  "score": 0.87,
+  "duplicateOf": null,
+  "clusterId": "event-baebd2d3d65e5661f0d6bb71",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "企业产品用量是此次披露对象，不能并入同日的美国劳动生产率研究。"
+  },
+  "eventId": "event-baebd2d3d65e5661f0d6bb71",
+  "occurrenceId": "occ-baebd2d3d65e5661f0d6bb71",
+  "relatedItems": []
+}

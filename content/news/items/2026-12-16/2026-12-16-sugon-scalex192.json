@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-sugon-scalex192",
+  "url": "https://www.qbitai.com/2026/12/517388.html",
+  "publishedAt": "2026-12-15T10:59:50.000Z",
+  "fact": {
+    "subject": "中科曙光",
+    "action": "在 HAIC 2026 发布",
+    "object": "scaleX96 与 scaleX192 超节点",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+    "originalUrl": "https://www.qbitai.com/2026/12/517388.html",
+    "originalPublishedAt": "2026-12-15T10:59:50.000Z",
+    "checkedAt": "2026-12-16T00:49:00.397Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "fact",
+      "quote": "12月15日，光合组织2026人工智能创新大会（HAIC 2026）在北京举行。中科曙光发布新一代系列超节点，旗舰产品scaleX96、scaleX192尤为引人关注。"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "fact",
+      "quote": "单柜192卡一级全互连；"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "fact",
+      "quote": "55.3TB显存统一编址；"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "fact",
+      "quote": "1.38PB/s聚合显存带宽；"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "condition",
+      "quote": "与此同时，中科曙光还展示出了基于超节点的新一代训推一体十万卡AI超集群设计方案。"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "background",
+      "quote": "MoE模型通过按需激活专家网络控制计算开销，但在大规模专家并行（EP）过程中，Token需要在不同加速卡之间频繁交换，对通信带宽和时延极为敏感。"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "background",
+      "quote": "大模型推理的预填充（Prefill）和解码（Decode）阶段，分别对计算能力和显存带宽有不同侧重。"
+    },
+    {
+      "snapshotId": "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101",
+      "kind": "condition",
+      "quote": "同场发布的scaleX96，也具备96卡一级全互连、27.65TB统一编址显存以及690TB/s聚合显存带宽。"
+    }
+  ],
+  "title": "国产超节点，“旗舰”来了！",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T17:10:24.104Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "中科曙光",
+    "scaleX192",
+    "scaleX96"
+  ],
+  "displayTitle": "中科曙光发布 scaleX192，单柜 192 张加速卡一级全互连",
+  "summary": "据量子位，中科曙光发布 scaleX96 和 scaleX192。后者把 192 张卡放进同一个一级互连域，55.3 TB 显存统一编址。同期展示的十万卡集群仍是设计方案。",
+  "investorNote": "比较两套机器时，最能检验互连价值的是相同延迟约束下每张卡能多服务多少请求。",
+  "narrative": "据量子位，中科曙光发布 scaleX96 和 scaleX192。后者把 192 张卡放进同一个一级互连域，55.3 TB 显存统一编址。同期展示的十万卡集群仍是设计方案。比较两套机器时，最能检验互连价值的是相同延迟约束下每张卡能多服务多少请求。",
+  "score": 0.86,
+  "duplicateOf": null,
+  "clusterId": "event-91947fe733f0d0e152e6690c",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新发布的是两款超节点，与过往芯片、封装路线及供应框架分属不同动作。"
+  },
+  "eventId": "event-91947fe733f0d0e152e6690c",
+  "occurrenceId": "occ-91947fe733f0d0e152e6690c",
+  "relatedItems": []
+}

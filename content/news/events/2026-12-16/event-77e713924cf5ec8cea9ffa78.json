@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-77e713924cf5ec8cea9ffa78",
+  "title": "Neuralwatt 获 700 万美元种子融资，每 100 毫秒调一次 GPU 功耗",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-77e713924cf5ec8cea9ffa78",
+      "fact": {
+        "subject": "Neuralwatt",
+        "action": "向 TechCrunch 披露种子轮融资与机房测试",
+        "object": "Blue Bear Capital 领投的 700 万美元融资和 Optimize 功耗调节软件",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-neuralwatt-seed",
+          "itemId": "2026-12-16-neuralwatt-seed",
+          "editionDate": "2026-12-16",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-15T12:00:00.000Z",
+          "title": "Neuralwatt 获 700 万美元种子融资，每 100 毫秒调一次 GPU 功耗"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

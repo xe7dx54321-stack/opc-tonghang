@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-16-ash-so101-real-arm",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "publishedAt": "2026-12-15T15:47:52.998Z",
+  "fact": {
+    "subject": "Multiverse Computing",
+    "action": "展示由端侧模型驱动的实机操作",
+    "object": "Ash-Droid 在 SO-101 机械臂上完成两项仿真训练任务",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Multiverse Computing",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+    "originalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "originalPublishedAt": "2026-12-15T15:47:52.998Z",
+    "checkedAt": "2026-12-16T00:49:00.415Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "fact",
+      "quote": "Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation."
+    },
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "fact",
+      "quote": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person."
+    },
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "condition",
+      "quote": "We built a custom simulation on MuJoCo, an open-source physics engine, that reproduces the arm, the mat, the objects and the front camera. We calibrated the simulated camera against real frames so the two views match."
+    },
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "condition",
+      "quote": "In the simulator, a program that knows the exact position of every object performs each task. It also performs the messy parts: re-placing a pen after a bad grasp, retrying a missed pinch, waiting when there is nothing to do."
+    },
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "condition",
+      "quote": "The final checkpoint saw 160 simulated episodes per task plus 240 Cosmos-rendered ones, a few hundred in total."
+    },
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "condition",
+      "quote": "The starting point: before the simulation stage, the model went through a general SO-101 fine-tune that included public community SO-100/101 datasets. That gave it the basic geometry of the arm. Everything specific to the pen and the bar came from simulation."
+    },
+    {
+      "snapshotId": "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb",
+      "kind": "condition",
+      "quote": "This post shows two tasks on one arm and one desk. The Jetson latency and power figures are from the benchmark in our first post. Next we are measuring the success rate over many trials on the real arm, and working on smoother motion and more robust grasping."
+    }
+  ],
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "source": "hugging-face-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-15T16:09:28.596Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Multiverse Computing",
+    "Ash-Droid",
+    "SO-101",
+    "Jetson Orin Nano Super"
+  ],
+  "displayTitle": "Ash-Droid 在 8GB Jetson 上驱动真机，机械臂学会放笔和递零食",
+  "summary": "Multiverse Computing 展示 SO-101 机械臂把笔放入杯子、把零食棒递给人。两项任务用仿真数据训练，此前的通用微调用过社区数据。团队尚未公布多轮真机成功率。",
+  "investorNote": "这次验证了从仿真到实物的动作迁移，离判断工位可靠性还差重复试验和失败恢复记录。",
+  "narrative": "Multiverse Computing 展示 SO-101 机械臂把笔放入杯子、把零食棒递给人。两项任务用仿真数据训练，此前的通用微调用过社区数据。团队尚未公布多轮真机成功率。这次验证了从仿真到实物的动作迁移，离判断工位可靠性还差重复试验和失败恢复记录。",
+  "score": 0.71,
+  "duplicateOf": null,
+  "clusterId": "event-5105aa95dc9435750f6b9eff",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "reason": "同一团队明确承接此前 Ash 端侧测试，本次把模型接到实物机械臂。",
+    "targetRef": "2026-12-05/2026-12-05-ash-edge-vla",
+    "newInformation": "新增 SO-101 实机的放笔和递零食演示，以及两项任务的仿真训练流程；不把旧版 Jetson 延迟重算成新结果。"
+  },
+  "eventId": "event-5105aa95dc9435750f6b9eff",
+  "occurrenceId": "occ-71ea33c34409e6d7402e1ce9",
+  "relatedItems": []
+}

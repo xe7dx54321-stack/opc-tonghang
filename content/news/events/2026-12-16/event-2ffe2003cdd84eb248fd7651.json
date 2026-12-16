@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-2ffe2003cdd84eb248fd7651",
+  "title": "Anthropic 估计，AI 每年为美国劳动生产率增速贡献 0.3 至 1 个百分点",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-2ffe2003cdd84eb248fd7651",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "发布美国行业劳动生产率比较与归因估计",
+        "object": "12 月经济指数报告 Undercurrents",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-anthropic-economic-index-december",
+          "itemId": "2026-12-16-anthropic-economic-index-december",
+          "editionDate": "2026-12-16",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source": "anthropic-official",
+          "owner": "Anthropic",
+          "role": "principal",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "title": "Anthropic 估计，AI 每年为美国劳动生产率增速贡献 0.3 至 1 个百分点"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

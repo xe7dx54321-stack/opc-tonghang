@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5105aa95dc9435750f6b9eff",
+  "title": "Multiverse Computing 披露端侧 VLA，Ash 在 8GB Jetson 上推理",
+  "firstSeen": "2026-12-05",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-5105aa95dc9435750f6b9eff",
+      "fact": {
+        "subject": "Multiverse Computing",
+        "action": "披露端侧压缩 VLA 及自测结果",
+        "object": "Ash-Droid 和 Ash-Libero",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-05",
+      "reports": [
+        {
+          "ref": "2026-12-05/2026-12-05-ash-edge-vla",
+          "itemId": "2026-12-05-ash-edge-vla",
+          "editionDate": "2026-12-05",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "source": "hugging-face-blog",
+          "owner": "Multiverse Computing",
+          "role": "principal",
+          "publishedAt": "2026-12-04T15:30:06.171Z",
+          "title": "Multiverse Computing 披露端侧 VLA，Ash 在 8GB Jetson 上推理"
+        }
+      ]
+    },
+    {
+      "id": "occ-71ea33c34409e6d7402e1ce9",
+      "fact": {
+        "subject": "Multiverse Computing",
+        "action": "展示由端侧模型驱动的实机操作",
+        "object": "Ash-Droid 在 SO-101 机械臂上完成两项仿真训练任务",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-ash-so101-real-arm",
+          "itemId": "2026-12-16-ash-so101-real-arm",
+          "editionDate": "2026-12-16",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "source": "hugging-face-blog",
+          "owner": "Multiverse Computing",
+          "role": "principal",
+          "publishedAt": "2026-12-15T15:47:52.998Z",
+          "title": "Ash-Droid 在 8GB Jetson 上驱动真机，机械臂学会放笔和递零食"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

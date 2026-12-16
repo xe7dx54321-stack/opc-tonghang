@@ -1,0 +1,15 @@
+{
+  "snapshotId": "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff",
+  "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "publishedAtQuote": "2026-12-15T12:00:00+00:00",
+  "retrievedAt": "2026-12-16T00:49:00.399Z",
+  "method": "agent-tool",
+  "contentHash": "6ea57b0264ff2d53dfdb1bacc0037cd08a5837ce502ebc27d1b3d8c10c82d6d9",
+  "quotations": [
+    "To get its software installed more widely, Neuralwatt has raised $7 million in seed funding, the startup told TechCrunch exclusively. The round was led by Blue Bear Capital, with participation from Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital, and Banyan Ventures.",
+    "The key is a product called Optimize, a set of custom “power governors” that adjust, every 100 milliseconds, how much electricity GPUs draw while working.",
+    "Because the volume of AI requests tends to be uneven, and because users don’t always need immediate results, Neuralwatt can slow down a GPU to save power and still keep response times within promised limits.",
+    "In a recent real-world trial, Neuralwatt worked with Mercury Computing and a large U.S. utility to test its power-management software. The entire group of servers used 23.3% less power without slowing service, the startup said."
+  ]
+}

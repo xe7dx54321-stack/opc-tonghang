@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-91947fe733f0d0e152e6690c",
+  "title": "中科曙光发布 scaleX192，单柜 192 张加速卡一级全互连",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-91947fe733f0d0e152e6690c",
+      "fact": {
+        "subject": "中科曙光",
+        "action": "在 HAIC 2026 发布",
+        "object": "scaleX96 与 scaleX192 超节点",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-sugon-scalex192",
+          "itemId": "2026-12-16-sugon-scalex192",
+          "editionDate": "2026-12-16",
+          "url": "https://www.qbitai.com/2026/12/517388.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-15T10:59:50.000Z",
+          "title": "中科曙光发布 scaleX192，单柜 192 张加速卡一级全互连"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

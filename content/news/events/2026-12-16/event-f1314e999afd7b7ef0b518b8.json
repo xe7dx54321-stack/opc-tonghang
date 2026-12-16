@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f1314e999afd7b7ef0b518b8",
+  "title": "欧盟成员国投票批准特斯拉辅助驾驶系统，推送仍待欧委会公布批准文件",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-f1314e999afd7b7ef0b518b8",
+      "fact": {
+        "subject": "欧盟成员国",
+        "action": "投票批准",
+        "object": "Tesla Assisted Driving 驾驶辅助系统",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-eu-tesla-assisted-driving",
+          "itemId": "2026-12-16-eu-tesla-assisted-driving",
+          "editionDate": "2026-12-16",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-15T17:25:56.000Z",
+          "title": "欧盟成员国投票批准特斯拉辅助驾驶系统，推送仍待欧委会公布批准文件"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

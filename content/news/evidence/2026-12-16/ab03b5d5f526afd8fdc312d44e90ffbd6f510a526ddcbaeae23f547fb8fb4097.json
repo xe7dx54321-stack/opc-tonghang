@@ -1,0 +1,18 @@
+{
+  "snapshotId": "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "publishedAtQuote": "2026-12-15T00:00:00.000Z",
+  "retrievedAt": "2026-12-16T00:49:00.409Z",
+  "method": "agent-tool",
+  "contentHash": "d9fee59e5624ee864e38503cec393c313d639aa89563ca27a0f21b46f308406e",
+  "quotations": [
+    "Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks. In the quarter of industries most exposed to AI, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although AI is likely not the only cause.",
+    "Weighing the evidence, we arrive at a cautious estimate of 0.3–1 percentage points per year in additional US labor productivity growth due to AI since 2025 (see Appendix A).",
+    "We measured an industry’s exposure to AI by calculating how often Claude is used for tasks typically performed by workers in that industry.",
+    "Where has this productivity growth come from? In Figure 2, we subtract each industry’s 2020–2024 productivity growth rate from its rate since 2025 and plot the result against AI exposure. This lets us compare recent productivity speedups between more and less AI-exposed industries using a difference-in-differences framework.",
+    "AI’s rise has overlapped with other changes to the economy—most notably remote work and shocks to interest rates and trade.",
+    "Differences in unemployment and pay between workers in more and less AI-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys.",
+    "One caveat with this analysis is that we chose to focus on growth since 2025 in part by looking at the data; earlier start dates show smaller breaks from trend (Appendix A)."
+  ]
+}

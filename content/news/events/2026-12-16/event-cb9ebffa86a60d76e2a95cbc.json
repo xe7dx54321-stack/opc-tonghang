@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-cb9ebffa86a60d76e2a95cbc",
+  "title": "Apple 智能在中国上线，Siri 和写作工具接入千问",
+  "firstSeen": "2026-12-16",
+  "editionDate": "2026-12-16",
+  "occurrences": [
+    {
+      "id": "occ-cb9ebffa86a60d76e2a95cbc",
+      "fact": {
+        "subject": "苹果",
+        "action": "在中国上线并接入千问",
+        "object": "Apple 智能的 Siri 和写作工具",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-16",
+      "reports": [
+        {
+          "ref": "2026-12-16/2026-12-16-apple-intelligence-qwen-china",
+          "itemId": "2026-12-16-apple-intelligence-qwen-china",
+          "editionDate": "2026-12-16",
+          "url": "https://www.leiphone.com/category/industrynews/QzNbD9sqA54NRIlW.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-15T01:48:00.000Z",
+          "title": "Apple 智能在中国上线，Siri 和写作工具接入千问"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-16"
+}

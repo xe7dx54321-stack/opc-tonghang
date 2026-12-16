@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-16",
+  "window": {
+    "start": 1797291000000,
+    "end": 1797377400000
+  },
+  "digestHash": "90228932523713653cf5c0248a4d38f6dd0d42354b4d1d37fa7283b03647f705",
+  "stories": [
+    {
+      "heading": "中科曙光发布 scaleX192，单柜 192 张加速卡一级全互连",
+      "itemId": "2026-12-16-sugon-scalex192",
+      "eventId": "event-91947fe733f0d0e152e6690c",
+      "occurrenceId": "occ-91947fe733f0d0e152e6690c"
+    },
+    {
+      "heading": "Neuralwatt 获 700 万美元种子融资，每 100 毫秒调一次 GPU 功耗",
+      "itemId": "2026-12-16-neuralwatt-seed",
+      "eventId": "event-77e713924cf5ec8cea9ffa78",
+      "occurrenceId": "occ-77e713924cf5ec8cea9ffa78"
+    },
+    {
+      "heading": "Apple 智能在中国上线，Siri 和写作工具接入千问",
+      "itemId": "2026-12-16-apple-intelligence-qwen-china",
+      "eventId": "event-cb9ebffa86a60d76e2a95cbc",
+      "occurrenceId": "occ-cb9ebffa86a60d76e2a95cbc"
+    },
+    {
+      "heading": "英国要求 Meta 在调查期间允许第三方智能体接入 WhatsApp",
+      "itemId": "2026-12-16-cma-whatsapp-agents",
+      "eventId": "event-709e54ee72ab9cba0f0e3119",
+      "occurrenceId": "occ-709e54ee72ab9cba0f0e3119"
+    },
+    {
+      "heading": "OpenAI：高用量企业人均输出的 token 达到中位组的 8.1 倍",
+      "itemId": "2026-12-16-openai-enterprise-usage",
+      "eventId": "event-baebd2d3d65e5661f0d6bb71",
+      "occurrenceId": "occ-baebd2d3d65e5661f0d6bb71"
+    },
+    {
+      "heading": "Anthropic 估计，AI 每年为美国劳动生产率增速贡献 0.3 至 1 个百分点",
+      "itemId": "2026-12-16-anthropic-economic-index-december",
+      "eventId": "event-2ffe2003cdd84eb248fd7651",
+      "occurrenceId": "occ-2ffe2003cdd84eb248fd7651"
+    },
+    {
+      "heading": "阿里发布 HappyOyster 1.5，视频生成中途可用文字改变场景",
+      "itemId": "2026-12-16-alibaba-happyoyster-15",
+      "eventId": "event-fe67d48f9a2b0c2a65e4ff9b",
+      "occurrenceId": "occ-fe67d48f9a2b0c2a65e4ff9b"
+    },
+    {
+      "heading": "Ash-Droid 在 8GB Jetson 上驱动真机，机械臂学会放笔和递零食",
+      "itemId": "2026-12-16-ash-so101-real-arm",
+      "eventId": "event-5105aa95dc9435750f6b9eff",
+      "occurrenceId": "occ-71ea33c34409e6d7402e1ce9"
+    },
+    {
+      "heading": "欧盟成员国投票批准特斯拉辅助驾驶系统，推送仍待欧委会公布批准文件",
+      "itemId": "2026-12-16-eu-tesla-assisted-driving",
+      "eventId": "event-f1314e999afd7b7ef0b518b8",
+      "occurrenceId": "occ-f1314e999afd7b7ef0b518b8"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-16-alibaba-happyoyster-15.json": "02a5d9215a46014f61a88d07ddc5fba7aeec04b5957533e17f518371f03da796",
+    "2026-12-16-anthropic-economic-index-december.json": "6be4913b39fb7e9f7d8888a4e65ae3673f8fef0c762546ce23b9c98d822ff939",
+    "2026-12-16-apple-intelligence-qwen-china.json": "7cab2b97299ae085e78e6795340a4282e247751b21e3732496c131dc556fe11b",
+    "2026-12-16-ash-so101-real-arm.json": "1ff64b8e419ee4926f6c4669792f17bcd6e2f711f17c36d8f04fad5fb06cc210",
+    "2026-12-16-cma-whatsapp-agents.json": "0821009c9bd1ba0d236e7bc6f8131668f6469d40ed9dfd981b29b88292447886",
+    "2026-12-16-eu-tesla-assisted-driving.json": "c50ebd5f0865637cd7dc3cfe49671dadb7962a9b49d4ea30f5c16ff6fa40aa5d",
+    "2026-12-16-neuralwatt-seed.json": "98ced50bd48399a57c9a36a95c99cdc48689015e2b279c73ff485fc3034527b0",
+    "2026-12-16-openai-enterprise-usage.json": "99a625637fc1ce5b7343755ee87609b917b5f6ca934c3842c81161ae82e3398a",
+    "2026-12-16-sugon-scalex192.json": "8b5e23023e11d18900ff62bff6ae48b6540644f86d18f16dcfb8ef5f49fdd0bb"
+  },
+  "evidenceHashes": {
+    "2d5eb9a745c3e7b7362530a235a7e250c503576f7663b5854d142af53413c3bb.json": "e53b28ba75073932fcbfe2b0571ec2a623cf2f811ac1c4c901680bdbfceffa15",
+    "3849ccbec4cd9d1f9e80c78eeb87ee1b6aeb5e0794f4f45019e10847e8fa3458.json": "144eea56ce8b0b457f3e183b85ea15fe86e1cc89ebc61a0b73fbaa21754356c2",
+    "630785a5826ee814e54a78c396433ad788f4b2b534265feff9c7c889fba75101.json": "2a71442409d4dcff09ad446b57c926360024a47ab0710da419b5ee129b0959a0",
+    "8495431c90d59a2794e30a55df0254824d9a3fbba088709fdf0bac8168216a94.json": "1db4fbc0fb32c9dcf8cd4e4bfae080eed5924b9d5b75708e55995e697d41fb85",
+    "97803d6f718b89f06cd44dc4ca5655769986cd7ee4aeedcaf3e745e77d88bc92.json": "b078dc7e9786b5d4806c745493deca605240d2d440a6295335d6151388b88cce",
+    "a95a94cd06a24f953664dbda8c679317f87c7fe3476d8c0e37055771c052f4ff.json": "454ab674b2f07a96e809c94363cf859099f84d96cd58a73b21e5c7c75972d6bf",
+    "ab03b5d5f526afd8fdc312d44e90ffbd6f510a526ddcbaeae23f547fb8fb4097.json": "f788f79025aa1b81b99ab7a5d38b13f50ab5d64501705fe9d5ee4a45804665e8",
+    "d8d259a1483a821c9f15a355cd5f4ed8932fad4af965c063dddee90fc968980d.json": "ec76ded53da1e702be65ebd6c844257f57094d93c38f71f0c35a0f9dfae80622",
+    "f692ad1f8bea06d257b4ec9f516d1b29894f8e60aa5b3421d9bd9c6a6a012891.json": "4a2a29f90a45c61672ac4a774fac59999aedf95c2ec006eba8403db5e920cb7f"
+  },
+  "eventsHashes": {
+    "event-2ffe2003cdd84eb248fd7651.json": "b9e4b8c7b454c2303f6eb9f07fa0b08bfc86572200531b44f083093eb84051f2",
+    "event-5105aa95dc9435750f6b9eff.json": "497a9eb3af1400f0b6933c578224de16309e46356012260bdd9188d9f4825eec",
+    "event-709e54ee72ab9cba0f0e3119.json": "43d5b67ef4c3771d71ff130952e57965b4b5fa2aed8adc8d9183033bb9da7520",
+    "event-77e713924cf5ec8cea9ffa78.json": "6d9268a4d484325d2765cfbe9823a005fca656831ea2c6719a48486fbe414667",
+    "event-91947fe733f0d0e152e6690c.json": "d63622daa8427a02d83e63a8ca320604e94abf04664b4500cd9209cc7d0783ef",
+    "event-baebd2d3d65e5661f0d6bb71.json": "316c6d15f17dc1a39872714463682fdfcbdcd4928e8d0f7c189da97b9a97bfe0",
+    "event-cb9ebffa86a60d76e2a95cbc.json": "66679f776fb3d8d3bfaa9ecea711004fa02b0331fe355c5f82264c6d5e0e6131",
+    "event-f1314e999afd7b7ef0b518b8.json": "a392a3b127b1509b2c884bd3bc815a9df1dc5c38226431571dc07bd52dbbd983",
+    "event-fe67d48f9a2b0c2a65e4ff9b.json": "b392e8029e2360b1123247edf54ae40f8981be6cdd4abcfae21f7d76ddf04791"
+  }
+}

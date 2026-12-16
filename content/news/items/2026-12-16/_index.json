@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-16",
+  "itemCount": 9,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-16-sugon-scalex192.json",
+    "2026-12-16-neuralwatt-seed.json",
+    "2026-12-16-apple-intelligence-qwen-china.json",
+    "2026-12-16-cma-whatsapp-agents.json",
+    "2026-12-16-openai-enterprise-usage.json",
+    "2026-12-16-anthropic-economic-index-december.json",
+    "2026-12-16-alibaba-happyoyster-15.json",
+    "2026-12-16-ash-so101-real-arm.json",
+    "2026-12-16-eu-tesla-assisted-driving.json"
+  ],
+  "representatives": [
+    "2026-12-16-sugon-scalex192",
+    "2026-12-16-neuralwatt-seed",
+    "2026-12-16-apple-intelligence-qwen-china",
+    "2026-12-16-cma-whatsapp-agents",
+    "2026-12-16-openai-enterprise-usage",
+    "2026-12-16-anthropic-economic-index-december",
+    "2026-12-16-alibaba-happyoyster-15",
+    "2026-12-16-ash-so101-real-arm",
+    "2026-12-16-eu-tesla-assisted-driving"
+  ]
+}
