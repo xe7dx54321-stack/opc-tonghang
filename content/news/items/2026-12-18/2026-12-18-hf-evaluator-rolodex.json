@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-hf-evaluator-rolodex",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "publishedAt": "2026-12-17T00:00:00.795Z",
+  "fact": {
+    "subject": "Hugging Face 研究人员",
+    "action": "发布第三方评测机构目录并统计公开记录",
+    "object": "Third-Party AI Evaluator Rolodex",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Hugging Face",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+    "originalUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "originalPublishedAt": "2026-12-17T00:00:00.795Z",
+    "checkedAt": "2026-12-17T23:37:38.993Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+      "kind": "fact",
+      "quote": "We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem."
+    },
+    {
+      "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+      "kind": "condition",
+      "quote": "The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools."
+    },
+    {
+      "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+      "kind": "condition",
+      "quote": "Of the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts."
+    },
+    {
+      "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+      "kind": "condition",
+      "quote": "embedded evaluations , where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap."
+    },
+    {
+      "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+      "kind": "condition",
+      "quote": "Fifteen of the 19 organizations specializing in red-teaming and safeguards or control and monitoring had documented pre-release or embedded access. Only one of the 16 specializing in child and consumer safety, societal harms and fairness, or language and regional context had either form of access."
+    }
+  ],
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "source": "hugging-face-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T16:28:27.647Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.83,
+  "entities": [
+    "Hugging Face",
+    "Third-Party AI Evaluator Rolodex"
+  ],
+  "displayTitle": "Hugging Face 梳理 72 家评测机构，31 家有提前或内部接入记录",
+  "summary": "Hugging Face 发布第三方评测目录。按公开资料，72 家样本机构中有 31 家获得过模型发布前或开发方内部接入，其中 25 家总部位于美国或英国。",
+  "investorNote": "评测报告要连同测试时间和权限一起读，公开记录的缺口也不能直接解释成机构从未获准访问。",
+  "narrative": "Hugging Face 发布第三方评测目录。按公开资料，72 家样本机构中有 31 家获得过模型发布前或开发方内部接入，其中 25 家总部位于美国或英国。评测报告要连同测试时间和权限一起读，公开记录的缺口也不能直接解释成机构从未获准访问。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新增可查询机构目录和接入分布统计，不是针对单款模型的安全测试结果。"
+  },
+  "eventId": "event-7a04faf8c5bf034de68780e1",
+  "occurrenceId": "occ-7a04faf8c5bf034de68780e1",
+  "clusterId": "event-7a04faf8c5bf034de68780e1",
+  "duplicateOf": null,
+  "relatedItems": []
+}

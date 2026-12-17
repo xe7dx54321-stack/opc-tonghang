@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-099cb5d750c4884b5be421a0",
+  "title": "美国商务部长称正拟订受限芯片定位和停用规则",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-099cb5d750c4884b5be421a0",
+      "fact": {
+        "subject": "美国商务部长霍华德·卢特尼克",
+        "action": "在参议院听证会上披露正在拟议的规则",
+        "object": "受出口限制芯片的位置追踪与进入中国后停用机制",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-commerce-chip-rule-testimony",
+          "itemId": "2026-12-18-commerce-chip-rule-testimony",
+          "editionDate": "2026-12-18",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-17T19:55:41.000Z",
+          "title": "美国商务部长称正拟订受限芯片定位和停用规则"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

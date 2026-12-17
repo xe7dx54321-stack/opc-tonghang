@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-infinigence-evoinf",
+  "url": "https://www.qbitai.com/2026/12/517805.html",
+  "publishedAt": "2026-12-17T10:54:26.000Z",
+  "fact": {
+    "subject": "无问芯穹",
+    "action": "发布开源社区并开放三个项目",
+    "object": "EvoInf 算子、推理链路和引擎优化智能体",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9a26c377108eaf8d7ca085885e3a748f8f3e35d6ce10a5fa2b5ffe2f8905fb75",
+    "originalUrl": "https://www.qbitai.com/2026/12/517805.html",
+    "originalPublishedAt": "2026-12-17T18:54:26+08:00",
+    "checkedAt": "2026-12-17T23:37:38.911Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "9a26c377108eaf8d7ca085885e3a748f8f3e35d6ce10a5fa2b5ffe2f8905fb75",
+      "kind": "fact",
+      "quote": "12月17日， 无问芯穹正式发布以领域知识驱动Agent持续进化的开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine三大Agent项目，覆盖底层算子优化、端到端推理优化和专属推理引擎构建。"
+    },
+    {
+      "snapshotId": "9a26c377108eaf8d7ca085885e3a748f8f3e35d6ce10a5fa2b5ffe2f8905fb75",
+      "kind": "condition",
+      "quote": "EvoInf在开源首日即宣告完成了 昇腾、沐曦、海光、摩尔线程 四大国产芯片平台的Day 0适配，并在GLM-5.3-Flash单并发场景下实现2.2–4.2倍的端到端加速。"
+    },
+    {
+      "snapshotId": "9a26c377108eaf8d7ca085885e3a748f8f3e35d6ce10a5fa2b5ffe2f8905fb75",
+      "kind": "condition",
+      "quote": "EvoInfer则是将Agent的优化范围拓展至完整推理链路 ，围绕真实负载联合优化计算、通信与调度。"
+    },
+    {
+      "snapshotId": "9a26c377108eaf8d7ca085885e3a748f8f3e35d6ce10a5fa2b5ffe2f8905fb75",
+      "kind": "condition",
+      "quote": "EvoEngine 面向特定模型、硬件与任务， 由Agent自动构建并持续优化专属推理引擎。"
+    }
+  ],
+  "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T17:59:42.409Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.87,
+  "entities": [
+    "无问芯穹",
+    "EvoInf",
+    "EvoKernel",
+    "EvoInfer",
+    "EvoEngine"
+  ],
+  "displayTitle": "无问芯穹开源三个智能体，分别优化算子、推理链路和专用引擎",
+  "summary": "据量子位，无问芯穹推出 EvoInf，首批开源三个优化项目。团队披露已适配昇腾、沐曦、海光和摩尔线程，GLM-5.3-Flash 单并发测试的端到端加速为 2.2 至 4.2 倍。",
+  "investorNote": "这组测试能说明一次请求跑得更快，高并发下每张卡能多接多少请求还要另测。",
+  "narrative": "据量子位，无问芯穹推出 EvoInf，首批开源三个优化项目。团队披露已适配昇腾、沐曦、海光和摩尔线程，GLM-5.3-Flash 单并发测试的端到端加速为 2.2 至 4.2 倍。这组测试能说明一次请求跑得更快，高并发下每张卡能多接多少请求还要另测。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次开源的是自动优化工具，区别于 DeepSeek 自身的推理代码和曙光超节点。"
+  },
+  "eventId": "event-e72dc7c18cd0fc313a27c836",
+  "occurrenceId": "occ-e72dc7c18cd0fc313a27c836",
+  "clusterId": "event-e72dc7c18cd0fc313a27c836",
+  "duplicateOf": null,
+  "relatedItems": []
+}

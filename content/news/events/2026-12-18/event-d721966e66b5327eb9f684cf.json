@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-d721966e66b5327eb9f684cf",
+  "title": "擎羽开放 Fi-1-Preview 申请，把机械臂适配留给底层控制器",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-d721966e66b5327eb9f684cf",
+      "fact": {
+        "subject": "擎羽科技",
+        "action": "开放申请与在线仿真体验",
+        "object": "Fi-1-Preview 机器人操作模型 API",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-feagine-fi-1-preview",
+          "itemId": "2026-12-18-feagine-fi-1-preview",
+          "editionDate": "2026-12-18",
+          "url": "https://www.qbitai.com/2026/12/517829.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-17T11:50:19.000Z",
+          "title": "擎羽开放 Fi-1-Preview 申请，把机械臂适配留给底层控制器"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

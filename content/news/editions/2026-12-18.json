@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-18",
+  "window": {
+    "start": 1797463800000,
+    "end": 1797550200000
+  },
+  "digestHash": "a564d40f218699bbf0524d09f78130fac7895667dbbf245fdad4e5c158b090f7",
+  "stories": [
+    {
+      "heading": "美光拟投 250 亿美元在纽约州建 HBM 封装基地，先租厂房试产",
+      "itemId": "2026-12-18-micron-marcy-hbm",
+      "eventId": "event-2a9d61db198346e6c779a2c4",
+      "occurrenceId": "occ-2a9d61db198346e6c779a2c4"
+    },
+    {
+      "heading": "Mistral 5 Nano 与 Flash 开放预览，权重可下载，商用有条件",
+      "itemId": "2026-12-18-mistral-5-preview",
+      "eventId": "event-166c82e5fad7dfed47dd5a7c",
+      "occurrenceId": "occ-166c82e5fad7dfed47dd5a7c"
+    },
+    {
+      "heading": "无问芯穹开源三个智能体，分别优化算子、推理链路和专用引擎",
+      "itemId": "2026-12-18-infinigence-evoinf",
+      "eventId": "event-e72dc7c18cd0fc313a27c836",
+      "occurrenceId": "occ-e72dc7c18cd0fc313a27c836"
+    },
+    {
+      "heading": "擎羽开放 Fi-1-Preview 申请，把机械臂适配留给底层控制器",
+      "itemId": "2026-12-18-feagine-fi-1-preview",
+      "eventId": "event-d721966e66b5327eb9f684cf",
+      "occurrenceId": "occ-d721966e66b5327eb9f684cf"
+    },
+    {
+      "heading": "美国商务部长称正拟订受限芯片定位和停用规则",
+      "itemId": "2026-12-18-commerce-chip-rule-testimony",
+      "eventId": "event-099cb5d750c4884b5be421a0",
+      "occurrenceId": "occ-099cb5d750c4884b5be421a0"
+    },
+    {
+      "heading": "Hugging Face 梳理 72 家评测机构，31 家有提前或内部接入记录",
+      "itemId": "2026-12-18-hf-evaluator-rolodex",
+      "eventId": "event-7a04faf8c5bf034de68780e1",
+      "occurrenceId": "occ-7a04faf8c5bf034de68780e1"
+    },
+    {
+      "heading": "Claude 可用语音交办表格任务，Quick Write 能按口述起草回复",
+      "itemId": "2026-12-18-claude-voice-quick-write",
+      "eventId": "event-e0e1a35d27858ba6a15c88a8",
+      "occurrenceId": "occ-e0e1a35d27858ba6a15c88a8"
+    },
+    {
+      "heading": "谷歌开放医学检索模型，可在本地搜索影像、病历和单细胞数据",
+      "itemId": "2026-12-18-embeddinggemma-biomedicine",
+      "eventId": "event-68453e37eb2c9df96e09adb1",
+      "occurrenceId": "occ-68453e37eb2c9df96e09adb1"
+    },
+    {
+      "heading": "联汇发布御行 F1，给现有无人机加装航线调整和抓拍功能",
+      "itemId": "2026-12-18-omai-ottoplex-f1",
+      "eventId": "event-22aec7bba8eaa34e7ff61a4a",
+      "occurrenceId": "occ-22aec7bba8eaa34e7ff61a4a"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-18-claude-voice-quick-write.json": "6cc2fd5fea2594e8543474bec52df7ae8d23618e1b1596e5077e04bda6bc3f79",
+    "2026-12-18-commerce-chip-rule-testimony.json": "edb7bba66c512ac61997d76aa520037273690017a6a7412a4cdfed336cd57f04",
+    "2026-12-18-embeddinggemma-biomedicine.json": "751b8a83094bfd73108842fca194166dd99fc75d41ea8cbc1e0ebfee66226598",
+    "2026-12-18-feagine-fi-1-preview.json": "800b2d95be69daf0a1f8da683c96ca1f599de128c426d8b2e88a72626b8d2e0c",
+    "2026-12-18-hf-evaluator-rolodex.json": "6393dae14b06f605f5e7abed3b804bc38f7024375b8f4bd9dc53846bc6a74186",
+    "2026-12-18-infinigence-evoinf.json": "2d062471d177fadaec655263c84cbae294d09f4ff60ee8cff344b2bbc4d222af",
+    "2026-12-18-micron-marcy-hbm.json": "27109b19e8b6259ba2c1f87ab359cf7e8b9e649b678a529a27efa355322d20d4",
+    "2026-12-18-micron-marcy-report.json": "b702b37fe5cf64349c128dc2cececaca71983eb22d9658e525628ced42705206",
+    "2026-12-18-mistral-5-interview.json": "5aea1425e25f4ee8f0a1997adabceaa27611214dfb2e688984642056ed9f07b5",
+    "2026-12-18-mistral-5-preview.json": "a3be90d3de1215214ba44376da24141d15685d748a46a8cdbcd05ca38574b5da",
+    "2026-12-18-omai-ottoplex-f1.json": "9e330427ca35b52d2cf2a5e69075d19dc84f6550b26d5ef67393abb42c84db03"
+  },
+  "evidenceHashes": {
+    "59acf16ad08862cf3a8c8522dcf9c3f542232320b06060faec0384b9c816cda9.json": "31be4e58ffbb21c203f0886db1faca03cd57ed27166a1840e18e7b9bae399d84",
+    "6c6bdbbad9320296b6d4634ba45d0dd882c2e4bea6dca45b244d7afea9e12ff9.json": "b060de27928a7d4520c8009e35e7c4ffa9c093ee95942f16e320101247ddd1aa",
+    "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598.json": "cc5fede73ad30a5b3c1555be002df35927551537eead15f37dccad32a29cfbc3",
+    "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae.json": "a6ca21a8f522ceb8f094dc0e1494b7a120b8db07244cd8a86a750fd116f0c1df",
+    "9a26c377108eaf8d7ca085885e3a748f8f3e35d6ce10a5fa2b5ffe2f8905fb75.json": "2c1fe8ced56c6802541f6b3f3d25b91a05c956295095e8ce3cceabbeace9a794",
+    "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3.json": "5a8670132d9b73a3ecb5e3d1a403135731836607b53e511548e4b3c8646e1325",
+    "c0a6f47e856eb1cb2afda7d959cd1436d028823cc8428607d16eff75083a464e.json": "0df0d0b95cd05c9733f87fe61e64e91c0275fe72c31196f37bd598df7aa04290",
+    "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f.json": "624ba2dbac2de076ff898e1442752896c3b81e363f56333c06437680702059ac",
+    "ddfa1b5363c030828c1dac6346798edfa51e1221cb5d7c7634b5420c97ade73e.json": "36dc13e88d1654677cb1bc826253e594dda6f97b856a45970646f5bcd7b3a9eb",
+    "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082.json": "5856522076b2cc00a21c238c248576d2a83e05ec40b9c6409e5de73e043ec352",
+    "fe0aae989c21c47b4e27be6d2111d8c50bd490042398437e9cb561d47f1f2081.json": "dfb209c7532c5501a91215dbef8a38abe41174c8d9788602cef7bb7afa4181f9"
+  },
+  "eventsHashes": {
+    "event-099cb5d750c4884b5be421a0.json": "2af6f6418c4f29407b5c1401e5a7df7e04ce1d47c9c3941cbf39731d97edad51",
+    "event-166c82e5fad7dfed47dd5a7c.json": "dfeadbbfd2274d68f8441211df4acb2f7238f7c6f040b38faf1cb6cfe43844d0",
+    "event-22aec7bba8eaa34e7ff61a4a.json": "17e7a9d6d1ab91402dd7fd989f1a9fae78bab7e7022cd8ede73e55b7cbbf769f",
+    "event-2a9d61db198346e6c779a2c4.json": "e48c29f97d5a4c1734b64227f45441ed40ad86d4a431eb26ccee223b9824d89a",
+    "event-68453e37eb2c9df96e09adb1.json": "50d2d119e9351fc8a4120b704e2cf0eb83e06554c10d4f068a6f04f99faa2fd6",
+    "event-7a04faf8c5bf034de68780e1.json": "647eaf0699671f3a09dac49b37a858f613c61dac690cf5c2103465cbdc06d604",
+    "event-d721966e66b5327eb9f684cf.json": "921fcc6587bae81ef0c9ca280c28698b5ef29dc776a5f4ddaf670636825445ce",
+    "event-e0e1a35d27858ba6a15c88a8.json": "c2e150a8afaa32be5d9c0fe784288799ca04c7601a8553ef316ef14626e9f3a9",
+    "event-e72dc7c18cd0fc313a27c836.json": "97e730f32f5d071c1639e0ebb3499bd2144d539c3cee1cb5bb477c62b1d40991"
+  }
+}

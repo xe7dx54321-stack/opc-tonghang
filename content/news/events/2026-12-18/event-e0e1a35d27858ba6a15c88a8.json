@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e0e1a35d27858ba6a15c88a8",
+  "title": "Claude 可用语音交办表格任务，Quick Write 能按口述起草回复",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-e0e1a35d27858ba6a15c88a8",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "扩展语音任务功能并推出 Quick Write",
+        "object": "Claude 语音任务、听写与跨应用起草",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-claude-voice-quick-write",
+          "itemId": "2026-12-18-claude-voice-quick-write",
+          "editionDate": "2026-12-18",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-17T18:00:08.000Z",
+          "title": "Claude 可用语音交办表格任务，Quick Write 能按口述起草回复"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

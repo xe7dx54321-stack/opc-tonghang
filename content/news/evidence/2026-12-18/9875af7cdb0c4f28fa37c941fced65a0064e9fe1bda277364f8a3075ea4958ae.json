@@ -1,0 +1,17 @@
+{
+  "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "publishedAt": "2026-12-17T12:00:06.000Z",
+  "publishedAtQuote": "2026-12-17T12:00:06.000Z",
+  "retrievedAt": "2026-12-17T23:37:38.855Z",
+  "method": "agent-tool",
+  "contentHash": "9846aab924419d5b26402df31cb63147308ef135ce1869296f1199fd0e36365c",
+  "quotations": [
+    "We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash",
+    "Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active).",
+    "Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier.",
+    "Download the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform .",
+    "Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.",
+    "Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "a599a8d186e69ba49c42a91383ff4865eda549a187843aceb0a8c609cf1e2ea3",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "publishedAt": "2026-12-17T00:00:00.795Z",
+  "publishedAtQuote": "2026-12-17T00:00:00.795Z",
+  "retrievedAt": "2026-12-17T23:37:38.993Z",
+  "method": "agent-tool",
+  "contentHash": "cbae488fc6525d366a1a5581ad10dcf60c5e86a261be830482ebb8189e89fe4c",
+  "quotations": [
+    "We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem.",
+    "The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools.",
+    "Of the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts.",
+    "embedded evaluations , where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap.",
+    "Fifteen of the 19 organizations specializing in red-teaming and safeguards or control and monitoring had documented pre-release or embedded access. Only one of the 16 specializing in child and consumer safety, societal harms and fairness, or language and regional context had either form of access."
+  ]
+}

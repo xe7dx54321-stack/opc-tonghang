@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-claude-voice-quick-write",
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "publishedAt": "2026-12-17T18:00:08.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "扩展语音任务功能并推出 Quick Write",
+    "object": "Claude 语音任务、听写与跨应用起草",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082",
+    "originalUrl": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "originalPublishedAt": "2026-12-17T18:00:08+00:00",
+    "checkedAt": "2026-12-17T23:37:39.021Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082",
+      "kind": "fact",
+      "quote": "Claude already had a voice mode, but that was largely for conversations. With this new update, users can give the assistant tasks like making a presentation, writing a document, or updating a spreadsheet. They can even keep talking while Claude works on the request."
+    },
+    {
+      "snapshotId": "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082",
+      "kind": "condition",
+      "quote": "Anthropic is also letting users dictate using the Claude app, similar to services like Wispr Flow, Granola, Willow, and hordes of other apps on Mac, Windows, and Linux. The company is also adding a new feature called Quick Write, which lets users draft a message through a command and then refine it."
+    },
+    {
+      "snapshotId": "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082",
+      "kind": "condition",
+      "quote": "For instance, you can say “Tell him Thursday’s fine, but could we do 2?” in a reply to an email, and Claude will draft a response in a suitable tone. Users can select the generated text and ask it to change the style or make it shorter."
+    },
+    {
+      "snapshotId": "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082",
+      "kind": "condition",
+      "quote": "Anthropic mentioned that Claude doesn’t take screenshots for this feature and asks for permission if it needs to view the text on the screen, unless you always allow it for an app or a website. What’s more, it noted that no audio is stored and that the data is not used to train models."
+    },
+    {
+      "snapshotId": "e90f6d655b49cccfb9270e4d4c75e41ab9739565f111fa4da9b9014eeae01082",
+      "kind": "condition",
+      "quote": "The dictation feature works on the Free, Pro, Max, and Ultra plans, while the task triggers with Claude work on Pro, Max, Ultra, and Team plans."
+    }
+  ],
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T18:30:02.694Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.76,
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Quick Write"
+  ],
+  "displayTitle": "Claude 可用语音交办表格任务，Quick Write 能按口述起草回复",
+  "summary": "据 TechCrunch，Claude 用户可用语音交办演示文稿、文档或表格任务，也可通过 Quick Write 起草和改写回复。听写支持免费版，语音触发任务另有套餐要求。",
+  "investorNote": "从口述一句话到改动共享文件，企业需要分别管理读取屏幕文字和修改业务记录的权限。",
+  "narrative": "据 TechCrunch，Claude 用户可用语音交办演示文稿、文档或表格任务，也可通过 Quick Write 起草和改写回复。听写支持免费版，语音触发任务另有套餐要求。从口述一句话到改动共享文件，企业需要分别管理读取屏幕文字和修改业务记录的权限。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "Claude 的语音交办与文本起草属于一次产品更新，并非 Google Gemini Live 或此前 Skydive 的发布。"
+  },
+  "eventId": "event-e0e1a35d27858ba6a15c88a8",
+  "occurrenceId": "occ-e0e1a35d27858ba6a15c88a8",
+  "clusterId": "event-e0e1a35d27858ba6a15c88a8",
+  "duplicateOf": null,
+  "relatedItems": []
+}

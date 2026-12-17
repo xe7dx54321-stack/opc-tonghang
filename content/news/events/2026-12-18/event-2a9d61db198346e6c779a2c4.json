@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-2a9d61db198346e6c779a2c4",
+  "title": "美光拟投 250 亿美元在纽约州建 HBM 封装基地，先租厂房试产",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-2a9d61db198346e6c779a2c4",
+      "fact": {
+        "subject": "美光科技",
+        "action": "宣布投资计划并签订先导线协议",
+        "object": "纽约州马西的 HBM 先进封装基地及 Wolfspeed 洁净室试验线",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-micron-marcy-hbm",
+          "itemId": "2026-12-18-micron-marcy-hbm",
+          "editionDate": "2026-12-18",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "source": "web-search",
+          "owner": "Micron Technology",
+          "role": "principal",
+          "publishedAt": "2026-12-17T08:20:00.000Z",
+          "title": "美光拟投 250 亿美元在纽约州建 HBM 封装基地，先租厂房试产"
+        },
+        {
+          "ref": "2026-12-18/2026-12-18-micron-marcy-report",
+          "itemId": "2026-12-18-micron-marcy-report",
+          "editionDate": "2026-12-18",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "relayer",
+          "publishedAt": "2026-12-17T20:00:00.000Z",
+          "title": "美光为马西 HBM 封装基地安排先导线"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

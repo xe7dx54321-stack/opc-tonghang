@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7a04faf8c5bf034de68780e1",
+  "title": "Hugging Face 梳理 72 家评测机构，31 家有提前或内部接入记录",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-7a04faf8c5bf034de68780e1",
+      "fact": {
+        "subject": "Hugging Face 研究人员",
+        "action": "发布第三方评测机构目录并统计公开记录",
+        "object": "Third-Party AI Evaluator Rolodex",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-hf-evaluator-rolodex",
+          "itemId": "2026-12-18-hf-evaluator-rolodex",
+          "editionDate": "2026-12-18",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "source": "hugging-face-blog",
+          "owner": "Hugging Face",
+          "role": "principal",
+          "publishedAt": "2026-12-17T00:00:00.795Z",
+          "title": "Hugging Face 梳理 72 家评测机构，31 家有提前或内部接入记录"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

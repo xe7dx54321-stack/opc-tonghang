@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-omai-ottoplex-f1",
+  "url": "https://www.qbitai.com/2026/12/517693.html",
+  "publishedAt": "2026-12-17T06:04:03.000Z",
+  "fact": {
+    "subject": "OmAI 联汇",
+    "action": "发布智飞盒子并开放体验申请",
+    "object": "OttoPlex 御行 F1 无人机端侧航线调整与取证",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "59acf16ad08862cf3a8c8522dcf9c3f542232320b06060faec0384b9c816cda9",
+    "originalUrl": "https://www.qbitai.com/2026/12/517693.html",
+    "originalPublishedAt": "2026-12-17T14:04:03+08:00",
+    "checkedAt": "2026-12-17T23:37:39.075Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "59acf16ad08862cf3a8c8522dcf9c3f542232320b06060faec0384b9c816cda9",
+      "kind": "fact",
+      "quote": "今日，OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子（以下简称智飞盒子）。"
+    },
+    {
+      "snapshotId": "59acf16ad08862cf3a8c8522dcf9c3f542232320b06060faec0384b9c816cda9",
+      "kind": "condition",
+      "quote": "智飞盒子不改动飞行硬件，依托自研VLX端侧流式多模态矩阵，让无人机听懂自然语言指令，在飞行中自主完成「感知—决策—行动」闭环，按需调整航线、抓拍取证。"
+    },
+    {
+      "snapshotId": "59acf16ad08862cf3a8c8522dcf9c3f542232320b06060faec0384b9c816cda9",
+      "kind": "condition",
+      "quote": "与开源SDK同步开放，开发者、行业应用开发商与系统集成商可基于智飞大脑构建各自场景的应用；首批体验申请与生态伙伴合作通道现已同步开启。"
+    }
+  ],
+  "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T10:19:57.627Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.65,
+  "entities": [
+    "OmAI 联汇",
+    "OttoPlex 御行 F1"
+  ],
+  "displayTitle": "联汇发布御行 F1，给现有无人机加装航线调整和抓拍功能",
+  "summary": "据量子位，联汇发布御行 F1 智飞盒子并开放首批体验申请。按厂商介绍，设备可理解自然语言任务、在飞行中调整航线并抓拍，开发者可使用开放的 SDK。",
+  "investorNote": "试用阶段要看重复飞行和人工复核时间能否一起减少，仅有功能演示还难判断交付成本。",
+  "narrative": "据量子位，联汇发布御行 F1 智飞盒子并开放首批体验申请。按厂商介绍，设备可理解自然语言任务、在飞行中调整航线并抓拍，开发者可使用开放的 SDK。试用阶段要看重复飞行和人工复核时间能否一起减少，仅有功能演示还难判断交付成本。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "独立的无人机端侧自主导航产品，区别于机械臂操作模型的接口开放。"
+  },
+  "eventId": "event-22aec7bba8eaa34e7ff61a4a",
+  "occurrenceId": "occ-22aec7bba8eaa34e7ff61a4a",
+  "clusterId": "event-22aec7bba8eaa34e7ff61a4a",
+  "duplicateOf": null,
+  "relatedItems": []
+}

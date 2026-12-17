@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-mistral-5-preview",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "publishedAt": "2026-12-17T12:00:06.000Z",
+  "fact": {
+    "subject": "Mistral AI",
+    "action": "发布开放权重预览版",
+    "object": "Mistral 5 Nano 与 Flash",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Mistral AI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+    "originalUrl": "https://mistral.ai/news/mistral-5/",
+    "originalPublishedAt": "2026-12-17T12:00:06.000Z",
+    "checkedAt": "2026-12-17T23:37:38.855Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+      "kind": "fact",
+      "quote": "We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash"
+    },
+    {
+      "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+      "kind": "condition",
+      "quote": "Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active)."
+    },
+    {
+      "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+      "kind": "condition",
+      "quote": "Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier."
+    },
+    {
+      "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+      "kind": "condition",
+      "quote": "Download the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform ."
+    },
+    {
+      "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+      "kind": "condition",
+      "quote": "Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens."
+    },
+    {
+      "snapshotId": "9875af7cdb0c4f28fa37c941fced65a0064e9fe1bda277364f8a3075ea4958ae",
+      "kind": "condition",
+      "quote": "Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted."
+    }
+  ],
+  "title": "Mistral 5. Nano and Flash",
+  "source": "mistral-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T18:29:59.216Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.95,
+  "entities": [
+    "Mistral AI",
+    "Mistral 5 Nano",
+    "Mistral 5 Flash",
+    "NVIDIA"
+  ],
+  "displayTitle": "Mistral 5 Nano 与 Flash 开放预览，权重可下载，商用有条件",
+  "summary": "Mistral 开放 Nano 和 Flash 预览权重，分别有 950 亿和 4220 亿总参数，每次激活 70 亿和 240 亿。预览期 Flash 的常规输入、缓存输入和输出单价均为 Nano 的两倍。",
+  "investorNote": "对准备自建推理服务的团队，权重常驻显存的成本和许可适用范围，都要单独算。",
+  "narrative": "Mistral 开放 Nano 和 Flash 预览权重，分别有 950 亿和 4220 亿总参数，每次激活 70 亿和 240 亿。预览期 Flash 的常规输入、缓存输入和输出单价均为 Nano 的两倍。对准备自建推理服务的团队，权重常驻显存的成本和许可适用范围，都要单独算。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是新一代 Mistral 预览模型的发布，不是旧型号的榜单重测。"
+  },
+  "eventId": "event-166c82e5fad7dfed47dd5a7c",
+  "occurrenceId": "occ-166c82e5fad7dfed47dd5a7c",
+  "clusterId": "event-166c82e5fad7dfed47dd5a7c",
+  "duplicateOf": null,
+  "relatedItems": []
+}

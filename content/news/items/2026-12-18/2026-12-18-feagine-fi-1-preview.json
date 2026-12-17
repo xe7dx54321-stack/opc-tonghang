@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-feagine-fi-1-preview",
+  "url": "https://www.qbitai.com/2026/12/517829.html",
+  "publishedAt": "2026-12-17T11:50:19.000Z",
+  "fact": {
+    "subject": "擎羽科技",
+    "action": "开放申请与在线仿真体验",
+    "object": "Fi-1-Preview 机器人操作模型 API",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598",
+    "originalUrl": "https://www.qbitai.com/2026/12/517829.html",
+    "originalPublishedAt": "2026-12-17T19:50:19+08:00",
+    "checkedAt": "2026-12-17T23:37:38.937Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598",
+      "kind": "fact",
+      "quote": "擎羽科技正式宣布，面向产业伙伴与开发者开放 Fi-1-Preview API ，申请获批后可免费使用。 仿真Playground 可直接在线体验。"
+    },
+    {
+      "snapshotId": "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598",
+      "kind": "condition",
+      "quote": "Fi-1-Preview是一款面向机器人操作的Physical VLM，拥有36B参数。"
+    },
+    {
+      "snapshotId": "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598",
+      "kind": "condition",
+      "quote": "据擎羽披露，36B参数的Fi-1在单张NVIDIA H20 GPU上完成一项闭环操作任务，平均耗时52秒，每项任务的平均推理成本不到2毛钱。将多个并发会话的推理请求合并处理后，这一成本进一步降至7分钱以下。"
+    },
+    {
+      "snapshotId": "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598",
+      "kind": "condition",
+      "quote": "传统策略习惯向模型输入关节角与基座坐标系下的末端位姿，但这恰恰埋下一条隐蔽的捷径：模型无需真正理解画面中指尖与物体的空间关系，仅靠沿熟悉的数值轨迹外推，就能压低训练损失。可一旦更换机器人型号、挪动相机或切换工位，这套绑定特定本体的数值记忆就可能失效。 Fi-1从策略中拿掉了这两类输入。策略接收多帧RGB图像、自然语言任务、当前活动臂标识、重力方向参考和上一步的夹爪状态，让模型更多地依据视觉画面判断空间关系。底层控制器仍然使用本机的运动学信息。"
+    },
+    {
+      "snapshotId": "714d16debd77f73dc6d5bc4eee51c1d279a5955ee10faf102bb1db774e348598",
+      "kind": "condition",
+      "quote": "对于商业落地的现实边界，擎羽保持着清醒的判断。零样本迁移有望削减的是重新采集示范、微调模型的边际成本。至于实体机器人的底层接口适配、运行安全校验以及真实工况下的长期稳定性，依然是部署环节无法绕开的工程现实。"
+    }
+  ],
+  "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T17:59:42.409Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.84,
+  "entities": [
+    "擎羽科技",
+    "Fi-1-Preview",
+    "NVIDIA H20"
+  ],
+  "displayTitle": "擎羽开放 Fi-1-Preview 申请，把机械臂适配留给底层控制器",
+  "summary": "据量子位，擎羽科技的 360 亿参数操作模型开放 API 申请，获批后免费。策略不再直接接收关节角和基座坐标系下的末端位姿，底层控制器仍使用本机运动学信息。",
+  "investorNote": "换机型时，集成商要把省下的示范采集工时与仍需投入的接口调试工时分开记录。",
+  "narrative": "据量子位，擎羽科技的 360 亿参数操作模型开放 API 申请，获批后免费。策略不再直接接收关节角和基座坐标系下的末端位姿，底层控制器仍使用本机运动学信息。换机型时，集成商要把省下的示范采集工时与仍需投入的接口调试工时分开记录。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "此次开放具体操作模型的试用，与此前的硬件通信标准预览及酒店机器人作业不同。"
+  },
+  "eventId": "event-d721966e66b5327eb9f684cf",
+  "occurrenceId": "occ-d721966e66b5327eb9f684cf",
+  "clusterId": "event-d721966e66b5327eb9f684cf",
+  "duplicateOf": null,
+  "relatedItems": []
+}

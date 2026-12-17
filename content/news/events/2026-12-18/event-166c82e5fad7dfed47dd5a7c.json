@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-166c82e5fad7dfed47dd5a7c",
+  "title": "Mistral 5 Nano 与 Flash 开放预览，权重可下载，商用有条件",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-166c82e5fad7dfed47dd5a7c",
+      "fact": {
+        "subject": "Mistral AI",
+        "action": "发布开放权重预览版",
+        "object": "Mistral 5 Nano 与 Flash",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-mistral-5-preview",
+          "itemId": "2026-12-18-mistral-5-preview",
+          "editionDate": "2026-12-18",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "mistral-news",
+          "owner": "Mistral AI",
+          "role": "principal",
+          "publishedAt": "2026-12-17T12:00:06.000Z",
+          "title": "Mistral 5 Nano 与 Flash 开放预览，权重可下载，商用有条件"
+        },
+        {
+          "ref": "2026-12-18/2026-12-18-mistral-5-interview",
+          "itemId": "2026-12-18-mistral-5-interview",
+          "editionDate": "2026-12-18",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-17T18:29:37.000Z",
+          "title": "Mistral 发布两款开放权重模型，强调单位规模表现"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e72dc7c18cd0fc313a27c836",
+  "title": "无问芯穹开源三个智能体，分别优化算子、推理链路和专用引擎",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-e72dc7c18cd0fc313a27c836",
+      "fact": {
+        "subject": "无问芯穹",
+        "action": "发布开源社区并开放三个项目",
+        "object": "EvoInf 算子、推理链路和引擎优化智能体",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-infinigence-evoinf",
+          "itemId": "2026-12-18-infinigence-evoinf",
+          "editionDate": "2026-12-18",
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-17T10:54:26.000Z",
+          "title": "无问芯穹开源三个智能体，分别优化算子、推理链路和专用引擎"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

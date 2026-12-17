@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-22aec7bba8eaa34e7ff61a4a",
+  "title": "联汇发布御行 F1，给现有无人机加装航线调整和抓拍功能",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-22aec7bba8eaa34e7ff61a4a",
+      "fact": {
+        "subject": "OmAI 联汇",
+        "action": "发布智飞盒子并开放体验申请",
+        "object": "OttoPlex 御行 F1 无人机端侧航线调整与取证",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-omai-ottoplex-f1",
+          "itemId": "2026-12-18-omai-ottoplex-f1",
+          "editionDate": "2026-12-18",
+          "url": "https://www.qbitai.com/2026/12/517693.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-17T06:04:03.000Z",
+          "title": "联汇发布御行 F1，给现有无人机加装航线调整和抓拍功能"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}

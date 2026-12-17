@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-mistral-5-interview",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "publishedAt": "2026-12-17T18:29:37.000Z",
+  "fact": {
+    "subject": "Mistral AI",
+    "action": "发布两款开放权重模型",
+    "object": "Mistral 5 Nano 与 Flash",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ddfa1b5363c030828c1dac6346798edfa51e1221cb5d7c7634b5420c97ade73e",
+    "originalUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "originalPublishedAt": "2026-12-17T18:29:37+00:00",
+    "checkedAt": "2026-12-17T23:37:38.883Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ddfa1b5363c030828c1dac6346798edfa51e1221cb5d7c7634b5420c97ade73e",
+      "kind": "fact",
+      "quote": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week."
+    },
+    {
+      "snapshotId": "ddfa1b5363c030828c1dac6346798edfa51e1221cb5d7c7634b5420c97ade73e",
+      "kind": "condition",
+      "quote": "“These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.”"
+    }
+  ],
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T18:30:02.693Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.77,
+  "entities": [
+    "Mistral AI",
+    "Pierre Stock"
+  ],
+  "displayTitle": "Mistral 发布两款开放权重模型，强调单位规模表现",
+  "summary": "TechCrunch 报道了 Mistral 5 Nano 和 Flash 的发布，并采访了公司科学副总裁 Pierre Stock。",
+  "investorNote": "受访者对同业模型的比较属于厂商判断，不能当作第三方测评。",
+  "narrative": "TechCrunch 报道了 Mistral 5 Nano 和 Flash 的发布，并采访了公司科学副总裁 Pierre Stock。受访者对同业模型的比较属于厂商判断，不能当作第三方测评。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "reason": "同一组 Nano 与 Flash 预览发布，采访只补充厂商表述，没有另一次版本更新。",
+    "targetRef": "2026-12-18/2026-12-18-mistral-5-preview"
+  },
+  "eventId": "event-166c82e5fad7dfed47dd5a7c",
+  "occurrenceId": "occ-166c82e5fad7dfed47dd5a7c",
+  "clusterId": "event-166c82e5fad7dfed47dd5a7c",
+  "duplicateOf": "2026-12-18-mistral-5-preview"
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "publishedAt": "2026-12-17T17:00:00+00:00",
+  "publishedAtQuote": "2026-12-17T17:00:00+00:00",
+  "retrievedAt": "2026-12-17T23:37:39.048Z",
+  "method": "agent-tool",
+  "contentHash": "1e404c42f9e16e6b03a98616c733e9102fac9271479d309d953ac2e5b362d883",
+  "quotations": [
+    "Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data.",
+    "We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud. Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval.",
+    "Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space.",
+    "Across all 10 clinical and multimodal RAG benchmarks in the model card, retrieving with EmbeddingGemma for Biomedicine improved MedGemma 2 26B A4B over no retrieval.",
+    "Available today on Hugging Face , the Gemini platform"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-commerce-chip-rule-testimony",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "publishedAt": "2026-12-17T19:55:41.000Z",
+  "fact": {
+    "subject": "美国商务部长霍华德·卢特尼克",
+    "action": "在参议院听证会上披露正在拟议的规则",
+    "object": "受出口限制芯片的位置追踪与进入中国后停用机制",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "6c6bdbbad9320296b6d4634ba45d0dd882c2e4bea6dca45b244d7afea9e12ff9",
+    "originalUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "originalPublishedAt": "2026-12-17T19:55:41+00:00",
+    "checkedAt": "2026-12-17T23:37:38.966Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "6c6bdbbad9320296b6d4634ba45d0dd882c2e4bea6dca45b244d7afea9e12ff9",
+      "kind": "fact",
+      "quote": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips. And, should those chips enter China, that system would cause the chips to stop functioning."
+    },
+    {
+      "snapshotId": "6c6bdbbad9320296b6d4634ba45d0dd882c2e4bea6dca45b244d7afea9e12ff9",
+      "kind": "condition",
+      "quote": "“We are working on a rule to require the chip companies to put in their software — like the equivalent of a GPS in their software — that says when it goes to China, it bricks and shuts down. That’s a rule we’re working on. I think you’ll see that over the next month,” Lutnick testified."
+    },
+    {
+      "snapshotId": "6c6bdbbad9320296b6d4634ba45d0dd882c2e4bea6dca45b244d7afea9e12ff9",
+      "kind": "condition",
+      "quote": "contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick over how Nvidia’s most powerful export-restricted AI chips wound in China, Lutnick dropped an interesting bombshell."
+    }
+  ],
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T20:01:29.346Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.82,
+  "entities": [
+    "美国商务部",
+    "Howard Lutnick"
+  ],
+  "displayTitle": "美国商务部长称正拟订受限芯片定位和停用规则",
+  "summary": "据 TechCrunch，美国商务部长卢特尼克在参议院听证会上表示，商务部正起草规则，要求芯片厂商跟踪受出口限制芯片的位置，并在芯片进入中国时使其停止工作。",
+  "investorNote": "听证表态尚未变成生效条款，厂商承担的验证责任和误停处置成本仍待规则文本明确。",
+  "narrative": "据 TechCrunch，美国商务部长卢特尼克在参议院听证会上表示，商务部正起草规则，要求芯片厂商跟踪受出口限制芯片的位置，并在芯片进入中国时使其停止工作。听证表态尚未变成生效条款，厂商承担的验证责任和误停处置成本仍待规则文本明确。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "跨厂商的拟议规则是独立政策动作，不是对 Megaspeed 个案货物流向的认定，也不是英伟达自身的云客户要求。"
+  },
+  "eventId": "event-099cb5d750c4884b5be421a0",
+  "occurrenceId": "occ-099cb5d750c4884b5be421a0",
+  "clusterId": "event-099cb5d750c4884b5be421a0",
+  "duplicateOf": null,
+  "relatedItems": []
+}

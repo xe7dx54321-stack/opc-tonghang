@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-embeddinggemma-biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "publishedAt": "2026-12-17T17:00:00.000Z",
+  "fact": {
+    "subject": "Google",
+    "action": "开放多模态嵌入模型",
+    "object": "EmbeddingGemma for Biomedicine",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+    "originalUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "originalPublishedAt": "2026-12-17T17:00:00+00:00",
+    "checkedAt": "2026-12-17T23:37:39.048Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+      "kind": "fact",
+      "quote": "Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data."
+    },
+    {
+      "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+      "kind": "condition",
+      "quote": "We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud. Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval."
+    },
+    {
+      "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+      "kind": "condition",
+      "quote": "Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space."
+    },
+    {
+      "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+      "kind": "condition",
+      "quote": "Across all 10 clinical and multimodal RAG benchmarks in the model card, retrieving with EmbeddingGemma for Biomedicine improved MedGemma 2 26B A4B over no retrieval."
+    },
+    {
+      "snapshotId": "c78b9c2e964fb504bfebbaa379f152de4a725d462084719286a16dd29f7bd22f",
+      "kind": "condition",
+      "quote": "Available today on Hugging Face , the Gemini platform"
+    }
+  ],
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "source": "blog-google-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T23:30:15.371Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.79,
+  "entities": [
+    "Google",
+    "EmbeddingGemma for Biomedicine",
+    "MedGemma 2"
+  ],
+  "displayTitle": "谷歌开放医学检索模型，可在本地搜索影像、病历和单细胞数据",
+  "summary": "谷歌发布 EmbeddingGemma for Biomedicine，将医学影像、临床文本与单细胞基因表达资料映射到共享向量空间，支持本地和离线运行。仅加载文本编码器需要 2.7 亿参数，图文组合为 4.4 亿。",
+  "investorNote": "医院能先在内网验证历史记录能否被准确找回，再单独评估生成答案是否忠实于原始材料。",
+  "narrative": "谷歌发布 EmbeddingGemma for Biomedicine，将医学影像、临床文本与单细胞基因表达资料映射到共享向量空间，支持本地和离线运行。仅加载文本编码器需要 2.7 亿参数，图文组合为 4.4 亿。医院能先在内网验证历史记录能否被准确找回，再单独评估生成答案是否忠实于原始材料。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "独立的生物医学嵌入模型发布，与语音模型更新和研究假设征集无关。"
+  },
+  "eventId": "event-68453e37eb2c9df96e09adb1",
+  "occurrenceId": "occ-68453e37eb2c9df96e09adb1",
+  "clusterId": "event-68453e37eb2c9df96e09adb1",
+  "duplicateOf": null,
+  "relatedItems": []
+}

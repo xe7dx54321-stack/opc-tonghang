@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-micron-marcy-report",
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+  "publishedAt": "2026-12-17T20:00:00.000Z",
+  "fact": {
+    "subject": "美光科技",
+    "action": "宣布拟投资建设",
+    "object": "马西 HBM 先进封装基地",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "fe0aae989c21c47b4e27be6d2111d8c50bd490042398437e9cb561d47f1f2081",
+    "originalUrl": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+    "originalPublishedAt": "2026-12-17T20:00:00Z",
+    "checkedAt": "2026-12-17T23:37:38.826Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "fe0aae989c21c47b4e27be6d2111d8c50bd490042398437e9cb561d47f1f2081",
+      "kind": "fact",
+      "quote": "Micron announced that it will spend $25 billion to build a packaging facility in Marcy, New York, focusing on high-bandwidth memory chips."
+    },
+    {
+      "snapshotId": "fe0aae989c21c47b4e27be6d2111d8c50bd490042398437e9cb561d47f1f2081",
+      "kind": "condition",
+      "quote": "It will also lease cleanroom space at Wolfspeed for a pilot production line by 2028."
+    }
+  ],
+  "title": "Micron announces $25 billion HBM packaging facility in New York state",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-17T20:32:03.660Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.78,
+  "entities": [
+    "Micron",
+    "Wolfspeed",
+    "Marcy"
+  ],
+  "displayTitle": "美光为马西 HBM 封装基地安排先导线",
+  "summary": "美光拟在纽约州马西投资 250 亿美元建设 HBM 封装基地，并计划在 Wolfspeed 洁净室先建试验线。",
+  "investorNote": "两处设施属于同一扩产计划，不能把试验线计成另一笔大规模投资。",
+  "narrative": "美光拟在纽约州马西投资 250 亿美元建设 HBM 封装基地，并计划在 Wolfspeed 洁净室先建试验线。两处设施属于同一扩产计划，不能把试验线计成另一笔大规模投资。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "reason": "两篇均指美光同日在马西公布的 250 亿美元 HBM 封装投资和 Wolfspeed 试验线。",
+    "targetRef": "2026-12-18/2026-12-18-micron-marcy-hbm"
+  },
+  "eventId": "event-2a9d61db198346e6c779a2c4",
+  "occurrenceId": "occ-2a9d61db198346e6c779a2c4",
+  "clusterId": "event-2a9d61db198346e6c779a2c4",
+  "duplicateOf": "2026-12-18-micron-marcy-hbm"
+}

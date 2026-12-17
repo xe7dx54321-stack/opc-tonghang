@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-18",
+  "itemCount": 11,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-18-micron-marcy-hbm.json",
+    "2026-12-18-micron-marcy-report.json",
+    "2026-12-18-mistral-5-preview.json",
+    "2026-12-18-mistral-5-interview.json",
+    "2026-12-18-infinigence-evoinf.json",
+    "2026-12-18-feagine-fi-1-preview.json",
+    "2026-12-18-commerce-chip-rule-testimony.json",
+    "2026-12-18-hf-evaluator-rolodex.json",
+    "2026-12-18-claude-voice-quick-write.json",
+    "2026-12-18-embeddinggemma-biomedicine.json",
+    "2026-12-18-omai-ottoplex-f1.json"
+  ],
+  "representatives": [
+    "2026-12-18-micron-marcy-hbm",
+    "2026-12-18-mistral-5-preview",
+    "2026-12-18-infinigence-evoinf",
+    "2026-12-18-feagine-fi-1-preview",
+    "2026-12-18-commerce-chip-rule-testimony",
+    "2026-12-18-hf-evaluator-rolodex",
+    "2026-12-18-claude-voice-quick-write",
+    "2026-12-18-embeddinggemma-biomedicine",
+    "2026-12-18-omai-ottoplex-f1"
+  ]
+}

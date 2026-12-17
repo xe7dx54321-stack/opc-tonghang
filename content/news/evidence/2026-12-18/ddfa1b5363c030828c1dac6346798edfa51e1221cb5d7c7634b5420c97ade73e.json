@@ -1,0 +1,13 @@
+{
+  "snapshotId": "ddfa1b5363c030828c1dac6346798edfa51e1221cb5d7c7634b5420c97ade73e",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "publishedAt": "2026-12-17T18:29:37+00:00",
+  "publishedAtQuote": "2026-12-17T18:29:37+00:00",
+  "retrievedAt": "2026-12-17T23:37:38.883Z",
+  "method": "agent-tool",
+  "contentHash": "347aa9eaa0532bfa5a4a1484d023507e25df7788add262352eca7b0d0568bedb",
+  "quotations": [
+    "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week.",
+    "“These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.”"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-18-micron-marcy-hbm",
+  "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+  "publishedAt": "2026-12-17T08:20:00.000Z",
+  "fact": {
+    "subject": "美光科技",
+    "action": "宣布投资计划并签订先导线协议",
+    "object": "纽约州马西的 HBM 先进封装基地及 Wolfspeed 洁净室试验线",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Micron Technology",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c0a6f47e856eb1cb2afda7d959cd1436d028823cc8428607d16eff75083a464e",
+    "originalUrl": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+    "originalPublishedAt": "2026-12-17T08:20:00Z",
+    "checkedAt": "2026-12-17T23:37:38.800Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c0a6f47e856eb1cb2afda7d959cd1436d028823cc8428607d16eff75083a464e",
+      "kind": "fact",
+      "quote": "BOISE, Idaho, Dec.  17, 2026  (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products."
+    },
+    {
+      "snapshotId": "c0a6f47e856eb1cb2afda7d959cd1436d028823cc8428607d16eff75083a464e",
+      "kind": "condition",
+      "quote": "$25 billion investment in Marcy will support Micron’s high-bandwidth memory (HBM) production beginning in 2031"
+    },
+    {
+      "snapshotId": "c0a6f47e856eb1cb2afda7d959cd1436d028823cc8428607d16eff75083a464e",
+      "kind": "condition",
+      "quote": "The company also announced an agreement to establish advanced packaging R&D and a low-volume pilot line by 2028 in existing cleanroom space at Wolfspeed’s Marcy facility, adjacent to the site Micron will develop."
+    },
+    {
+      "snapshotId": "c0a6f47e856eb1cb2afda7d959cd1436d028823cc8428607d16eff75083a464e",
+      "kind": "condition",
+      "quote": "The Marcy investment is supported by $1.2 billion in Green CHIPS tax credits from New York State over the life of the project, plus $200 million for project-related infrastructure. Micron expects its investment to qualify for the 35% federal Advanced Manufacturing Investment Credit. The Town of Marcy and Oneida County are also providing support."
+    }
+  ],
+  "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-17T23:35:30.508Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.96,
+  "entities": [
+    "美光",
+    "Wolfspeed",
+    "HBM",
+    "Marcy"
+  ],
+  "displayTitle": "美光拟投 250 亿美元在纽约州建 HBM 封装基地，先租厂房试产",
+  "summary": "美光计划在纽约州马西建设美国首座自有 HBM 先进封装基地，先租用 Wolfspeed 的洁净室，争取到 2028 年建成研发和小批量试验线，新基地计划从 2031 年起支持 HBM 生产。",
+  "investorNote": "对设备商而言，试验线决定谁能参与工艺验证，扩产订单还要看新厂的建设和客户认证进度。",
+  "narrative": "美光计划在纽约州马西建设美国首座自有 HBM 先进封装基地，先租用 Wolfspeed 的洁净室，争取到 2028 年建成研发和小批量试验线，新基地计划从 2031 年起支持 HBM 生产。对设备商而言，试验线决定谁能参与工艺验证，扩产订单还要看新厂的建设和客户认证进度。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "马西新建 HBM 封装基地与昨日苹果在弗吉尼亚采购 LPDDR5X 是不同投资项目。"
+  },
+  "eventId": "event-2a9d61db198346e6c779a2c4",
+  "occurrenceId": "occ-2a9d61db198346e6c779a2c4",
+  "clusterId": "event-2a9d61db198346e6c779a2c4",
+  "duplicateOf": null,
+  "relatedItems": []
+}

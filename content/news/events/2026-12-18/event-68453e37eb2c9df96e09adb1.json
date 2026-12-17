@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-68453e37eb2c9df96e09adb1",
+  "title": "谷歌开放医学检索模型，可在本地搜索影像、病历和单细胞数据",
+  "firstSeen": "2026-12-18",
+  "editionDate": "2026-12-18",
+  "occurrences": [
+    {
+      "id": "occ-68453e37eb2c9df96e09adb1",
+      "fact": {
+        "subject": "Google",
+        "action": "开放多模态嵌入模型",
+        "object": "EmbeddingGemma for Biomedicine",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-18",
+      "reports": [
+        {
+          "ref": "2026-12-18/2026-12-18-embeddinggemma-biomedicine",
+          "itemId": "2026-12-18-embeddinggemma-biomedicine",
+          "editionDate": "2026-12-18",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "source": "blog-google-ai",
+          "owner": "Google",
+          "role": "principal",
+          "publishedAt": "2026-12-17T17:00:00.000Z",
+          "title": "谷歌开放医学检索模型，可在本地搜索影像、病历和单细胞数据"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-18"
+}
