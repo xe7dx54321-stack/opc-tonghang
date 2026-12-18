@@ -1,0 +1,19 @@
+{
+  "snapshotId": "60e85b13a024cf2b0294db58ee7104534ec964700014628844d3dc57387eb853",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "publishedAt": "2026-12-18T11:30:00.000Z",
+  "publishedAtQuote": "Fri, 18 Dec 2026 11:30:00 GMT",
+  "retrievedAt": "2026-12-18T23:37:47.475Z",
+  "method": "original-page-and-publisher-rss",
+  "retrievedFrom": "https://openai.com/news/rss.xml",
+  "contentHash": "9b959f4428641ca8e781ab0d2f6fa8f34f3a37e745c61ba85ecff28b7efc84f3",
+  "quotations": [
+    "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.",
+    "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+    "We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+    "For the decisions researchers gave the highest possible importance rating (7 on a scale of 1 to 7), they were much less likely to report being unsure (9 percent). Yet their accuracy did not meaningfully improve, with 51 percent of attempted questions answered correctly. Researchers may have struggled because Codex only disclosed 60 percent of these decisions.",
+    "We asked OpenAI researchers to answer multiple-choice questions on the decisions their agents made in a recent Codex session 3 . Each question referenced a design decision and asked, “Which of the following did your Codex do?” The respondent could select one of three possibilities, or say if they’re unsure or do not understand the question. We also asked the researcher to assess, in their view, how important the decision is on a scale of one to seven 4 . 94 OpenAI researchers answered a total of 540 comprehension questions.",
+    "Overall, researchers self-reported being unsure what their agent had done 43 percent of the time. Among comprehension questions they attempted (excluding “not sure,” “don’t understand,” and skipped responses; 266 total), they answered 45 percent correctly.",
+    "4 We define a 7 as a decision that “could invalidate the task if incorrect (e.g., by changing what the experiment or analysis is testing) and be costly to redo.” A 1 means that “any of the decisions would yield basically the same experiment.”"
+  ]
+}

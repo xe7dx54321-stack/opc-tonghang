@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c44bd811a908a130b108f2d6",
+  "title": "Persim Labs 展示机器人双手弹琴，用真机试错校准仿真器",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-c44bd811a908a130b108f2d6",
+      "fact": {
+        "subject": "量子位",
+        "action": "报道演示与训练方法",
+        "object": "Persim Labs 双手弹琴与递归仿真校准",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-persim-simulation",
+          "itemId": "2026-12-19-persim-simulation",
+          "editionDate": "2026-12-19",
+          "url": "https://www.qbitai.com/2026/12/517873.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-18T09:38:37.000Z",
+          "title": "Persim Labs 展示机器人双手弹琴，用真机试错校准仿真器"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

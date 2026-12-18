@@ -1,0 +1,17 @@
+{
+  "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+  "url": "https://www.qbitai.com/2026/12/517873.html",
+  "publishedAt": "2026-12-18T09:38:37.000Z",
+  "publishedAtQuote": "Fri, 18 Dec 2026 09:38:37 +0000",
+  "retrievedAt": "2026-12-18T23:37:47.367Z",
+  "method": "original-page-and-publisher-rss",
+  "retrievedFrom": "https://qbitai.com/rss",
+  "contentHash": "dcbab6a59be15d0aa1d2769c4c9d47fb7704faafc8ee72bbaaf0cb43709404bb",
+  "quotations": [
+    "这就是最新曝光的机器人明星创业公司——Persim Labs，刚刚宣布结束隐身，而且也是 全华人创业团队 。",
+    "团队放出的demo中，机器人经过人类视频学习，灵巧手可以 完全自主、一倍速弹奏《致爱丽丝》。",
+    "先让策略在仿真里模仿人类动作，再在成千上万个并行环境里做强化学习，最后把真机每次尝试的结果拿回去校准仿真器。",
+    "真机数据不再当训练材料，只用作校准。",
+    "每次尝试的结果拿去校准仿真器，再回流给策略，不断优化。"
+  ]
+}

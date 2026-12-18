@@ -1,0 +1,18 @@
+{
+  "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "publishedAtQuote": "Fri, 18 Dec 2026 08:00:00 GMT",
+  "retrievedAt": "2026-12-18T23:37:47.285Z",
+  "method": "original-page-and-publisher-rss",
+  "retrievedFrom": "https://openai.com/news/rss.xml",
+  "contentHash": "e28dfc78fdbb6ba5f5f8c0f9c28a9e0da8948edb9dd12424800b0893a4731dbb",
+  "quotations": [
+    "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+    "Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver.",
+    "GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time.",
+    "GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT.",
+    "Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. These features are no longer powered by Advanced Voice, which we retired earlier this month.",
+    "While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped. We’ll continue to work on improving the live video experience over time."
+  ]
+}

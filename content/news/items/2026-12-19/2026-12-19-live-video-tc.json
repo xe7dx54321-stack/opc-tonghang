@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-live-video-tc",
+  "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "推出",
+    "object": "支持全双工视频的 GPT-Live-1.2",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7773eca8ca5a5d1b61e1008ab93956743afafc3e0a39605379533b30fadec893",
+    "originalUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "originalPublishedAt": "2026-12-18T16:00:00.000Z",
+    "checkedAt": "2026-12-18T23:37:47.312Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7773eca8ca5a5d1b61e1008ab93956743afafc3e0a39605379533b30fadec893",
+      "kind": "fact",
+      "quote": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing."
+    },
+    {
+      "snapshotId": "7773eca8ca5a5d1b61e1008ab93956743afafc3e0a39605379533b30fadec893",
+      "kind": "condition",
+      "quote": "GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users."
+    }
+  ],
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T16:22:43.688Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.75,
+  "entities": [
+    "OpenAI",
+    "ChatGPT",
+    "GPT-Live-1.2"
+  ],
+  "displayTitle": "ChatGPT 接入 GPT-Live-1.2，手机摄像头可参与对话",
+  "summary": "TechCrunch 报道，OpenAI 为 ChatGPT 增加实时视频对话，Plus、Pro、Business 和 Enterprise 默认使用 GPT-Live-1.2，Free 和 Go 的默认语音模型为 Quip。",
+  "investorNote": "测试手机视频交互前先确认账号套餐，不能把语音入口数量当作视频覆盖人数。",
+  "narrative": "TechCrunch 报道，OpenAI 为 ChatGPT 增加实时视频对话，Plus、Pro、Business 和 Enterprise 默认使用 GPT-Live-1.2，Free 和 Go 的默认语音模型为 Quip。测试手机视频交互前先确认账号套餐，不能把语音入口数量当作视频覆盖人数。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-19/2026-12-19-gpt-live-video",
+    "reason": "两篇均为 GPT-Live-1.2 视频功能上线及同次套餐划分。"
+  },
+  "eventId": "event-88fb04e027f614fb74468596",
+  "occurrenceId": "occ-88fb04e027f614fb74468596",
+  "clusterId": "event-88fb04e027f614fb74468596",
+  "duplicateOf": "2026-12-19-gpt-live-video"
+}

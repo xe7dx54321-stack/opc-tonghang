@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-19",
+  "itemCount": 11,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-19-etched-kernels.json",
+    "2026-12-19-gemini-helium.json",
+    "2026-12-19-helium-ars.json",
+    "2026-12-19-gpt-live-video.json",
+    "2026-12-19-live-video-tc.json",
+    "2026-12-19-skydive-windows.json",
+    "2026-12-19-persim-simulation.json",
+    "2026-12-19-im-rear-steering.json",
+    "2026-12-19-bedrock-glm54.json",
+    "2026-12-19-minimax-fle.json",
+    "2026-12-19-codex-oversight.json"
+  ],
+  "representatives": [
+    "2026-12-19-etched-kernels",
+    "2026-12-19-gemini-helium",
+    "2026-12-19-gpt-live-video",
+    "2026-12-19-skydive-windows",
+    "2026-12-19-persim-simulation",
+    "2026-12-19-im-rear-steering",
+    "2026-12-19-bedrock-glm54",
+    "2026-12-19-minimax-fle",
+    "2026-12-19-codex-oversight"
+  ]
+}

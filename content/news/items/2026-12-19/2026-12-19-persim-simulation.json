@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-persim-simulation",
+  "url": "https://www.qbitai.com/2026/12/517873.html",
+  "publishedAt": "2026-12-18T09:38:37.000Z",
+  "fact": {
+    "subject": "量子位",
+    "action": "报道演示与训练方法",
+    "object": "Persim Labs 双手弹琴与递归仿真校准",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+    "originalUrl": "https://www.qbitai.com/2026/12/517873.html",
+    "originalPublishedAt": "2026-12-18T09:38:37.000Z",
+    "checkedAt": "2026-12-18T23:37:47.367Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+      "kind": "fact",
+      "quote": "这就是最新曝光的机器人明星创业公司——Persim Labs，刚刚宣布结束隐身，而且也是 全华人创业团队 。"
+    },
+    {
+      "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+      "kind": "fact",
+      "quote": "团队放出的demo中，机器人经过人类视频学习，灵巧手可以 完全自主、一倍速弹奏《致爱丽丝》。"
+    },
+    {
+      "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+      "kind": "fact",
+      "quote": "先让策略在仿真里模仿人类动作，再在成千上万个并行环境里做强化学习，最后把真机每次尝试的结果拿回去校准仿真器。"
+    },
+    {
+      "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+      "kind": "condition",
+      "quote": "真机数据不再当训练材料，只用作校准。"
+    },
+    {
+      "snapshotId": "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd",
+      "kind": "condition",
+      "quote": "每次尝试的结果拿去校准仿真器，再回流给策略，不断优化。"
+    }
+  ],
+  "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T11:44:34.721Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.72,
+  "entities": [
+    "Persim Labs",
+    "仿真训练"
+  ],
+  "displayTitle": "Persim Labs 展示机器人双手弹琴，用真机试错校准仿真器",
+  "summary": "据量子位报道，Persim Labs 展示了机器人双手弹奏《致爱丽丝》。按团队介绍，策略先在仿真中模仿人类动作，再做并行强化学习，真机尝试的结果用于校准仿真器。",
+  "investorNote": "这条路线仍然需要真实硬件。换一架琴之后要重新采集多少次，才看得出省下了多少示范成本。",
+  "narrative": "据量子位报道，Persim Labs 展示了机器人双手弹奏《致爱丽丝》。按团队介绍，策略先在仿真中模仿人类动作，再做并行强化学习，真机尝试的结果用于校准仿真器。这条路线仍然需要真实硬件。换一架琴之后要重新采集多少次，才看得出省下了多少示范成本。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "独立团队的演示及仿真校准方法报道，前期没有相同案例；不将创始成员早前加入写作当天动作。"
+  },
+  "eventId": "event-c44bd811a908a130b108f2d6",
+  "occurrenceId": "occ-c44bd811a908a130b108f2d6",
+  "clusterId": "event-c44bd811a908a130b108f2d6",
+  "duplicateOf": null,
+  "relatedItems": []
+}

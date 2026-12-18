@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-bedrock-glm54",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+  "publishedAt": "2026-12-18T19:10:24.000Z",
+  "fact": {
+    "subject": "AWS",
+    "action": "上线托管推理",
+    "object": "Amazon Bedrock 上的 GLM 5.4",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "34f2f06a60eda334f8d3545d925a13b4dfaf49d2e25d205052281487bead44d0",
+    "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+    "originalPublishedAt": "2026-12-18T19:10:24.000Z",
+    "checkedAt": "2026-12-18T23:37:47.422Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "34f2f06a60eda334f8d3545d925a13b4dfaf49d2e25d205052281487bead44d0",
+      "kind": "fact",
+      "quote": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock . This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks. You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure."
+    },
+    {
+      "snapshotId": "34f2f06a60eda334f8d3545d925a13b4dfaf49d2e25d205052281487bead44d0",
+      "kind": "condition",
+      "quote": "On Amazon Bedrock, GLM 5.4 inference stays entirely within the AWS data boundary. Amazon Bedrock uses a zero operator access (ZOA) data security model, subject to the model-specific abuse and CSAM detection detailed in the Amazon Bedrock documentation. Z.ai has no access to your prompts, completions, or logs, and your data is not used for model training. For more information, see the Data retention section of the Amazon Bedrock User Guide."
+    },
+    {
+      "snapshotId": "34f2f06a60eda334f8d3545d925a13b4dfaf49d2e25d205052281487bead44d0",
+      "kind": "condition",
+      "quote": "You can call the model through cross-Region inference profiles . The Global profile is available from a broad range of source AWS Regions and can route requests to supported commercial AWS Regions worldwide. Alternatively, use the US geographic profile if inference needs to stay within supported US AWS Regions."
+    }
+  ],
+  "title": "Introducing GLM 5.4 on Amazon Bedrock",
+  "source": "aws-machine-learning",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T19:25:12.663Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.73,
+  "entities": [
+    "AWS",
+    "Amazon Bedrock",
+    "智谱",
+    "GLM 5.4"
+  ],
+  "displayTitle": "AWS 在 Bedrock 上线 GLM 5.4，可选美国区域内推理",
+  "summary": "AWS 宣布，企业可在 Bedrock 按词元调用 GLM 5.4。全球配置可把请求分发到世界各地受支持的 AWS 商业区域，美国配置则限于受支持的美国区域。AWS 表示智谱无法读取提示词、回复或日志。",
+  "investorNote": "模型提供方能否看到数据和请求在哪里执行，是企业采购时需要分开核对的两项条件。",
+  "narrative": "AWS 宣布，企业可在 Bedrock 按词元调用 GLM 5.4。全球配置可把请求分发到世界各地受支持的 AWS 商业区域，美国配置则限于受支持的美国区域。AWS 表示智谱无法读取提示词、回复或日志。模型提供方能否看到数据和请求在哪里执行，是企业采购时需要分开核对的两项条件。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新增的是 AWS 托管渠道与跨区域调用选项，不把模型本身算作首次发布。"
+  },
+  "eventId": "event-04ed36a785b99d9e86a97f99",
+  "occurrenceId": "occ-04ed36a785b99d9e86a97f99",
+  "clusterId": "event-04ed36a785b99d9e86a97f99",
+  "duplicateOf": null,
+  "relatedItems": []
+}

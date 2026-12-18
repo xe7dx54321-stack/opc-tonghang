@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-etched-kernels",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI 与 Etched",
+    "action": "披露联合推理优化测试",
+    "object": "Etched 架构上的 Kimi-K3 与 DeepSeek-V3.1",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+    "originalUrl": "https://openai.com/index/faster-inference-with-etched",
+    "originalPublishedAt": "2026-12-18T00:00:00.000Z",
+    "checkedAt": "2026-12-18T23:37:47.203Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+      "kind": "fact",
+      "quote": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours."
+    },
+    {
+      "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+      "kind": "fact",
+      "quote": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours . Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits."
+    },
+    {
+      "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+      "kind": "fact",
+      "quote": "Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours ."
+    },
+    {
+      "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+      "kind": "fact",
+      "quote": "After prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%) ."
+    },
+    {
+      "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+      "kind": "condition",
+      "quote": "These results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work."
+    }
+  ],
+  "title": "From better models to faster inference with Etched",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T22:57:26.583Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.94,
+  "entities": [
+    "OpenAI",
+    "Etched",
+    "Kimi-K3",
+    "DeepSeek-V3.1"
+  ],
+  "displayTitle": "OpenAI 在 Etched 芯片上优化 Kimi-K3，单芯片预填充吞吐量提高 14.2%",
+  "summary": "OpenAI 称，模型用 28 小时把 Kimi-K3 的一个注意力算子优化到估算性能上限的 97%。另一项测试从工程师和智能体已优化的版本起步，30 小时后，单芯片处理输入的吞吐量提高了 14.2%。",
+  "investorNote": "对新芯片公司，后一个数字更有参考价值：客户迁移已有服务时，要看整段负载比当前实现快多少。",
+  "narrative": "OpenAI 称，模型用 28 小时把 Kimi-K3 的一个注意力算子优化到估算性能上限的 97%。另一项测试从工程师和智能体已优化的版本起步，30 小时后，单芯片处理输入的吞吐量提高了 14.2%。对新芯片公司，后一个数字更有参考价值：客户迁移已有服务时，要看整段负载比当前实现快多少。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次测试针对 Etched 架构上的具体算子与推理阶段，区别于此前其他公司的推理优化工具发布。"
+  },
+  "eventId": "event-6f9c6689ae68cb67f3ef1f3b",
+  "occurrenceId": "occ-6f9c6689ae68cb67f3ef1f3b",
+  "clusterId": "event-6f9c6689ae68cb67f3ef1f3b",
+  "duplicateOf": null,
+  "relatedItems": []
+}

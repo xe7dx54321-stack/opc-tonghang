@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-19",
+  "window": {
+    "start": 1797550200000,
+    "end": 1797636600000
+  },
+  "digestHash": "5a67797790fd6d3bc678400c0a0aa538315cdd2d21f31b4719c566a8d9ec4c5a",
+  "stories": [
+    {
+      "heading": "OpenAI 在 Etched 芯片上优化 Kimi-K3，单芯片预填充吞吐量提高 14.2%",
+      "itemId": "2026-12-19-etched-kernels",
+      "eventId": "event-6f9c6689ae68cb67f3ef1f3b",
+      "occurrenceId": "occ-6f9c6689ae68cb67f3ef1f3b"
+    },
+    {
+      "heading": "谷歌推出 Gemini Helium，百万输出词元定价 7.5 美元",
+      "itemId": "2026-12-19-gemini-helium",
+      "eventId": "event-1411d342a2209bba55403a78",
+      "occurrenceId": "occ-1411d342a2209bba55403a78"
+    },
+    {
+      "heading": "OpenAI 推出 GPT-Live-1.2，ChatGPT 和 API 支持边看边听边说",
+      "itemId": "2026-12-19-gpt-live-video",
+      "eventId": "event-88fb04e027f614fb74468596",
+      "occurrenceId": "occ-88fb04e027f614fb74468596"
+    },
+    {
+      "heading": "Skydive 登上 Windows，Plus 和 Business Standard 每周可试用一小时",
+      "itemId": "2026-12-19-skydive-windows",
+      "eventId": "event-4bad80ec33bfa275f5858668",
+      "occurrenceId": "occ-c70ff278dd39f60c9ff8f773"
+    },
+    {
+      "heading": "Persim Labs 展示机器人双手弹琴，用真机试错校准仿真器",
+      "itemId": "2026-12-19-persim-simulation",
+      "eventId": "event-c44bd811a908a130b108f2d6",
+      "occurrenceId": "occ-c44bd811a908a130b108f2d6"
+    },
+    {
+      "heading": "智己 LS9 2.0 把后轮转向控制权交给辅助驾驶系统",
+      "itemId": "2026-12-19-im-rear-steering",
+      "eventId": "event-e6183a7ac8d7e7a242fa82b4",
+      "occurrenceId": "occ-e6183a7ac8d7e7a242fa82b4"
+    },
+    {
+      "heading": "AWS 在 Bedrock 上线 GLM 5.4，可选美国区域内推理",
+      "itemId": "2026-12-19-bedrock-glm54",
+      "eventId": "event-04ed36a785b99d9e86a97f99",
+      "occurrenceId": "occ-04ed36a785b99d9e86a97f99"
+    },
+    {
+      "heading": "MiniMax 推出金融评测，加入一票否决后八个模型均分从 49.8 降至 27.6",
+      "itemId": "2026-12-19-minimax-fle",
+      "eventId": "event-c42f6637cbc51d97cb3089b7",
+      "occurrenceId": "occ-c42f6637cbc51d97cb3089b7"
+    },
+    {
+      "heading": "OpenAI 调查：研究员回看最重要的 Codex 决策，作答正确率为 51%",
+      "itemId": "2026-12-19-codex-oversight",
+      "eventId": "event-0b9f24d1f06c58077efcdf88",
+      "occurrenceId": "occ-0b9f24d1f06c58077efcdf88"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-19-bedrock-glm54.json": "4bbc96bd9f48fe99809900c8adb303fababf18bccee3d220615837b279144ba8",
+    "2026-12-19-codex-oversight.json": "f050f788a7ff3bf10df601f5bce2b1037d5121ccce726fa3ac854936a5ab2e39",
+    "2026-12-19-etched-kernels.json": "b9c6cd643ea60b52ccdf4ef02de7b1b5dc648fb66640b9bd2dd3b6344f71b422",
+    "2026-12-19-gemini-helium.json": "7aa9426b442c71bf549171ae32b3649e337a9dfe1bb432733b005e5d774e9c1f",
+    "2026-12-19-gpt-live-video.json": "f7b06e872cfb7c89b8a10d45f758d460ae985d444bfe6478c4c45591477359b2",
+    "2026-12-19-helium-ars.json": "1062f725b434b6c0844df2f8efc845ce9eef00fd8dd96af0f4312c55dbfdd732",
+    "2026-12-19-im-rear-steering.json": "20fd6276672a41b233ad53ee80f80db51f4cf2b2e87f2ed5b26ea32ae4d29606",
+    "2026-12-19-live-video-tc.json": "a4261c582a52a183c196fff2aaa268b17dcf413764c487f8c5d7a27b1542f6ab",
+    "2026-12-19-minimax-fle.json": "7a125eb674cfc7027bbaea330195e00c7dce365c5340d865267a4771ae5fa066",
+    "2026-12-19-persim-simulation.json": "03f81ecd9381e6d888dc841b992e4fcb927acbd0b9586d9f1bd0ea1587c488d9",
+    "2026-12-19-skydive-windows.json": "ffa85faf5221392fb862bb4c5e757056f53ba15a272f92936c07de24fa026e96"
+  },
+  "evidenceHashes": {
+    "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad.json": "a9309bac9d19fc42d62dadf3c47669559b933eb8da13cb9918ea6e4817f53dfe",
+    "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc.json": "0b008583b5b706ce49a28a2f4a7ab7c891db913042783570091b0c9b2157c617",
+    "34f2f06a60eda334f8d3545d925a13b4dfaf49d2e25d205052281487bead44d0.json": "0e9002e45bda9934b837eebd3dbeb6e9e7ae54941a55afa1da998e8ddd6f2277",
+    "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4.json": "ddc21161973fc7c5e10b66535d9e08668fdb0d3cd06ba1aa3567857be541e0ae",
+    "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249.json": "be2b3a6b2aaa9a5073648d476b381091ef018fa5c2e871f8e2ff56a76968d31f",
+    "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021.json": "5c1c0ca18a781f4fbd857a87a10dafa50be8bca3539ea569c47424a2dd5d451d",
+    "55eab8381d42c7129f26471a29ef919ed16ffb66fc70df91ec71df8cb647f0fd.json": "7c42a1bcea81a2f8fed3bb2dcca036fe06b435695341df0a052bcf99a9bf6e34",
+    "60e85b13a024cf2b0294db58ee7104534ec964700014628844d3dc57387eb853.json": "30d798ba5efdc11f8557f1b585aec4253c9a6b08a50a23b94a78546065b273f3",
+    "7773eca8ca5a5d1b61e1008ab93956743afafc3e0a39605379533b30fadec893.json": "444c38f56b1cff9c838c930849129da8a5d8e7289ce4de172abda036c9c86495",
+    "c919048c97617d55dcd14a2f796c0c41a80180de2e7aa1ec695288fa94c3bafb.json": "8c72a61ce7cd8704e8d304edd149b4797449afdd6af769cea264c7b2b522b12c",
+    "ce08721b4c1e14e9d318e4276cd1830f8beaec4e7dc404fb192850c9c9c418b7.json": "00e5cc763ec6bc7f78b22f755a78826a70f9c911beb46d71b54fadd4b3ea26c3"
+  },
+  "eventsHashes": {
+    "event-04ed36a785b99d9e86a97f99.json": "8ddd42fd0bd6d52791bcef6c1441a2684eaa45301f1ede8277afaacc546c5546",
+    "event-0b9f24d1f06c58077efcdf88.json": "d1d7754534a05eafe66261aa4a34ce3b71d6d4a4b59305abd62592b0be598ee5",
+    "event-1411d342a2209bba55403a78.json": "b9ac700aa2270cbd30ddfab85cf3afbc018a6d75587099ee5868466d0770c878",
+    "event-4bad80ec33bfa275f5858668.json": "67976dadcebf080845d35e7bc6be0b752b63f989097b4051fc60019ba43300c7",
+    "event-6f9c6689ae68cb67f3ef1f3b.json": "d077d42dedc077df3c4e520f48c5fb44063501b6fb7f09093426bb1f277832d3",
+    "event-88fb04e027f614fb74468596.json": "a24a8f4a3a8050dc46e5355a2dfb97356027b459a772ac6861ebd06ca1c1eb2b",
+    "event-c42f6637cbc51d97cb3089b7.json": "56a8eab0029b17765d281d6e323cb7fb3ffc493db1640ba78b53048e18057547",
+    "event-c44bd811a908a130b108f2d6.json": "ae10817029aa1d368f8c1c6a68fea8e49f77f708dcb1f6367cf2c600cf0927c9",
+    "event-e6183a7ac8d7e7a242fa82b4.json": "d13e4e9739ff49da3771eb5f347e54e5c377c7c8c5e12491f01038b2d763799d"
+  }
+}

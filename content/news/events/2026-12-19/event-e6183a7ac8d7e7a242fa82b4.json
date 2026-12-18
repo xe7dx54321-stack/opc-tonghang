@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e6183a7ac8d7e7a242fa82b4",
+  "title": "智己 LS9 2.0 把后轮转向控制权交给辅助驾驶系统",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-e6183a7ac8d7e7a242fa82b4",
+      "fact": {
+        "subject": "智己",
+        "action": "向辅助驾驶系统开放",
+        "object": "LS9 2.0 后轮转向控制",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-im-rear-steering",
+          "itemId": "2026-12-19-im-rear-steering",
+          "editionDate": "2026-12-19",
+          "url": "https://www.qbitai.com/2026/12/517852.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-18T00:55:23.000Z",
+          "title": "智己 LS9 2.0 把后轮转向控制权交给辅助驾驶系统"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

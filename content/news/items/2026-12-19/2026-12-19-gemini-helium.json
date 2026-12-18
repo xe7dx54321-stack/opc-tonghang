@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-gemini-helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "fact": {
+    "subject": "Google",
+    "action": "推出",
+    "object": "Gemini Helium 模型及 API 定价",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249",
+    "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "originalPublishedAt": "2026-12-18T16:00:00.000Z",
+    "checkedAt": "2026-12-18T23:37:47.231Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249",
+      "kind": "fact",
+      "quote": "Gemini Helium is available"
+    },
+    {
+      "snapshotId": "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249",
+      "kind": "fact",
+      "quote": "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh."
+    },
+    {
+      "snapshotId": "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249",
+      "kind": "fact",
+      "quote": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio , Google Antigravity , Gemini for business, the Gemini app , and for Google AI Pro and Ultra subscribers in AI Mode in Google Search ."
+    },
+    {
+      "snapshotId": "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249",
+      "kind": "condition",
+      "quote": "To scale agentic experiences, teams need flexibility over intelligence, speed, and cost. Informed by feedback, we’re reintroducing a minimal thinking level for developers via the API, making it easier to move latency-sensitive routing and high-volume workloads from earlier Flash models to Helium."
+    }
+  ],
+  "title": "Gemini Helium: fast AI for high-volume workloads",
+  "source": "blog-google-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T16:53:24.603Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.95,
+  "entities": [
+    "Google",
+    "Gemini Helium",
+    "Gemini Hydrogen"
+  ],
+  "displayTitle": "谷歌推出 Gemini Helium，百万输出词元定价 7.5 美元",
+  "summary": "谷歌开始向 Gemini API 和 AI Studio 等渠道推送 Helium，提供百万词元上下文，每百万输入、输出词元分别收费 1.5 和 7.5 美元。谷歌称，默认思考档达到 Hydrogen 的最高智能评分，输出词元减少超过 40%。",
+  "investorNote": "长文档任务的费用还取决于每轮重读多少输入，不能把输出降幅直接套在整张账单上。",
+  "narrative": "谷歌开始向 Gemini API 和 AI Studio 等渠道推送 Helium，提供百万词元上下文，每百万输入、输出词元分别收费 1.5 和 7.5 美元。谷歌称，默认思考档达到 Hydrogen 的最高智能评分，输出词元减少超过 40%。长文档任务的费用还取决于每轮重读多少输入，不能把输出降幅直接套在整张账单上。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "Helium 是新的通用模型，区别于此前的 Gemini Live 音视频模型和 Gemini Agent 应用。"
+  },
+  "eventId": "event-1411d342a2209bba55403a78",
+  "occurrenceId": "occ-1411d342a2209bba55403a78",
+  "clusterId": "event-1411d342a2209bba55403a78",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "id": "event-4bad80ec33bfa275f5858668",
+  "title": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑",
+  "firstSeen": "2026-12-15",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-4bad80ec33bfa275f5858668",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "在 Mac 客户端推出实时电脑操作界面",
+        "object": "ChatGPT Skydive",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-15",
+      "reports": [
+        {
+          "ref": "2026-12-15/2026-12-15-skydive-macos",
+          "itemId": "2026-12-15-skydive-macos",
+          "editionDate": "2026-12-15",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-14T20:08:32.000Z",
+          "title": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑"
+        },
+        {
+          "ref": "2026-12-15/2026-12-15-skydive-techcrunch",
+          "itemId": "2026-12-15-skydive-techcrunch",
+          "editionDate": "2026-12-15",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-14T19:38:11.000Z",
+          "title": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑"
+        },
+        {
+          "ref": "2026-12-15/2026-12-15-skydive-verge",
+          "itemId": "2026-12-15-skydive-verge",
+          "editionDate": "2026-12-15",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "observer",
+          "publishedAt": "2026-12-14T19:00:00.000Z",
+          "title": "OpenAI 在 Mac 推出 Skydive，语音和文字都能指挥电脑"
+        }
+      ]
+    },
+    {
+      "id": "occ-c70ff278dd39f60c9ff8f773",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "将 Skydive 扩展至",
+        "object": "Windows 版 ChatGPT 桌面应用和限时体验套餐",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-skydive-windows",
+          "itemId": "2026-12-19-skydive-windows",
+          "editionDate": "2026-12-19",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "relayer",
+          "publishedAt": "2026-12-18T23:04:08.000Z",
+          "title": "Skydive 登上 Windows，Plus 和 Business Standard 每周可试用一小时"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

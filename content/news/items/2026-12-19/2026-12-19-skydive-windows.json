@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-skydive-windows",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "publishedAt": "2026-12-18T23:04:08.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "将 Skydive 扩展至",
+    "object": "Windows 版 ChatGPT 桌面应用和限时体验套餐",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Vox Media",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c919048c97617d55dcd14a2f796c0c41a80180de2e7aa1ec695288fa94c3bafb",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "originalPublishedAt": "2026-12-18T23:04:08.000Z",
+    "checkedAt": "2026-12-18T23:37:47.341Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c919048c97617d55dcd14a2f796c0c41a80180de2e7aa1ec695288fa94c3bafb",
+      "kind": "fact",
+      "quote": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week."
+    },
+    {
+      "snapshotId": "c919048c97617d55dcd14a2f796c0c41a80180de2e7aa1ec695288fa94c3bafb",
+      "kind": "condition",
+      "quote": "If you want to try Skydive yourself, you’ll have to give it permission to be able to record audio and what’s on your screen, though OpenAI claims it doesn’t save images or audio of your screen."
+    }
+  ],
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T23:27:51.804Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.78,
+  "entities": [
+    "OpenAI",
+    "ChatGPT",
+    "Skydive",
+    "Windows"
+  ],
+  "displayTitle": "Skydive 登上 Windows，Plus 和 Business Standard 每周可试用一小时",
+  "summary": "据 The Verge，Windows 版 ChatGPT 桌面应用已支持 Skydive 语音操控。到 1 月 2 日前，Plus 和 Business Standard 订户每周可免费试用一小时，使用时需授权录音和屏幕录制。",
+  "investorNote": "企业能否试用还取决于桌面录制权限，开通订阅并不意味着员工可以直接操作工作系统。",
+  "narrative": "据 The Verge，Windows 版 ChatGPT 桌面应用已支持 Skydive 语音操控。到 1 月 2 日前，Plus 和 Business Standard 订户每周可免费试用一小时，使用时需授权录音和屏幕录制。企业能否试用还取决于桌面录制权限，开通订阅并不意味着员工可以直接操作工作系统。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-15/2026-12-15-skydive-macos",
+    "reason": "同一 Skydive 桌面语音操控功能继 Mac 版后扩展平台。",
+    "newInformation": "新增 Windows 桌面端，并为 Plus 和 Business Standard 提供截至 1 月 2 日的每周一小时试用。"
+  },
+  "eventId": "event-4bad80ec33bfa275f5858668",
+  "occurrenceId": "occ-c70ff278dd39f60c9ff8f773",
+  "clusterId": "event-4bad80ec33bfa275f5858668",
+  "duplicateOf": null,
+  "relatedItems": []
+}

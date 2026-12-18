@@ -2,32 +2,9 @@
   "schemaVersion": 2,
   "id": "event-8a95f60940aa6333c3d5d9c7",
   "title": "英伟达董事会就黄仁勋被情报活动针对报道启动独立调查",
-  "firstSeen": "2026-11-18",
+  "firstSeen": "2026-11-24",
   "editionDate": "2026-11-24",
   "occurrences": [
-    {
-      "id": "occ-18669ad53a815fbb7651aede",
-      "fact": {
-        "subject": "NVIDIA董事会",
-        "action": "表示不打算恢复黄仁勋CEO职务",
-        "object": "黄仁勋重返CEO的提议",
-        "occurredAt": null
-      },
-      "firstSeen": "2026-11-18",
-      "reports": [
-        {
-          "ref": "2026-11-18/2026-11-18-nvidia-board-return",
-          "itemId": "2026-11-18-nvidia-board-return",
-          "editionDate": "2026-11-18",
-          "url": "https://www.theverge.com/report/1035465/nvidia-says-it-will-not-reinstate-jensen-huang-as-ceo",
-          "source": "theverge",
-          "owner": "The Verge",
-          "role": "observer",
-          "publishedAt": "2026-11-17T22:05:05+00:00",
-          "title": "英伟达董事会表示不打算让黄仁勋重任CEO"
-        }
-      ]
-    },
     {
       "id": "occ-1fa90483a177a2429f7b836d",
       "fact": {

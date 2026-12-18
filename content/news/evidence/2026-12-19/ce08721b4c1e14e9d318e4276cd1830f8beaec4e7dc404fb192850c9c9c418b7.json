@@ -1,0 +1,14 @@
+{
+  "snapshotId": "ce08721b4c1e14e9d318e4276cd1830f8beaec4e7dc404fb192850c9c9c418b7",
+  "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "publishedAt": "2026-12-18T16:33:45.000Z",
+  "publishedAtQuote": "2026-12-18T16:33:45+00:00",
+  "retrievedAt": "2026-12-18T23:37:47.257Z",
+  "method": "agent-tool",
+  "contentHash": "c6551bd6d5d3bba91c9a56eb09a4cd919aeffcf4deace4086b03f34f35b462ec",
+  "quotations": [
+    "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "Gemini Helium is Google’s new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company’s AI ecosystem.",
+    "Google will also expand control over thinking levels in Helium based on developer feedback. This model will again support a minimal thinking mode for the simplest and most latency-sensitive queries, along with the standard low, medium, high, and xhigh levels. With this change, developers coming off the old Flash models in the API should have much more control over their spending."
+  ]
+}

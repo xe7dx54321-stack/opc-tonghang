@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-minimax-fle",
+  "url": "https://www.qbitai.com/2026/12/517972.html",
+  "publishedAt": "2026-12-18T13:33:17.000Z",
+  "fact": {
+    "subject": "MiniMax",
+    "action": "推出金融任务评测",
+    "object": "Finance Last Exam v1.0",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+    "originalUrl": "https://www.qbitai.com/2026/12/517972.html",
+    "originalPublishedAt": "2026-12-18T13:33:17.000Z",
+    "checkedAt": "2026-12-18T23:37:47.448Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "fact",
+      "quote": "刚刚，MiniMax宣布拥护大Bench理论，亲自下场搞了个金融Bench——\nFinance Last Exam （FLE） v1.0 ，号称金融界的《人类最后的考试》。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "fact",
+      "quote": "具体而言，FLE在28项任务的27项里，设置了89条具有「一票否决权」的硬性标准 （Hard Gates） 。只要踩中「红线」，整项任务得分直接归零。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "fact",
+      "quote": "基于此，MiniMax和数十位一线金融专家花了数月时间，从13个金融领域、42个子行业中梳理出90项原子能力。最终形成了覆盖7个市场、五大业务板块的28项长程任务，并制定了 1346条专家核验项 。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "fact",
+      "quote": "在不考虑红线时，8个模型的平均分为49.8分，还行。\n但一旦引入MD的一票否决机制，平均分瞬间暴跌至27.6分，全军覆没于及格线之下。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "fact",
+      "quote": "当把简短指令替换为包含资深专家思考步骤和检查点的详细指令后，模型平均得分从27.6分跃升至45.7分，而平均耗时仅从51分钟微增至54分钟。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "condition",
+      "quote": "下个月投委会要讨论这个持仓，加仓、减仓还是持有？搭个模型给出建议，基准日为季末收盘，不使用此后的信息。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "condition",
+      "quote": "老板就交代了这么两句话，反手甩给AI一个塞满 213个文件 的共享文件夹。"
+    },
+    {
+      "snapshotId": "40f8beaecf450537524a8e0a18700dc49c94b46bfc0357cc73ec91f75a2a04f4",
+      "kind": "condition",
+      "quote": "比如，模型会做出一个看起来非常漂亮的Excel，但你一改业务假设，其他数据纹丝不动——因为模型把计算结果直接填成了「死数」，完全忽略了公式关联。"
+    }
+  ],
+  "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T18:24:32.222Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.82,
+  "entities": [
+    "MiniMax",
+    "Finance Last Exam"
+  ],
+  "displayTitle": "MiniMax 推出金融评测，加入一票否决后八个模型均分从 49.8 降至 27.6",
+  "summary": "据量子位，MiniMax 推出 Finance Last Exam v1.0，在 28 项任务中的 27 项设置了共 89 条硬标准，触碰任一红线整项归零。引入这些标准后，八个模型的均分从 49.8 降到 27.6。",
+  "investorNote": "筛选金融智能体可以先改一个关键假设，看看整张表能否重算，再判断报告写得好不好。",
+  "narrative": "据量子位，MiniMax 推出 Finance Last Exam v1.0，在 28 项任务中的 27 项设置了共 89 条硬标准，触碰任一红线整项归零。引入这些标准后，八个模型的均分从 49.8 降到 27.6。筛选金融智能体可以先改一个关键假设，看看整张表能否重算，再判断报告写得好不好。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新评测针对金融交付的硬性验收标准，和已有通用模型排行榜及评测机构分析不同。"
+  },
+  "eventId": "event-c42f6637cbc51d97cb3089b7",
+  "occurrenceId": "occ-c42f6637cbc51d97cb3089b7",
+  "clusterId": "event-c42f6637cbc51d97cb3089b7",
+  "duplicateOf": null,
+  "relatedItems": []
+}

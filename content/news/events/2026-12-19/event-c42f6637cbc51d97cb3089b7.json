@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c42f6637cbc51d97cb3089b7",
+  "title": "MiniMax 推出金融评测，加入一票否决后八个模型均分从 49.8 降至 27.6",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-c42f6637cbc51d97cb3089b7",
+      "fact": {
+        "subject": "MiniMax",
+        "action": "推出金融任务评测",
+        "object": "Finance Last Exam v1.0",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-minimax-fle",
+          "itemId": "2026-12-19-minimax-fle",
+          "editionDate": "2026-12-19",
+          "url": "https://www.qbitai.com/2026/12/517972.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-18T13:33:17.000Z",
+          "title": "MiniMax 推出金融评测，加入一票否决后八个模型均分从 49.8 降至 27.6"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

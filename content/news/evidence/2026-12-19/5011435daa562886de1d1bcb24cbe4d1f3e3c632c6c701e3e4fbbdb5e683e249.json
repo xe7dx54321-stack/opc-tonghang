@@ -1,0 +1,15 @@
+{
+  "snapshotId": "5011435daa562886de1d1bcb24cbe4d1f3e3c632c6c701e3e4fbbdb5e683e249",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "publishedAtQuote": "2026-12-18T16:00:00+00:00",
+  "retrievedAt": "2026-12-18T23:37:47.231Z",
+  "method": "agent-tool",
+  "contentHash": "3aedc6974f42d559893cfe4f7b796d354df26936942c371e41e63306bfdcd282",
+  "quotations": [
+    "Gemini Helium is available",
+    "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+    "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio , Google Antigravity , Gemini for business, the Gemini app , and for Google AI Pro and Ultra subscribers in AI Mode in Google Search .",
+    "To scale agentic experiences, teams need flexibility over intelligence, speed, and cost. Informed by feedback, we’re reintroducing a minimal thinking level for developers via the API, making it easier to move latency-sensitive routing and high-volume workloads from earlier Flash models to Helium."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-gpt-live-video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "推出",
+    "object": "支持全双工视频的 GPT-Live-1.2",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+    "originalUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+    "originalPublishedAt": "2026-12-18T08:00:00.000Z",
+    "checkedAt": "2026-12-18T23:37:47.285Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+      "kind": "fact",
+      "quote": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video."
+    },
+    {
+      "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+      "kind": "fact",
+      "quote": "Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver."
+    },
+    {
+      "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+      "kind": "fact",
+      "quote": "GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time."
+    },
+    {
+      "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+      "kind": "condition",
+      "quote": "GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT."
+    },
+    {
+      "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+      "kind": "condition",
+      "quote": "Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. These features are no longer powered by Advanced Voice, which we retired earlier this month."
+    },
+    {
+      "snapshotId": "160a4a813454354c2c0b8926462f3a0e5b235d19b6daff41c447d3255e03f5bc",
+      "kind": "condition",
+      "quote": "While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped. We’ll continue to work on improving the live video experience over time."
+    }
+  ],
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T16:22:37.002Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.96,
+  "entities": [
+    "OpenAI",
+    "GPT-Live-1.2",
+    "ChatGPT"
+  ],
+  "displayTitle": "OpenAI 推出 GPT-Live-1.2，ChatGPT 和 API 支持边看边听边说",
+  "summary": "OpenAI 发布 GPT-Live-1.2，开发者可经 API 使用全双工视频。ChatGPT 在 iOS 和 Android 上向 Plus、Pro、Business 和 Enterprise 用户提供实时视频和屏幕共享。公司提示，模型会漏看快速动作，也会误认为某步已经完成。",
+  "investorNote": "远程指导产品要检验模型能否发现漏做的步骤，否则对话再快也会把用户带向错误的下一步。",
+  "narrative": "OpenAI 发布 GPT-Live-1.2，开发者可经 API 使用全双工视频。ChatGPT 在 iOS 和 Android 上向 Plus、Pro、Business 和 Enterprise 用户提供实时视频和屏幕共享。公司提示，模型会漏看快速动作，也会误认为某步已经完成。远程指导产品要检验模型能否发现漏做的步骤，否则对话再快也会把用户带向错误的下一步。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新增能力是 GPT-Live-1.2 的实时视频输入输出，独立于 Skydive 的电脑操作权限。"
+  },
+  "eventId": "event-88fb04e027f614fb74468596",
+  "occurrenceId": "occ-88fb04e027f614fb74468596",
+  "clusterId": "event-88fb04e027f614fb74468596",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-88fb04e027f614fb74468596",
+  "title": "OpenAI 推出 GPT-Live-1.2，ChatGPT 和 API 支持边看边听边说",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-88fb04e027f614fb74468596",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "推出",
+        "object": "支持全双工视频的 GPT-Live-1.2",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-gpt-live-video",
+          "itemId": "2026-12-19-gpt-live-video",
+          "editionDate": "2026-12-19",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "title": "OpenAI 推出 GPT-Live-1.2，ChatGPT 和 API 支持边看边听边说"
+        },
+        {
+          "ref": "2026-12-19/2026-12-19-live-video-tc",
+          "itemId": "2026-12-19-live-video-tc",
+          "editionDate": "2026-12-19",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "relayer",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "title": "ChatGPT 接入 GPT-Live-1.2，手机摄像头可参与对话"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

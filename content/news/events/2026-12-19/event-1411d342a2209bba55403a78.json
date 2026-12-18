@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1411d342a2209bba55403a78",
+  "title": "谷歌推出 Gemini Helium，百万输出词元定价 7.5 美元",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-1411d342a2209bba55403a78",
+      "fact": {
+        "subject": "Google",
+        "action": "推出",
+        "object": "Gemini Helium 模型及 API 定价",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-gemini-helium",
+          "itemId": "2026-12-19-gemini-helium",
+          "editionDate": "2026-12-19",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "source": "blog-google-ai",
+          "owner": "Google",
+          "role": "principal",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "title": "谷歌推出 Gemini Helium，百万输出词元定价 7.5 美元"
+        },
+        {
+          "ref": "2026-12-19/2026-12-19-helium-ars",
+          "itemId": "2026-12-19-helium-ars",
+          "editionDate": "2026-12-19",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "source": "ars-technica",
+          "owner": "Condé Nast",
+          "role": "observer",
+          "publishedAt": "2026-12-18T16:33:45.000Z",
+          "title": "谷歌发布轻量模型 Gemini Helium，将逐步替代 Hydrogen"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-04ed36a785b99d9e86a97f99",
+  "title": "AWS 在 Bedrock 上线 GLM 5.4，可选美国区域内推理",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-04ed36a785b99d9e86a97f99",
+      "fact": {
+        "subject": "AWS",
+        "action": "上线托管推理",
+        "object": "Amazon Bedrock 上的 GLM 5.4",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-bedrock-glm54",
+          "itemId": "2026-12-19-bedrock-glm54",
+          "editionDate": "2026-12-19",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+          "source": "aws-machine-learning",
+          "owner": "Amazon",
+          "role": "principal",
+          "publishedAt": "2026-12-18T19:10:24.000Z",
+          "title": "AWS 在 Bedrock 上线 GLM 5.4，可选美国区域内推理"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

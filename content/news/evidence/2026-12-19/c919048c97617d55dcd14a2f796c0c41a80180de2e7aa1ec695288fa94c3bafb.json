@@ -1,0 +1,13 @@
+{
+  "snapshotId": "c919048c97617d55dcd14a2f796c0c41a80180de2e7aa1ec695288fa94c3bafb",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "publishedAt": "2026-12-18T23:04:08.000Z",
+  "publishedAtQuote": "2026-12-18T23:04:08+00:00",
+  "retrievedAt": "2026-12-18T23:37:47.341Z",
+  "method": "agent-tool",
+  "contentHash": "628dd8afed1cb189f26a82773f230159be8b584c872329571f12e9b1d65eb190",
+  "quotations": [
+    "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.",
+    "If you want to try Skydive yourself, you’ll have to give it permission to be able to record audio and what’s on your screen, though OpenAI claims it doesn’t save images or audio of your screen."
+  ]
+}

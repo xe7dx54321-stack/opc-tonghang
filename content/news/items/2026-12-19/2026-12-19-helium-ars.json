@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-helium-ars",
+  "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "publishedAt": "2026-12-18T16:33:45.000Z",
+  "fact": {
+    "subject": "Google",
+    "action": "推出",
+    "object": "Gemini Helium 模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Condé Nast",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ce08721b4c1e14e9d318e4276cd1830f8beaec4e7dc404fb192850c9c9c418b7",
+    "originalUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "originalPublishedAt": "2026-12-18T16:33:45.000Z",
+    "checkedAt": "2026-12-18T23:37:47.257Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "ce08721b4c1e14e9d318e4276cd1830f8beaec4e7dc404fb192850c9c9c418b7",
+      "kind": "fact",
+      "quote": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+    },
+    {
+      "snapshotId": "ce08721b4c1e14e9d318e4276cd1830f8beaec4e7dc404fb192850c9c9c418b7",
+      "kind": "fact",
+      "quote": "Gemini Helium is Google’s new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company’s AI ecosystem."
+    },
+    {
+      "snapshotId": "ce08721b4c1e14e9d318e4276cd1830f8beaec4e7dc404fb192850c9c9c418b7",
+      "kind": "condition",
+      "quote": "Google will also expand control over thinking levels in Helium based on developer feedback. This model will again support a minimal thinking mode for the simplest and most latency-sensitive queries, along with the standard low, medium, high, and xhigh levels. With this change, developers coming off the old Flash models in the API should have much more control over their spending."
+    }
+  ],
+  "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+  "source": "ars-technica",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T16:53:21.297Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.72,
+  "entities": [
+    "Google",
+    "Gemini Helium",
+    "Gemini Hydrogen"
+  ],
+  "displayTitle": "谷歌发布轻量模型 Gemini Helium，将逐步替代 Hydrogen",
+  "summary": "Ars Technica 报道，谷歌发布轻量模型 Gemini Helium，计划逐步替代 Hydrogen，并重新提供 minimal 思考档。",
+  "investorNote": "对大量短请求，迁移前应在相同任务上比较最低思考档的延迟和准确率。",
+  "narrative": "Ars Technica 报道，谷歌发布轻量模型 Gemini Helium，计划逐步替代 Hydrogen，并重新提供 minimal 思考档。对大量短请求，迁移前应在相同任务上比较最低思考档的延迟和准确率。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-19/2026-12-19-gemini-helium",
+    "reason": "报道的是同一款 Helium 首发及随附的思考档位，未另行发布新产品。"
+  },
+  "eventId": "event-1411d342a2209bba55403a78",
+  "occurrenceId": "occ-1411d342a2209bba55403a78",
+  "clusterId": "event-1411d342a2209bba55403a78",
+  "duplicateOf": "2026-12-19-gemini-helium"
+}

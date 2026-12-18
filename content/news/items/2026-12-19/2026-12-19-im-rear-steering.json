@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-19-im-rear-steering",
+  "url": "https://www.qbitai.com/2026/12/517852.html",
+  "publishedAt": "2026-12-18T00:55:23.000Z",
+  "fact": {
+    "subject": "智己",
+    "action": "向辅助驾驶系统开放",
+    "object": "LS9 2.0 后轮转向控制",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+    "originalUrl": "https://www.qbitai.com/2026/12/517852.html",
+    "originalPublishedAt": "2026-12-18T00:55:23.000Z",
+    "checkedAt": "2026-12-18T23:37:47.393Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "fact",
+      "quote": "智己今年最看重的一款车—— 智己LS9 2.0 ，押上了自家最新一批成果，刚刚上市了。"
+    },
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "fact",
+      "quote": "全线控灵蜥底盘、双向24度后轮转向、英伟达Thor芯片、高通骁龙8797芯片 ，加上车顶520线激光雷达和两侧两颗固态激光雷达， 全系标配 。"
+    },
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "fact",
+      "quote": "更关键的一步在 后轮 。此前LS9的双向24度后轮转向，原本只服务于人工驾驶，用来把近5.3米车身的转弯半径压到4.95米。"
+    },
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "fact",
+      "quote": "而在LS9 2.0上， 智驾域与底盘域被打通 ，后轮转向的控制权直接开放给了辅助驾驶系统。"
+    },
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "fact",
+      "quote": "车主遇到泊入极窄车位或断头路车位时，系统就可以先用侧向雷达测算余量，再调用后轮偏转角度微调车身姿态。遇到窄路会车，车辆也能主动倒车避让，等对向车辆通过后再继续前行。"
+    },
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "condition",
+      "quote": "按智己公布的标准， 整套感知硬件是参照L3级自动驾驶的需求来预埋的 。"
+    },
+    {
+      "snapshotId": "53f6b4b1f4e2294728ca2fcd1525d616c4c95727f791216f9e48591e3314a021",
+      "kind": "condition",
+      "quote": "再看决策和执行。新车搭载的IM AD ZETA辅助驾驶深度融合了 Momenta世界模型 ，底层训练数据筛选自超200亿公里的真实路况，车位到车位领航辅助随交付同步上线。"
+    }
+  ],
+  "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-18T07:10:28.415Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.67,
+  "entities": [
+    "智己",
+    "LS9 2.0",
+    "IM AD ZETA"
+  ],
+  "displayTitle": "智己 LS9 2.0 把后轮转向控制权交给辅助驾驶系统",
+  "summary": "量子位报道，智己 LS9 2.0 的辅助驾驶系统能利用侧向雷达测距，调用后轮转向调整泊车姿态。此前这套后轮转向只供人工驾驶使用。厂商所说的 L3 指硬件预留。",
+  "investorNote": "对泊车算法供应商，车厂开放哪些底盘控制接口，会直接改变同一车位里能规划出的路线。",
+  "narrative": "量子位报道，智己 LS9 2.0 的辅助驾驶系统能利用侧向雷达测距，调用后轮转向调整泊车姿态。此前这套后轮转向只供人工驾驶使用。厂商所说的 L3 指硬件预留。对泊车算法供应商，车厂开放哪些底盘控制接口，会直接改变同一车位里能规划出的路线。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次变化是新车型辅助驾驶系统可调用后轮转向执行器，不是整车报价或其他车企的准入事件。"
+  },
+  "eventId": "event-e6183a7ac8d7e7a242fa82b4",
+  "occurrenceId": "occ-e6183a7ac8d7e7a242fa82b4",
+  "clusterId": "event-e6183a7ac8d7e7a242fa82b4",
+  "duplicateOf": null,
+  "relatedItems": []
+}

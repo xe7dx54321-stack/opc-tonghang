@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6f9c6689ae68cb67f3ef1f3b",
+  "title": "OpenAI 在 Etched 芯片上优化 Kimi-K3，单芯片预填充吞吐量提高 14.2%",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-6f9c6689ae68cb67f3ef1f3b",
+      "fact": {
+        "subject": "OpenAI 与 Etched",
+        "action": "披露联合推理优化测试",
+        "object": "Etched 架构上的 Kimi-K3 与 DeepSeek-V3.1",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-etched-kernels",
+          "itemId": "2026-12-19-etched-kernels",
+          "editionDate": "2026-12-19",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "title": "OpenAI 在 Etched 芯片上优化 Kimi-K3，单芯片预填充吞吐量提高 14.2%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}

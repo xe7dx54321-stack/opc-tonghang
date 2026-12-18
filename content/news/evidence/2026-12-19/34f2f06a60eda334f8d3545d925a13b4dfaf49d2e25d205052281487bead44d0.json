@@ -1,0 +1,14 @@
+{
+  "snapshotId": "34f2f06a60eda334f8d3545d925a13b4dfaf49d2e25d205052281487bead44d0",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+  "publishedAt": "2026-12-18T19:10:24.000Z",
+  "publishedAtQuote": "2026-12-18T11:10:24-08:00",
+  "retrievedAt": "2026-12-18T23:37:47.422Z",
+  "method": "agent-tool",
+  "contentHash": "971d41e49fcd74fb084625ced00fa1d111512dfeb85edaf29ced0383f36eede0",
+  "quotations": [
+    "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock . This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks. You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure.",
+    "On Amazon Bedrock, GLM 5.4 inference stays entirely within the AWS data boundary. Amazon Bedrock uses a zero operator access (ZOA) data security model, subject to the model-specific abuse and CSAM detection detailed in the Amazon Bedrock documentation. Z.ai has no access to your prompts, completions, or logs, and your data is not used for model training. For more information, see the Data retention section of the Amazon Bedrock User Guide.",
+    "You can call the model through cross-Region inference profiles . The Global profile is available from a broad range of source AWS Regions and can route requests to supported commercial AWS Regions worldwide. Alternatively, use the US geographic profile if inference needs to stay within supported US AWS Regions."
+  ]
+}

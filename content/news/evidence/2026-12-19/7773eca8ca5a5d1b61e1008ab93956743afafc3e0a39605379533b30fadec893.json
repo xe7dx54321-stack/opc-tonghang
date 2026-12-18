@@ -1,0 +1,13 @@
+{
+  "snapshotId": "7773eca8ca5a5d1b61e1008ab93956743afafc3e0a39605379533b30fadec893",
+  "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "publishedAtQuote": "2026-12-18T16:00:00+00:00",
+  "retrievedAt": "2026-12-18T23:37:47.312Z",
+  "method": "agent-tool",
+  "contentHash": "3453222aa753e7aa04ebadcbe7331c9c46ee191bf7d4947da28b6d7d63e5ba70",
+  "quotations": [
+    "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing.",
+    "GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users."
+  ]
+}

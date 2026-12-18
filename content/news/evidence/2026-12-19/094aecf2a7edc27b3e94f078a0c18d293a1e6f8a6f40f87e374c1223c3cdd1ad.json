@@ -1,0 +1,17 @@
+{
+  "snapshotId": "094aecf2a7edc27b3e94f078a0c18d293a1e6f8a6f40f87e374c1223c3cdd1ad",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "publishedAtQuote": "Fri, 18 Dec 2026 00:00:00 GMT",
+  "retrievedAt": "2026-12-18T23:37:47.203Z",
+  "method": "original-page-and-publisher-rss",
+  "retrievedFrom": "https://openai.com/news/rss.xml",
+  "contentHash": "019f03928e836a6a1f28e1c6f00eb808cb97bc434a67c4fa4d0192a74aa4e5cd",
+  "quotations": [
+    "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours.",
+    "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours . Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits.",
+    "Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours .",
+    "After prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%) .",
+    "These results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work."
+  ]
+}

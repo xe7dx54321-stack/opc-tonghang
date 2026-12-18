@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-0b9f24d1f06c58077efcdf88",
+  "title": "OpenAI 调查：研究员回看最重要的 Codex 决策，作答正确率为 51%",
+  "firstSeen": "2026-12-19",
+  "editionDate": "2026-12-19",
+  "occurrences": [
+    {
+      "id": "occ-0b9f24d1f06c58077efcdf88",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "公布内部研究",
+        "object": "Codex 科研设计决策与研究人员理解程度",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-19",
+      "reports": [
+        {
+          "ref": "2026-12-19/2026-12-19-codex-oversight",
+          "itemId": "2026-12-19-codex-oversight",
+          "editionDate": "2026-12-19",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-18T11:30:00.000Z",
+          "title": "OpenAI 调查：研究员回看最重要的 Codex 决策，作答正确率为 51%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-19"
+}
