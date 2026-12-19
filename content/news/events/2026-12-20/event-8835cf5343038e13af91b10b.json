@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8835cf5343038e13af91b10b",
+  "title": "数创弧光披露保险经纪 AI 的训练方法，把劝客户不买也列入评估",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-8835cf5343038e13af91b10b",
+      "fact": {
+        "subject": "数创弧光 DataArc",
+        "action": "在访谈中披露保险经纪训练环境的搭建与评估方法",
+        "object": "保险产品比较任务与专家反馈",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-dataarc-insurance",
+          "itemId": "2026-12-20-dataarc-insurance",
+          "editionDate": "2026-12-20",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636931&idx=1&sn=7443f3ffe6660a3e8de3a5aa6e4b0879",
+          "source": "wechat-silicon-star",
+          "owner": "硅星人Pro",
+          "role": "observer",
+          "publishedAt": "2026-12-19T06:31:00.000Z",
+          "title": "数创弧光披露保险经纪 AI 的训练方法，把劝客户不买也列入评估"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

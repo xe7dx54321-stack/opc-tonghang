@@ -1,0 +1,16 @@
+{
+  "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+  "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+  "publishedAt": "2026-12-19T12:04:45+00:00",
+  "publishedAtQuote": "2026-12-19T12:04:45+00:00",
+  "retrievedAt": "2026-12-19T23:38:57.515Z",
+  "method": "agent-tool",
+  "contentHash": "01f686f7d16c0343597df9039ff8c23c213abeb892b3e2fa5376b04720db68f9",
+  "quotations": [
+    "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models.",
+    "The restrictions cover work on pretraining data, tokenizers (which break text down into smaller units), model architectures, optimizers, and scaling, regardless of the size of the model being developed, the company says. They don't apply to general programming tasks or traditional machine learning outside of language models, such as financial modeling, recommendation systems, or fraud detection.",
+    "Most work on reinforcement learning and kernels, the low-level code that runs on hardware such as GPUs, will also remain exempt from the blocks for now.",
+    "Unlike an earlier safeguard, the new blocks will be visible to users. In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request. Developers who use the API can opt into the same fallback.",
+    "The new restrictions on outside users come amid mounting evidence that AI is already giving Anthropic's own researchers a significant boost. Shortly before the announcement, the company raised its assessment of the risk of catastrophe from automated AI research to \"uncertain\" after the progress it observed with its internal \"Model 7\" exceeded the company's own warning threshold."
+  ]
+}

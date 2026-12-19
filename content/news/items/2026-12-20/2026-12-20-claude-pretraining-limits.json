@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-claude-pretraining-limits",
+  "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+  "publishedAt": "2026-12-19T12:04:45.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "公布新一代 Opus 的预训练研究限制与回退规则",
+    "object": "大语言模型预训练请求",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+    "originalUrl": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "originalPublishedAt": "2026-12-19T12:04:45+00:00",
+    "checkedAt": "2026-12-19T23:38:57.515Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+      "kind": "fact",
+      "quote": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models."
+    },
+    {
+      "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+      "kind": "condition",
+      "quote": "The restrictions cover work on pretraining data, tokenizers (which break text down into smaller units), model architectures, optimizers, and scaling, regardless of the size of the model being developed, the company says. They don't apply to general programming tasks or traditional machine learning outside of language models, such as financial modeling, recommendation systems, or fraud detection."
+    },
+    {
+      "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+      "kind": "condition",
+      "quote": "Most work on reinforcement learning and kernels, the low-level code that runs on hardware such as GPUs, will also remain exempt from the blocks for now."
+    },
+    {
+      "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+      "kind": "condition",
+      "quote": "Unlike an earlier safeguard, the new blocks will be visible to users. In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request. Developers who use the API can opt into the same fallback."
+    },
+    {
+      "snapshotId": "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf",
+      "kind": "background",
+      "quote": "The new restrictions on outside users come amid mounting evidence that AI is already giving Anthropic's own researchers a significant boost. Shortly before the announcement, the company raised its assessment of the risk of catastrophe from automated AI research to \"uncertain\" after the progress it observed with its internal \"Model 7\" exceeded the company's own warning threshold."
+    }
+  ],
+  "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+  "displayTitle": "Anthropic 将限制下一代 Opus 协助预训练研究，API 可选回退旧模型",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T12:11:54.646Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Opus"
+  ],
+  "score": 0.86,
+  "summary": "据 The Decoder 与 TechCrunch 报道，下一代 Opus 会拦截涉及大语言模型预训练的请求，应用自动回退，API 可选择回退。大部分强化学习和算子工作暂不在拦截之列。",
+  "investorNote": "评测研究助手要把任务完成率和实际使用目标模型的比例分开。",
+  "narrative": "Anthropic 把部分预训练研究限制落实到单次请求。下一代 Opus 拦截相关任务时会显示提示，应用自动切换到旧模型，API 开发者可自行选择是否回退。大部分强化学习和算子工作暂不受此项拦截。研究团队若只统计任务有没有跑完，会把旧模型完成的工作也记到新模型头上。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-12/2026-12-12-anthropic-research-risk",
+    "reason": "本次报道明确回溯了自动化 AI 研发风险评级上调，并给出针对同一风险的新措施。",
+    "newInformation": "由风险评估发展到下一代 Opus 对预训练请求的拦截范围、可见提示及应用和 API 的不同回退安排。"
+  },
+  "eventId": "event-09b36a39557a76d4a2f53645",
+  "occurrenceId": "occ-3a100dc5bf27a46f62ad631f",
+  "clusterId": "event-09b36a39557a76d4a2f53645",
+  "duplicateOf": null,
+  "relatedItems": []
+}

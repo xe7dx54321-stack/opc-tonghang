@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-a2e46519bf81a06c0dfd",
+      "title": "Anthropic 将限制下一代 Opus 协助预训练研究",
+      "summary": "用户将看到拦截提示，可由旧版 Claude 接续部分工作。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs"
+        },
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+        }
+      ],
+      "memberUrls": [
+        "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
+        "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "snapshotId": "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "publishedAt": "2026-12-19T20:05:57+00:00",
+  "publishedAtQuote": "2026-12-19T20:05:57+00:00",
+  "retrievedAt": "2026-12-19T23:38:57.545Z",
+  "method": "agent-tool",
+  "contentHash": "6beb5e553217b1176b5a3624bf05701ae57e0e9190eb9f056305f1ab09fc286c",
+  "quotations": [
+    "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”",
+    "His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior.",
+    "In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”",
+    "Users will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”"
+  ]
+}

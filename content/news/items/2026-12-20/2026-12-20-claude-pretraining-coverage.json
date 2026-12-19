@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-claude-pretraining-coverage",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "publishedAt": "2026-12-19T20:05:57.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "公布新一代 Opus 的预训练研究限制与回退规则",
+    "object": "大语言模型预训练请求",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9",
+    "originalUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "originalPublishedAt": "2026-12-19T20:05:57+00:00",
+    "checkedAt": "2026-12-19T23:38:57.545Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9",
+      "kind": "fact",
+      "quote": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”"
+    },
+    {
+      "snapshotId": "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9",
+      "kind": "background",
+      "quote": "His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior."
+    },
+    {
+      "snapshotId": "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9",
+      "kind": "fact",
+      "quote": "In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”"
+    },
+    {
+      "snapshotId": "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9",
+      "kind": "condition",
+      "quote": "Users will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”"
+    }
+  ],
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "displayTitle": "TechCrunch 跟进下一代 Opus 预训练限制引发的争议",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T20:20:42.324Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Sam McCandlish"
+  ],
+  "score": 0.74,
+  "summary": "TechCrunch 报道了用户对下一代 Opus 限制的质疑。Anthropic 认为部分无关任务也会被误拦，可改由旧模型继续。",
+  "investorNote": "误拦截和降级都会改变研究团队实际买到的服务。",
+  "narrative": "TechCrunch 记录了开发者对预训练限制的竞争影响提出的质疑。Anthropic 承认过滤会误伤部分工作，用户可改用旧模型。企业验收时应把误拦率和版本切换一并记下来。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-20/2026-12-20-claude-pretraining-limits",
+    "reason": "两篇报道均引用 Sam McCandlish 同一份说明，涉及同一代 Opus、同一预训练限制和旧版回退。争议不构成第二次政策动作。"
+  },
+  "eventId": "event-09b36a39557a76d4a2f53645",
+  "occurrenceId": "occ-3a100dc5bf27a46f62ad631f",
+  "clusterId": "event-09b36a39557a76d4a2f53645",
+  "duplicateOf": "2026-12-20-claude-pretraining-limits"
+}

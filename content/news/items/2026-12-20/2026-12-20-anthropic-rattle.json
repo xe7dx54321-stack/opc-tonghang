@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-anthropic-rattle",
+  "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+  "publishedAt": "2026-12-19T14:17:14.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "公开研究预览及验证边界",
+    "object": "Rattle 编程语言与 AnTT 证明系统",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "cb388c5e25462c8e924609903139b09fef52eb692f30688e3bde1bf890aa72af",
+    "originalUrl": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+    "originalPublishedAt": "2026-12-19T14:17:14+00:00",
+    "checkedAt": "2026-12-19T23:38:57.598Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "cb388c5e25462c8e924609903139b09fef52eb692f30688e3bde1bf890aa72af",
+      "kind": "fact",
+      "quote": "Anthropic has released Rattle, a Rust-inspired programming language that lets developers mathematically prove their code is correct, all the way down to the machine code that actually runs. The language is available as a research preview on GitHub."
+    },
+    {
+      "snapshotId": "cb388c5e25462c8e924609903139b09fef52eb692f30688e3bde1bf890aa72af",
+      "kind": "fact",
+      "quote": "What sets Rattle apart from conventional languages is a system called AnTT. Developers, or the AI models working for them, write specifications and proofs alongside their code, and Rattle checks them automatically."
+    },
+    {
+      "snapshotId": "cb388c5e25462c8e924609903139b09fef52eb692f30688e3bde1bf890aa72af",
+      "kind": "fact",
+      "quote": "To show what the language can do, Anthropic is shipping two demos: a fast data compression tool and a formal model of a CPU that can boot Linux and, naturally, run Doom."
+    },
+    {
+      "snapshotId": "cb388c5e25462c8e924609903139b09fef52eb692f30688e3bde1bf890aa72af",
+      "kind": "condition",
+      "quote": "Rattle isn't ready for production use, though. Anthropic says it hasn't been through a security audit, has known gaps, and assumes, among other things, that the CPU and the Linux kernel are free of bugs. There's also a catch at the very bottom of the stack: Building Rattle itself still requires an unverified Rust toolchain."
+    }
+  ],
+  "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+  "displayTitle": "Anthropic 的 Rattle 研究预览把程序证明延伸到机器码",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T14:45:15.323Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Rattle",
+    "AnTT"
+  ],
+  "score": 0.73,
+  "summary": "The Decoder 介绍了 Rattle 研究预览。开发者可随程序提交规格和证明，由 AnTT 检查。工具尚未通过安全审计，构建仍依赖未经验证的 Rust 工具链。",
+  "investorNote": "先衡量需求变更时维护证明的人力，再判断这套方法能否降低代码审查成本。",
+  "narrative": "Rattle 把程序、规格和证明一起交给工具检查，验证范围可延伸到机器码。Anthropic 用压缩工具和能启动 Linux 的处理器模型做了演示。研究预览尚未通过安全审计；即使证明成立，业务需求有没有写对仍需人来审。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是软件验证工具的研究预览，与 Anthropic 对模型使用的限制没有直接事件关系。"
+  },
+  "eventId": "event-59a8e927a73f676afa23ac0a",
+  "occurrenceId": "occ-59a8e927a73f676afa23ac0a",
+  "clusterId": "event-59a8e927a73f676afa23ac0a",
+  "duplicateOf": null,
+  "relatedItems": []
+}

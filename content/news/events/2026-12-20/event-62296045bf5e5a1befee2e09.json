@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-62296045bf5e5a1befee2e09",
+  "title": "谷歌 DeepMind 可解释性团队负责人 Neel Nanda 宣布辞职",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-62296045bf5e5a1befee2e09",
+      "fact": {
+        "subject": "Neel Nanda",
+        "action": "宣布辞去职务并解释对模型监督方法的担忧",
+        "object": "Google DeepMind 机理可解释性团队负责人",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-nanda-deepmind-resignation",
+          "itemId": "2026-12-20-nanda-deepmind-resignation",
+          "editionDate": "2026-12-20",
+          "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-19T11:09:35.000Z",
+          "title": "谷歌 DeepMind 可解释性团队负责人 Neel Nanda 宣布辞职"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

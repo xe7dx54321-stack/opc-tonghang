@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-unitcom-memory-re",
+  "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+  "publishedAt": "2026-12-19T16:20:00.000Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "核对在售配置并指出保修范围尚不明确",
+    "object": "Unitcom Memory Re 台式机的翻新 DDR4 内存",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Tom’s Hardware",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "cb8337250d8b38e9d95707304bde78da4b723b16e21d2f1e91471e2a8d0959f3",
+    "originalUrl": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+    "originalPublishedAt": "2026-12-19T16:20:00Z",
+    "checkedAt": "2026-12-19T23:38:57.678Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "cb8337250d8b38e9d95707304bde78da4b723b16e21d2f1e91471e2a8d0959f3",
+      "kind": "fact",
+      "quote": "We’re already seeing this, as Japanese system integrator and gaming PC builder Unitcom announced new LEVEL∞ gaming desktops built in collaboration with esports brand Zeta Division that come with “certified refurbished memory” under its Memory Re line. According to its press release, these units will contain memory that is “inspected and checked under the company’s own criteria,” and “the CPU, graphics card, and storage are described as new parts; the whole PC is not identified as refurbished.”"
+    },
+    {
+      "snapshotId": "cb8337250d8b38e9d95707304bde78da4b723b16e21d2f1e91471e2a8d0959f3",
+      "kind": "fact",
+      "quote": "The company’s online marketplace lists three unique configurations, each with two SKUs. All six SKUs come with a single refurbished 16GB DDR4-3200 memory module, an AMD Ryzen 7 5700X CPU, and a 500GB NVMe-compatible M.2 SSD."
+    },
+    {
+      "snapshotId": "cb8337250d8b38e9d95707304bde78da4b723b16e21d2f1e91471e2a8d0959f3",
+      "kind": "condition",
+      "quote": "It remains unclear, though, if its standard 1-year warranty on parts and components applies to these used parts."
+    }
+  ],
+  "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+  "displayTitle": "日本厂商 Unitcom 在六款新机配置中采用翻新 DDR4 内存",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T16:48:31.721Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "Unitcom",
+    "Memory Re",
+    "DDR4"
+  ],
+  "score": 0.62,
+  "summary": "Tom’s Hardware 核对 Unitcom 商城，Memory Re 三种配置各两个 SKU，均使用一条经检查的翻新 16GB DDR4-3200。整机其他主要部件为新品，原有保修是否覆盖旧内存尚不明确。",
+  "investorNote": "看翻新内存能否扩大采购，先核对分选、返修、备件与保修成本。",
+  "narrative": "Tom’s Hardware 查到，Unitcom 的六个新机 SKU 都装入一条翻新 16GB DDR4-3200，处理器、显卡和存储仍用新品。厂商称内存按自有标准检查，报道尚未确认常规保修是否适用。省下的采购款有多少能留下来，要等返修账单。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "当期媒体核对具体在售配置及保修缺口，区别于存储厂扩产、芯片价格与早前新品公告。"
+  },
+  "eventId": "event-f2f33eb6af4b58bcdf8a2abe",
+  "occurrenceId": "occ-f2f33eb6af4b58bcdf8a2abe",
+  "clusterId": "event-f2f33eb6af4b58bcdf8a2abe",
+  "duplicateOf": null,
+  "relatedItems": []
+}

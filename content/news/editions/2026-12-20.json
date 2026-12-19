@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-20",
+  "window": {
+    "start": 1797636600000,
+    "end": 1797723000000
+  },
+  "digestHash": "749731fe8bbd9d9a4893afe547866563b0f9e1de193aba200ab060da0756bf0f",
+  "stories": [
+    {
+      "heading": "奇瑞全新风云 T9L 将首搭地平线星空 6P 和咖咖虾系统",
+      "itemId": "2026-12-20-chery-t9l-starry",
+      "eventId": "event-13e0202d4da603a7031ca756",
+      "occurrenceId": "occ-13e0202d4da603a7031ca756"
+    },
+    {
+      "heading": "地平线披露征程 7P 架构，计划 2027 年推向市场",
+      "itemId": "2026-12-20-horizon-journey-7p",
+      "eventId": "event-de95f75e21626e2409aa25da",
+      "occurrenceId": "occ-de95f75e21626e2409aa25da"
+    },
+    {
+      "heading": "Anthropic 将限制下一代 Opus 协助预训练研究，API 可选回退旧模型",
+      "itemId": "2026-12-20-claude-pretraining-limits",
+      "eventId": "event-09b36a39557a76d4a2f53645",
+      "occurrenceId": "occ-3a100dc5bf27a46f62ad631f"
+    },
+    {
+      "heading": "Muse Glimmer 1.5 本地部署：24GB 显卡可跑四位量化版",
+      "itemId": "2026-12-20-glimmer-15-local",
+      "eventId": "event-112625bf4f79d902221b1807",
+      "occurrenceId": "occ-112625bf4f79d902221b1807"
+    },
+    {
+      "heading": "Anthropic 的 Rattle 研究预览把程序证明延伸到机器码",
+      "itemId": "2026-12-20-anthropic-rattle",
+      "eventId": "event-59a8e927a73f676afa23ac0a",
+      "occurrenceId": "occ-59a8e927a73f676afa23ac0a"
+    },
+    {
+      "heading": "数创弧光披露保险经纪 AI 的训练方法，把劝客户不买也列入评估",
+      "itemId": "2026-12-20-dataarc-insurance",
+      "eventId": "event-8835cf5343038e13af91b10b",
+      "occurrenceId": "occ-8835cf5343038e13af91b10b"
+    },
+    {
+      "heading": "谷歌 DeepMind 可解释性团队负责人 Neel Nanda 宣布辞职",
+      "itemId": "2026-12-20-nanda-deepmind-resignation",
+      "eventId": "event-62296045bf5e5a1befee2e09",
+      "occurrenceId": "occ-62296045bf5e5a1befee2e09"
+    },
+    {
+      "heading": "日本厂商 Unitcom 在六款新机配置中采用翻新 DDR4 内存",
+      "itemId": "2026-12-20-unitcom-memory-re",
+      "eventId": "event-f2f33eb6af4b58bcdf8a2abe",
+      "occurrenceId": "occ-f2f33eb6af4b58bcdf8a2abe"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-20-anthropic-rattle.json": "12a5d53946847269ec08d886666aa0b75bb9016825d9b08e296e848403a66a8f",
+    "2026-12-20-chery-t9l-starry.json": "e197502e7966067ee2e05c4cdc52c0049aff492e6594a40a162e7e0fb3222607",
+    "2026-12-20-claude-pretraining-coverage.json": "822799628a24a3f799d533dbfeed432a0ee43d4a92d5171dd08125641402813b",
+    "2026-12-20-claude-pretraining-limits.json": "e4a48492d4ee8e2256968d3aafebaa5eefe2945522113b6aae2f149378dbad6a",
+    "2026-12-20-dataarc-insurance.json": "d96df62aa5fdef7f475d999ca9fc68449e14fc7a193c8e973dc67394a5117712",
+    "2026-12-20-glimmer-15-local.json": "f3e0a52531ddcefcaa467e77f40b3379f27da75beeac75ee8a48720adf12185c",
+    "2026-12-20-horizon-journey-7p.json": "8fcca4b36a07d74af9717598589b85b1dbaad4daf9f630d74c00a5871f9251c2",
+    "2026-12-20-nanda-deepmind-resignation.json": "466b4fe45116849e8db6b89a1c93120118f6b02425a1ac52701689dca7a0b960",
+    "2026-12-20-unitcom-memory-re.json": "9f5d9f865a6f5634c1fdcbc0f5cfca97834cc061a3b734739d2e39ccc2bf66aa"
+  },
+  "evidenceHashes": {
+    "0b524d42976cc064fbbe19cff2c1e8f4934f00c5e514ab694c8a85b06814fbd9.json": "101b87d34af92aca5da6af79d4a626a72844e7a89c349677a04e6cc4f9f76f68",
+    "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247.json": "bdd1c770554b6ebc314ebc37958a38a66350ac09342512da5b56f936c2732b22",
+    "47d8d886e6b09164c28c1985116752e66a97b9e30ae7175830f7a6831012cbdf.json": "573ba58097d3dc51bf987c479c7981ff10f12e2f32a5cb8bf299556ae7e5a77c",
+    "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6.json": "a0d0992ee3dc4182598e6dcbcff68e53de5a5caa398a69745b73d2e35f01d7bf",
+    "9744782572eb252b5fe5727c01e9745f2b77807d4ebba2f8bdb729c4dfacffb5.json": "a188a82beff1d6c94b4a949066d24ffe253f4fcdc4fd37bb144e47cff223312f",
+    "cb388c5e25462c8e924609903139b09fef52eb692f30688e3bde1bf890aa72af.json": "78f6dd12645dbaadbc8f489583e2ce85fae0621b957ae475c48e95e4031be3af",
+    "cb8337250d8b38e9d95707304bde78da4b723b16e21d2f1e91471e2a8d0959f3.json": "a8828a2f522050e3e6e609d0222f49670f20c20bbcbe04b72ca3f15927cef84c",
+    "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c.json": "18ca71eab1efb98de6ecb0fcd7c251a5087aebfaf128ccaae6925cf1e0a93300",
+    "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef.json": "50bc429a6263a71635377074f8a4e6756deb392806a5c3ae3a78d6418f980462"
+  },
+  "eventsHashes": {
+    "event-09b36a39557a76d4a2f53645.json": "ac313f4fe10f1832365356cf7bbec8a4f97da568959d95ea17b968a38791f966",
+    "event-112625bf4f79d902221b1807.json": "7c5c1ed070632bdb2746e22892793bbdb67980e9b88eab0fd1e6ea21732b0c10",
+    "event-13e0202d4da603a7031ca756.json": "81685887d5eece6497d83c82d05b34dcbb8cf8cdc417e8ee5351dba8bee97333",
+    "event-59a8e927a73f676afa23ac0a.json": "1e8f6f4b66a1b1a6a006a775c60ba774c36c6c2f4b6d5995841402ab4e49d2df",
+    "event-62296045bf5e5a1befee2e09.json": "9de9c72ff9d9a2fbe5ad6f93c8bd3bf477bf2365f24001e7bd7d233bce88afab",
+    "event-8835cf5343038e13af91b10b.json": "3006b10aafb4e7e84a82502afd51aa669b346e64dbf12daa222973a2e93a3b12",
+    "event-de95f75e21626e2409aa25da.json": "21dc70b3d95766ef4499ce516898756b6d5d27cf23afbfad13f9a6c858cd4ef4",
+    "event-f2f33eb6af4b58bcdf8a2abe.json": "3de499880c1b6f01342503890a9e61a8ce90671a00e8b93a4d7c116b252f2ff5"
+  }
+}

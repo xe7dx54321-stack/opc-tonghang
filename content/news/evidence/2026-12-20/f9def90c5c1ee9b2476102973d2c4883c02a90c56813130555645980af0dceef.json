@@ -1,0 +1,17 @@
+{
+  "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+  "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+  "publishedAt": "2026-12-19T11:09:35+00:00",
+  "publishedAtQuote": "2026-12-19T11:09:35+00:00",
+  "retrievedAt": "2026-12-19T23:38:57.651Z",
+  "method": "agent-tool",
+  "contentHash": "5e9351d89fd9986accc5f36b857ea94997323a74d3b972f5a35e70ff3d46efef",
+  "quotations": [
+    "Neel Nanda, the longtime head of Google Deepmind's interpretability team, has announced his resignation, warning that AI development is moving so fast we could lose control of the technology.",
+    "At Google Deepmind, he led the mechanistic interpretability team, which studies the inner workings of AI models.",
+    "In a series of posts on X, Nanda says he resigned because safety research can't keep pace with AI development.",
+    "Nanda thinks we've been lucky to catch incidents like these so far. When tackling complex tasks, modern AI models spell out their reasoning in English. Monitoring this so-called chain of thought can help flag harmful actions.",
+    "But that kind of monitoring is quickly losing its effectiveness as smarter models do more of their reasoning internally.",
+    "Nanda sees interpretability as the most promising alternative."
+  ]
+}

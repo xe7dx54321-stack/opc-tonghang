@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-20",
+  "itemCount": 9,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2026-12-20-chery-t9l-starry.json",
+    "2026-12-20-horizon-journey-7p.json",
+    "2026-12-20-claude-pretraining-limits.json",
+    "2026-12-20-claude-pretraining-coverage.json",
+    "2026-12-20-glimmer-15-local.json",
+    "2026-12-20-anthropic-rattle.json",
+    "2026-12-20-dataarc-insurance.json",
+    "2026-12-20-nanda-deepmind-resignation.json",
+    "2026-12-20-unitcom-memory-re.json"
+  ],
+  "representatives": [
+    "2026-12-20-chery-t9l-starry",
+    "2026-12-20-horizon-journey-7p",
+    "2026-12-20-claude-pretraining-limits",
+    "2026-12-20-glimmer-15-local",
+    "2026-12-20-anthropic-rattle",
+    "2026-12-20-dataarc-insurance",
+    "2026-12-20-nanda-deepmind-resignation",
+    "2026-12-20-unitcom-memory-re"
+  ]
+}

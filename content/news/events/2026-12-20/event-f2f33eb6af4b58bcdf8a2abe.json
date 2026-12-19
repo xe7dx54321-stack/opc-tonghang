@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f2f33eb6af4b58bcdf8a2abe",
+  "title": "日本厂商 Unitcom 在六款新机配置中采用翻新 DDR4 内存",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-f2f33eb6af4b58bcdf8a2abe",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "核对在售配置并指出保修范围尚不明确",
+        "object": "Unitcom Memory Re 台式机的翻新 DDR4 内存",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-unitcom-memory-re",
+          "itemId": "2026-12-20-unitcom-memory-re",
+          "editionDate": "2026-12-20",
+          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+          "source": "tomshardware",
+          "owner": "Tom’s Hardware",
+          "role": "observer",
+          "publishedAt": "2026-12-19T16:20:00.000Z",
+          "title": "日本厂商 Unitcom 在六款新机配置中采用翻新 DDR4 内存"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

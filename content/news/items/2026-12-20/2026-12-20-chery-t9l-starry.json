@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-chery-t9l-starry",
+  "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+  "publishedAt": "2026-12-19T06:37:00.000Z",
+  "fact": {
+    "subject": "奇瑞与地平线",
+    "action": "确认首款搭载车型",
+    "object": "全新风云 T9L 搭载星空 6P 与咖咖虾系统",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c",
+    "originalUrl": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+    "originalPublishedAt": "2026-12-19T14:37:00+08:00",
+    "checkedAt": "2026-12-19T23:38:57.484Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c",
+      "kind": "fact",
+      "quote": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。"
+    },
+    {
+      "snapshotId": "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c",
+      "kind": "background",
+      "quote": "继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。"
+    },
+    {
+      "snapshotId": "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c",
+      "kind": "fact",
+      "quote": "作为“科技新物种”，地平线星空6P打破了传统的分立式架构，可同时支持座舱数字AI与高阶辅助驾驶大模型的部署"
+    },
+    {
+      "snapshotId": "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c",
+      "kind": "condition",
+      "quote": "地平线首创城堡（Fortress）安全物理隔离架构，实现座舱域与智驾域的物理隔离和独立运行"
+    },
+    {
+      "snapshotId": "e0f9ad53c3905b58ed414d0b7317efef0b13926b5f08c539d776c2afa34b151c",
+      "kind": "fact",
+      "quote": "用户只需下达自然语言指令，即可通过整车智能系统对智驾与智舱进行并行调度"
+    },
+    {
+      "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+      "kind": "background",
+      "quote": "例如，地平线星空6P将原本相对独立的座舱与智驾计算资源整合至一颗芯片，减少内存、模组和线束等硬件投入。地平线对2027年车规DDR价格的估算，预计舱驾一体将节省约500美元，独立智驾节省约200美元。"
+    }
+  ],
+  "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+  "displayTitle": "奇瑞全新风云 T9L 将首搭地平线星空 6P 和咖咖虾系统",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T09:07:41.216Z",
+  "topic": [
+    "embodied-ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "地平线",
+    "奇瑞",
+    "风云 T9L",
+    "星空 6P",
+    "KKClaw"
+  ],
+  "score": 0.87,
+  "summary": "雷峰网报道，地平线和奇瑞在 12 月 18 日的大会上宣布，全新风云 T9L 将首搭星空 6P 和咖咖虾。地平线按明年车规 DDR 价格估算，舱驾一体方案单车可省约 500 美元。",
+  "investorNote": "按同款车的实际内存采购价和验证工时重算，才能知道融合方案给车企节省多少。",
+  "narrative": "奇瑞把地平线在风云 T9L 上的角色从辅助驾驶供应商扩到座舱。按双方披露，全新车型将用一颗星空 6P 部署两类模型，咖咖虾负责跨域调度。地平线估算的单车节省约 500 美元取决于 2027 年车规内存价格；采购时还得扣掉座舱升级带来的联合验证成本。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "特定车型首次确定搭载星空 6P 与咖咖虾，独立于同场亮相的征程 7P，不将首搭计划写成已交付。"
+  },
+  "eventId": "event-13e0202d4da603a7031ca756",
+  "occurrenceId": "occ-13e0202d4da603a7031ca756",
+  "clusterId": "event-13e0202d4da603a7031ca756",
+  "duplicateOf": null,
+  "relatedItems": []
+}

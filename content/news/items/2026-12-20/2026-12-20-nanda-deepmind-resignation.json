@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-nanda-deepmind-resignation",
+  "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+  "publishedAt": "2026-12-19T11:09:35.000Z",
+  "fact": {
+    "subject": "Neel Nanda",
+    "action": "宣布辞去职务并解释对模型监督方法的担忧",
+    "object": "Google DeepMind 机理可解释性团队负责人",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+    "originalUrl": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+    "originalPublishedAt": "2026-12-19T11:09:35+00:00",
+    "checkedAt": "2026-12-19T23:38:57.651Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+      "kind": "fact",
+      "quote": "Neel Nanda, the longtime head of Google Deepmind's interpretability team, has announced his resignation, warning that AI development is moving so fast we could lose control of the technology."
+    },
+    {
+      "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+      "kind": "background",
+      "quote": "At Google Deepmind, he led the mechanistic interpretability team, which studies the inner workings of AI models."
+    },
+    {
+      "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+      "kind": "fact",
+      "quote": "In a series of posts on X, Nanda says he resigned because safety research can't keep pace with AI development."
+    },
+    {
+      "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+      "kind": "background",
+      "quote": "Nanda thinks we've been lucky to catch incidents like these so far. When tackling complex tasks, modern AI models spell out their reasoning in English. Monitoring this so-called chain of thought can help flag harmful actions."
+    },
+    {
+      "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+      "kind": "condition",
+      "quote": "But that kind of monitoring is quickly losing its effectiveness as smarter models do more of their reasoning internally."
+    },
+    {
+      "snapshotId": "f9def90c5c1ee9b2476102973d2c4883c02a90c56813130555645980af0dceef",
+      "kind": "condition",
+      "quote": "Nanda sees interpretability as the most promising alternative."
+    }
+  ],
+  "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+  "displayTitle": "谷歌 DeepMind 可解释性团队负责人 Neel Nanda 宣布辞职",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T11:10:27.930Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google DeepMind",
+    "Neel Nanda"
+  ],
+  "score": 0.67,
+  "summary": "据 The Decoder 报道，Neel Nanda 宣布辞职。他担心安全研究跟不上模型进步，模型将更多推理转入内部后，阅读外显思维链的监督方式会变弱。",
+  "investorNote": "监督工具需要在缺少解释文本时仍能根据可观察行为发现错误。",
+  "narrative": "Neel Nanda 在解释离职原因时提出，模型在内部完成的推理越多，外部观察者从文字步骤里能看到的就越少。这个担忧可以用一次对照实验检验：遮掉解释，只留下工具调用、文件变化和执行结果，看监控还能捉到哪些错误。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "人员离职及本人对监督方式的解释，并非同领域另一家实验室的研究限制或融资。"
+  },
+  "eventId": "event-62296045bf5e5a1befee2e09",
+  "occurrenceId": "occ-62296045bf5e5a1befee2e09",
+  "clusterId": "event-62296045bf5e5a1befee2e09",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-59a8e927a73f676afa23ac0a",
+  "title": "Anthropic 的 Rattle 研究预览把程序证明延伸到机器码",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-59a8e927a73f676afa23ac0a",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "公开研究预览及验证边界",
+        "object": "Rattle 编程语言与 AnTT 证明系统",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-anthropic-rattle",
+          "itemId": "2026-12-20-anthropic-rattle",
+          "editionDate": "2026-12-20",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-19T14:17:14.000Z",
+          "title": "Anthropic 的 Rattle 研究预览把程序证明延伸到机器码"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

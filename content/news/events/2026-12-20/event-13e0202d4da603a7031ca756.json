@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-13e0202d4da603a7031ca756",
+  "title": "奇瑞全新风云 T9L 将首搭地平线星空 6P 和咖咖虾系统",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-13e0202d4da603a7031ca756",
+      "fact": {
+        "subject": "奇瑞与地平线",
+        "action": "确认首款搭载车型",
+        "object": "全新风云 T9L 搭载星空 6P 与咖咖虾系统",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-chery-t9l-starry",
+          "itemId": "2026-12-20-chery-t9l-starry",
+          "editionDate": "2026-12-20",
+          "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-19T06:37:00.000Z",
+          "title": "奇瑞全新风云 T9L 将首搭地平线星空 6P 和咖咖虾系统"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

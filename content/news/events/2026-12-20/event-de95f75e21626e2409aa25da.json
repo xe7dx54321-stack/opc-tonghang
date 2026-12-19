@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-de95f75e21626e2409aa25da",
+  "title": "地平线披露征程 7P 架构，计划 2027 年推向市场",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-de95f75e21626e2409aa25da",
+      "fact": {
+        "subject": "地平线",
+        "action": "披露架构、性能口径及上市计划",
+        "object": "采用第四代黎曼 BPU 的征程 7P",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-horizon-journey-7p",
+          "itemId": "2026-12-20-horizon-journey-7p",
+          "editionDate": "2026-12-20",
+          "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-19T13:33:00.000Z",
+          "title": "地平线披露征程 7P 架构，计划 2027 年推向市场"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

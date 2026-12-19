@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-112625bf4f79d902221b1807",
+  "title": "Muse Glimmer 1.5 本地部署：24GB 显卡可跑四位量化版",
+  "firstSeen": "2026-12-20",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-112625bf4f79d902221b1807",
+      "fact": {
+        "subject": "The Decoder",
+        "action": "整理本地部署条件和外部测评结果",
+        "object": "Meta Muse Glimmer 1.5 四位量化版",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-glimmer-15-local",
+          "itemId": "2026-12-20-glimmer-15-local",
+          "editionDate": "2026-12-20",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-19T10:00:53.000Z",
+          "title": "Muse Glimmer 1.5 本地部署：24GB 显卡可跑四位量化版"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

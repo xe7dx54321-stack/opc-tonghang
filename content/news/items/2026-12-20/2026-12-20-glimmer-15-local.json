@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-glimmer-15-local",
+  "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+  "publishedAt": "2026-12-19T10:00:53.000Z",
+  "fact": {
+    "subject": "The Decoder",
+    "action": "整理本地部署条件和外部测评结果",
+    "object": "Meta Muse Glimmer 1.5 四位量化版",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6",
+    "originalUrl": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+    "originalPublishedAt": "2026-12-19T10:00:53+00:00",
+    "checkedAt": "2026-12-19T23:38:57.571Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6",
+      "kind": "fact",
+      "quote": "Glimmer 1.5 keeps the architecture and 30 billion parameters of its predecessor, Glimmer 1.0, but it's much better at tackling larger coding tasks, according to Meta's chief AI officer, Alexandr Wang. Meta also says the model solves problems with shorter reasoning chains and fewer tool calls than Glimmer 1.0."
+    },
+    {
+      "snapshotId": "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6",
+      "kind": "condition",
+      "quote": "Glimmer 1.5 runs locally on a PC, but it takes some serious hardware. At a minimum, you'll need a graphics card with 24GB of VRAM, like an RTX 4090 or RX 7900 XTX, or a Mac with an M4 or M5 chip and 32GB of memory."
+    },
+    {
+      "snapshotId": "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6",
+      "kind": "condition",
+      "quote": "Those requirements apply to the 4-bit quantized versions of the model. On hardware with 32GB of memory, such as an RTX 5090 or a Mac with the same amount, these versions support a context window of one million tokens. On graphics cards with 24GB of VRAM, the limit is 512,000 tokens."
+    },
+    {
+      "snapshotId": "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6",
+      "kind": "condition",
+      "quote": "The model is available to download on Hugging Face under the Apache 2.0 license, and Meta's research blog has more details."
+    },
+    {
+      "snapshotId": "4871f2ce6a1929e98d725bb41cb55be76d748a8e15bb26e780feb61b0fd935d6",
+      "kind": "fact",
+      "quote": "The model scored 31 points on the Intelligence Index v5.1 from Artificial Analysis."
+    }
+  ],
+  "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+  "displayTitle": "Muse Glimmer 1.5 本地部署：24GB 显卡可跑四位量化版",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T10:09:19.763Z",
+  "topic": [
+    "ai",
+    "semiconductor"
+  ],
+  "entities": [
+    "Meta",
+    "Muse Glimmer 1.5",
+    "Artificial Analysis"
+  ],
+  "score": 0.76,
+  "summary": "The Decoder 整理了 Meta 的 300 亿参数开放权重模型 Glimmer 1.5 的量化部署条件，并引述 Artificial Analysis 的 Intelligence Index v5.1 成绩 31 分。",
+  "investorNote": "本地编程助手的设备门槛取决于长会话下的缓存、等待时间和重试次数。",
+  "narrative": "据 The Decoder 整理，Muse Glimmer 1.5 沿用 300 亿参数架构，在四位量化配置下，24GB 显卡可容纳 51.2 万词元上下文，32GB 档可到百万。Meta 称新版减少了工具调用。采购前值得把同一批改码任务放到两档机器上，比较通过测试所用的时间。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期材料是这一版本的本地配置和独立评分汇总，不将此前的权重发布重算成今日首发。"
+  },
+  "eventId": "event-112625bf4f79d902221b1807",
+  "occurrenceId": "occ-112625bf4f79d902221b1807",
+  "clusterId": "event-112625bf4f79d902221b1807",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "event-09b36a39557a76d4a2f53645",
+  "title": "Anthropic 将自动化 AI 研发风险评级上调至“不确定”",
+  "firstSeen": "2026-12-12",
+  "editionDate": "2026-12-20",
+  "occurrences": [
+    {
+      "id": "occ-09b36a39557a76d4a2f53645",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "更新",
+        "object": "自动化 AI 研发灾难风险评估",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-12",
+      "reports": [
+        {
+          "ref": "2026-12-12/2026-12-12-anthropic-research-risk",
+          "itemId": "2026-12-12-anthropic-research-risk",
+          "editionDate": "2026-12-12",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "observer",
+          "publishedAt": "2026-12-11T12:29:30+00:00",
+          "title": "Anthropic 将自动化 AI 研发风险评级上调至“不确定”"
+        }
+      ]
+    },
+    {
+      "id": "occ-3a100dc5bf27a46f62ad631f",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "公布新一代 Opus 的预训练研究限制与回退规则",
+        "object": "大语言模型预训练请求",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-20",
+      "reports": [
+        {
+          "ref": "2026-12-20/2026-12-20-claude-pretraining-limits",
+          "itemId": "2026-12-20-claude-pretraining-limits",
+          "editionDate": "2026-12-20",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-19T12:04:45.000Z",
+          "title": "Anthropic 将限制下一代 Opus 协助预训练研究，API 可选回退旧模型"
+        },
+        {
+          "ref": "2026-12-20/2026-12-20-claude-pretraining-coverage",
+          "itemId": "2026-12-20-claude-pretraining-coverage",
+          "editionDate": "2026-12-20",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "relayer",
+          "publishedAt": "2026-12-19T20:05:57.000Z",
+          "title": "TechCrunch 跟进下一代 Opus 预训练限制引发的争议"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-20"
+}

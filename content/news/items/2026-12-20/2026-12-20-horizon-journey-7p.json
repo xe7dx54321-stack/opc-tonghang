@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-20-horizon-journey-7p",
+  "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+  "publishedAt": "2026-12-19T13:33:00.000Z",
+  "fact": {
+    "subject": "地平线",
+    "action": "披露架构、性能口径及上市计划",
+    "object": "采用第四代黎曼 BPU 的征程 7P",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+    "originalUrl": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+    "originalPublishedAt": "2026-12-19T21:33:00+08:00",
+    "checkedAt": "2026-12-19T23:38:57.453Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+      "kind": "fact",
+      "quote": "12月18日至19日，地平线在深圳举办“2026技术生态大会“，发布下一代HSD基座模型的技术进展、第四代BPU黎曼架构，首次亮相面向L4级自动驾驶的征程7P计算平台，并公布舱驾融合芯片星空6P的最新量产进展。"
+    },
+    {
+      "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+      "kind": "fact",
+      "quote": "此次发布的BPU黎曼架构，针对LLM、VLA、世界模型等进行原生优化，通过共享存储减少数据搬运，并支持2bit至32bit计算精度，兼顾不同任务的计算精度和效率。"
+    },
+    {
+      "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+      "kind": "condition",
+      "quote": "首搭黎曼架构、面向L4级自动驾驶设计的征程7P，视觉Transformer性能较上一代提升5倍，BPU可用带宽提升4倍，计划于2027年推向市场。"
+    },
+    {
+      "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+      "kind": "fact",
+      "quote": "地平线将ISP纳入智驾算法链路，通过端到端联合训练优化视觉处理过程，将视觉链路最低时延从主流方案的30毫秒缩短至400微秒。同时，CV ISP支持12路摄像头并行处理，让12bit原始视觉特征直达智驾算法，提高模型在逆光、暗光等复杂环境下的感知能力。"
+    },
+    {
+      "snapshotId": "2a83f5d23ae8051e3f84beff18d1776139766151864aed56d47f72aaca629247",
+      "kind": "background",
+      "quote": "例如，地平线星空6P将原本相对独立的座舱与智驾计算资源整合至一颗芯片，减少内存、模组和线束等硬件投入。地平线对2027年车规DDR价格的估算，预计舱驾一体将节省约500美元，独立智驾节省约200美元。"
+    }
+  ],
+  "title": "基座模型时代，地平线筑起技术底座",
+  "displayTitle": "地平线披露征程 7P 架构，计划 2027 年推向市场",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-19T15:46:27.229Z",
+  "topic": [
+    "semiconductor",
+    "embodied-ai"
+  ],
+  "entities": [
+    "地平线",
+    "征程 7P",
+    "黎曼 BPU",
+    "CV ISP"
+  ],
+  "score": 0.82,
+  "summary": "据雷峰网报道，面向 L4 的征程 7P 首搭第四代黎曼 BPU。地平线称视觉 Transformer 性能较上一代提升 5 倍，BPU 可用带宽提升 4 倍，计划 2027 年推向市场。",
+  "investorNote": "要求供应商在固定功耗和相同摄像头输入下展示整条视觉链路的延迟分布。",
+  "narrative": "地平线给征程 7P 配了共享存储和面向机器视觉的图像处理器。公司称视觉 Transformer 性能较上代提升 5 倍，BPU 可用带宽提升 4 倍。芯片计划 2027 年上市，车企在样片阶段更该看多路摄像头同时输入时，最慢的几帧还要等多久。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "核验对象为新一代 L4 计算平台的架构和计划，不将大会其余产品合并成一条。"
+  },
+  "eventId": "event-de95f75e21626e2409aa25da",
+  "occurrenceId": "occ-de95f75e21626e2409aa25da",
+  "clusterId": "event-de95f75e21626e2409aa25da",
+  "duplicateOf": null,
+  "relatedItems": []
+}
