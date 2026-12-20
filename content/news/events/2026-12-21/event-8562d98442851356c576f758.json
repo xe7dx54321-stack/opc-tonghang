@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8562d98442851356c576f758",
+  "title": "OpenAI 公开 BSD 秩猜想候选证明，结论仍待独立核验",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-8562d98442851356c576f758",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "公开署名内部模型的候选证明及形式化材料",
+        "object": "BSD 猜想弱形式的预印本与 Lean 文件",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-openai-bsd-manuscript",
+          "itemId": "2026-12-21-openai-bsd-manuscript",
+          "editionDate": "2026-12-21",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-20T11:15:08.000Z",
+          "title": "OpenAI 公开 BSD 秩猜想候选证明，结论仍待独立核验"
+        },
+        {
+          "ref": "2026-12-21/2026-12-21-openai-bsd-verge",
+          "itemId": "2026-12-21-openai-bsd-verge",
+          "editionDate": "2026-12-21",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "relayer",
+          "publishedAt": "2026-12-20T11:59:15.000Z",
+          "title": "The Verge：OpenAI 的 BSD 候选证明尚未获独立验证"
+        },
+        {
+          "ref": "2026-12-21/2026-12-21-openai-bsd-jqzx",
+          "itemId": "2026-12-21-openai-bsd-jqzx",
+          "editionDate": "2026-12-21",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=2&sn=5ec79274e05212e4d42b572a1318f83d",
+          "source": "wechat-jiqizhixin",
+          "owner": "机器之心",
+          "role": "relayer",
+          "publishedAt": "2026-12-20T03:05:00.000Z",
+          "title": "机器之心报道 OpenAI 公开 BSD 秩猜想候选证明"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

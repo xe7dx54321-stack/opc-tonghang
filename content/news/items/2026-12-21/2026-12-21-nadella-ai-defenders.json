@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-nadella-ai-defenders",
+  "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+  "publishedAt": "2026-12-20T16:38:16.000Z",
+  "fact": {
+    "subject": "微软首席执行官萨提亚·纳德拉",
+    "action": "发文倡议提前向防御方开放能力并按算力成本定价",
+    "object": "跨模型网络防御服务",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "800538550ce99f8397db328b3672b5743ea61b875f435764f300304ab2144edd",
+    "originalUrl": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+    "originalPublishedAt": "2026-12-20T16:38:16.000Z",
+    "checkedAt": "2026-12-20T23:37:57.797Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "800538550ce99f8397db328b3672b5743ea61b875f435764f300304ab2144edd",
+      "kind": "fact",
+      "quote": "Nadella wants leading AI labs to spend more time developing defenses and less time hunting for vulnerabilities. \"Humanity learned to harness fire by getting better at containing it."
+    },
+    {
+      "snapshotId": "800538550ce99f8397db328b3672b5743ea61b875f435764f300304ab2144edd",
+      "kind": "fact",
+      "quote": "Nadella says security teams should get early access to new AI models, and governments should crack down harder on attackers. Moreover, businesses need access to defenses that combine multiple AI models at the cost of compute alone."
+    },
+    {
+      "snapshotId": "800538550ce99f8397db328b3672b5743ea61b875f435764f300304ab2144edd",
+      "kind": "condition",
+      "quote": "Otherwise, protecting their systems will get more expensive with every new model. In addition, companies need to isolate their systems more effectively and use AI to patch vulnerabilities faster."
+    },
+    {
+      "snapshotId": "52598e2db7eb83fa76d0bdefc6a43ac62e7c8caf4dd7667638563902bb496109",
+      "kind": "condition",
+      "quote": "This includes policies that give defenders trusted early access to the most advanced AI capabilities while restricting their use by malicious actors."
+    },
+    {
+      "snapshotId": "52598e2db7eb83fa76d0bdefc6a43ac62e7c8caf4dd7667638563902bb496109",
+      "kind": "condition",
+      "quote": "Just imagine if we had a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy!"
+    }
+  ],
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+  "fetchedAt": "2026-12-20T16:40:55.256Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "微软",
+    "萨提亚·纳德拉"
+  ],
+  "score": 0.63,
+  "displayTitle": "纳德拉提议让防御团队提前用新模型，按算力成本计费",
+  "summary": "微软 CEO 萨提亚·纳德拉发文建议，让可信的安全防御团队提前接触先进模型，并设想以算力成本向防御方提供可调用多家模型的安全系统。原帖没有宣布推出相应服务。",
+  "investorNote": "若按这个方案定价，安全团队才更容易把每次模型升级后的全面复查列入常规预算。",
+  "narrative": "微软 CEO 萨提亚·纳德拉发文建议，让可信的安全防御团队提前接触先进模型，并设想以算力成本向防御方提供可调用多家模型的安全系统。原帖没有宣布推出相应服务。若按这个方案定价，安全团队才更容易把每次模型升级后的全面复查列入常规预算。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次是纳德拉针对安全服务准入和定价的署名主张，不是微软定价调整或产品发布。"
+  },
+  "eventId": "event-9619a9941f184635e684846b",
+  "occurrenceId": "occ-9619a9941f184635e684846b",
+  "clusterId": "event-9619a9941f184635e684846b",
+  "duplicateOf": null,
+  "relatedItems": []
+}

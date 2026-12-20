@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-4ad02cfc0ea2038dc78c",
+      "title": "OpenAI 公开 BSD 秩猜想候选证明",
+      "summary": "公开材料包括自然语言手稿和 Lean 文件，结论仍待独立核验。",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics"
+        },
+        {
+          "name": "mp.weixin.qq.com",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651081732&sn=5ec79274e05212e4d42b572a1318f83d"
+        }
+      ],
+      "memberUrls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+        "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651081732&sn=5ec79274e05212e4d42b572a1318f83d"
+      ]
+    }
+  ]
+}

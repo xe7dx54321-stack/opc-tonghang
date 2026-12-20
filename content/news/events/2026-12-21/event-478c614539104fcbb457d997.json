@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-478c614539104fcbb457d997",
+  "title": "补天石白宇利：从定义场景到拿到首批训练集约需一周",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-478c614539104fcbb457d997",
+      "fact": {
+        "subject": "补天石",
+        "action": "白宇利在专访中披露交付周期与软件复用比例",
+        "object": "具身模型客户的第一人称训练数据生产流程",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-butianshi-data-delivery",
+          "itemId": "2026-12-21-butianshi-data-delivery",
+          "editionDate": "2026-12-21",
+          "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-20T11:38:00.000Z",
+          "title": "补天石白宇利：从定义场景到拿到首批训练集约需一周"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

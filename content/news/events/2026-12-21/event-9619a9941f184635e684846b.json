@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-9619a9941f184635e684846b",
+  "title": "纳德拉提议让防御团队提前用新模型，按算力成本计费",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-9619a9941f184635e684846b",
+      "fact": {
+        "subject": "微软首席执行官萨提亚·纳德拉",
+        "action": "发文倡议提前向防御方开放能力并按算力成本定价",
+        "object": "跨模型网络防御服务",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-nadella-ai-defenders",
+          "itemId": "2026-12-21-nadella-ai-defenders",
+          "editionDate": "2026-12-21",
+          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-20T16:38:16.000Z",
+          "title": "纳德拉提议让防御团队提前用新模型，按算力成本计费"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

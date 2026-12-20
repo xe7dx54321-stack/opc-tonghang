@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7b738b6304ae4e0ad72e32ed",
+  "title": "酷睿程披露大众定制智驾芯片 C7H，预计最早 2028 年初量产",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-7b738b6304ae4e0ad72e32ed",
+      "fact": {
+        "subject": "酷睿程",
+        "action": "披露下一代定制智驾芯片的设计分工和量产预期",
+        "object": "面向大众整车架构的 C7H SoC",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-carizon-c7h",
+          "itemId": "2026-12-21-carizon-c7h",
+          "editionDate": "2026-12-21",
+          "url": "https://www.leiphone.com/category/transportation/gLHJenBtja5VEKog.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-20T03:52:00.000Z",
+          "title": "酷睿程披露大众定制智驾芯片 C7H，预计最早 2028 年初量产"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "itemCount": 10,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2026-12-21-senate-chip-export-bill.json",
+    "2026-12-21-semianalysis-inner-mongolia.json",
+    "2026-12-21-epyc-venice-memory.json",
+    "2026-12-21-carizon-c7h.json",
+    "2026-12-21-butianshi-data-delivery.json",
+    "2026-12-21-openai-bsd-manuscript.json",
+    "2026-12-21-openai-bsd-verge.json",
+    "2026-12-21-openai-bsd-jqzx.json",
+    "2026-12-21-nadella-ai-defenders.json",
+    "2026-12-21-chaoyang-ai-security-park.json"
+  ],
+  "representatives": [
+    "2026-12-21-senate-chip-export-bill",
+    "2026-12-21-semianalysis-inner-mongolia",
+    "2026-12-21-epyc-venice-memory",
+    "2026-12-21-carizon-c7h",
+    "2026-12-21-butianshi-data-delivery",
+    "2026-12-21-openai-bsd-manuscript",
+    "2026-12-21-nadella-ai-defenders",
+    "2026-12-21-chaoyang-ai-security-park"
+  ]
+}

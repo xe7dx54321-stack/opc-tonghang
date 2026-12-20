@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-3ba0bc8928b870e29bbd1fe6",
+  "title": "北京朝阳人工智能安全产业园开园，360 将向入园企业开放工具",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-3ba0bc8928b870e29bbd1fe6",
+      "fact": {
+        "subject": "朝阳人工智能安全产业园",
+        "action": "在北京电子城国际电子总部开园并介绍公共服务规划",
+        "object": "智能体开发、大模型服务及人才培训认证平台",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-chaoyang-ai-security-park",
+          "itemId": "2026-12-21-chaoyang-ai-security-park",
+          "editionDate": "2026-12-21",
+          "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-20T11:12:00.000Z",
+          "title": "北京朝阳人工智能安全产业园开园，360 将向入园企业开放工具"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

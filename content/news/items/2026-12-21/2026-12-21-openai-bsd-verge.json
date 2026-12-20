@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-openai-bsd-verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "publishedAt": "2026-12-20T11:59:15.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "公开候选证明及形式化材料",
+    "object": "BSD 猜想弱形式的预印本与 Lean 文件",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5723b2f2a36f9ccb3d944039649f22fcafaef25c886545d27e617f2fcb38d8a1",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "originalPublishedAt": "2026-12-20T11:59:15.000Z",
+    "checkedAt": "2026-12-20T23:37:57.792Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "5723b2f2a36f9ccb3d944039649f22fcafaef25c886545d27e617f2fcb38d8a1",
+      "kind": "fact",
+      "quote": "In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture."
+    },
+    {
+      "snapshotId": "5723b2f2a36f9ccb3d944039649f22fcafaef25c886545d27e617f2fcb38d8a1",
+      "kind": "fact",
+      "quote": "It includes a 900 page manuscript that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning."
+    },
+    {
+      "snapshotId": "5723b2f2a36f9ccb3d944039649f22fcafaef25c886545d27e617f2fcb38d8a1",
+      "kind": "condition",
+      "quote": "As with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified."
+    }
+  ],
+  "source": "theverge",
+  "sourceTier": 2,
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "fetchedAt": "2026-12-20T12:05:00.894Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "BSD 秩猜想",
+    "Lean"
+  ],
+  "score": 0.65,
+  "displayTitle": "The Verge：OpenAI 的 BSD 候选证明尚未获独立验证",
+  "summary": "The Verge 报道，OpenAI 研究人员披露数学仓库更新，材料包括署名未具名内部模型的手稿和 Lean 形式化文件。报道时结论仍未获得独立验证。",
+  "investorNote": "研究材料已经可以检查，但评估模型能力仍需等待外部复核结果。",
+  "narrative": "The Verge 报道，OpenAI 研究人员披露数学仓库更新，材料包括署名未具名内部模型的手稿和 Lean 形式化文件。报道时结论仍未获得独立验证。研究材料已经可以检查，但评估模型能力仍需等待外部复核结果。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-21/2026-12-21-openai-bsd-manuscript",
+    "reason": "同一批 BSD 手稿和 Lean 文件，报道未提供新的复核结果。"
+  },
+  "eventId": "event-8562d98442851356c576f758",
+  "occurrenceId": "occ-8562d98442851356c576f758",
+  "clusterId": "event-8562d98442851356c576f758",
+  "duplicateOf": "2026-12-21-openai-bsd-manuscript"
+}

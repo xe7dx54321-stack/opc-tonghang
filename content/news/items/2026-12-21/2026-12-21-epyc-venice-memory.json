@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-epyc-venice-memory",
+  "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+  "publishedAt": "2026-12-20T00:16:17.555Z",
+  "fact": {
+    "subject": "Chips and Cheese",
+    "action": "公布双 I/O 裸片服务器处理器的访存及应用测试",
+    "object": "AMD EPYC Venice 9996 与 9686F",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Chips and Cheese",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+    "originalUrl": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "originalPublishedAt": "2026-12-20T00:16:17.555Z",
+    "checkedAt": "2026-12-20T23:37:57.777Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "fact",
+      "quote": "One of the big changes is that Venice now has two IO dies instead of the single IO die that all EPYCs from Rome to Turin used."
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "fact",
+      "quote": "The 9996 reads approximately 1.42 TB/s from a single socket, which is 86% of the theoretical bandwidth and about 2.5 times what the 9575F managed, whereas the 9686F tops out at approximately 1.25 TB/s."
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "fact",
+      "quote": "We see that NPS2 does improve the average performance of the 9996 by 7% on the Integer side and 14% on the floating point side. The 9686F doesn’t see quite the same performance uplift of 4.5% and 7% on the integer and floating point side respectively."
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "condition",
+      "quote": "Starting out with what our SP7 systems were equipped with, both the 9996 and the 9686F systems were equipped with 16 channels of 64 GB of MRDIMM-12800 for a theoretical memory bandwidth of 1,638 GB/s per socket which is about 2.67 times what Turin topped out at with DDR5-6400."
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "condition",
+      "quote": "Looking at the memory latency of NPS1 versus NPS2 and we can see that NPS1 adds approximately 17 to 18 nanoseconds to the memory latency compared to the memory latency of accessing memory on the same IO die."
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "condition",
+      "quote": "Compared to Venice’s 180-265 ns for CCD to CCD cache line transfers within the same CPU, Turin has approximately 150 ns of latency between CCDs and between sockets we see about 290 ns for Turin versus Venice’s 450-480 ns."
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "condition",
+      "quote": "Moving to performance in SPEC 2026, the first question that has to be asked is NPS1 or, AMD’s Default, NPS2?"
+    },
+    {
+      "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+      "kind": "condition",
+      "quote": "When in NPS1 mode, the memory controllers on the two IO dies are stripped together so half of the bandwidth from an IO die (~400 GB/s) has to go through the IO die interconnect."
+    }
+  ],
+  "source": "chips-and-cheese",
+  "sourceTier": 2,
+  "title": "AMD’s Venice SoC: Navigating the Data Canals",
+  "fetchedAt": "2026-12-20T00:23:29.997Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "AMD",
+    "EPYC 9996",
+    "EPYC 9686F",
+    "Venice",
+    "Chips and Cheese"
+  ],
+  "score": 0.84,
+  "displayTitle": "AMD Venice 实测：同一颗 EPYC 9996 换内存配置，浮点成绩提高 14%",
+  "summary": "Chips and Cheese 在配备 16 通道 MRDIMM-12800 的平台上测得，EPYC 9996 单路读取约 1.42TB/s。与 NPS1 相比，默认的 NPS2 让它在 SPEC 2026 中的整数和浮点平均成绩分别高出 7% 和 14%。",
+  "investorNote": "两组测试使用同一颗处理器，采购比价前应先确认内存拓扑设置和业务线程的分布。",
+  "narrative": "Chips and Cheese 在配备 16 通道 MRDIMM-12800 的平台上测得，EPYC 9996 单路读取约 1.42TB/s。与 NPS1 相比，默认的 NPS2 让它在 SPEC 2026 中的整数和浮点平均成绩分别高出 7% 和 14%。两组测试使用同一颗处理器，采购比价前应先确认内存拓扑设置和业务线程的分布。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次是双 I/O 裸片的独立平台实测，并非处理器发布或此前单个核心的架构分析。"
+  },
+  "eventId": "event-6cc79cd180819006e2733adc",
+  "occurrenceId": "occ-6cc79cd180819006e2733adc",
+  "clusterId": "event-6cc79cd180819006e2733adc",
+  "duplicateOf": null,
+  "relatedItems": []
+}

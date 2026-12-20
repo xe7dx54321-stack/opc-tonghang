@@ -1,0 +1,19 @@
+{
+  "snapshotId": "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a",
+  "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+  "publishedAt": "2026-12-20T00:16:17.555Z",
+  "publishedAtQuote": "2026-12-20T00:16:17.555Z",
+  "retrievedAt": "2026-12-20T23:37:57.777Z",
+  "method": "agent-tool",
+  "contentHash": "f7e261664f346ca45677227310a3cb7a8439edaa7a178cd8a2f3f5e8b02c1968",
+  "quotations": [
+    "One of the big changes is that Venice now has two IO dies instead of the single IO die that all EPYCs from Rome to Turin used.",
+    "The 9996 reads approximately 1.42 TB/s from a single socket, which is 86% of the theoretical bandwidth and about 2.5 times what the 9575F managed, whereas the 9686F tops out at approximately 1.25 TB/s.",
+    "We see that NPS2 does improve the average performance of the 9996 by 7% on the Integer side and 14% on the floating point side. The 9686F doesn’t see quite the same performance uplift of 4.5% and 7% on the integer and floating point side respectively.",
+    "Starting out with what our SP7 systems were equipped with, both the 9996 and the 9686F systems were equipped with 16 channels of 64 GB of MRDIMM-12800 for a theoretical memory bandwidth of 1,638 GB/s per socket which is about 2.67 times what Turin topped out at with DDR5-6400.",
+    "Looking at the memory latency of NPS1 versus NPS2 and we can see that NPS1 adds approximately 17 to 18 nanoseconds to the memory latency compared to the memory latency of accessing memory on the same IO die.",
+    "Compared to Venice’s 180-265 ns for CCD to CCD cache line transfers within the same CPU, Turin has approximately 150 ns of latency between CCDs and between sockets we see about 290 ns for Turin versus Venice’s 450-480 ns.",
+    "Moving to performance in SPEC 2026, the first question that has to be asked is NPS1 or, AMD’s Default, NPS2?",
+    "When in NPS1 mode, the memory controllers on the two IO dies are stripped together so half of the bandwidth from an IO die (~400 GB/s) has to go through the IO die interconnect."
+  ]
+}

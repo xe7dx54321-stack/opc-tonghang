@@ -1,0 +1,14 @@
+{
+  "snapshotId": "1d86adab38d34e1caf22fc1d3d0597d71e48388c582ab4937f51df4f1369282c",
+  "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+  "publishedAt": "2026-12-20T11:15:08.000Z",
+  "publishedAtQuote": "2026-12-20T11:15:08+00:00",
+  "retrievedAt": "2026-12-20T23:37:57.790Z",
+  "method": "agent-tool",
+  "contentHash": "5fb5358619076e2d4d5345b8f5f59609b9f10f1111c0b137965f3175449e89fe",
+  "quotations": [
+    "According to the company, one of its internal AI models has proposed a solution to the Birch and Swinnerton-Dyer conjecture , one of seven problems that each carry a $1 million prize from the Clay Mathematics Institute.",
+    "OpenAI says it's published two versions of the proof on GitHub : a formalization in Lean and a natural-language proof that hasn't yet been peer-reviewed. Both address the weak form of the conjecture, which is the version the Millennium Prize actually covers.",
+    "It's still unclear whether the proof will hold up to independent scrutiny."
+  ]
+}

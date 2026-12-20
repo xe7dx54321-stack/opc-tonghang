@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6cc79cd180819006e2733adc",
+  "title": "AMD Venice 实测：同一颗 EPYC 9996 换内存配置，浮点成绩提高 14%",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-6cc79cd180819006e2733adc",
+      "fact": {
+        "subject": "Chips and Cheese",
+        "action": "公布双 I/O 裸片服务器处理器的访存及应用测试",
+        "object": "AMD EPYC Venice 9996 与 9686F",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-epyc-venice-memory",
+          "itemId": "2026-12-21-epyc-venice-memory",
+          "editionDate": "2026-12-21",
+          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+          "source": "chips-and-cheese",
+          "owner": "Chips and Cheese",
+          "role": "observer",
+          "publishedAt": "2026-12-20T00:16:17.555Z",
+          "title": "AMD Venice 实测：同一颗 EPYC 9996 换内存配置，浮点成绩提高 14%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

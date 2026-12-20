@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-carizon-c7h",
+  "url": "https://www.leiphone.com/category/transportation/gLHJenBtja5VEKog.html",
+  "publishedAt": "2026-12-20T03:52:00.000Z",
+  "fact": {
+    "subject": "酷睿程",
+    "action": "披露下一代定制智驾芯片的设计分工和量产预期",
+    "object": "面向大众整车架构的 C7H SoC",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+    "originalUrl": "https://www.leiphone.com/category/transportation/gLHJenBtja5VEKog.html",
+    "originalPublishedAt": "2026-12-20T03:52:00.000Z",
+    "checkedAt": "2026-12-20T23:37:57.782Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "fact",
+      "quote": "比如说，我们现在的平台方案都是全系采用J6系列芯片。那么在下一代，我们将采用地平线的核心IP，包括第四代BPU——黎曼架构，以及最新的CV-ISP系统，构建一套针对大众整车电子电气架构进行定制化调整与优化的方案。这将打造一个原生的、适配于酷睿程的智驾方案，并构建能与大众整车平台深度打通的复杂 SoC 系统。"
+    },
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "fact",
+      "quote": "关于整个芯片架构，我举个例子：它的安全岛设计是充分采纳了大众体系对于系统安全，也就是所谓非功能需求的大量特点，所客制化开发出来的。"
+    },
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "condition",
+      "quote": "交付规模化：酷睿程从2025年底到2026年这1年间，已实现规模化交付。将三个不同的智驾方案，即前面所讲到的J6M的6V、11V、J6H带激光雷达的11V方案，在三个截然不同的电子电器架构上，完成了9款车型的量产交付，并对首批车型完成了第1次OTA迭代。"
+    },
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "condition",
+      "quote": "双方共同持股：大众占60%，地平线占40%。"
+    },
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "condition",
+      "quote": "接下来是大家非常关心的智驾核心技术——AI领域。在模型方面，得益于地平线坚实的基座，我们可以高效复用地平线基于海量数据、由专业“国宾级”司机训练出的模型。我们可以直接复用这些模型，或对其进行蒸馏，从而裁剪并适配不同的算力平台。"
+    },
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "condition",
+      "quote": "而在模型之外，针对Harness系统或整套后处理系统，我们进行了重新设计。针对整车、座舱、底盘等方方面面的功能及非功能要求，我们完成了自主设计、对接与开发。"
+    },
+    {
+      "snapshotId": "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173",
+      "kind": "condition",
+      "quote": "我们内部将其命名为C7H，这是我们的下一代产品，预期最早会在2028年初投入量产。"
+    }
+  ],
+  "source": "leiphone",
+  "sourceTier": 2,
+  "title": "地平线黄畅：In China for China——酷睿程的智驾交付之路",
+  "fetchedAt": "2026-12-20T06:58:33.345Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "酷睿程",
+    "大众",
+    "地平线",
+    "C7H",
+    "黄畅"
+  ],
+  "score": 0.78,
+  "displayTitle": "酷睿程披露大众定制智驾芯片 C7H，预计最早 2028 年初量产",
+  "summary": "据雷峰网刊出的演讲，酷睿程 CTO 黄畅透露，下一代 C7H 将采用地平线第四代 BPU 黎曼架构和 CV-ISP，按大众整车电子电气架构定制安全岛等模块，预计最早在 2028 年初量产。",
+  "investorNote": "这次合作把定制工作提前到芯片设计阶段，量产前还要看同一套设计能覆盖多少种整车平台。",
+  "narrative": "据雷峰网刊出的演讲，酷睿程 CTO 黄畅透露，下一代 C7H 将采用地平线第四代 BPU 黎曼架构和 CV-ISP，按大众整车电子电气架构定制安全岛等模块，预计最早在 2028 年初量产。这次合作把定制工作提前到芯片设计阶段，量产前还要看同一套设计能覆盖多少种整车平台。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "C7H 是酷睿程面向大众规划的定制 SoC，与奇瑞首搭星空 6P、地平线征程 7P 产品路标均不是同一动作。"
+  },
+  "eventId": "event-7b738b6304ae4e0ad72e32ed",
+  "occurrenceId": "occ-7b738b6304ae4e0ad72e32ed",
+  "clusterId": "event-7b738b6304ae4e0ad72e32ed",
+  "duplicateOf": null,
+  "relatedItems": []
+}

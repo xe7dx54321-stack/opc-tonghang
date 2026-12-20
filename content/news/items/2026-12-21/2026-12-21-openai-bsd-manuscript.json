@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-openai-bsd-manuscript",
+  "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+  "publishedAt": "2026-12-20T11:15:08.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "公开署名内部模型的候选证明及形式化材料",
+    "object": "BSD 猜想弱形式的预印本与 Lean 文件",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "1d86adab38d34e1caf22fc1d3d0597d71e48388c582ab4937f51df4f1369282c",
+    "originalUrl": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+    "originalPublishedAt": "2026-12-20T11:15:08.000Z",
+    "checkedAt": "2026-12-20T23:37:57.790Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "1d86adab38d34e1caf22fc1d3d0597d71e48388c582ab4937f51df4f1369282c",
+      "kind": "fact",
+      "quote": "According to the company, one of its internal AI models has proposed a solution to the Birch and Swinnerton-Dyer conjecture , one of seven problems that each carry a $1 million prize from the Clay Mathematics Institute."
+    },
+    {
+      "snapshotId": "1d86adab38d34e1caf22fc1d3d0597d71e48388c582ab4937f51df4f1369282c",
+      "kind": "fact",
+      "quote": "OpenAI says it's published two versions of the proof on GitHub : a formalization in Lean and a natural-language proof that hasn't yet been peer-reviewed. Both address the weak form of the conjecture, which is the version the Millennium Prize actually covers."
+    },
+    {
+      "snapshotId": "1d86adab38d34e1caf22fc1d3d0597d71e48388c582ab4937f51df4f1369282c",
+      "kind": "condition",
+      "quote": "It's still unclear whether the proof will hold up to independent scrutiny."
+    }
+  ],
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+  "fetchedAt": "2026-12-20T11:34:05.567Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "BSD 秩猜想",
+    "Lean"
+  ],
+  "score": 0.82,
+  "displayTitle": "OpenAI 公开 BSD 秩猜想候选证明，结论仍待独立核验",
+  "summary": "据 The Decoder 和 The Verge 报道，OpenAI 公布了一份由内部模型提出的 BSD 猜想弱形式候选证明，包含自然语言手稿与 Lean 形式化文件。截至报道时，手稿尚未经过同行评审。",
+  "investorNote": "这次公开让外部研究者能检查同一份材料，不能据此把这道题计入模型已经独立解出的难题。",
+  "narrative": "据 The Decoder 和 The Verge 报道，OpenAI 公布了一份由内部模型提出的 BSD 猜想弱形式候选证明，包含自然语言手稿与 Lean 形式化文件。截至报道时，手稿尚未经过同行评审。这次公开让外部研究者能检查同一份材料，不能据此把这道题计入模型已经独立解出的难题。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次是 BSD 秩猜想相关手稿公开，与该公司此前其他数学问题的研究不同。"
+  },
+  "eventId": "event-8562d98442851356c576f758",
+  "occurrenceId": "occ-8562d98442851356c576f758",
+  "clusterId": "event-8562d98442851356c576f758",
+  "duplicateOf": null,
+  "relatedItems": []
+}

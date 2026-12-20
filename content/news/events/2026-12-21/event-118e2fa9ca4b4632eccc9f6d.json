@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-118e2fa9ca4b4632eccc9f6d",
+  "title": "SemiAnalysis 估算内蒙古数据中心签约约 34GW，已交付约 4GW",
+  "firstSeen": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "occurrences": [
+    {
+      "id": "occ-118e2fa9ca4b4632eccc9f6d",
+      "fact": {
+        "subject": "SemiAnalysis",
+        "action": "发布实地走访与分阶段容量估算",
+        "object": "内蒙古数据中心投资协议、在建及已交付容量",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-21",
+      "reports": [
+        {
+          "ref": "2026-12-21/2026-12-21-semianalysis-inner-mongolia",
+          "itemId": "2026-12-21-semianalysis-inner-mongolia",
+          "editionDate": "2026-12-21",
+          "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+          "source": "hnrss-newest",
+          "owner": "SemiAnalysis",
+          "role": "observer",
+          "publishedAt": "2026-12-20T05:34:35.127Z",
+          "title": "SemiAnalysis 估算内蒙古数据中心签约约 34GW，已交付约 4GW"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-21"
+}

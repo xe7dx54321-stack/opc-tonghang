@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-chaoyang-ai-security-park",
+  "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+  "publishedAt": "2026-12-20T11:12:00.000Z",
+  "fact": {
+    "subject": "朝阳人工智能安全产业园",
+    "action": "在北京电子城国际电子总部开园并介绍公共服务规划",
+    "object": "智能体开发、大模型服务及人才培训认证平台",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "287751312417503282d748d0d7ed5419d9c5fb89e069c086dbd513b9d8d8152f",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+    "originalPublishedAt": "2026-12-20T11:12:00.000Z",
+    "checkedAt": "2026-12-20T23:37:57.800Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "287751312417503282d748d0d7ed5419d9c5fb89e069c086dbd513b9d8d8152f",
+      "kind": "fact",
+      "quote": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。"
+    },
+    {
+      "snapshotId": "287751312417503282d748d0d7ed5419d9c5fb89e069c086dbd513b9d8d8152f",
+      "kind": "fact",
+      "quote": "360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。"
+    },
+    {
+      "snapshotId": "287751312417503282d748d0d7ed5419d9c5fb89e069c086dbd513b9d8d8152f",
+      "kind": "condition",
+      "quote": "依托智能体开发、大模型服务、AI人才培训认证三大公共平台，为入园企业提供覆盖全生命周期的专业服务。"
+    },
+    {
+      "snapshotId": "287751312417503282d748d0d7ed5419d9c5fb89e069c086dbd513b9d8d8152f",
+      "kind": "condition",
+      "quote": "360集团将向入园企业开放多款AI开发及安全防护工具。以智能体开发为例，企业可用360“纳米Work”搭建、调试智能体。上线前，企业可用“图龙锋”排查漏洞，用“破阵子”模拟攻击、检验防护效果。上线后，可用“仪天阵”发现、研判和处置安全威胁。"
+    }
+  ],
+  "source": "leiphone",
+  "sourceTier": 2,
+  "title": "北京市首个人工智能安全产业园在朝阳开园",
+  "fetchedAt": "2026-12-20T13:36:52.207Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "朝阳人工智能安全产业园",
+    "360集团",
+    "电子城高科"
+  ],
+  "score": 0.66,
+  "displayTitle": "北京朝阳人工智能安全产业园开园，360 将向入园企业开放工具",
+  "summary": "据雷峰网，朝阳人工智能安全产业园于 12 月 20 日在北京开园，电子城高科负责运营和企业服务，360 提供技术支持，计划向入园企业开放智能体开发、上线前测试和运行监测工具。",
+  "investorNote": "企业能否在每次改版时复用测试结果，比一次性接入了多少款工具更能说明公共平台的用途。",
+  "narrative": "据雷峰网，朝阳人工智能安全产业园于 12 月 20 日在北京开园，电子城高科负责运营和企业服务，360 提供技术支持，计划向入园企业开放智能体开发、上线前测试和运行监测工具。企业能否在每次改版时复用测试结果，比一次性接入了多少款工具更能说明公共平台的用途。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次有明确开园动作和运营分工，与海外模型厂商的网络防御倡议无直接关系。"
+  },
+  "eventId": "event-3ba0bc8928b870e29bbd1fe6",
+  "occurrenceId": "occ-3ba0bc8928b870e29bbd1fe6",
+  "clusterId": "event-3ba0bc8928b870e29bbd1fe6",
+  "duplicateOf": null,
+  "relatedItems": []
+}

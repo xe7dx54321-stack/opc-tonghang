@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "window": {
+    "start": 1797723000000,
+    "end": 1797809400000
+  },
+  "digestHash": "d5d38912c237d862525c97bd95275b9aabbcb74c2564af8360771e59efcbddd3",
+  "stories": [
+    {
+      "heading": "SemiAnalysis 估算内蒙古数据中心签约约 34GW，已交付约 4GW",
+      "itemId": "2026-12-21-semianalysis-inner-mongolia",
+      "eventId": "event-118e2fa9ca4b4632eccc9f6d",
+      "occurrenceId": "occ-118e2fa9ca4b4632eccc9f6d"
+    },
+    {
+      "heading": "美国参议院通过芯片出口管制法案，尚待众议院审议",
+      "itemId": "2026-12-21-senate-chip-export-bill",
+      "eventId": "event-c2b26d72e0bee00a89ebeecd",
+      "occurrenceId": "occ-c2b26d72e0bee00a89ebeecd"
+    },
+    {
+      "heading": "AMD Venice 实测：同一颗 EPYC 9996 换内存配置，浮点成绩提高 14%",
+      "itemId": "2026-12-21-epyc-venice-memory",
+      "eventId": "event-6cc79cd180819006e2733adc",
+      "occurrenceId": "occ-6cc79cd180819006e2733adc"
+    },
+    {
+      "heading": "酷睿程披露大众定制智驾芯片 C7H，预计最早 2028 年初量产",
+      "itemId": "2026-12-21-carizon-c7h",
+      "eventId": "event-7b738b6304ae4e0ad72e32ed",
+      "occurrenceId": "occ-7b738b6304ae4e0ad72e32ed"
+    },
+    {
+      "heading": "补天石白宇利：从定义场景到拿到首批训练集约需一周",
+      "itemId": "2026-12-21-butianshi-data-delivery",
+      "eventId": "event-478c614539104fcbb457d997",
+      "occurrenceId": "occ-478c614539104fcbb457d997"
+    },
+    {
+      "heading": "OpenAI 公开 BSD 秩猜想候选证明，结论仍待独立核验",
+      "itemId": "2026-12-21-openai-bsd-manuscript",
+      "eventId": "event-8562d98442851356c576f758",
+      "occurrenceId": "occ-8562d98442851356c576f758"
+    },
+    {
+      "heading": "纳德拉提议让防御团队提前用新模型，按算力成本计费",
+      "itemId": "2026-12-21-nadella-ai-defenders",
+      "eventId": "event-9619a9941f184635e684846b",
+      "occurrenceId": "occ-9619a9941f184635e684846b"
+    },
+    {
+      "heading": "北京朝阳人工智能安全产业园开园，360 将向入园企业开放工具",
+      "itemId": "2026-12-21-chaoyang-ai-security-park",
+      "eventId": "event-3ba0bc8928b870e29bbd1fe6",
+      "occurrenceId": "occ-3ba0bc8928b870e29bbd1fe6"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-21-butianshi-data-delivery.json": "a5c1aeb10eb02788cfb4014d96216632d4e89ea4ac5f2fde0bdb823e26935430",
+    "2026-12-21-carizon-c7h.json": "6da3fadf2e84278c37c32cc4419256eadb18aaf0d776da55db707306a1c84dba",
+    "2026-12-21-chaoyang-ai-security-park.json": "833c8759cf2bd43ca6361893052d74c2a7c751cced0a7897ef5b1f48b0e16830",
+    "2026-12-21-epyc-venice-memory.json": "edbe084743d7aca3b2961adb09edfb5a18275e51871175c02c6a986168ca0317",
+    "2026-12-21-nadella-ai-defenders.json": "9a1dae8f41ceadd09b658ac0ddb056bc9e9e6f6ad6ba45df1494fd74fe185c4a",
+    "2026-12-21-openai-bsd-jqzx.json": "d688991d4a7988546b6a12f97f693454ef0ee75d3f4dd91a21beb4926f09cf2b",
+    "2026-12-21-openai-bsd-manuscript.json": "6c05fc9d819bf5c31890d0fabc5fa9f0bfb2aacfeadd165d222ab65b2b803249",
+    "2026-12-21-openai-bsd-verge.json": "9ae1b94e1b31fb5de07cb8c0bbcebc59f2b874a55071d10359d422a21db8edf9",
+    "2026-12-21-semianalysis-inner-mongolia.json": "819644a5b208872c21d953e70e0100c7a491a916de1864baba2b24e05bba6155",
+    "2026-12-21-senate-chip-export-bill.json": "17e19566dbaecf0bc8ab3929fafa47e0891a9d415bfb748d94a664ecddd9db40"
+  },
+  "evidenceHashes": {
+    "1891ab8a1f5d2695718cbee10dd3c9622516f555384f497c945c3898e589b173.json": "07c8e0224b4992c8e946e369e0c13ee4d43a68dc4c4d8871922bab9b4dd33f40",
+    "1d86adab38d34e1caf22fc1d3d0597d71e48388c582ab4937f51df4f1369282c.json": "13f793f9ff109cdf748c5f5e065a353e912d7e583ad4c2ce76032409f7f38d30",
+    "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d.json": "64dda0ec6b67292e48c62b7ad607ebab648769268ed2e19cfdd9e3b333e23fed",
+    "287751312417503282d748d0d7ed5419d9c5fb89e069c086dbd513b9d8d8152f.json": "9209fb4ab897aa2fa3f5b363b1f238d6a108c4349b758fa32401db70cc1ecb65",
+    "52598e2db7eb83fa76d0bdefc6a43ac62e7c8caf4dd7667638563902bb496109.json": "f458dec693b5358100c48ad1d0c0c38d04a89d7d44eacb49f5fd712833d9b5c8",
+    "5723b2f2a36f9ccb3d944039649f22fcafaef25c886545d27e617f2fcb38d8a1.json": "0f377ce49ccd1b45c3a582438ce06755ba1e8307ea286d052a51871e3203ab70",
+    "65bac36a089b975b9cc12e9c64ff0081cc6d6d4a7555b92865f37c531bde3e05.json": "1e2d85cb27530cd6f54df248f1b8fd32332ab1962409e80dd20da2265d074730",
+    "766d23dbd547c4fc47fd8cb6e7d7382f92074a078d92e9f8258fa90da7cd7a22.json": "f20b6f9d5c23b52458daf4283d30aaae998f00fd5f5e1ca47bd3dbf11004401c",
+    "800538550ce99f8397db328b3672b5743ea61b875f435764f300304ab2144edd.json": "b702b7843d9c8423d648f18fa3205a95184a46d74b997c2c3832a21cc4bf86ff",
+    "b0fd415faec18c70c013ac6981c5f3d791cd8d9cc77a34438854bb04087a7552.json": "5d24058b3fb5478728f463dbb1865bbe4842642351dc16f7f75371849bf7ae9b",
+    "c9ccf04804d3e09389f86ef1cb16fb6cf7f0e6d7fbdd8d0e6ea5ee2f1d513f4a.json": "4a16b638b07131651be860377fee0ccca3601db1082996c55d5b44c78c3da83b",
+    "daab7dec16aa141e80e7a2706c2dd0214eb6a96327d06bfe0a3a49d93e1093fe.json": "5bdaf848a7dbc16276df9e46649cef6b2afe4602d03387f23d7889215e50d69c"
+  },
+  "eventsHashes": {
+    "event-118e2fa9ca4b4632eccc9f6d.json": "56a3730ca0af733584cb1be736654b43441b5cc52786ad35b4cf2e9a52d1c84a",
+    "event-3ba0bc8928b870e29bbd1fe6.json": "b0bb773bd683a45b5c1547e405a07902c0b24850c663590f34b6c29631611688",
+    "event-478c614539104fcbb457d997.json": "a659c4f77bd365d546d6e310f5a4871b755dfb7cfbb00385b52599c473936f0f",
+    "event-6cc79cd180819006e2733adc.json": "ee9dbe7d49befc65996098b404eec0608a8836526b99093863d3a38aa955d92e",
+    "event-7b738b6304ae4e0ad72e32ed.json": "4bdb10409703e744dbca66d5f2d0e675e48caf196c4181b17699401dab23e90f",
+    "event-8562d98442851356c576f758.json": "e656e1c52f124a37471ce39866f1ea1ba0e5cb9244788a60feed84ec8f8713e4",
+    "event-9619a9941f184635e684846b.json": "0a6b339aa6bca875c51bfef44936fc4659f228cdaad1f481e584e5a80491c71d",
+    "event-c2b26d72e0bee00a89ebeecd.json": "aebecf752f0ea97f4ddb4cc47aae297699d86eb1bea369a4e16457e91cb86c0b"
+  }
+}

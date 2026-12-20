@@ -1,0 +1,14 @@
+{
+  "snapshotId": "5723b2f2a36f9ccb3d944039649f22fcafaef25c886545d27e617f2fcb38d8a1",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "publishedAt": "2026-12-20T11:59:15.000Z",
+  "publishedAtQuote": "2026-12-20T11:59:15+00:00",
+  "retrievedAt": "2026-12-20T23:37:57.792Z",
+  "method": "agent-tool",
+  "contentHash": "5d0c7b10bbead3f90dee5f724f91257773be2d8c89787daac9a873bc91bfb43a",
+  "quotations": [
+    "In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture.",
+    "It includes a 900 page manuscript that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning.",
+    "As with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified."
+  ]
+}

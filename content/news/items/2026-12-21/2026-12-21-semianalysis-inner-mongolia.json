@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-21-semianalysis-inner-mongolia",
+  "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+  "publishedAt": "2026-12-20T05:34:35.127Z",
+  "fact": {
+    "subject": "SemiAnalysis",
+    "action": "发布实地走访与分阶段容量估算",
+    "object": "内蒙古数据中心投资协议、在建及已交付容量",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "SemiAnalysis",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+    "originalUrl": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+    "originalPublishedAt": "2026-12-20T05:34:35.127Z",
+    "checkedAt": "2026-12-20T23:37:57.770Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "fact",
+      "quote": "In our last report, we took readers inside Envision’s 800MW campus , one of the largest single datacenter sites in China. On the same trip, we drove through Inner Mongolia’s two largest datacenter hubs, Ulanqab and Horinger. What we saw on the ground exceeded our expectations."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "fact",
+      "quote": "By November, our China Datacenter Model put Ulanqab’s committed capacity at ~25GW and Inner Mongolia as a whole at ~34GW, higher than any previously reported figure, with bottom-up support."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "fact",
+      "quote": "Of the 34GW commitment, we estimate ~4GW has been delivered, ~4GW is under construction, ~7GW has an announced construction timeline, and the remainder is in the early land or power quota process."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "condition",
+      "quote": "An investment agreement is the first step. It works as a letter of intent. Land, construction permits and the power quota review all come after it. This is what the 34GW headline number means."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "condition",
+      "quote": "For Ulanqab, committed capacity reached 25GW as of November 2026, up from 10GW in 2025. Built capacity is less than a tenth, at 2GW."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "condition",
+      "quote": "Ulanqab used to generate more power than it could use but has been a net importer since 2025."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "condition",
+      "quote": "Rack utilization held above 65% amid the fast buildout, and the implied load ratio rose from ~60% in 2025 to ~80% in August 2026."
+    },
+    {
+      "snapshotId": "2421551340e3087c7bfd65a60127f73549d7f46751e41dfa254c3b4f541f924d",
+      "kind": "condition",
+      "quote": "In 2026, move-ins kept pace with construction, and the two lines grew in step."
+    }
+  ],
+  "source": "hnrss-newest",
+  "sourceTier": 2,
+  "title": "China's West Texas: Inside Inner Mongolia's 34GW Datacenter Market",
+  "fetchedAt": "2026-12-20T21:44:32.774Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "SemiAnalysis",
+    "内蒙古",
+    "乌兰察布",
+    "和林格尔"
+  ],
+  "score": 0.9,
+  "displayTitle": "SemiAnalysis 估算内蒙古数据中心签约约 34GW，已交付约 4GW",
+  "summary": "SemiAnalysis 走访乌兰察布和和林格尔后估算，内蒙古约 34GW 的数据中心签约规模中，约 4GW 已交付，约 4GW 在建，约 7GW 公布了施工时间表，其余尚处土地或用电指标办理早期。",
+  "investorNote": "设备商预测近期订单时，按项目核对用电指标和开工进度，比拿签约总量乘以每兆瓦设备用量更可靠。",
+  "narrative": "SemiAnalysis 走访乌兰察布和和林格尔后估算，内蒙古约 34GW 的数据中心签约规模中，约 4GW 已交付，约 4GW 在建，约 7GW 公布了施工时间表，其余尚处土地或用电指标办理早期。设备商预测近期订单时，按项目核对用电指标和开工进度，比拿签约总量乘以每兆瓦设备用量更可靠。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次走访给出内蒙古全区项目阶段拆分，区别于单一园区参观及其他地区的算力项目。"
+  },
+  "eventId": "event-118e2fa9ca4b4632eccc9f6d",
+  "occurrenceId": "occ-118e2fa9ca4b4632eccc9f6d",
+  "clusterId": "event-118e2fa9ca4b4632eccc9f6d",
+  "duplicateOf": null,
+  "relatedItems": []
+}

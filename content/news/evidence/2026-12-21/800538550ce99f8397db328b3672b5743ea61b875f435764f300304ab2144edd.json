@@ -1,0 +1,14 @@
+{
+  "snapshotId": "800538550ce99f8397db328b3672b5743ea61b875f435764f300304ab2144edd",
+  "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+  "publishedAt": "2026-12-20T16:38:16.000Z",
+  "publishedAtQuote": "2026-12-20T16:38:16+00:00",
+  "retrievedAt": "2026-12-20T23:37:57.797Z",
+  "method": "agent-tool",
+  "contentHash": "db0b94a1999faa137de6afb16ccf6ac0f2f66ce35cbe81c7331b6d5152fca6dc",
+  "quotations": [
+    "Nadella wants leading AI labs to spend more time developing defenses and less time hunting for vulnerabilities. \"Humanity learned to harness fire by getting better at containing it.",
+    "Nadella says security teams should get early access to new AI models, and governments should crack down harder on attackers. Moreover, businesses need access to defenses that combine multiple AI models at the cost of compute alone.",
+    "Otherwise, protecting their systems will get more expensive with every new model. In addition, companies need to isolate their systems more effectively and use AI to patch vulnerabilities faster."
+  ]
+}
