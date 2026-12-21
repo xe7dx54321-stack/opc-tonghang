@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-de2971f90baf97fbdb96",
+      "title": "OpenAI 推出 Voyager 合作计划",
+      "summary": "OpenAI 向首批合作机构提供 GPT-Ada，并披露芯片设计实验。",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "name": "openai.com",
+          "url": "https://openai.com/index/voyager"
+        },
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model"
+        },
+        {
+          "name": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+        }
+      ],
+      "memberUrls": [
+        "https://openai.com/index/voyager",
+        "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+      ]
+    },
+    {
+      "id": "candidate-c1c03bd38d039e818773",
+      "title": "Anthropic 发布两款 Claude 5.6 模型",
+      "summary": "Opus 和 Sonnet 同步升级至 5.6，标准单价沿用上一代。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
+        },
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+        "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning"
+      ]
+    }
+  ]
+}

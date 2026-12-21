@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-instinct-amazon",
+  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "publishedAt": "2026-12-21T14:52:36.000Z",
+  "fact": {
+    "subject": "Amazon 与 Instinct",
+    "action": "宣布授权访问商品目录",
+    "object": "Shopping MCP 与 Alexa 结账交接",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+    "originalUrl": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "originalPublishedAt": "2026-12-21T14:52:36.000Z",
+    "checkedAt": "2026-12-21T23:39:07.261Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+      "kind": "fact",
+      "quote": "Amazon is signaling it’s open to agentic commerce, at least to some extent. The company on Monday said that it has signed a deal with AI agent developer Instinct to allow the company’s AI assistant to browse its online inventory."
+    },
+    {
+      "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+      "kind": "fact",
+      "quote": "The company says in a blog post that Instinct users will be able to get “shopping assistance” — meaning the AI agent will be able to make personalized shopping recommendations by combining its understanding of a user’s needs and preferences with Amazon’s catalog of hundreds of millions of products."
+    },
+    {
+      "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+      "kind": "fact",
+      "quote": "The experience is enabled by Amazon’s Shopping Model Context Protocol (MCP) and won’t require users to log in or link their Amazon account."
+    },
+    {
+      "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+      "kind": "condition",
+      "quote": "The deal comes with a caveat, however: When it’s time to check out, Instinct will shift the conversation over to Alexa."
+    },
+    {
+      "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+      "kind": "condition",
+      "quote": "The retailer will provide Instinct users with a link that will allow them to continue their conversation with Alexa for Shopping on Amazon’s website or app."
+    },
+    {
+      "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+      "kind": "condition",
+      "quote": "Terms of Amazon’s deal with Instinct weren’t disclosed, but the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in the Amazon experience on Instinct."
+    }
+  ],
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "displayTitle": "亚马逊向 Instinct 开放商品目录，结账交给 Alexa",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T15:08:55.693Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Amazon",
+    "Instinct",
+    "Alexa",
+    "Shopping MCP"
+  ],
+  "score": 0.66,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "Amazon 授权特定第三方访问目录并指定结账交接方式，是独立商务合作。"
+  },
+  "summary": "据 TechCrunch，Instinct 通过亚马逊 Shopping MCP 提供选品建议，浏览时无需绑定亚马逊账号。结账前，用户需通过链接转到亚马逊网站或应用内的 Alexa 继续。",
+  "investorNote": "导购助手能触达商品，不等于它控制了成交入口或取得交易分成。",
+  "narrative": "Instinct 可以按用户偏好推荐亚马逊商品，浏览无需绑定账号。到结账环节，用户要转去亚马逊网站或应用里的 Alexa。亚马逊还允许站内推广商品的广告在这一体验中出现。双方没有披露分成条款，单凭商品目录接入还算不出导购收入。",
+  "eventId": "event-f09ae98cf6a478865cd14546",
+  "occurrenceId": "occ-f09ae98cf6a478865cd14546",
+  "clusterId": "event-f09ae98cf6a478865cd14546",
+  "duplicateOf": null,
+  "relatedItems": []
+}

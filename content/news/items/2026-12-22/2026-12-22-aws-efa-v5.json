@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-aws-efa-v5",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+  "publishedAt": "2026-12-21T19:01:49.000Z",
+  "fact": {
+    "subject": "Amazon Web Services",
+    "action": "披露基于 Nitro 的第五代网络适配器及实例配置",
+    "object": "EFAv5 与双芯片 NitroV7 网卡",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon Web Services",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf",
+    "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+    "originalPublishedAt": "2026-12-21T19:01:49.000Z",
+    "checkedAt": "2026-12-21T23:39:07.157Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf",
+      "kind": "fact",
+      "quote": "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System. EFAv5 is available on Amazon Elastic Compute Cloud (Amazon EC2) P7n UltraServers, accelerated by NVIDIA Vera Rubin NVL72, along with the Trn3SR, Trn4, and C9gn instances."
+    },
+    {
+      "snapshotId": "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf",
+      "kind": "fact",
+      "quote": "On message rate, we have improved a single chip to be 7x compared to EFAv4. And specifically for the Vera Rubin instances, EFAv5 runs on an advanced packaged NitroV7 network card that places two systems-on-a-chip to provide up to a 10x message rate improvement."
+    },
+    {
+      "snapshotId": "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf",
+      "kind": "condition",
+      "quote": "Disaggregated serving splits prefill and decode onto separate accelerator pools so you can size each for its own job. Moving KV cache between them is designed to be invisible to your end user."
+    },
+    {
+      "snapshotId": "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf",
+      "kind": "condition",
+      "quote": "Each layer routes tokens to a small set of experts, which produces bursts of small, irregular all-to-all transfers that reward low latency and high message rate, and that benefit directly from SRD’s tolerance for out-of-order delivery."
+    }
+  ],
+  "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+  "displayTitle": "AWS 披露 EFAv5 网卡设计，双芯片配置消息速率最高达上代 10 倍",
+  "source": "aws-machine-learning",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T19:12:31.431Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "AWS",
+    "NitroV7",
+    "EFAv5",
+    "Vera Rubin"
+  ],
+  "score": 0.89,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "AWS 披露新一代网络芯片及双芯片封装，对象不同于 Bedrock 模型上架。"
+  },
+  "summary": "AWS 介绍第五代弹性网络适配器 EFAv5。与 EFAv4 相比，单芯片消息速率达 7 倍；面向 Vera Rubin 实例的 NitroV7 网卡采用两颗系统级芯片，消息速率最高达 10 倍。",
+  "investorNote": "机架网络选型应核对小消息密集负载的等待时间，峰值带宽解释不了全部差异。",
+  "narrative": "AWS 把 EFAv5 的两组数字分开列出：单芯片消息速率是上代的 7 倍，Vera Rubin 实例用的双芯片网卡最高达 10 倍。专家混合模型在不同加速器间频繁搬动小块数据，决定等待时间的既有每秒能传多少字节，也有能处理多少次传输。",
+  "eventId": "event-d1a248030d2d860740ee07cf",
+  "occurrenceId": "occ-d1a248030d2d860740ee07cf",
+  "clusterId": "event-d1a248030d2d860740ee07cf",
+  "duplicateOf": null,
+  "relatedItems": []
+}

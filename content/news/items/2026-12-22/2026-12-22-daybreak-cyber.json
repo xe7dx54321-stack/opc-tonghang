@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-daybreak-cyber",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "向部分客户开放专用模型并扩大分级访问",
+    "object": "GPT‑6.2 Cyber 与 Daybreak Red、Blue",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "79d81ca74ada0f49014a5e767f17a31bebbe067fb236d3f861819dd0d4f2fd94",
+    "originalUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "originalPublishedAt": "2026-12-21T00:00:00.000Z",
+    "checkedAt": "2026-12-21T23:39:07.183Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "79d81ca74ada0f49014a5e767f17a31bebbe067fb236d3f861819dd0d4f2fd94",
+      "kind": "fact",
+      "quote": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches . We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities."
+    },
+    {
+      "snapshotId": "79d81ca74ada0f49014a5e767f17a31bebbe067fb236d3f861819dd0d4f2fd94",
+      "kind": "fact",
+      "quote": "For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks."
+    },
+    {
+      "snapshotId": "79d81ca74ada0f49014a5e767f17a31bebbe067fb236d3f861819dd0d4f2fd94",
+      "kind": "condition",
+      "quote": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models."
+    },
+    {
+      "snapshotId": "79d81ca74ada0f49014a5e767f17a31bebbe067fb236d3f861819dd0d4f2fd94",
+      "kind": "condition",
+      "quote": "With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users. To get started today, apply for Daybreak ⁠ and explore our cyber skills, products, and partners ⁠ ."
+    }
+  ],
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "displayTitle": "OpenAI 推出 GPT-6.2 Cyber，仅向部分 Daybreak Red 客户开放",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T21:13:55.438Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "Daybreak",
+    "GPT-6.2 Cyber"
+  ],
+  "score": 0.9,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "Daybreak 访问规则由 OpenAI 独立公布，与前日微软高管的行业倡议没有已证实的直接承接关系。"
+  },
+  "summary": "OpenAI 在 Daybreak Red 中向部分客户开放 GPT-6.2 Cyber，并让全体 Red 客户使用减少拒答的 GPT-6.3 Astra。Blue 扩邀测试的是 GPT-6 Astra 和 GPT-6.1 Sol。",
+  "investorNote": "安全厂商评估可交付能力时，应把获准使用的模型版本和服务范围写入验收条件。",
+  "narrative": "同为 Daybreak 客户，能调用的模型也不同。Red 中只有部分客户能用 GPT-6.2 Cyber；全体 Red 客户拿到的是减少部分安全任务拒答的 GPT-6.3 Astra。Blue 扩大试用的是更早两款通用模型。客户资格决定了演示效果能否在部署时复现。",
+  "eventId": "event-bef1ea862beb5c4df40b32ab",
+  "occurrenceId": "occ-bef1ea862beb5c4df40b32ab",
+  "clusterId": "event-bef1ea862beb5c4df40b32ab",
+  "duplicateOf": null,
+  "relatedItems": []
+}

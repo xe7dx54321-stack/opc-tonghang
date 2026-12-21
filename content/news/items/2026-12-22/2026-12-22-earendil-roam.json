@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-earendil-roam",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "publishedAt": "2026-12-21T17:00:00.000Z",
+  "fact": {
+    "subject": "Earendil",
+    "action": "发布多人协作平台并披露种子轮融资",
+    "object": "Pi Roam 与 2500 万美元种子轮",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+    "originalUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "originalPublishedAt": "2026-12-21T17:00:00.000Z",
+    "checkedAt": "2026-12-21T23:39:07.236Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+      "kind": "fact",
+      "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam , a novel platform that allows multiple users to build, share, and run AI agents."
+    },
+    {
+      "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+      "kind": "fact",
+      "quote": "Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton. The funding will allow the company to expand its team and build a business around its open source software."
+    },
+    {
+      "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+      "kind": "fact",
+      "quote": "Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely."
+    },
+    {
+      "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+      "kind": "fact",
+      "quote": "For another project, team members were modifying a font, so Pi Roam spun up a glyph editor and colleagues were invited to edit it together live"
+    },
+    {
+      "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+      "kind": "condition",
+      "quote": "“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil co-founder, said. “You can have different roles, different permissions within that space that you have.”"
+    },
+    {
+      "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+      "kind": "condition",
+      "quote": "And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services."
+    }
+  ],
+  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "displayTitle": "Earendil 推出多人协作平台 Pi Roam，披露 2500 万美元种子轮",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T17:11:09.793Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Earendil",
+    "Pi Roam",
+    "Radius",
+    "USV",
+    "Accel",
+    "Balderton"
+  ],
+  "score": 0.85,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "同一家公司在 Pi Roam 产品报道中同步披露融资与收入模式，区别于此前的 Pi Durable。"
+  },
+  "summary": "Earendil 推出可供多人远程操作和共享智能体的 Pi Roam，并宣布由 USV、Accel 和 Balderton 领投的 2500 万美元种子轮。Pi 免费提供，Radius 出售推理等基础设施服务。",
+  "investorNote": "开源工具能否转化为收入，取决于团队愿意把多少持续运行的工作交给托管平台。",
+  "narrative": "Pi Roam 允许同事远程进入同一个智能体工作区，按各自权限协作。Earendil 同时披露 2500 万美元种子轮。Pi 仍可免费使用，收费的是 Radius 提供的推理等服务。对这家公司而言，共享任务能否带来持续的托管用量，比工具下载量更能说明生意做得如何。",
+  "eventId": "event-1c222eaf5eedfc8b482246b6",
+  "occurrenceId": "occ-1c222eaf5eedfc8b482246b6",
+  "clusterId": "event-1c222eaf5eedfc8b482246b6",
+  "duplicateOf": null,
+  "relatedItems": []
+}

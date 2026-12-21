@@ -1,0 +1,18 @@
+{
+  "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "publishedAt": "2026-12-21T18:12:39.347Z",
+  "publishedAtQuote": "2026-12-21T18:12:39.347Z",
+  "retrievedAt": "2026-12-21T23:39:07.287Z",
+  "method": "agent-tool",
+  "contentHash": "5a86964bbd9a1d52532967815e18cb604b25e23d5e97e69afdde1e6cb1136e42",
+  "quotations": [
+    "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B.",
+    "Apple M5 Max. With a tree of 15, LFM3-1.7B generates 1,353 tokens per second, 3.4x the 400 tokens per second without a drafter.",
+    "Samsung Galaxy S26 Ultra. With a tree of 34, LFM3-1.7B generates 178 tokens per second, 4.5x the 40 tokens per second without a drafter.",
+    "We measure speed with our own inference engine, released for Apple silicon as lfm3-metal, at batch size 1 with 4-bit targets and the recommended LFM3 sampling settings (temperature 0.1, top-k 50, repetition penalty 1.1). The M5 Max verifies a tree of 15. The Galaxy S26 Ultra has about 8x less memory bandwidth, so it verifies a tree of 34. Text uses the five SpecForge sets and vision the MMSpec test split, with every set weighted equally.",
+    "In speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with.",
+    "The target model then verifies the whole tree in a single forward pass.",
+    "Reach for the DFlash2 drafters when you run 4-bit LFM3-1.7B or LFM3-VL-2B on a recent edge chip with spare compute."
+  ]
+}

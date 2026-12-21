@@ -1,0 +1,15 @@
+{
+  "snapshotId": "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991",
+  "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "publishedAt": "2026-12-21T20:29:59.000Z",
+  "publishedAtQuote": "2026-12-21T20:29:59+00:00",
+  "retrievedAt": "2026-12-21T23:39:07.209Z",
+  "method": "agent-tool",
+  "contentHash": "13446de2caa860910a0af61173c7384e2ec1121541a6bc839e73b093d0881cf7",
+  "quotations": [
+    "One such company, Maximo Robotics , has deployed a construction physical AI platform that enables large tracked robots with industrial robotic arms to automatically pick up and place heavy solar panels in rows for final installation.",
+    "“We’ve had hybrid production robot days with an operator attaching the module where we’re over 600 modules per day per robot,” said Chris Shelton , CEO and co-founder of Maximo Robotics, in an interview with Ars. “We can do that with one crew member supporting the robot.”",
+    "The company promises millimeter-level precision placement of utility-scale solar modules and offers starting contracts where clients pay only for the solar modules that are installed.",
+    "So Maximo Robotics built in safety features such as obstacle detection and avoidance, with the robots stopping if they detect something in front of them or within a work area exclusion zone. The company has also limited the robots’ movement capabilities by capping speed and preventing them from going backward."
+  ]
+}

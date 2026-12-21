@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-bef1ea862beb5c4df40b32ab",
+  "title": "OpenAI 推出 GPT-6.2 Cyber，仅向部分 Daybreak Red 客户开放",
+  "firstSeen": "2026-12-22",
+  "editionDate": "2026-12-22",
+  "occurrences": [
+    {
+      "id": "occ-bef1ea862beb5c4df40b32ab",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "向部分客户开放专用模型并扩大分级访问",
+        "object": "GPT‑6.2 Cyber 与 Daybreak Red、Blue",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-22",
+      "reports": [
+        {
+          "ref": "2026-12-22/2026-12-22-daybreak-cyber",
+          "itemId": "2026-12-22-daybreak-cyber",
+          "editionDate": "2026-12-22",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "title": "OpenAI 推出 GPT-6.2 Cyber，仅向部分 Daybreak Red 客户开放"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-22"
+}

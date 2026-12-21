@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-d1a248030d2d860740ee07cf",
+  "title": "AWS 披露 EFAv5 网卡设计，双芯片配置消息速率最高达上代 10 倍",
+  "firstSeen": "2026-12-22",
+  "editionDate": "2026-12-22",
+  "occurrences": [
+    {
+      "id": "occ-d1a248030d2d860740ee07cf",
+      "fact": {
+        "subject": "Amazon Web Services",
+        "action": "披露基于 Nitro 的第五代网络适配器及实例配置",
+        "object": "EFAv5 与双芯片 NitroV7 网卡",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-22",
+      "reports": [
+        {
+          "ref": "2026-12-22/2026-12-22-aws-efa-v5",
+          "itemId": "2026-12-22-aws-efa-v5",
+          "editionDate": "2026-12-22",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "source": "aws-machine-learning",
+          "owner": "Amazon Web Services",
+          "role": "principal",
+          "publishedAt": "2026-12-21T19:01:49.000Z",
+          "title": "AWS 披露 EFAv5 网卡设计，双芯片配置消息速率最高达上代 10 倍"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-22"
+}

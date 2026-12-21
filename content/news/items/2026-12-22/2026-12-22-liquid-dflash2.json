@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-liquid-dflash2",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "publishedAt": "2026-12-21T18:12:39.347Z",
+  "fact": {
+    "subject": "Liquid AI",
+    "action": "发布面向端侧的推测解码草稿模型并披露实测",
+    "object": "LFM3-1.7B-DFlash2 与 LFM3-VL-2B-DFlash2",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Liquid AI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+    "originalUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "originalPublishedAt": "2026-12-21T18:12:39.347Z",
+    "checkedAt": "2026-12-21T23:39:07.287Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "fact",
+      "quote": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B."
+    },
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "fact",
+      "quote": "Apple M5 Max. With a tree of 15, LFM3-1.7B generates 1,353 tokens per second, 3.4x the 400 tokens per second without a drafter."
+    },
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "fact",
+      "quote": "Samsung Galaxy S26 Ultra. With a tree of 34, LFM3-1.7B generates 178 tokens per second, 4.5x the 40 tokens per second without a drafter."
+    },
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "condition",
+      "quote": "We measure speed with our own inference engine, released for Apple silicon as lfm3-metal, at batch size 1 with 4-bit targets and the recommended LFM3 sampling settings (temperature 0.1, top-k 50, repetition penalty 1.1). The M5 Max verifies a tree of 15. The Galaxy S26 Ultra has about 8x less memory bandwidth, so it verifies a tree of 34. Text uses the five SpecForge sets and vision the MMSpec test split, with every set weighted equally."
+    },
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "condition",
+      "quote": "In speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with."
+    },
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "condition",
+      "quote": "The target model then verifies the whole tree in a single forward pass."
+    },
+    {
+      "snapshotId": "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0",
+      "kind": "condition",
+      "quote": "Reach for the DFlash2 drafters when you run 4-bit LFM3-1.7B or LFM3-VL-2B on a recent edge chip with spare compute."
+    }
+  ],
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "displayTitle": "Liquid AI 发布 DFlash2 草稿模型，手机端 LFM3 生成速度实测达原来的 4.5 倍",
+  "source": "hugging-face-blog",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T18:42:20.265Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Liquid AI",
+    "LFM3",
+    "DFlash2",
+    "Galaxy S26 Ultra"
+  ],
+  "score": 0.855,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "Liquid AI 发布适配量化端侧模型的两款草稿模型，附不同设备上的对照测试。"
+  },
+  "summary": "Liquid AI 发布两款用于 LFM3 的推测解码草稿模型。按团队自测，使用自研引擎、4 位目标模型和单请求，LFM3-1.7B 在 Galaxy S26 Ultra 上从每秒 40 个 token 提至 178 个。",
+  "investorNote": "手机和电脑的最优验证规模不同，做端侧适配应把芯片、推理引擎和采样方式一起比较。",
+  "narrative": "在 Liquid AI 的单请求测试中，4 位 LFM3-1.7B 在 Galaxy S26 Ultra 上从每秒 40 个 token 提至 178 个，在 M5 Max 上从 400 个升至 1,353 个。手机每轮让主模型检查的候选更多。加速倍数反映的是特定硬件上的生成速度，不能当成整次交互的提速幅度。",
+  "eventId": "event-e724faa46f362fab453d5246",
+  "occurrenceId": "occ-e724faa46f362fab453d5246",
+  "clusterId": "event-e724faa46f362fab453d5246",
+  "duplicateOf": null,
+  "relatedItems": []
+}

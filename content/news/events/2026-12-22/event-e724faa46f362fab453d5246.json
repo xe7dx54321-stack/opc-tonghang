@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e724faa46f362fab453d5246",
+  "title": "Liquid AI 发布 DFlash2 草稿模型，手机端 LFM3 生成速度实测达原来的 4.5 倍",
+  "firstSeen": "2026-12-22",
+  "editionDate": "2026-12-22",
+  "occurrences": [
+    {
+      "id": "occ-e724faa46f362fab453d5246",
+      "fact": {
+        "subject": "Liquid AI",
+        "action": "发布面向端侧的推测解码草稿模型并披露实测",
+        "object": "LFM3-1.7B-DFlash2 与 LFM3-VL-2B-DFlash2",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-22",
+      "reports": [
+        {
+          "ref": "2026-12-22/2026-12-22-liquid-dflash2",
+          "itemId": "2026-12-22-liquid-dflash2",
+          "editionDate": "2026-12-22",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "hugging-face-blog",
+          "owner": "Liquid AI",
+          "role": "principal",
+          "publishedAt": "2026-12-21T18:12:39.347Z",
+          "title": "Liquid AI 发布 DFlash2 草稿模型，手机端 LFM3 生成速度实测达原来的 4.5 倍"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-22"
+}

@@ -1,0 +1,15 @@
+{
+  "snapshotId": "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+  "publishedAt": "2026-12-21T19:01:49.000Z",
+  "publishedAtQuote": "2026-12-21T11:01:49-08:00",
+  "retrievedAt": "2026-12-21T23:39:07.157Z",
+  "method": "agent-tool",
+  "contentHash": "dd8cb57b0614a2eb2ee54d9d90eb9945683e6aaeb4056efbde64f058c91feec2",
+  "quotations": [
+    "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System. EFAv5 is available on Amazon Elastic Compute Cloud (Amazon EC2) P7n UltraServers, accelerated by NVIDIA Vera Rubin NVL72, along with the Trn3SR, Trn4, and C9gn instances.",
+    "On message rate, we have improved a single chip to be 7x compared to EFAv4. And specifically for the Vera Rubin instances, EFAv5 runs on an advanced packaged NitroV7 network card that places two systems-on-a-chip to provide up to a 10x message rate improvement.",
+    "Disaggregated serving splits prefill and decode onto separate accelerator pools so you can size each for its own job. Moving KV cache between them is designed to be invisible to your end user.",
+    "Each layer routes tokens to a small set of experts, which produces bursts of small, irregular all-to-all transfers that reward low latency and high message rate, and that benefit directly from SRD’s tolerance for out-of-order delivery."
+  ]
+}

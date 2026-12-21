@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-house-chip-export",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "publishedAt": "2026-12-21T23:05:26.000Z",
+  "fact": {
+    "subject": "美国众议院",
+    "action": "表决通过并送交总统",
+    "object": "AI OVERWATCH、MATCH 与 Chip Security 三项芯片出口管制法案组合",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Vox Media",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e0134d01014d4c1da88e9c4792fe6fb4d2ddf7c384abc39a51ee3bafa7c1a84d",
+    "originalUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "originalPublishedAt": "2026-12-21T23:05:26.000Z",
+    "checkedAt": "2026-12-21T23:39:07.051Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "e0134d01014d4c1da88e9c4792fe6fb4d2ddf7c384abc39a51ee3bafa7c1a84d",
+      "kind": "fact",
+      "quote": "Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year."
+    },
+    {
+      "snapshotId": "e0134d01014d4c1da88e9c4792fe6fb4d2ddf7c384abc39a51ee3bafa7c1a84d",
+      "kind": "fact",
+      "quote": "The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to."
+    },
+    {
+      "snapshotId": "e0134d01014d4c1da88e9c4792fe6fb4d2ddf7c384abc39a51ee3bafa7c1a84d",
+      "kind": "fact",
+      "quote": "Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export."
+    },
+    {
+      "snapshotId": "e0134d01014d4c1da88e9c4792fe6fb4d2ddf7c384abc39a51ee3bafa7c1a84d",
+      "kind": "condition",
+      "quote": "It’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment, but Congress appears to have the votes to override a veto."
+    }
+  ],
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "displayTitle": "美国众议院以 331 票对 0 票通过芯片出口管制法案，送交总统",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T23:15:44.707Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "美国众议院",
+    "AI OVERWATCH Act",
+    "MATCH Act",
+    "Chip Security Act"
+  ],
+  "score": 0.885,
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-21/2026-12-21-senate-chip-export-bill",
+    "reason": "众议院继续审议前一期参议院通过的同一组出口管制条款。",
+    "newInformation": "众议院以 331 票对 0 票通过，法案送交总统，报道时尚不能确认总统将签署。"
+  },
+  "summary": "据 The Verge，美国众议院通过涵盖 AI OVERWATCH、MATCH 和 Chip Security 的立法组合，涉及出口监督、制造设备限制和先进芯片位置核验。报道时总统是否签署尚未确定。",
+  "investorNote": "出口合同可以先排查设备与芯片核验责任，尚不能按新规已经生效调整交付。",
+  "narrative": "参议院通过后，众议院也以 331 票对 0 票通过了这组法案。The Verge 报道，条款分别涉及国会对出口的监督、制芯设备限制和先进芯片的位置核验。总统是否签署仍未确定，不能把众议院票数直接换算成已经受限的订单。",
+  "eventId": "event-c2b26d72e0bee00a89ebeecd",
+  "occurrenceId": "occ-3965f88fbf262267843ab353",
+  "clusterId": "event-c2b26d72e0bee00a89ebeecd",
+  "duplicateOf": null,
+  "relatedItems": []
+}

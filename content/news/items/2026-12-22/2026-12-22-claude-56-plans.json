@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-claude-56-plans",
+  "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+  "publishedAt": "2026-12-21T21:06:47.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "发布并公布套餐安排",
+    "object": "Claude Opus 5.6 与 Sonnet 5.6",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93",
+    "originalUrl": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "originalPublishedAt": "2026-12-21T21:06:47.000Z",
+    "checkedAt": "2026-12-21T23:39:07.104Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93",
+      "kind": "fact",
+      "quote": "Anthropic is launching Claude Opus 5.6 and Sonnet 5.6 without raising per-token prices. Sonnet 5.6 is the new default model on the free plan."
+    },
+    {
+      "snapshotId": "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93",
+      "kind": "fact",
+      "quote": "Both models are available now in the Claude apps on all paid plans, as well as through AWS, Google Cloud, and Microsoft Foundry. Sonnet 5.6 is also the default model on the free plan. The API model IDs are claude-opus-5-6 and claude-sonnet-5-6 ."
+    },
+    {
+      "snapshotId": "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93",
+      "kind": "condition",
+      "quote": "Anthropic says it's currently erring on the side of caution with Claude's safety measures, which had already drawn attention ahead of the launch. The restrictions cover biology, cybersecurity, cryptanalysis, and a narrow slice of AI research. For Opus 5.6, that specifically means LLM pretraining. Anthropic had previously announced that the new models wouldn't actively help with machine learning tasks that accelerate AI development ."
+    },
+    {
+      "snapshotId": "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93",
+      "kind": "condition",
+      "quote": "Per-token prices are unchanged from the previous generation. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10, respectively."
+    }
+  ],
+  "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+  "displayTitle": "Claude 免费档默认切换至 Sonnet 5.6，标准单价不变",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T21:14:03.897Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude Sonnet 5.6",
+    "Claude Opus 5.6"
+  ],
+  "score": 0.7,
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-22/2026-12-22-claude-56",
+    "reason": "报道同一代双模型正式发布，补充免费档默认模型、单价与预训练限制。"
+  },
+  "summary": "The Decoder 报道，免费档默认模型换成 Sonnet 5.6。标准价每百万输入和输出 token 分别为 2 和 10 美元，Opus 5.6 则为 4 和 20 美元，后者对大模型预训练研究设限。",
+  "investorNote": "免费档变化和企业 API 的费用是不同问题，企业仍要按具体任务核算。",
+  "narrative": "Sonnet 5.6 成为免费档默认模型。按标准价，每百万输入和输出 token 分别为 2 和 10 美元；Opus 对应为 4 和 20 美元。做选型时还要把 Opus 的预训练研究限制纳入测试。",
+  "eventId": "event-09b36a39557a76d4a2f53645",
+  "occurrenceId": "occ-a3bfca2dd6d81aded250f6bc",
+  "clusterId": "event-09b36a39557a76d4a2f53645",
+  "duplicateOf": "2026-12-22-claude-56"
+}

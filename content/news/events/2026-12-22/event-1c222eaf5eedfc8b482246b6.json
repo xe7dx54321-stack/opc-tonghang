@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1c222eaf5eedfc8b482246b6",
+  "title": "Earendil 推出多人协作平台 Pi Roam，披露 2500 万美元种子轮",
+  "firstSeen": "2026-12-22",
+  "editionDate": "2026-12-22",
+  "occurrences": [
+    {
+      "id": "occ-1c222eaf5eedfc8b482246b6",
+      "fact": {
+        "subject": "Earendil",
+        "action": "发布多人协作平台并披露种子轮融资",
+        "object": "Pi Roam 与 2500 万美元种子轮",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-22",
+      "reports": [
+        {
+          "ref": "2026-12-22/2026-12-22-earendil-roam",
+          "itemId": "2026-12-22-earendil-roam",
+          "editionDate": "2026-12-22",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-21T17:00:00.000Z",
+          "title": "Earendil 推出多人协作平台 Pi Roam，披露 2500 万美元种子轮"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-22"
+}

@@ -1,0 +1,15 @@
+{
+  "snapshotId": "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93",
+  "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+  "publishedAt": "2026-12-21T21:06:47.000Z",
+  "publishedAtQuote": "2026-12-21T21:06:47+00:00",
+  "retrievedAt": "2026-12-21T23:39:07.104Z",
+  "method": "agent-tool",
+  "contentHash": "7573c3666b599f741fea5515ca14e927791dbf58e09713a112a72b5ffdf3d2dd",
+  "quotations": [
+    "Anthropic is launching Claude Opus 5.6 and Sonnet 5.6 without raising per-token prices. Sonnet 5.6 is the new default model on the free plan.",
+    "Both models are available now in the Claude apps on all paid plans, as well as through AWS, Google Cloud, and Microsoft Foundry. Sonnet 5.6 is also the default model on the free plan. The API model IDs are claude-opus-5-6 and claude-sonnet-5-6 .",
+    "Anthropic says it's currently erring on the side of caution with Claude's safety measures, which had already drawn attention ahead of the launch. The restrictions cover biology, cybersecurity, cryptanalysis, and a narrow slice of AI research. For Opus 5.6, that specifically means LLM pretraining. Anthropic had previously announced that the new models wouldn't actively help with machine learning tasks that accelerate AI development .",
+    "Per-token prices are unchanged from the previous generation. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10, respectively."
+  ]
+}

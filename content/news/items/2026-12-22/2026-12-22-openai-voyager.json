@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-openai-voyager",
+  "url": "https://openai.com/index/voyager",
+  "publishedAt": "2026-12-21T14:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "推出 Voyager 合作计划并公布设计验证结果",
+    "object": "GPT-Ada 与 64 位 RISC-V 内核",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+    "originalUrl": "https://openai.com/index/voyager",
+    "originalPublishedAt": "2026-12-21T14:00:00.000Z",
+    "checkedAt": "2026-12-21T23:39:06.994Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "fact",
+      "quote": "The first model we’re making available through Voyager is GPT-Ada . Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "fact",
+      "quote": "This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "fact",
+      "quote": "We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "fact",
+      "quote": "In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "fact",
+      "quote": "To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "condition",
+      "quote": "Many of the people best positioned to put our most advanced AI to work are outside OpenAI. We’re starting OpenAI Voyager with a small group of these companies and research organizations. How we work with each partner will depend on the problem they’re trying to solve and the capabilities required to solve it."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "condition",
+      "quote": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI. What we learn together will help shape the research we pursue next."
+    },
+    {
+      "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+      "kind": "condition",
+      "quote": "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager. Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms."
+    }
+  ],
+  "title": "Introducing OpenAI Voyager",
+  "displayTitle": "OpenAI 向首批 Voyager 伙伴开放 GPT-Ada，展示 64 位 CPU 设计结果",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T14:07:28.156Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "Voyager",
+    "GPT-Ada",
+    "RISC-V"
+  ],
+  "score": 0.97,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "首次公布 Voyager 的合作方式和 GPT-Ada 内核设计实验，区别于此前 Astra 版本发布和数学研究。"
+  },
+  "summary": "OpenAI 推出面向少数企业和研究机构的 Voyager，首款模型为 GPT-Ada。公司给出书面规格，由模型设计 64 位 RISC-V 内核并写出 RTL，随后在仿真中启动 Linux、通过内存测试。",
+  "investorNote": "芯片设计工具的商业价值要在客户自己的验证流程里衡量，仿真吞吐量不能代替硅片实测。",
+  "narrative": "给出面积上限和指令集要求，把微架构留给模型选。OpenAI 披露，在最高推理强度下，GPT-Ada 生成的设计有九成满足测试要求；通过者的估算吞吐量平均为参考核的 5 倍。这是仿真和设计工具给出的结果。Voyager 首批只面向少数合作伙伴，部分实验还由 OpenAI 研究员代做。客户能否独立复现，决定这项服务能省下多少设计工时。",
+  "eventId": "event-f6adbe6a602d53f1d558910c",
+  "occurrenceId": "occ-f6adbe6a602d53f1d558910c",
+  "clusterId": "event-f6adbe6a602d53f1d558910c",
+  "duplicateOf": null,
+  "relatedItems": []
+}

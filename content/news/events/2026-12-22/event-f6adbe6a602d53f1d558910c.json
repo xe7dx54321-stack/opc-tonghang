@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f6adbe6a602d53f1d558910c",
+  "title": "OpenAI 向首批 Voyager 伙伴开放 GPT-Ada，展示 64 位 CPU 设计结果",
+  "firstSeen": "2026-12-22",
+  "editionDate": "2026-12-22",
+  "occurrences": [
+    {
+      "id": "occ-f6adbe6a602d53f1d558910c",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "推出 Voyager 合作计划并公布设计验证结果",
+        "object": "GPT-Ada 与 64 位 RISC-V 内核",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-22",
+      "reports": [
+        {
+          "ref": "2026-12-22/2026-12-22-openai-voyager",
+          "itemId": "2026-12-22-openai-voyager",
+          "editionDate": "2026-12-22",
+          "url": "https://openai.com/index/voyager",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "title": "OpenAI 向首批 Voyager 伙伴开放 GPT-Ada，展示 64 位 CPU 设计结果"
+        },
+        {
+          "ref": "2026-12-22/2026-12-22-voyager-partners",
+          "itemId": "2026-12-22-voyager-partners",
+          "editionDate": "2026-12-22",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "techcrunch-ai",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-21T18:05:35.000Z",
+          "title": "AMD、Shopify 和 Epic Games 参与 OpenAI 首批 Voyager 合作"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-22"
+}

@@ -1,0 +1,17 @@
+{
+  "snapshotId": "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "publishedAt": "2026-12-21T17:00:00.000Z",
+  "publishedAtQuote": "2026-12-21T17:00:00+00:00",
+  "retrievedAt": "2026-12-21T23:39:07.236Z",
+  "method": "agent-tool",
+  "contentHash": "c5d17ba234b436d448abf08de848af3ab9e2552195e26c7715ccda2ccc4c6484",
+  "quotations": [
+    "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam , a novel platform that allows multiple users to build, share, and run AI agents.",
+    "Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton. The funding will allow the company to expand its team and build a business around its open source software.",
+    "Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely.",
+    "For another project, team members were modifying a font, so Pi Roam spun up a glyph editor and colleagues were invited to edit it together live",
+    "“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil co-founder, said. “You can have different roles, different permissions within that space that you have.”",
+    "And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-maximo-solar",
+  "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "publishedAt": "2026-12-21T20:29:59.000Z",
+  "fact": {
+    "subject": "Maximo Robotics",
+    "action": "在 Ars Technica 专访披露人机配合安装表现及计费方式",
+    "object": "光伏组件铺设机器人",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Condé Nast",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991",
+    "originalUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "originalPublishedAt": "2026-12-21T20:29:59.000Z",
+    "checkedAt": "2026-12-21T23:39:07.209Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991",
+      "kind": "fact",
+      "quote": "One such company, Maximo Robotics , has deployed a construction physical AI platform that enables large tracked robots with industrial robotic arms to automatically pick up and place heavy solar panels in rows for final installation."
+    },
+    {
+      "snapshotId": "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991",
+      "kind": "fact",
+      "quote": "“We’ve had hybrid production robot days with an operator attaching the module where we’re over 600 modules per day per robot,” said Chris Shelton , CEO and co-founder of Maximo Robotics, in an interview with Ars. “We can do that with one crew member supporting the robot.”"
+    },
+    {
+      "snapshotId": "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991",
+      "kind": "fact",
+      "quote": "The company promises millimeter-level precision placement of utility-scale solar modules and offers starting contracts where clients pay only for the solar modules that are installed."
+    },
+    {
+      "snapshotId": "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991",
+      "kind": "condition",
+      "quote": "So Maximo Robotics built in safety features such as obstacle detection and avoidance, with the robots stopping if they detect something in front of them or within a work area exclusion zone. The company has also limited the robots’ movement capabilities by capping speed and preventing them from going backward."
+    }
+  ],
+  "title": "Robots build solar farms as US solar power growth faces labor shortage",
+  "displayTitle": "Maximo 披露光伏安装实绩：一人配一台机器人，单日曾超过 600 块",
+  "source": "ars-technica",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T20:43:42.667Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Maximo Robotics",
+    "Chris Shelton",
+    "光伏安装"
+  ],
+  "score": 0.755,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "独立采访披露铺设组件的人机分工与按件付款，不把旧的累计任务量当成当日交付。"
+  },
+  "summary": "Maximo Robotics 首席执行官向 Ars Technica 表示，机器人搬放组件、人负责固定的组合有过单机单日超过 600 块的记录。公司提供按实际安装组件付费的起步合同。",
+  "investorNote": "按件付费让施工方更容易试用，设备停工和跨场转运成本则直接影响供应商毛利。",
+  "narrative": "Maximo 的履带机器人把组件摆到位，工人负责固定。公司负责人告诉 Ars Technica，这样配合曾让单机一天完成超过 600 块。客户可以从按安装件数付费的合同开始。衡量这门生意，要把阴雨、转场和等料的日子也计入机器成本。",
+  "eventId": "event-bb6c4833fdab0153ee6b98cc",
+  "occurrenceId": "occ-bb6c4833fdab0153ee6b98cc",
+  "clusterId": "event-bb6c4833fdab0153ee6b98cc",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-voyager-partners",
+  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "publishedAt": "2026-12-21T18:05:35.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "宣布与企业和研究机构合作试用",
+    "object": "Voyager 计划首款模型 GPT-Ada",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "b7a6fc51f4e388a8ed5f5b1451728fa2e4cd84fcb45a4eb6a19bac2aadd17628",
+    "originalUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "originalPublishedAt": "2026-12-21T18:05:35.000Z",
+    "checkedAt": "2026-12-21T23:39:07.022Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "b7a6fc51f4e388a8ed5f5b1451728fa2e4cd84fcb45a4eb6a19bac2aadd17628",
+      "kind": "fact",
+      "quote": "On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed."
+    },
+    {
+      "snapshotId": "b7a6fc51f4e388a8ed5f5b1451728fa2e4cd84fcb45a4eb6a19bac2aadd17628",
+      "kind": "fact",
+      "quote": "Through Voyager, companies and research organizations can partner with OpenAI to work on their hardest problems. Frontier labs are constantly searching for new challenges to throw at their models, as existing benchmarks become saturated or trivial for the newest generation of LLMs."
+    },
+    {
+      "snapshotId": "b7a6fc51f4e388a8ed5f5b1451728fa2e4cd84fcb45a4eb6a19bac2aadd17628",
+      "kind": "condition",
+      "quote": "In this case, OpenAI is looking for teams with complicated projects that had seemed too time-consuming or expensive, ideally with unique data at hand. Enterprise users will pay for tokens (OpenAI didn’t share pricing data) and other users will be able to negotiate costs on a case-by-case basis."
+    },
+    {
+      "snapshotId": "b7a6fc51f4e388a8ed5f5b1451728fa2e4cd84fcb45a4eb6a19bac2aadd17628",
+      "kind": "condition",
+      "quote": "Companies partnering with the labs can face concerns about future competition. It’s not clear what kind of intellectual property agreements govern these collaborations, but early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games."
+    }
+  ],
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "displayTitle": "AMD、Shopify 和 Epic Games 参与 OpenAI 首批 Voyager 合作",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T18:11:53.628Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "AMD",
+    "Shopify",
+    "Epic Games"
+  ],
+  "score": 0.74,
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-22/2026-12-22-openai-voyager",
+    "reason": "同一次 Voyager 亮相，报道补充首批合作方及收费条件。"
+  },
+  "summary": "TechCrunch 报道，首批 Voyager 合作方包括 AMD、Shopify 和 Epic Games。企业用户按 token 付费，OpenAI 没有披露具体价格，其他参与者可以逐案协商成本。",
+  "investorNote": "伙伴名单说明试用的行业跨度，还不能据此推算合同额或经常性收入。",
+  "narrative": "据 TechCrunch，AMD、Shopify 和 Epic Games 都在首批伙伴之列。企业按 token 付费，具体价格没有公开。项目还涉及研究人员的协作，不能简单用 API 调用量反推整项合作的成本。",
+  "eventId": "event-f6adbe6a602d53f1d558910c",
+  "occurrenceId": "occ-f6adbe6a602d53f1d558910c",
+  "clusterId": "event-f6adbe6a602d53f1d558910c",
+  "duplicateOf": "2026-12-22-openai-voyager"
+}

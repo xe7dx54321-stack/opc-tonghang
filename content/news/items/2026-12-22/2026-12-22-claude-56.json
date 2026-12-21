@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-claude-56",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "publishedAt": "2026-12-21T19:30:00.000Z",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "发布并新增可编辑三维对象",
+    "object": "Claude Opus 5.6 与 Sonnet 5.6",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d048bb69112ebbc804b037a9a6ac170275895fa8589680e17cc75ec6bab28bb7",
+    "originalUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "originalPublishedAt": "2026-12-21T19:30:00.000Z",
+    "checkedAt": "2026-12-21T23:39:07.078Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "d048bb69112ebbc804b037a9a6ac170275895fa8589680e17cc75ec6bab28bb7",
+      "kind": "fact",
+      "quote": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September."
+    },
+    {
+      "snapshotId": "d048bb69112ebbc804b037a9a6ac170275895fa8589680e17cc75ec6bab28bb7",
+      "kind": "fact",
+      "quote": "The new versions of Sonnet and Opus will also come with new 3D-modeling capabilities, driven around a new kind of artifact called a “3D build.” Similar to existing artifacts for spreadsheets or slide decks, the new 3D Build artifact allows Claude to generate a 3D model of an object that can be edited, shared, or exported to a stand-alone CAD program."
+    },
+    {
+      "snapshotId": "d048bb69112ebbc804b037a9a6ac170275895fa8589680e17cc75ec6bab28bb7",
+      "kind": "condition",
+      "quote": "Focused on business skills like coding and legal work, the two models achieved significantly higher benchmark scores than their predecessors on related tasks. Enhanced safeguards are also in place for tasks related to cybersecurity, biology, cryptography research, and LLM pretraining. Pricing will remain the same for both models."
+    }
+  ],
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "displayTitle": "Anthropic 发布 Claude Opus 和 Sonnet 5.6，新增可编辑的三维模型",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T19:42:57.605Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "3D Build"
+  ],
+  "score": 0.905,
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-20/2026-12-20-claude-pretraining-limits",
+    "reason": "前期只预告下一代 Opus 的预训练限制，本期是相关版本正式发布。",
+    "newInformation": "Opus 和 Sonnet 5.6 正式推出，按 token 价格不变，并提供可编辑导出的 3D Build。"
+  },
+  "summary": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，维持上一代价格。TechCrunch 报道，两款模型可用 3D Build 生成能编辑、分享并导出到独立 CAD 程序的三维对象。",
+  "investorNote": "评估设计软件受到的影响，要看生成结果进入工程工具后还需重做哪些工作。",
+  "narrative": "Claude 的 3D Build 能让用户编辑、分享三维对象，再交给独立 CAD 软件。两款 5.6 模型的标准单价不变，但企业部署还要看数据条款：AWS 说明，Bedrock 上的 Opus 默认涉及最长 30 天的数据留存及人工安全审查，符合条件的企业才可用另一套保障方案实现零留存。",
+  "eventId": "event-09b36a39557a76d4a2f53645",
+  "occurrenceId": "occ-a3bfca2dd6d81aded250f6bc",
+  "clusterId": "event-09b36a39557a76d4a2f53645",
+  "duplicateOf": null,
+  "relatedItems": [
+    "2026-12-22-bedrock-claude-56"
+  ]
+}

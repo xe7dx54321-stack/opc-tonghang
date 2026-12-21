@@ -1,0 +1,17 @@
+{
+  "snapshotId": "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd",
+  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "publishedAt": "2026-12-21T14:52:36.000Z",
+  "publishedAtQuote": "2026-12-21T14:52:36+00:00",
+  "retrievedAt": "2026-12-21T23:39:07.261Z",
+  "method": "agent-tool",
+  "contentHash": "a3176d4264f742412258d48901af48d04e605a657a009e56824d9209d0b60c8a",
+  "quotations": [
+    "Amazon is signaling it’s open to agentic commerce, at least to some extent. The company on Monday said that it has signed a deal with AI agent developer Instinct to allow the company’s AI assistant to browse its online inventory.",
+    "The company says in a blog post that Instinct users will be able to get “shopping assistance” — meaning the AI agent will be able to make personalized shopping recommendations by combining its understanding of a user’s needs and preferences with Amazon’s catalog of hundreds of millions of products.",
+    "The experience is enabled by Amazon’s Shopping Model Context Protocol (MCP) and won’t require users to log in or link their Amazon account.",
+    "The deal comes with a caveat, however: When it’s time to check out, Instinct will shift the conversation over to Alexa.",
+    "The retailer will provide Instinct users with a link that will allow them to continue their conversation with Alexa for Shopping on Amazon’s website or app.",
+    "Terms of Amazon’s deal with Instinct weren’t disclosed, but the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in the Amazon experience on Instinct."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "snapshotId": "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126",
+  "url": "https://openai.com/index/voyager",
+  "publishedAt": "2026-12-21T14:00:00.000Z",
+  "publishedAtQuote": "Mon, 21 Dec 2026 14:00:00 GMT",
+  "retrievedAt": "2026-12-21T23:39:06.994Z",
+  "method": "official-page-and-publisher-rss",
+  "retrievedFrom": "https://openai.com/news/rss.xml",
+  "contentHash": "26ea823df53cd5d30a7a6f100efb413b0f2de585b3df0946f6ddf5a633783867",
+  "quotations": [
+    "The first model we’re making available through Voyager is GPT-Ada . Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.",
+    "This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it.",
+    "We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.",
+    "In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test.",
+    "To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×.",
+    "Many of the people best positioned to put our most advanced AI to work are outside OpenAI. We’re starting OpenAI Voyager with a small group of these companies and research organizations. How we work with each partner will depend on the problem they’re trying to solve and the capabilities required to solve it.",
+    "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI. What we learn together will help shape the research we pursue next.",
+    "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager. Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-22",
+  "window": {
+    "start": 1797809400000,
+    "end": 1797895800000
+  },
+  "digestHash": "1db1620e5fa03b03300593b248e9c9258185c2a7b0a0e58c68e36ea1095662f1",
+  "stories": [
+    {
+      "heading": "OpenAI 向首批 Voyager 伙伴开放 GPT-Ada，展示 64 位 CPU 设计结果",
+      "itemId": "2026-12-22-openai-voyager",
+      "eventId": "event-f6adbe6a602d53f1d558910c",
+      "occurrenceId": "occ-f6adbe6a602d53f1d558910c"
+    },
+    {
+      "heading": "美国众议院以 331 票对 0 票通过芯片出口管制法案，送交总统",
+      "itemId": "2026-12-22-house-chip-export",
+      "eventId": "event-c2b26d72e0bee00a89ebeecd",
+      "occurrenceId": "occ-3965f88fbf262267843ab353"
+    },
+    {
+      "heading": "Anthropic 发布 Claude Opus 和 Sonnet 5.6，新增可编辑的三维模型",
+      "itemId": "2026-12-22-claude-56",
+      "eventId": "event-09b36a39557a76d4a2f53645",
+      "occurrenceId": "occ-a3bfca2dd6d81aded250f6bc"
+    },
+    {
+      "heading": "AWS 披露 EFAv5 网卡设计，双芯片配置消息速率最高达上代 10 倍",
+      "itemId": "2026-12-22-aws-efa-v5",
+      "eventId": "event-d1a248030d2d860740ee07cf",
+      "occurrenceId": "occ-d1a248030d2d860740ee07cf"
+    },
+    {
+      "heading": "Maximo 披露光伏安装实绩：一人配一台机器人，单日曾超过 600 块",
+      "itemId": "2026-12-22-maximo-solar",
+      "eventId": "event-bb6c4833fdab0153ee6b98cc",
+      "occurrenceId": "occ-bb6c4833fdab0153ee6b98cc"
+    },
+    {
+      "heading": "Earendil 推出多人协作平台 Pi Roam，披露 2500 万美元种子轮",
+      "itemId": "2026-12-22-earendil-roam",
+      "eventId": "event-1c222eaf5eedfc8b482246b6",
+      "occurrenceId": "occ-1c222eaf5eedfc8b482246b6"
+    },
+    {
+      "heading": "Liquid AI 发布 DFlash2 草稿模型，手机端 LFM3 生成速度实测达原来的 4.5 倍",
+      "itemId": "2026-12-22-liquid-dflash2",
+      "eventId": "event-e724faa46f362fab453d5246",
+      "occurrenceId": "occ-e724faa46f362fab453d5246"
+    },
+    {
+      "heading": "OpenAI 推出 GPT-6.2 Cyber，仅向部分 Daybreak Red 客户开放",
+      "itemId": "2026-12-22-daybreak-cyber",
+      "eventId": "event-bef1ea862beb5c4df40b32ab",
+      "occurrenceId": "occ-bef1ea862beb5c4df40b32ab"
+    },
+    {
+      "heading": "亚马逊向 Instinct 开放商品目录，结账交给 Alexa",
+      "itemId": "2026-12-22-instinct-amazon",
+      "eventId": "event-f09ae98cf6a478865cd14546",
+      "occurrenceId": "occ-f09ae98cf6a478865cd14546"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-22-aws-efa-v5.json": "7de6a683a78490a5b760174b51f8807766cf47cdc19a51501efb9f6af54ea457",
+    "2026-12-22-bedrock-claude-56.json": "6f6a123ac2282133db6def0109241f1b3f6c90b634f62fb5ae2d74935da22109",
+    "2026-12-22-claude-56-plans.json": "62882bf19e313dcc4107a9eba79dacf51143637829718b2c32de5e93e9983170",
+    "2026-12-22-claude-56.json": "8baf7cd9595a0b47e359c9bd3d99b3e08c738e4928c547b9d1396cc0500d68f2",
+    "2026-12-22-daybreak-cyber.json": "19424c566e4e06a5a47d1555072c4fa525fb960a1f2456143c0d8f7cee35048f",
+    "2026-12-22-earendil-roam.json": "d543af3a0b69db70a854ceac1da320d126c8fb3fb9755de2d7bfa345f5d7eaea",
+    "2026-12-22-house-chip-export.json": "e27d2c2542a46affb33690466e5accc9e775572452d6359dc295df88e6b573df",
+    "2026-12-22-instinct-amazon.json": "88ced5b56630995115e16b6fde68c17794052f63051a5b2d4d3b2eaa07abbc87",
+    "2026-12-22-liquid-dflash2.json": "8d75a33c74be04109b855487baff2be27a89968b8c10c11e437bcb36ce3e2117",
+    "2026-12-22-maximo-solar.json": "fdf962e475da550f2f7a7b7175f3dd89826d2d5292c811f4efb43a9c4d4b7810",
+    "2026-12-22-openai-voyager.json": "3a6339b10e9cb23454b7f5c5e7c7c1cbacb412fc41fbbca26a5da3115550d7b3",
+    "2026-12-22-voyager-partners.json": "9671f96fa78d139e4681d1af7306eb0888c3f02dd461af9c7ff3378ac05d5823"
+  },
+  "evidenceHashes": {
+    "207159454e7981793aec8eda947c2204fabcce615bc31f68edb8fa1840c5b03d.json": "c7a3efdb6280805f9c2a65d436ab1bbf0244a1b0e3ad82a599fd972dceeeff0b",
+    "220e2be793dec371ffd79e43e52babd660b175e9d007dee318ad8c65aec3450d.json": "ff2caa1a3cfd6bb7873d84e8b1591737ebb05352767958d0947a3217b8e8bde1",
+    "2af69d40c095aee4a31aeb691a76faf04ac207edba2a1558316d00e9bd085d93.json": "e9bdc19a1bd2c909ffacf1fbbc8eab8a746d94e614b6ec8a429b60e3c2764306",
+    "5d538c1af4553e1ea0109f2886eb129e6bfee7971eaf20468002397de47957cf.json": "70fac06dd15fe981b13cae20c9183f650dac4f30758c6eb0e487db4b90e445bf",
+    "73869598d6c0e9c14fb3ecc4fb402ac95906c48e77adcbbf5256a149d2856126.json": "a605af2dd3e5686f80e10f7ea351e46c4deae1a8685b77f0a0cad2252179cf66",
+    "7443e1696cc6d96849429521dffdbcac67c40244e40014820a21edecc8ff55c0.json": "df715fe17bc6603e1f1988304be87587ffff9da03f73ce4540c7e6e134cbb4e9",
+    "79d81ca74ada0f49014a5e767f17a31bebbe067fb236d3f861819dd0d4f2fd94.json": "e08ba01f224221fb9eda100363826f1260af243a73d6bc4de4ae63f9acbf5c4d",
+    "88cd871e57209159f3cc7dc35ac5ee9163318b10d06dab20306ac0e4f8313991.json": "21bda8fb031ecc723a9fa3f6c0f26c6095aa8b779cde0364ccfdf982e60104de",
+    "9ae89ebdac75e68dcbdc74d08df5cd988ab45ebd5871c1902bd660ceeb9a3ecd.json": "c59fb1769750ebfa84b163c0a0338a5ee7251d06983f822b1fea49ae834f2aee",
+    "b7a6fc51f4e388a8ed5f5b1451728fa2e4cd84fcb45a4eb6a19bac2aadd17628.json": "eb0c2a355722f4e86adee659e55ffaa9699c3bbe5dd75d54a04b559697933354",
+    "d048bb69112ebbc804b037a9a6ac170275895fa8589680e17cc75ec6bab28bb7.json": "5997b694cd37180ce5de52c6f07451b282a1a1969559392de077fad73c1e9f86",
+    "e0134d01014d4c1da88e9c4792fe6fb4d2ddf7c384abc39a51ee3bafa7c1a84d.json": "0216bdb878a1a4b1913fb0b65d7f93f23c550320b22b96f8820eebade56e1a53"
+  },
+  "eventsHashes": {
+    "event-09b36a39557a76d4a2f53645.json": "e6fe5ce9a3ec0c1e06f00606ca151b75cc6f5768ad8dc96a28577eddf896eaa2",
+    "event-1c222eaf5eedfc8b482246b6.json": "584732d58d64957acfad1fe565442dcbf7009ae9fb5b7fc49c3f1cef4cbf3911",
+    "event-bb6c4833fdab0153ee6b98cc.json": "47b9926dd394223c92b5f2bbdf4e799b749a1cc5f95372af18a550275656f0a6",
+    "event-bef1ea862beb5c4df40b32ab.json": "93cecdb2539a072126dfe0c14ea6a5f1aaf1bc59997400803182a49bdd2e63b8",
+    "event-c2b26d72e0bee00a89ebeecd.json": "43beb2573f40c19ddfef95c929eff94b52dba236b67bc63658d3a8a11cb27f5a",
+    "event-d1a248030d2d860740ee07cf.json": "03f076c78f01f52fb07122a2913b90ebfff9a7d2cf70f476e5908a9495620678",
+    "event-e724faa46f362fab453d5246.json": "e3dc8c7413c481146cee5d34eb15e8e1e2fac1e80b972d319deae2c2b707d024",
+    "event-f09ae98cf6a478865cd14546.json": "efbfd0a195f62d1218eb579a70c61891a832370906fb4dff95625004f6c7d5c2",
+    "event-f6adbe6a602d53f1d558910c.json": "9cc9a5cca79229fea73b2d6868f8814e2ca59f9b2b406ddb018292c7bf53163d"
+  }
+}

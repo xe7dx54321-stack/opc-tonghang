@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-22-bedrock-claude-56",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+  "publishedAt": "2026-12-21T19:58:28.000Z",
+  "fact": {
+    "subject": "Amazon Web Services",
+    "action": "在 Bedrock 和 Claude Platform on AWS 上线",
+    "object": "Claude Opus 5.6 与 Sonnet 5.6",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon Web Services",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "207159454e7981793aec8eda947c2204fabcce615bc31f68edb8fa1840c5b03d",
+    "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "originalPublishedAt": "2026-12-21T19:58:28.000Z",
+    "checkedAt": "2026-12-21T23:39:07.130Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "207159454e7981793aec8eda947c2204fabcce615bc31f68edb8fa1840c5b03d",
+      "kind": "fact",
+      "quote": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS ."
+    },
+    {
+      "snapshotId": "207159454e7981793aec8eda947c2204fabcce615bc31f68edb8fa1840c5b03d",
+      "kind": "fact",
+      "quote": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today on Amazon Bedrock through cross-Region inference (CRIS) profiles on bedrock-runtime . Claude Opus 5.6 is available through the Global, US, and AWS GovCloud (US) profiles. Claude Sonnet 5.6 is available through the Global, US, India, and AWS GovCloud (US) profiles."
+    },
+    {
+      "snapshotId": "207159454e7981793aec8eda947c2204fabcce615bc31f68edb8fa1840c5b03d",
+      "kind": "condition",
+      "quote": "Anthropic designates Claude Opus 5.6 as a Covered Model . By default, its use requires retention of prompts and completions for up to 30 days and human safety review. On Amazon Bedrock, AWS personnel perform the review within the AWS boundary. Set the aws_review data retention mode on your account or project before you invoke the model. See Amazon Bedrock data retention for more details."
+    },
+    {
+      "snapshotId": "207159454e7981793aec8eda947c2204fabcce615bc31f68edb8fa1840c5b03d",
+      "kind": "condition",
+      "quote": "Enterprise Frontier Safeguards (EFS), built in collaboration with AWS, combines the privacy of zero data retention (ZDR) with safeguards for detecting misuse. EFS works by storing data in cloud infrastructure controlled by the customer. EFS eligible customers can use Opus 5.6 with zero data retention."
+    }
+  ],
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+  "displayTitle": "AWS 上线 Claude 5.6，列明 Opus 数据留存条件",
+  "source": "aws-machine-learning",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-21T20:13:16.099Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Amazon Web Services",
+    "Bedrock",
+    "Claude Opus 5.6"
+  ],
+  "score": 0.8,
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-22/2026-12-22-claude-56",
+    "reason": "AWS 为同次发布的两款模型提供具体部署渠道，属于直接上线进展。",
+    "newInformation": "披露 Bedrock 跨区域推理配置和 Opus 的默认留存及合资格企业例外。"
+  },
+  "summary": "AWS 宣布两款 Claude 5.6 模型登陆 Bedrock。Opus 默认要求保留提示与回答最多 30 天并进行人工安全审查。符合 EFS 条件的客户可使用零数据留存方案。",
+  "investorNote": "对处理敏感文档的团队，先核对适用留存模式再定试点范围。",
+  "narrative": "Bedrock 上 Opus 5.6 的默认设置涉及人工安全审查和最长 30 天的数据留存。EFS 允许符合资格的客户采用零留存方案，数据存于客户控制的云基础设施。这项条件会影响哪些真实样本能进入试点。",
+  "eventId": "event-09b36a39557a76d4a2f53645",
+  "occurrenceId": "occ-e39ce43cf1ff84e16051203c",
+  "clusterId": "event-09b36a39557a76d4a2f53645",
+  "duplicateOf": "2026-12-22-claude-56"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-bb6c4833fdab0153ee6b98cc",
+  "title": "Maximo 披露光伏安装实绩：一人配一台机器人，单日曾超过 600 块",
+  "firstSeen": "2026-12-22",
+  "editionDate": "2026-12-22",
+  "occurrences": [
+    {
+      "id": "occ-bb6c4833fdab0153ee6b98cc",
+      "fact": {
+        "subject": "Maximo Robotics",
+        "action": "在 Ars Technica 专访披露人机配合安装表现及计费方式",
+        "object": "光伏组件铺设机器人",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-22",
+      "reports": [
+        {
+          "ref": "2026-12-22/2026-12-22-maximo-solar",
+          "itemId": "2026-12-22-maximo-solar",
+          "editionDate": "2026-12-22",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+          "source": "ars-technica",
+          "owner": "Condé Nast",
+          "role": "observer",
+          "publishedAt": "2026-12-21T20:29:59.000Z",
+          "title": "Maximo 披露光伏安装实绩：一人配一台机器人，单日曾超过 600 块"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-22"
+}
