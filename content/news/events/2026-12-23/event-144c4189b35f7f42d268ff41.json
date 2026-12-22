@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-144c4189b35f7f42d268ff41",
+  "title": "星衍智能发布 Auriga 2.0，双臂仿真中动作模型只接手 12.8% 的步骤",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-144c4189b35f7f42d268ff41",
+      "fact": {
+        "subject": "星衍智能",
+        "action": "发布分层控制系统并披露双臂仿真对比",
+        "object": "Auriga 2.0 的规划器与动作模型分工",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-auriga-dual-arm",
+          "itemId": "2026-12-23-auriga-dual-arm",
+          "editionDate": "2026-12-23",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=1&sn=1c3bc57c41759bba34ce9d6de57ee12b",
+          "source": "wechat-jiqizhixin",
+          "owner": "机器之心",
+          "role": "relayer",
+          "publishedAt": "2026-12-22T09:02:00.000Z",
+          "title": "星衍智能发布 Auriga 2.0，双臂仿真中动作模型只接手 12.8% 的步骤"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

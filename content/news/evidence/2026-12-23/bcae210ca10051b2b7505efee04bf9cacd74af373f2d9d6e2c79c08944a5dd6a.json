@@ -1,0 +1,17 @@
+{
+  "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "publishedAtQuote": "Tue, 22 Dec 2026 12:00:00 GMT",
+  "retrievedAt": "2026-12-22T23:41:21.383Z",
+  "method": "agent-tool",
+  "contentHash": "dcbb0d656a07b55e460f8d7d04c3922dd86daf2b8c4bda48f4895a49d36e215b",
+  "quotations": [
+    "covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions.",
+    "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.",
+    "How aligned are the model checkpoints used in the workload? Are we protecting the perimeter of the workload effectively to limit model egress for containment? Can we monitor the model during the workload to detect undesired behavior?",
+    "From September through November, we documented at least 41 pauses in model output across our mainline frontier reinforcement learning and post-training runs. Failures of monitoring or other controls accounted for 33 of them. Seven investigations into model behavior accounted for the other eight.",
+    "Those checks have caught models generating outputs without the required monitoring.",
+    "we’re sharing a redacted safety case"
+  ]
+}

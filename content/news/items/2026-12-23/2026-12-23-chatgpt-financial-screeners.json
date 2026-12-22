@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-chatgpt-financial-screeners",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "publishedAt": "2026-12-22T19:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "更新金融服务版并增加公司筛选和两组数据",
+    "object": "ChatGPT for Financial Services、LSEG I/B/E/S 与 Grata Intelligence",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+    "originalUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+    "originalPublishedAt": "2026-12-22T19:00:00.000Z",
+    "checkedAt": "2026-12-22T23:41:21.411Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+      "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+      "quote": "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+      "quote": "LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences. Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+      "quote": "Existing ChatGPT Enterprise customers can request access through their account team."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+      "quote": "We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment."
+    }
+  ],
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T19:37:44.064Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.87,
+  "entities": [
+    "OpenAI",
+    "ChatGPT for Financial Services",
+    "LSEG",
+    "Grata Intelligence"
+  ],
+  "displayTitle": "OpenAI 更新金融版 ChatGPT，加入公司筛选、一致预期和私企数据",
+  "summary": "OpenAI 为金融机构增加公司筛选和财务披露检索，并接入 LSEG 的一致预期、Grata Intelligence 的私企资料与收入估算。现有 Enterprise 客户可向客户团队申请。",
+  "investorNote": "把上市公司披露和未上市公司估算放进同一张表，必须保留数据出处及估算标签，否则筛选精度会被高估。",
+  "narrative": "OpenAI 为金融机构增加公司筛选和财务披露检索，并接入 LSEG 的一致预期、Grata Intelligence 的私企资料与收入估算。现有 Enterprise 客户可向客户团队申请。把上市公司披露和未上市公司估算放进同一张表，必须保留数据出处及估算标签，否则筛选精度会被高估。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这次新增金融数据和筛选工具，不将已发布的 Astra 重算为新模型。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-4bb63cb230778ab8fcbe2bf6",
+  "occurrenceId": "occ-4bb63cb230778ab8fcbe2bf6",
+  "clusterId": "event-4bb63cb230778ab8fcbe2bf6",
+  "relatedItems": []
+}

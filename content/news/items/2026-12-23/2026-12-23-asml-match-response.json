@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-asml-match-response",
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+  "publishedAt": "2026-12-22T13:20:00.000Z",
+  "fact": {
+    "subject": "ASML 与欧盟委员会",
+    "action": "分别就国会通过的设备管制条款提出维护风险与协商要求",
+    "object": "MATCH 法案对在华光刻设备服务的影响",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "91e4bb2982c63299b7c17163c2fa24e182b0005d29a3b670db968d31baf2687c",
+    "originalUrl": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+    "originalPublishedAt": "2026-12-22T13:20:00.000Z",
+    "checkedAt": "2026-12-22T23:41:21.439Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "91e4bb2982c63299b7c17163c2fa24e182b0005d29a3b670db968d31baf2687c",
+      "quote": "We remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives,"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "91e4bb2982c63299b7c17163c2fa24e182b0005d29a3b670db968d31baf2687c",
+      "quote": "Meanwhile, European Commission President Ursula von der Leyen urged Washington to reach an agreement with the EU before the legislation takes effect, as both sides share an interest in the protection of sensitive technologies and fair competition."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "91e4bb2982c63299b7c17163c2fa24e182b0005d29a3b670db968d31baf2687c",
+      "quote": "For now, ASML does not intend to alter its production expansion plans and expects its earnings targets to be met given an abundance of orders."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "91e4bb2982c63299b7c17163c2fa24e182b0005d29a3b670db968d31baf2687c",
+      "quote": "However, extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approach between close partners."
+    }
+  ],
+  "title": "ASML and EU condemn new US bans on chipmaking equipment for China",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T13:31:54.438Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.805,
+  "entities": [
+    "ASML",
+    "欧盟委员会",
+    "MATCH Act"
+  ],
+  "displayTitle": "ASML 警告 MATCH 法案会给在华光刻机维护带来风险，欧盟要求磋商",
+  "summary": "据 Tom’s Hardware，ASML 担心在华设备服务受限会危及技术和知识产权，暂未改变扩产计划。欧盟委员会主席呼吁在法案生效前与美国达成协议。",
+  "investorNote": "厂商对能否履行维保合同提出异议，不等于设备已停服。对晶圆厂而言，服务许可和故障恢复时间比新增设备报价更迫切。",
+  "narrative": "据 Tom’s Hardware，ASML 担心在华设备服务受限会危及技术和知识产权，暂未改变扩产计划。欧盟委员会主席呼吁在法案生效前与美国达成协议。厂商对能否履行维保合同提出异议，不等于设备已停服。对晶圆厂而言，服务许可和故障恢复时间比新增设备报价更迫切。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-22/2026-12-22-house-chip-export",
+    "reason": "两方回应直接针对上一期众议院通过的组合立法中的 MATCH 条款。",
+    "newInformation": "新增设备商对履约、知识产权及扩产的表态，以及欧方提出的生效前协商要求。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-c2b26d72e0bee00a89ebeecd",
+  "occurrenceId": "occ-fab956b88434748cf183769b",
+  "clusterId": "event-c2b26d72e0bee00a89ebeecd",
+  "relatedItems": []
+}

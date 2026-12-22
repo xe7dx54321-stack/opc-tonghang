@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-kimi-flash-evaluation",
+  "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+  "publishedAt": "2026-12-22T14:12:59.000Z",
+  "fact": {
+    "subject": "月之暗面",
+    "action": "公布小模型及拟议 API 定价，报道同时披露第三方测评结果",
+    "object": "Kimi K3.2 Flash 与 K3.1 Pro 的得分和输出用量",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+    "originalUrl": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+    "originalPublishedAt": "2026-12-22T14:12:59.000Z",
+    "checkedAt": "2026-12-22T23:41:21.354Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+      "quote": "Moonshot has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+      "quote": "Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+      "quote": "The catch: K3.2 Flash generates an average of 277,000 output tokens per task . That's 3.4 times as many as K3.1 Pro and one of the highest averages of any model in the Intelligence Index v5.1."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+      "quote": "The company plans to charge $0.30 per million input tokens and $1.20 per million output tokens. Cached input will cost $0.006 per million tokens, 98 percent less than uncached input, according to Moonshot."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+      "quote": "The company says Kimi K3.1 Pro still has the edge on more demanding work, and Flash continues to trail other leading models. K3.2 Flash has a one-million-token context window and can process text, images, and video but responds only in text."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3",
+      "quote": "Moonshot recommends K3.2 Flash for high-volume tasks like document processing, information extraction, and classification, as well as applications where speed matters, like real-time assistants and browser automation."
+    }
+  ],
+  "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T14:33:10.091Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.885,
+  "entities": [
+    "月之暗面",
+    "Kimi K3.2 Flash",
+    "Artificial Analysis"
+  ],
+  "displayTitle": "Kimi K3.2 Flash 与 Pro 评测同分，平均输出量却是后者的 3.4 倍",
+  "summary": "据 The Decoder 引述 Artificial Analysis，Kimi K3.2 Flash 与 K3.1 Pro 在 Intelligence Index v5.1 上同得 43 分，Flash 平均每题输出 27.7 万个 token。月之暗面公布的 API 输出拟价为每百万 token 1.20 美元。",
+  "investorNote": "同一批任务上，单价优势会被更长的输出部分抵消。给模型规定交付格式后，再比每份合格结果的成本，比按价目表采购更可靠。",
+  "narrative": "据 The Decoder 引述 Artificial Analysis，Kimi K3.2 Flash 与 K3.1 Pro 在 Intelligence Index v5.1 上同得 43 分，Flash 平均每题输出 27.7 万个 token。月之暗面公布的 API 输出拟价为每百万 token 1.20 美元。同一批任务上，单价优势会被更长的输出部分抵消。给模型规定交付格式后，再比每份合格结果的成本，比按价目表采购更可靠。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次是 Flash 新型号及其用量评测，并非此前基于 Kimi-K3 的推理硬件优化。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-84fddab1883474cb0da40082",
+  "occurrenceId": "occ-84fddab1883474cb0da40082",
+  "clusterId": "event-84fddab1883474cb0da40082",
+  "relatedItems": []
+}

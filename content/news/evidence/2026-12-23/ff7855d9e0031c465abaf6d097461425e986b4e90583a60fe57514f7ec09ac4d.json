@@ -1,0 +1,16 @@
+{
+  "snapshotId": "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "publishedAt": "2026-12-22T19:00:00.000Z",
+  "publishedAtQuote": "Tue, 22 Dec 2026 19:00:00 GMT",
+  "retrievedAt": "2026-12-22T23:41:21.411Z",
+  "method": "agent-tool",
+  "contentHash": "384b80745aea29d11bbf27dc1c581367c5e5bd258e6132b568986e063fbb9151",
+  "quotations": [
+    "Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.",
+    "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures.",
+    "LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences. Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets.",
+    "Existing ChatGPT Enterprise customers can request access through their account team.",
+    "We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment."
+  ]
+}

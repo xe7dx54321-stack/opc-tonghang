@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-physis-silicon-sgt",
+  "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+  "publishedAt": "2026-12-22T05:47:00.000Z",
+  "fact": {
+    "subject": "逆矩阵",
+    "action": "公布器件设计框架和分阶段仿真结果",
+    "object": "PhysisSilicon 的 30 V SGT 功率器件设计",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+    "originalUrl": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+    "originalPublishedAt": "2026-12-22T13:47:00+08:00",
+    "checkedAt": "2026-12-22T23:41:21.468Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+      "quote": "基于与多家芯片公司的合作，逆矩阵正式发布 PhysisSilicon，一套基于世界模型、面向半导体器件设计与仿真的递归自我改进（RSI）框架。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+      "quote": "12 月 17 日，逆矩阵在汇聚半导体产业链上下游头部企业的芯联资本 2026 投资人年会上首次展示了这一成果。目前，逆矩阵正与多家芯片公司合作，将世界模型引入功率器件研发流程，推动候选设计从仿真验证走向实际制造。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+      "quote": "据逆矩阵披露，在满足 30 V 耐压要求的前提下，PhysisSilicon 仅用 19 小时 51 分，便将 SGT 功率器件的仿真比导通电阻从 9.30 降至 4.50 mΩ·mm²，降幅达 51.7%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+      "quote": "注：19 小时 51 分为首阶段设计与仿真验证用时，不包含流片、试制及后续独立实验。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+      "quote": "而PhysisSilicon 仍在不断探索器件的性能极限。 在后续的十二参数分层掺杂实验中，9 次独立搜索，每一次都找到了耐压达标、比导通电阻更低的设计。最优方案的仿真比导通电阻进一步降至 2.776 mΩ·mm²，较最初的 9.30 mΩ·mm² 累计降低约 70%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b",
+      "quote": "在这次分层掺杂设计中，PhysisSilicon 选取了十二个连续参数。与均匀掺杂设计相比，多出来的四个参数，两个决定相邻层的掺杂浓度比，两个决定各层的厚度占比。假设每个参数仅取十档，在施加几何约束之前，八个参数就有一亿种组合，十二个参数则有一万亿种理论组合。"
+    }
+  ],
+  "title": "20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T08:26:13.479Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.7925,
+  "entities": [
+    "逆矩阵",
+    "PhysisSilicon",
+    "SGT"
+  ],
+  "displayTitle": "逆矩阵公布 PhysisSilicon 仿真结果，30 V 功率器件比导通电阻下降 51.7%",
+  "summary": "雷峰网报道，逆矩阵公布了 PhysisSilicon 的分阶段结果。公司称，在满足 30 V 耐压要求时，首轮设计将 SGT 器件仿真比导通电阻从 9.30 降至 4.50 mΩ·mm²，耗时 19 小时 51 分，不含流片或试制。",
+  "investorNote": "后续搜索的最优值不能算入首轮耗时。要衡量设计工具的商业价值，得看实际制程波动下还能留下多少性能增益。",
+  "narrative": "雷峰网报道，逆矩阵公布了 PhysisSilicon 的分阶段结果。公司称，在满足 30 V 耐压要求时，首轮设计将 SGT 器件仿真比导通电阻从 9.30 降至 4.50 mΩ·mm²，耗时 19 小时 51 分，不含流片或试制。后续搜索的最优值不能算入首轮耗时。要衡量设计工具的商业价值，得看实际制程波动下还能留下多少性能增益。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露器件搜索实验的指标和范围，早前会场展示仅作背景，与其他处理器设计案例分开。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-ad27c6a0025909ed5b1d2e6c",
+  "occurrenceId": "occ-ad27c6a0025909ed5b1d2e6c",
+  "clusterId": "event-ad27c6a0025909ed5b1d2e6c",
+  "relatedItems": []
+}

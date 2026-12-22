@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-auriga-dual-arm",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=1&sn=1c3bc57c41759bba34ce9d6de57ee12b",
+  "publishedAt": "2026-12-22T09:02:00.000Z",
+  "fact": {
+    "subject": "星衍智能",
+    "action": "发布分层控制系统并披露双臂仿真对比",
+    "object": "Auriga 2.0 的规划器与动作模型分工",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "机器之心",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=1&sn=1c3bc57c41759bba34ce9d6de57ee12b",
+    "originalPublishedAt": "2026-12-22T17:02:00+08:00",
+    "checkedAt": "2026-12-22T23:41:21.525Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+      "quote": "星衍智能发布Auriga 2.0：从云端通用智能到端侧物理能力"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+      "quote": "在进一步扩展至 16 项任务、每组 800 局的评测中， 选择性引入 S1 取得 52.25% 的成功率，高于纯 S2 的 49.50%；总规划器 Token 减少 14.1%，未缓存输入 Token 减少 15.5%，小脑执行占比为 12.8%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+      "quote": "在 RoboDojo 的 16 项双臂任务、每组 800 局测试中，四款外部 VLA/WAM 通过统一接口接入规划器后，成功率均未超过纯 System 2 的 49.5%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+      "quote": "System 2 决定何时委派，System 1 负责连续执行，而 Auriga 保留随时检查与接管的能力"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+      "quote": "如果机器人长时间停留在空中，系统便可以判断操作停滞，并让 System 2 重新接管。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+      "quote": "在双臂真机与 RoboDojo 仿真中完成演示。"
+    }
+  ],
+  "title": "GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案",
+  "source": "wechat-jiqizhixin",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T13:01:02.462Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.83,
+  "entities": [
+    "星衍智能",
+    "Auriga 2.0",
+    "RoboDojo"
+  ],
+  "displayTitle": "星衍智能发布 Auriga 2.0，双臂仿真中动作模型只接手 12.8% 的步骤",
+  "summary": "据机器之心，星衍智能在 RoboDojo 的 16 项任务中对比两套方案，每组 800 局。按需委派动作后，成功率从纯规划器的 49.50% 升至 52.25%，规划器 token 总量减少 14.1%。",
+  "investorNote": "这组数据支持挑选交接时机，不能推算真机产线的成功率。更换动作模型后能否保留增益，决定了接口本身值多少钱。",
+  "narrative": "据机器之心，星衍智能在 RoboDojo 的 16 项任务中对比两套方案，每组 800 局。按需委派动作后，成功率从纯规划器的 49.50% 升至 52.25%，规划器 token 总量减少 14.1%。这组数据支持挑选交接时机，不能推算真机产线的成功率。更换动作模型后能否保留增益，决定了接口本身值多少钱。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "事件主体是星衍的新控制系统及自身实验，标题提及的 GPT-Ada 只是背景。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-144c4189b35f7f42d268ff41",
+  "occurrenceId": "occ-144c4189b35f7f42d268ff41",
+  "clusterId": "event-144c4189b35f7f42d268ff41",
+  "relatedItems": []
+}

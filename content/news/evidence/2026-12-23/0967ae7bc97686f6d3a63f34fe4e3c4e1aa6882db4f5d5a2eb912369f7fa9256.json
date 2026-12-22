@@ -1,0 +1,18 @@
+{
+  "snapshotId": "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=1&sn=1c3bc57c41759bba34ce9d6de57ee12b",
+  "publishedAt": "2026-12-22T17:02:00+08:00",
+  "publishedAtQuote": "2026-12-22 17:02",
+  "retrievedAt": "2026-12-22T23:41:21.525Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/8d97af31b0de9e48da74558af128a4673d78c9a3.xml",
+  "contentHash": "f69bab0bd96c6f2eed8a585f53172fe3bd0782f50333ca8cac452126c9458ce0",
+  "quotations": [
+    "星衍智能发布Auriga 2.0：从云端通用智能到端侧物理能力",
+    "在进一步扩展至 16 项任务、每组 800 局的评测中， 选择性引入 S1 取得 52.25% 的成功率，高于纯 S2 的 49.50%；总规划器 Token 减少 14.1%，未缓存输入 Token 减少 15.5%，小脑执行占比为 12.8%。",
+    "在 RoboDojo 的 16 项双臂任务、每组 800 局测试中，四款外部 VLA/WAM 通过统一接口接入规划器后，成功率均未超过纯 System 2 的 49.5%。",
+    "System 2 决定何时委派，System 1 负责连续执行，而 Auriga 保留随时检查与接管的能力",
+    "如果机器人长时间停留在空中，系统便可以判断操作停滞，并让 System 2 重新接管。",
+    "在双臂真机与 RoboDojo 仿真中完成演示。"
+  ]
+}

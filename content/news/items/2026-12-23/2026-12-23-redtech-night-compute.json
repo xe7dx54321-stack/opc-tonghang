@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-redtech-night-compute",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+  "publishedAt": "2026-12-22T10:00:00.000Z",
+  "fact": {
+    "subject": "小红书技术团队",
+    "action": "披露推荐系统批量任务错峰调度及业务结果",
+    "object": "潮汐计算 Agent 与 RedStorm 的任务交接",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "小红书",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+    "originalPublishedAt": "2026-12-22T18:00:00+08:00",
+    "checkedAt": "2026-12-22T23:41:21.495Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "目前，潮汐计算已经应用于小红书推荐系统的多个业务场景，包括 C2C 个人售卖、中低活人群推荐优化、兴趣探索等。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "我们把这部分跨系统的判断和协调交给 Agent。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "调度器把夜间窗口分成 16 个半小时时段。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "每个时段分别计算前一天和一周前同期的自然流量均值，取较高值向上取整，作为线上业务的预留量。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "跨时段交接额度时，也要等 RedStorm 确认前一项任务已降档，下一项任务才能使用释放的额度。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "以 C2C 个人售卖场域为例，多个核心业务指标取得了正向收益：商品组件点击率 +3.39%、推荐渠道支付订单数 +4.49%、私信咨询点击次数 +4.40%、立即购买点击次数 +4.46%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "已确认派发的任务直接跳过，结果不明的沿用原任务号核对和重试。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909",
+      "quote": "若任务正在运行，Agent 会定位当晚的执行单，预览取消的影响，交由有权限的人确认。"
+    }
+  ],
+  "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+  "source": "wechat-redtech",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T13:01:07.828Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.85,
+  "entities": [
+    "小红书",
+    "RedStorm",
+    "潮汐计算 Agent"
+  ],
+  "displayTitle": "小红书披露夜间推荐调度方案，个人售卖场景推荐渠道支付订单数增 4.49%",
+  "summary": "小红书技术团队介绍，潮汐计算 Agent 协调夜间推荐任务，调度器按半小时分配额度，前一任务确认降档后才交给下一任务。团队报告个人售卖场景的推荐渠道支付订单数提升 4.49%。",
+  "investorNote": "业务收益对应整套错峰计算方案，不能全部归到 Agent 名下。单独衡量调度效果，需要看同等容量下早高峰前交付的有效结果。",
+  "narrative": "小红书技术团队介绍，潮汐计算 Agent 协调夜间推荐任务，调度器按半小时分配额度，前一任务确认降档后才交给下一任务。团队报告个人售卖场景的推荐渠道支付订单数提升 4.49%。业务收益对应整套错峰计算方案，不能全部归到 Agent 名下。单独衡量调度效果，需要看同等容量下早高峰前交付的有效结果。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "推荐系统团队首次在本期材料中披露夜间任务的执行规则和业务口径。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-8c54cdb4316b18a1af4fc866",
+  "occurrenceId": "occ-8c54cdb4316b18a1af4fc866",
+  "clusterId": "event-8c54cdb4316b18a1af4fc866",
+  "relatedItems": []
+}

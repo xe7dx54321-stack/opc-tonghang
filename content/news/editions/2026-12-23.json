@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-23",
+  "window": {
+    "start": 1797895800000,
+    "end": 1797982200000
+  },
+  "digestHash": "fde154ec9b9912b097817b7f2cdf214b624282310f3d9fdfecf96efae9136af8",
+  "stories": [
+    {
+      "heading": "Kimi K3.2 Flash 与 Pro 评测同分，平均输出量却是后者的 3.4 倍",
+      "itemId": "2026-12-23-kimi-flash-evaluation",
+      "eventId": "event-84fddab1883474cb0da40082",
+      "occurrenceId": "occ-84fddab1883474cb0da40082"
+    },
+    {
+      "heading": "ASML 警告 MATCH 法案会给在华光刻机维护带来风险，欧盟要求磋商",
+      "itemId": "2026-12-23-asml-match-response",
+      "eventId": "event-c2b26d72e0bee00a89ebeecd",
+      "occurrenceId": "occ-fab956b88434748cf183769b"
+    },
+    {
+      "heading": "逆矩阵公布 PhysisSilicon 仿真结果，30 V 功率器件比导通电阻下降 51.7%",
+      "itemId": "2026-12-23-physis-silicon-sgt",
+      "eventId": "event-ad27c6a0025909ed5b1d2e6c",
+      "occurrenceId": "occ-ad27c6a0025909ed5b1d2e6c"
+    },
+    {
+      "heading": "OpenAI 公开 IM2 训练安全论证，披露三个月内至少 41 次暂停输出",
+      "itemId": "2026-12-23-openai-im2-safety-case",
+      "eventId": "event-7771739aa84b648ed75b7450",
+      "occurrenceId": "occ-7771739aa84b648ed75b7450"
+    },
+    {
+      "heading": "小红书披露夜间推荐调度方案，个人售卖场景推荐渠道支付订单数增 4.49%",
+      "itemId": "2026-12-23-redtech-night-compute",
+      "eventId": "event-8c54cdb4316b18a1af4fc866",
+      "occurrenceId": "occ-8c54cdb4316b18a1af4fc866"
+    },
+    {
+      "heading": "星衍智能发布 Auriga 2.0，双臂仿真中动作模型只接手 12.8% 的步骤",
+      "itemId": "2026-12-23-auriga-dual-arm",
+      "eventId": "event-144c4189b35f7f42d268ff41",
+      "occurrenceId": "occ-144c4189b35f7f42d268ff41"
+    },
+    {
+      "heading": "厘清智能发布 Litchi World 白皮书，披露 75 项机器人任务的仿真复用情况",
+      "itemId": "2026-12-23-litchi-world-sim",
+      "eventId": "event-764754d5aaec533916bf5c00",
+      "occurrenceId": "occ-764754d5aaec533916bf5c00"
+    },
+    {
+      "heading": "元触科技披露触觉模组批量复购，称定制开发周期从 18 天缩至 5 天",
+      "itemId": "2026-12-23-yuanchu-tactile",
+      "eventId": "event-e9fbab1c67535181391d0f79",
+      "occurrenceId": "occ-e9fbab1c67535181391d0f79"
+    },
+    {
+      "heading": "OpenAI 更新金融版 ChatGPT，加入公司筛选、一致预期和私企数据",
+      "itemId": "2026-12-23-chatgpt-financial-screeners",
+      "eventId": "event-4bb63cb230778ab8fcbe2bf6",
+      "occurrenceId": "occ-4bb63cb230778ab8fcbe2bf6"
+    },
+    {
+      "heading": "Uber 与文远知行把合作扩至伦敦，GXR 将先做测绘和路测",
+      "itemId": "2026-12-23-weride-london-tests",
+      "eventId": "event-4c3de2cf7f278055a2a7b307",
+      "occurrenceId": "occ-4c3de2cf7f278055a2a7b307"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-23-asml-match-response.json": "2767e899ff79452665dbf87c4635a2c0d3c3e053da7c9784b66fb78dded15f1c",
+    "2026-12-23-auriga-dual-arm.json": "6dd0959627bd9cd5827949dcd8fd33065311d75bb7530b3eeb588e5991ad1456",
+    "2026-12-23-chatgpt-financial-screeners.json": "025961e4cacc288f0da8b8d8036b2f72bc3f32c97e7027959a4764205aeaad1b",
+    "2026-12-23-kimi-flash-evaluation.json": "c860a7009380f336025437db5faa9e69dd022b06bb395705bae4424c582a9811",
+    "2026-12-23-litchi-world-sim.json": "2e96ea8b49ba60aa9713e26effa713d58a60a53229e75dd9a9cad3a356d87bbd",
+    "2026-12-23-openai-im2-safety-case.json": "4ca34200a29c00bc0f6d92b698fcae89a8cbc127f3dec3f22a556559f332196d",
+    "2026-12-23-physis-silicon-sgt.json": "673645817acc2405f1963a7e2cf82eac623dbd91eead7a7338784cc6948ce7da",
+    "2026-12-23-redtech-night-compute.json": "a8fbc70448a070aadcf204bc95558b384136396dcc3141952ce39defff623200",
+    "2026-12-23-weride-london-tests.json": "cb47a890e13fa76daa5fb6a3b51552ad85471ddb51d9aa2b6726721d82238d61",
+    "2026-12-23-yuanchu-tactile.json": "7163c842dc6512928ecedc25eba6794c3c7da59a40bb849483395a6884cd715d"
+  },
+  "evidenceHashes": {
+    "0967ae7bc97686f6d3a63f34fe4e3c4e1aa6882db4f5d5a2eb912369f7fa9256.json": "061c17ef64e34c0b5e81fbc6af6707f350cca6c75cd44c4321965a63402d8c56",
+    "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240.json": "3bd5674f944d25f24c2d5268fb4be60f9cc59620fc014b73941d8e3049ecbb9f",
+    "42f949c4375622f1c658638f9359fa5a3fe37ab9bbe12f9f8d0cede0a0016909.json": "0c162aef2495cc55534d01d9f441b9b60f21d38532ca3bd2d158d7c2307e340d",
+    "55ce07a244aac0ef720ebd6354d0828c6b40c1dfe8ea17b68768b811b3c37664.json": "a6f5f047282c568ad320d0e43b80992b99eb322e2af7ebe22d05d77efcbffcc8",
+    "80b2c9b6e557d59f3942217ae62d6dc46e8c9776d5139fa97b6ff7acb39f22c3.json": "4d28fdd5207a320468befb16e2083a809704b7d4030fe09806ed3f9b8fda8424",
+    "91e4bb2982c63299b7c17163c2fa24e182b0005d29a3b670db968d31baf2687c.json": "284cdafc2681ba6586f604d7210c39eae77f28743793a2db70a308fb38b1fdfa",
+    "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a.json": "75c84abe1bd3c9419b5df7c2d73c72a62cd9768205170a98bfcf54e32dcb9c7f",
+    "cf32929c2769f677746e091681606cce733bfb9ee33ec047f1fe093fca00e312.json": "f39c20733fc27dc023c7dea37cd8bd61f0268b07c928a3588384eb63ab940f78",
+    "fc47e7be84df37dfa66531eec87b1b60443993796fc87b03bb55b161bb1a097b.json": "fc21f41022f30130397cf4453a8cdcbde6a80bebd3dc748faa404692a8c34ffd",
+    "ff7855d9e0031c465abaf6d097461425e986b4e90583a60fe57514f7ec09ac4d.json": "a987330d55267bc5364c5c429098664df6b77a5a5e776065cf9c3277071c3d2f"
+  },
+  "eventsHashes": {
+    "event-144c4189b35f7f42d268ff41.json": "b29b17bd714c332606d3d3583eccf720a77418bc0366a8f55f83ae3a53633990",
+    "event-4bb63cb230778ab8fcbe2bf6.json": "4ba1fa2fb9c6ab03d89936d42d6d4b715693699f03a7b1d0b65b9fc1b018aa02",
+    "event-4c3de2cf7f278055a2a7b307.json": "f673f2fada254fbfd9f7dd1e2dd4449c8d73c61e463625489280871e0cd56611",
+    "event-764754d5aaec533916bf5c00.json": "ef693ba57bc4165f1c9862b837efb975a8a90f8230867a4138ba40c304a26bcb",
+    "event-7771739aa84b648ed75b7450.json": "b7244127f9d92f123fd2fe9acc53c1744bb7cc4fc88632f539b9c0db3666a5f5",
+    "event-84fddab1883474cb0da40082.json": "a0dcba32c209a85604fb817b2f982c4d2986c2ef09d73ef7468e6c4bdc14f446",
+    "event-8c54cdb4316b18a1af4fc866.json": "68c4cec57e9a25efa9b1fd7950ff247d82c2e2b2884e896bc05dc41e4509d357",
+    "event-ad27c6a0025909ed5b1d2e6c.json": "6d494a83a4b9d1b54f8f5e41fde7710f68aaf3bf8a89591280502b5930bd13d4",
+    "event-c2b26d72e0bee00a89ebeecd.json": "7116f271ca370d959f7210b28b05ad09a1eab16541f85d4da3707d17316d02f7",
+    "event-e9fbab1c67535181391d0f79.json": "64d0b25177b9389f21a2bdd742753330daab8fb2f3348a8a5187e96bcc5246a7"
+  }
+}

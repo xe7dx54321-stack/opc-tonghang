@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-weride-london-tests",
+  "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+  "publishedAt": "2026-12-22T17:21:13.000Z",
+  "fact": {
+    "subject": "Uber 与文远知行",
+    "action": "宣布将合作扩展至伦敦，计划测绘和测试",
+    "object": "文远知行 GXR 自动驾驶车在伦敦的试点",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "55ce07a244aac0ef720ebd6354d0828c6b40c1dfe8ea17b68768b811b3c37664",
+    "originalUrl": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+    "originalPublishedAt": "2026-12-22T17:21:13.000Z",
+    "checkedAt": "2026-12-22T23:41:21.609Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "55ce07a244aac0ef720ebd6354d0828c6b40c1dfe8ea17b68768b811b3c37664",
+      "quote": "Uber said on Tuesday that Chinese autonomous vehicle developer WeRide will begin mapping and testing self-driving vehicles in London, the latest expansion in a multi-city partnership between the two companies."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "55ce07a244aac0ef720ebd6354d0828c6b40c1dfe8ea17b68768b811b3c37664",
+      "quote": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks. The pilot is part of the U.K. government’s plan to begin trials for self-driving vehicles."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "55ce07a244aac0ef720ebd6354d0828c6b40c1dfe8ea17b68768b811b3c37664",
+      "quote": "But unlike those U.S. cities, London doesn’t yet have a commercial robotaxi service."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "55ce07a244aac0ef720ebd6354d0828c6b40c1dfe8ea17b68768b811b3c37664",
+      "quote": "Uber has partnered with some of these players to deploy robotaxis in London, including Wayve and Pony.ai."
+    }
+  ],
+  "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T17:36:24.681Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.69,
+  "entities": [
+    "Uber",
+    "文远知行",
+    "GXR"
+  ],
+  "displayTitle": "Uber 与文远知行把合作扩至伦敦，GXR 将先做测绘和路测",
+  "summary": "据 TechCrunch，Uber 宣布文远知行将在伦敦开展自动驾驶测绘与测试，GXR 车辆预计数周内抵达。报道时当地尚无商业 Robotaxi 服务。",
+  "investorNote": "平台合作给车队提供了潜在订单入口，但测试车辆到场与获准收费载客仍是两个不同节点。",
+  "narrative": "据 TechCrunch，Uber 宣布文远知行将在伦敦开展自动驾驶测绘与测试，GXR 车辆预计数周内抵达。报道时当地尚无商业 Robotaxi 服务。平台合作给车队提供了潜在订单入口，但测试车辆到场与获准收费载客仍是两个不同节点。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "伦敦试点是双方针对特定城市的新安排，与其他车队在深圳示范运营无关。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-4c3de2cf7f278055a2a7b307",
+  "occurrenceId": "occ-4c3de2cf7f278055a2a7b307",
+  "clusterId": "event-4c3de2cf7f278055a2a7b307",
+  "relatedItems": []
+}

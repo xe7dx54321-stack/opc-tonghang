@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-4c3de2cf7f278055a2a7b307",
+  "title": "Uber 与文远知行把合作扩至伦敦，GXR 将先做测绘和路测",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-4c3de2cf7f278055a2a7b307",
+      "fact": {
+        "subject": "Uber 与文远知行",
+        "action": "宣布将合作扩展至伦敦，计划测绘和测试",
+        "object": "文远知行 GXR 自动驾驶车在伦敦的试点",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-weride-london-tests",
+          "itemId": "2026-12-23-weride-london-tests",
+          "editionDate": "2026-12-23",
+          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-22T17:21:13.000Z",
+          "title": "Uber 与文远知行把合作扩至伦敦，GXR 将先做测绘和路测"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-764754d5aaec533916bf5c00",
+  "title": "厘清智能发布 Litchi World 白皮书，披露 75 项机器人任务的仿真复用情况",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-764754d5aaec533916bf5c00",
+      "fact": {
+        "subject": "厘清智能",
+        "action": "发布白皮书并报告仿真环境复用与留出真机测试",
+        "object": "Litchi World 的 75 项机器人任务",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-litchi-world-sim",
+          "itemId": "2026-12-23-litchi-world-sim",
+          "editionDate": "2026-12-23",
+          "url": "https://www.qbitai.com/2026/12/518852.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-22T12:54:47.000Z",
+          "title": "厘清智能发布 Litchi World 白皮书，披露 75 项机器人任务的仿真复用情况"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

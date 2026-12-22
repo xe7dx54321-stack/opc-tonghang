@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-yuanchu-tactile",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&mid=2247561527&idx=1&sn=2abdfb6d2d21896edf17e55165152121",
+  "publishedAt": "2026-12-22T05:48:00.000Z",
+  "fact": {
+    "subject": "元触科技",
+    "action": "在采访中披露触觉模组供货和标定周期测算",
+    "object": "PINO-Mag 磁霍尔触觉传感器及定制流程",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "甲子光年",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&mid=2247561527&idx=1&sn=2abdfb6d2d21896edf17e55165152121",
+    "originalPublishedAt": "2026-12-22T13:48:00+08:00",
+    "checkedAt": "2026-12-22T23:41:21.555Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240",
+      "quote": "据深圳元触科技（下称“元触”）提供的数据，这家团队四五十人、成立刚满一年的公司，在手订单已超数千万元，目前已向多家头部具身企业大批量供货，其中多为批量复购。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240",
+      "quote": "据元触结合同行调研和自身开发经验测算，新结构所需的实测标定数据可从约10万条减少至3000条，算法设计、数据采集和验证优化三个环节的开发时间从18天（40人天）缩至5天（11人天）"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240",
+      "quote": "当手指受到挤压，硅胶发生形变，埋在里面的微小磁体会随之移动或倾斜，下方霍尔芯片读取到的磁场随之发生变化。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240",
+      "quote": "每一次指尖结构或材料的改变，都可能改变磁场与受力之间的关系。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "3a8e8a609fe28fb1f76fec8e3c7c0d07162fa1bac9cc1d3defc3f42e86821240",
+      "quote": "元触自研的PINO-Mag超维力场磁霍尔触觉方案，已进入多家头部客户的批量采购名单。"
+    }
+  ],
+  "title": "拿下数千万元订单后，深圳一家公司用“果链”逻辑规模化交付机器人触觉｜甲子光年",
+  "source": "wechat-jiaziguangnian",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T13:31:46.980Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.785,
+  "entities": [
+    "元触科技",
+    "PINO-Mag"
+  ],
+  "displayTitle": "元触科技披露触觉模组批量复购，称定制开发周期从 18 天缩至 5 天",
+  "summary": "据甲子光年采访，元触科技称已有多家客户批量采购磁霍尔触觉产品。公司测算，新结构所需实测标定数据由约 10 万条降到 3000 条，相关开发投入从 40 人天降至 11 人天。",
+  "investorNote": "公司披露的在手订单不等于确认收入。不同指尖结构的标定能否复用，直接影响每次改款需要供应商派多少工程师。",
+  "narrative": "据甲子光年采访，元触科技称已有多家客户批量采购磁霍尔触觉产品。公司测算，新结构所需实测标定数据由约 10 万条降到 3000 条，相关开发投入从 40 人天降至 11 人天。公司披露的在手订单不等于确认收入。不同指尖结构的标定能否复用，直接影响每次改款需要供应商派多少工程师。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "采访披露供应商的定制成本和批量复购，不能等同于当日新签订单。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-e9fbab1c67535181391d0f79",
+  "occurrenceId": "occ-e9fbab1c67535181391d0f79",
+  "clusterId": "event-e9fbab1c67535181391d0f79",
+  "relatedItems": []
+}

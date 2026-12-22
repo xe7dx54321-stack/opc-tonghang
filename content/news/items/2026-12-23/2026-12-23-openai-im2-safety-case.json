@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-23-openai-im2-safety-case",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "公开经删节的训练安全论证及暂停输出统计",
+    "object": "未发布模型 IM2 的强化学习训练与研究作业审批机制",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "OpenAI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+    "originalUrl": "https://openai.com/index/openai-safety-cases-update",
+    "originalPublishedAt": "2026-12-22T12:00:00.000Z",
+    "checkedAt": "2026-12-22T23:41:21.383Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+      "quote": "covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+      "quote": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+      "quote": "How aligned are the model checkpoints used in the workload? Are we protecting the perimeter of the workload effectively to limit model egress for containment? Can we monitor the model during the workload to detect undesired behavior?"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+      "quote": "From September through November, we documented at least 41 pauses in model output across our mainline frontier reinforcement learning and post-training runs. Failures of monitoring or other controls accounted for 33 of them. Seven investigations into model behavior accounted for the other eight."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+      "quote": "Those checks have caught models generating outputs without the required monitoring."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "bcae210ca10051b2b7505efee04bf9cacd74af373f2d9d6e2c79c08944a5dd6a",
+      "quote": "we’re sharing a redacted safety case"
+    }
+  ],
+  "title": "An update on OpenAI’s approach to safety cases",
+  "source": "openai-news",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-22T19:37:44.064Z",
+  "topic": [
+    "ai"
+  ],
+  "score": 0.885,
+  "entities": [
+    "OpenAI",
+    "IM2",
+    "Control Room"
+  ],
+  "displayTitle": "OpenAI 公开 IM2 训练安全论证，披露三个月内至少 41 次暂停输出",
+  "summary": "OpenAI 发布未推出模型 IM2 的删节版训练安全论证。公司称，9 至 11 月主线前沿强化学习及后训练任务至少暂停模型输出 41 次，其中 33 次涉及监控或其他控制失效。",
+  "investorNote": "暂停统计覆盖多项训练，不能据此推断 IM2 出现异常的次数。评估自动化研究平台时，监控掉线后能否及时停下作业，是一项可单独测试的能力。",
+  "narrative": "OpenAI 发布未推出模型 IM2 的删节版训练安全论证。公司称，9 至 11 月主线前沿强化学习及后训练任务至少暂停模型输出 41 次，其中 33 次涉及监控或其他控制失效。暂停统计覆盖多项训练，不能据此推断 IM2 出现异常的次数。评估自动化研究平台时，监控掉线后能否及时停下作业，是一项可单独测试的能力。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "公开内部研究审批案例与暂停统计，区别于已有的对外产品开放或编程工具监督功能。"
+  },
+  "duplicateOf": null,
+  "eventId": "event-7771739aa84b648ed75b7450",
+  "occurrenceId": "occ-7771739aa84b648ed75b7450",
+  "clusterId": "event-7771739aa84b648ed75b7450",
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-ad27c6a0025909ed5b1d2e6c",
+  "title": "逆矩阵公布 PhysisSilicon 仿真结果，30 V 功率器件比导通电阻下降 51.7%",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-ad27c6a0025909ed5b1d2e6c",
+      "fact": {
+        "subject": "逆矩阵",
+        "action": "公布器件设计框架和分阶段仿真结果",
+        "object": "PhysisSilicon 的 30 V SGT 功率器件设计",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-physis-silicon-sgt",
+          "itemId": "2026-12-23-physis-silicon-sgt",
+          "editionDate": "2026-12-23",
+          "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-22T05:47:00.000Z",
+          "title": "逆矩阵公布 PhysisSilicon 仿真结果，30 V 功率器件比导通电阻下降 51.7%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

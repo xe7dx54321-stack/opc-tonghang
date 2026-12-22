@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-23",
+  "itemCount": 10,
+  "storyCount": 10,
+  "clusterCount": 10,
+  "files": [
+    "2026-12-23-kimi-flash-evaluation.json",
+    "2026-12-23-asml-match-response.json",
+    "2026-12-23-physis-silicon-sgt.json",
+    "2026-12-23-openai-im2-safety-case.json",
+    "2026-12-23-redtech-night-compute.json",
+    "2026-12-23-auriga-dual-arm.json",
+    "2026-12-23-litchi-world-sim.json",
+    "2026-12-23-yuanchu-tactile.json",
+    "2026-12-23-chatgpt-financial-screeners.json",
+    "2026-12-23-weride-london-tests.json"
+  ],
+  "representatives": [
+    "2026-12-23-kimi-flash-evaluation",
+    "2026-12-23-asml-match-response",
+    "2026-12-23-physis-silicon-sgt",
+    "2026-12-23-openai-im2-safety-case",
+    "2026-12-23-redtech-night-compute",
+    "2026-12-23-auriga-dual-arm",
+    "2026-12-23-litchi-world-sim",
+    "2026-12-23-yuanchu-tactile",
+    "2026-12-23-chatgpt-financial-screeners",
+    "2026-12-23-weride-london-tests"
+  ]
+}

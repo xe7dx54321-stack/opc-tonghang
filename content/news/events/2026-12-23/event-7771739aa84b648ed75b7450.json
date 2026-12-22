@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7771739aa84b648ed75b7450",
+  "title": "OpenAI 公开 IM2 训练安全论证，披露三个月内至少 41 次暂停输出",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-7771739aa84b648ed75b7450",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "公开经删节的训练安全论证及暂停输出统计",
+        "object": "未发布模型 IM2 的强化学习训练与研究作业审批机制",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-openai-im2-safety-case",
+          "itemId": "2026-12-23-openai-im2-safety-case",
+          "editionDate": "2026-12-23",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-22T12:00:00.000Z",
+          "title": "OpenAI 公开 IM2 训练安全论证，披露三个月内至少 41 次暂停输出"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e9fbab1c67535181391d0f79",
+  "title": "元触科技披露触觉模组批量复购，称定制开发周期从 18 天缩至 5 天",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-e9fbab1c67535181391d0f79",
+      "fact": {
+        "subject": "元触科技",
+        "action": "在采访中披露触觉模组供货和标定周期测算",
+        "object": "PINO-Mag 磁霍尔触觉传感器及定制流程",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-yuanchu-tactile",
+          "itemId": "2026-12-23-yuanchu-tactile",
+          "editionDate": "2026-12-23",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&mid=2247561527&idx=1&sn=2abdfb6d2d21896edf17e55165152121",
+          "source": "wechat-jiaziguangnian",
+          "owner": "甲子光年",
+          "role": "observer",
+          "publishedAt": "2026-12-22T05:48:00.000Z",
+          "title": "元触科技披露触觉模组批量复购，称定制开发周期从 18 天缩至 5 天"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8c54cdb4316b18a1af4fc866",
+  "title": "小红书披露夜间推荐调度方案，个人售卖场景推荐渠道支付订单数增 4.49%",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-8c54cdb4316b18a1af4fc866",
+      "fact": {
+        "subject": "小红书技术团队",
+        "action": "披露推荐系统批量任务错峰调度及业务结果",
+        "object": "潮汐计算 Agent 与 RedStorm 的任务交接",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-redtech-night-compute",
+          "itemId": "2026-12-23-redtech-night-compute",
+          "editionDate": "2026-12-23",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+          "source": "wechat-redtech",
+          "owner": "小红书",
+          "role": "principal",
+          "publishedAt": "2026-12-22T10:00:00.000Z",
+          "title": "小红书披露夜间推荐调度方案，个人售卖场景推荐渠道支付订单数增 4.49%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}

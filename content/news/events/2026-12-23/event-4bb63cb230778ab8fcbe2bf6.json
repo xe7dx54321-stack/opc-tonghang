@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-4bb63cb230778ab8fcbe2bf6",
+  "title": "OpenAI 更新金融版 ChatGPT，加入公司筛选、一致预期和私企数据",
+  "firstSeen": "2026-12-23",
+  "editionDate": "2026-12-23",
+  "occurrences": [
+    {
+      "id": "occ-4bb63cb230778ab8fcbe2bf6",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "更新金融服务版并增加公司筛选和两组数据",
+        "object": "ChatGPT for Financial Services、LSEG I/B/E/S 与 Grata Intelligence",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-23",
+      "reports": [
+        {
+          "ref": "2026-12-23/2026-12-23-chatgpt-financial-screeners",
+          "itemId": "2026-12-23-chatgpt-financial-screeners",
+          "editionDate": "2026-12-23",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "openai-news",
+          "owner": "OpenAI",
+          "role": "principal",
+          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "title": "OpenAI 更新金融版 ChatGPT，加入公司筛选、一致预期和私企数据"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-23"
+}
