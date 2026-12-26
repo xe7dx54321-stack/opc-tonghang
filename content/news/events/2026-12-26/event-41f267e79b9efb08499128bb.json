@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-41f267e79b9efb08499128bb",
+  "title": "量子位实测联通元景数字员工：能查排期冲突，也会写入未确认的分工",
+  "firstSeen": "2026-12-26",
+  "editionDate": "2026-12-26",
+  "occurrences": [
+    {
+      "id": "occ-41f267e79b9efb08499128bb",
+      "fact": {
+        "subject": "量子位",
+        "action": "实测中国联通元景数字员工",
+        "object": "会议预约冲突检测与搬迁通知整理",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-26",
+      "reports": [
+        {
+          "ref": "2026-12-26/2026-12-26-unicom-yuanjing-office-test",
+          "itemId": "2026-12-26-unicom-yuanjing-office-test",
+          "editionDate": "2026-12-26",
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-25T07:24:56.000Z",
+          "title": "量子位实测联通元景数字员工：能查排期冲突，也会写入未确认的分工"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-26"
+}

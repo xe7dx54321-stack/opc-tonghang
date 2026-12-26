@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-26-doubao-dictation-test",
+  "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+  "url": "https://www.qbitai.com/2026/12/519374.html",
+  "publishedAt": "2026-12-25T03:37:53.000Z",
+  "fetchedAt": "2026-12-25T04:31:37.003Z",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fact": {
+    "subject": "量子位",
+    "action": "复测豆包输入法",
+    "object": "跨窗口听写、iOS 免跳转和离线语音",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "但如今，时隔大半年再次实测，我觉得——",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    },
+    {
+      "kind": "condition",
+      "quote": "但现在，豆包输入法iOS端上线了 免跳转模式 。",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    },
+    {
+      "kind": "condition",
+      "quote": "点一下就能直接说，全程不用离开当前聊天界面，也不需要让豆包输入法一直在后台待命。",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    },
+    {
+      "kind": "condition",
+      "quote": "这次OTA后，即便中途切换窗口、切换输入框，也不会打断语音输入。",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    },
+    {
+      "kind": "condition",
+      "quote": "为了满足离线使用的需求，豆包输入法上线了一个增强版的 离线语音模型 。",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    },
+    {
+      "kind": "condition",
+      "quote": "实测了一下，偶尔应个急完全没问题，现在可以彻底放弃打字了。",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    },
+    {
+      "kind": "condition",
+      "quote": "对了，豆包输入法现在已经实现了 全端覆盖 ，iOS、Android、HarmonyOS NEXT、macOS、Windows……全部适配。只要登录的是同一个账号，个人词库、常用语都能跨端同步。",
+      "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b",
+    "originalUrl": "https://www.qbitai.com/2026/12/519374.html",
+    "originalPublishedAt": "2026-12-25T03:37:53.000Z",
+    "checkedAt": "2026-12-26T00:14:11.767Z"
+  },
+  "topic": [
+    "ai"
+  ],
+  "score": 0.56,
+  "entities": [
+    "豆包输入法",
+    "iOS"
+  ],
+  "displayTitle": "量子位复测豆包输入法：电脑切换窗口可继续听写，iOS 可在原界面开口",
+  "summary": "量子位在复测中记录了豆包输入法的两项变化：电脑切换输入框不再打断录音，iOS 端免跳转模式允许在聊天界面直接发起语音输入。",
+  "investorNote": "长指令中途查看资料时，能保住已经说完的内容，才有机会省掉重录和重新组织语言的时间。",
+  "narrative": "量子位在复测中记录了豆包输入法的两项变化：电脑切换输入框不再打断录音，iOS 端免跳转模式允许在聊天界面直接发起语音输入。长指令中途查看资料时，能保住已经说完的内容，才有机会省掉重录和重新组织语言的时间。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次是输入法跨窗口体验复测，未把既有客户端能力写成当日首发。"
+  },
+  "eventId": "event-b08b81d26633835893e5e8fd",
+  "occurrenceId": "occ-b08b81d26633835893e5e8fd",
+  "clusterId": "event-b08b81d26633835893e5e8fd",
+  "duplicateOf": null,
+  "relatedItems": []
+}

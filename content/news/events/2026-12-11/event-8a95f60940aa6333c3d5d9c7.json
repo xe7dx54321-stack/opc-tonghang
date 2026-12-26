@@ -2,32 +2,9 @@
   "schemaVersion": 2,
   "id": "event-8a95f60940aa6333c3d5d9c7",
   "title": "英伟达董事会就黄仁勋被情报活动针对报道启动独立调查",
-  "firstSeen": "2026-11-24",
+  "firstSeen": "2026-12-01",
   "editionDate": "2026-12-11",
   "occurrences": [
-    {
-      "id": "occ-1fa90483a177a2429f7b836d",
-      "fact": {
-        "subject": "NVIDIA董事会",
-        "action": "恢复黄仁勋CEO及总裁职务",
-        "object": "NVIDIA管理层",
-        "occurredAt": null
-      },
-      "firstSeen": "2026-11-24",
-      "reports": [
-        {
-          "ref": "2026-11-24/2026-11-24-nvidia-huang-reinstated",
-          "itemId": "2026-11-24-nvidia-huang-reinstated",
-          "editionDate": "2026-11-24",
-          "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-          "source": "techcrunch-ai",
-          "owner": "TechCrunch",
-          "role": "observer",
-          "publishedAt": "2026-11-23T14:21:59.000Z",
-          "title": "英伟达董事会让黄仁勋重任 CEO"
-        }
-      ]
-    },
     {
       "id": "occ-a2d971e6ef2dbaade2cff6fb",
       "fact": {

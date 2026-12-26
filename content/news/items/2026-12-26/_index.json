@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "itemCount": 7,
+  "storyCount": 7,
+  "clusterCount": 7,
+  "files": [
+    "2026-12-26-eswin-wafer-investment.json",
+    "2026-12-26-minimax-sandbox-fork.json",
+    "2026-12-26-xpeng-iron-hardware.json",
+    "2026-12-26-phanthy-phai-e1.json",
+    "2026-12-26-silex-mems-printhead.json",
+    "2026-12-26-unicom-yuanjing-office-test.json",
+    "2026-12-26-doubao-dictation-test.json"
+  ],
+  "representatives": [
+    "2026-12-26-eswin-wafer-investment",
+    "2026-12-26-minimax-sandbox-fork",
+    "2026-12-26-xpeng-iron-hardware",
+    "2026-12-26-phanthy-phai-e1",
+    "2026-12-26-silex-mems-printhead",
+    "2026-12-26-unicom-yuanjing-office-test",
+    "2026-12-26-doubao-dictation-test"
+  ]
+}

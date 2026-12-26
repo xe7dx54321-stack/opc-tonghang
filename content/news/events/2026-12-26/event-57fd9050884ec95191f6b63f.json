@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-57fd9050884ec95191f6b63f",
+  "title": "据报道，小鹏副总裁顾捷将全职负责机器人硬件与量产",
+  "firstSeen": "2026-12-26",
+  "editionDate": "2026-12-26",
+  "occurrences": [
+    {
+      "id": "occ-57fd9050884ec95191f6b63f",
+      "fact": {
+        "subject": "小鹏机器人",
+        "action": "据报道拟由顾捷全职负责",
+        "object": "机器人硬件体系与量产落地",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-26",
+      "reports": [
+        {
+          "ref": "2026-12-26/2026-12-26-xpeng-iron-hardware",
+          "itemId": "2026-12-26-xpeng-iron-hardware",
+          "editionDate": "2026-12-26",
+          "url": "https://m.21jingji.com/article/20261225/herald/21bc33707e25ccee4f0410a6034e90d7.html",
+          "source": "web-search",
+          "owner": "21世纪经济报道",
+          "role": "observer",
+          "publishedAt": "2026-12-25T10:00:00.000Z",
+          "title": "据报道，小鹏副总裁顾捷将全职负责机器人硬件与量产"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-26"
+}

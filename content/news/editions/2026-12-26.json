@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "window": {
+    "start": 1798155000000,
+    "end": 1798241400000
+  },
+  "digestHash": "6119e906662fa41605f9249b6cc5a04dd65b64c1ecb67ba330dc72d356ec5233",
+  "stories": [
+    {
+      "heading": "西安奕材拟投约 157 亿元，合肥新建、武汉扩建 12 英寸硅片基地",
+      "itemId": "2026-12-26-eswin-wafer-investment",
+      "eventId": "event-dbe5978b00bbcd0c67dc03c3",
+      "occurrenceId": "occ-dbe5978b00bbcd0c67dc03c3"
+    },
+    {
+      "heading": "腾讯云披露 MiniMax 训练沙箱进展，单日创建峰值超千万个",
+      "itemId": "2026-12-26-minimax-sandbox-fork",
+      "eventId": "event-3859f317329a49366b29600a",
+      "occurrenceId": "occ-3859f317329a49366b29600a"
+    },
+    {
+      "heading": "据报道，小鹏副总裁顾捷将全职负责机器人硬件与量产",
+      "itemId": "2026-12-26-xpeng-iron-hardware",
+      "eventId": "event-57fd9050884ec95191f6b63f",
+      "occurrenceId": "occ-57fd9050884ec95191f6b63f"
+    },
+    {
+      "heading": "范式智能将 4B 规划模型 Phai-E1 接入机器人框架 PhanthyMotus",
+      "itemId": "2026-12-26-phanthy-phai-e1",
+      "eventId": "event-a0f2dc52adef42d6351e54dc",
+      "occurrenceId": "occ-a0f2dc52adef42d6351e54dc"
+    },
+    {
+      "heading": "赛微电子子公司获 MEMS 喷墨打印头订单，启动 8 英寸晶圆小批试产",
+      "itemId": "2026-12-26-silex-mems-printhead",
+      "eventId": "event-1f014362c71f0ee20027fe5d",
+      "occurrenceId": "occ-1f014362c71f0ee20027fe5d"
+    },
+    {
+      "heading": "量子位实测联通元景数字员工：能查排期冲突，也会写入未确认的分工",
+      "itemId": "2026-12-26-unicom-yuanjing-office-test",
+      "eventId": "event-41f267e79b9efb08499128bb",
+      "occurrenceId": "occ-41f267e79b9efb08499128bb"
+    },
+    {
+      "heading": "量子位复测豆包输入法：电脑切换窗口可继续听写，iOS 可在原界面开口",
+      "itemId": "2026-12-26-doubao-dictation-test",
+      "eventId": "event-b08b81d26633835893e5e8fd",
+      "occurrenceId": "occ-b08b81d26633835893e5e8fd"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-26-doubao-dictation-test.json": "f53f192bd13f50a8715689e235cf53443411f79a3cdc666f0e09a3aed6bcb1c1",
+    "2026-12-26-eswin-wafer-investment.json": "529cbf652bd9d709257de3949f3def7f9fa529f55cade8d80242763ab3846fd0",
+    "2026-12-26-minimax-sandbox-fork.json": "4e89dbf3c5ec6dc57d9fba637c9e2a7591ba4d44a1013c2e23be18f3eb87eae2",
+    "2026-12-26-phanthy-phai-e1.json": "a86bced434dd68d4d07ee7f408aabd6d50d4bf04ae6039961cc8308223a32808",
+    "2026-12-26-silex-mems-printhead.json": "efb5471eae4816b351f740ad099ee4f915cb91759fb8889225e848365c7a2e02",
+    "2026-12-26-unicom-yuanjing-office-test.json": "c29be8d3795e693ec00929be71255dcce8cbfe97eb071d7325d0d24b44241bfb",
+    "2026-12-26-xpeng-iron-hardware.json": "84c6fd12a012f98d7eb2b6a9eccae07ab6175c1a51aec4edc7954f330806d443"
+  },
+  "evidenceHashes": {
+    "5529883af6d891851701c326b1c76b7c9627c73857fca8102faf4a18195572cc.json": "1feaa7e8b75f615e092c454ee6bc74e716d86c04ff6ab9cba89ea28a08d1dae3",
+    "60fb7638e9776a4a3509c4b079c941ae08f19f6a6557166564d40a9e2b04ec13.json": "c662ade2604ee8ab5b87b17eb4e9097e2872d88743d095d4a2daffa2f040a9e1",
+    "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c.json": "952a40f04a36b081a162d66dbba7bc6ef164859a67f1e1da11344d15843e09ed",
+    "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547.json": "02f4c32a2d7bb27c4c3e7a655eb6f139c1acfef589135614c79cf27f398b1b10",
+    "c315a185d3c961970ee66c0260bd9dff26b822a4bdf0f44dcd296c0644dd6731.json": "3644b4f826d66b95c372864c587ddb002faa4c2435dde9573a3ea83ebb528bed",
+    "e103530cbc3fa5814a56183969cf9958a4a5f74564cf89475a46c57d687ad723.json": "0b2ed9afa4b83da3dc5414f82def86413c2580b6feea723b05f6dad51078517f",
+    "f7a03015a55b70bf97042d306f3ac3d1d53287123854cd24c660d1e8a97a8c9b.json": "6db2096bfe53cd7009ad6158528cb37c322d6a782ec444b11c41b545ab243ef9"
+  },
+  "eventsHashes": {
+    "event-1f014362c71f0ee20027fe5d.json": "16c4806000274c6c28ab31cdd13aa9f06050db7d189ec19bc8d44d720d897265",
+    "event-3859f317329a49366b29600a.json": "2ae2e846f85af1a784cd770bc4d82f381cffdf2f19288bad579edf73ca4b30e5",
+    "event-41f267e79b9efb08499128bb.json": "5bb8e89e303e09dea12a1889b31c75878f918634fb5b01d2981c08b08ce64ef5",
+    "event-57fd9050884ec95191f6b63f.json": "4654cd528f2988d1abc889408aaf5e66151bfcdd727ec467fdae159f31bb14e9",
+    "event-a0f2dc52adef42d6351e54dc.json": "572154dabb99fb35e74a9c68de46d45495b82fdc58c2784da97150b831ac4b5a",
+    "event-b08b81d26633835893e5e8fd.json": "755710c664772400a7b7e98606f8ef16b657ba7d08a2cc9556af0cd89baf879c",
+    "event-dbe5978b00bbcd0c67dc03c3.json": "2eb8505ab9f30e0e1bd26a40724a640c87a3c6680322094dfae2708a61f03d50"
+  }
+}

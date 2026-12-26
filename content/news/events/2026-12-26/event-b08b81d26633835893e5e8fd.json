@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-b08b81d26633835893e5e8fd",
+  "title": "量子位复测豆包输入法：电脑切换窗口可继续听写，iOS 可在原界面开口",
+  "firstSeen": "2026-12-26",
+  "editionDate": "2026-12-26",
+  "occurrences": [
+    {
+      "id": "occ-b08b81d26633835893e5e8fd",
+      "fact": {
+        "subject": "量子位",
+        "action": "复测豆包输入法",
+        "object": "跨窗口听写、iOS 免跳转和离线语音",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-26",
+      "reports": [
+        {
+          "ref": "2026-12-26/2026-12-26-doubao-dictation-test",
+          "itemId": "2026-12-26-doubao-dictation-test",
+          "editionDate": "2026-12-26",
+          "url": "https://www.qbitai.com/2026/12/519374.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "observer",
+          "publishedAt": "2026-12-25T03:37:53.000Z",
+          "title": "量子位复测豆包输入法：电脑切换窗口可继续听写，iOS 可在原界面开口"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-26"
+}

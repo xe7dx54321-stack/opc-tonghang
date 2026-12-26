@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1f014362c71f0ee20027fe5d",
+  "title": "赛微电子子公司获 MEMS 喷墨打印头订单，启动 8 英寸晶圆小批试产",
+  "firstSeen": "2026-12-26",
+  "editionDate": "2026-12-26",
+  "occurrences": [
+    {
+      "id": "occ-1f014362c71f0ee20027fe5d",
+      "fact": {
+        "subject": "赛微电子",
+        "action": "披露客户验证、订单和试产进度",
+        "object": "赛莱克斯北京 MEMS 喷墨打印头首批八英寸晶圆",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-26",
+      "reports": [
+        {
+          "ref": "2026-12-26/2026-12-26-silex-mems-printhead",
+          "itemId": "2026-12-26-silex-mems-printhead",
+          "editionDate": "2026-12-26",
+          "url": "https://www.nbd.com.cn/articles/2026-12-25/4687913.html",
+          "source": "web-search",
+          "owner": "每日经济新闻",
+          "role": "relayer",
+          "publishedAt": "2026-12-25T14:48:36.000Z",
+          "title": "赛微电子子公司获 MEMS 喷墨打印头订单，启动 8 英寸晶圆小批试产"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-26"
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-26-unicom-yuanjing-office-test",
+  "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+  "url": "https://www.qbitai.com/2026/12/519467.html",
+  "publishedAt": "2026-12-25T07:24:56.000Z",
+  "fetchedAt": "2026-12-25T08:35:10.911Z",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fact": {
+    "subject": "量子位",
+    "action": "实测中国联通元景数字员工",
+    "object": "会议预约冲突检测与搬迁通知整理",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "observer"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "为了检验它的真实业务能力，我们调用其内置的DeepSeek V4.1 Flash模型，针对行政、运营与IT协同中最容易踩坑的三大高频复杂任务，进行了深度的实战测试。",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    },
+    {
+      "kind": "condition",
+      "quote": "打开后，页面清晰呈现出「会议室A」、「会议室B」以及「视频会议设备」三条独立并行的动态时间轴，直观标红显示了各时间段的预定状态，并能精准判定出同一时间设备被两边同时占用的物理冲突。",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    },
+    {
+      "kind": "condition",
+      "quote": "由于设备搬运调试需要时间，在两场会议之间必须预留至少15分钟的设备转场缓冲。",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    },
+    {
+      "kind": "condition",
+      "quote": "重新生成后，只要两场需要设备的会议间隔不足15分钟，系统便会即时触发告警弹窗，并智能计算给出「该设备最早可用时段建议」。",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    },
+    {
+      "kind": "condition",
+      "quote": "指令下达：写一条能发到员工群的通知，没确认的事另列，并标出时间和地点的出处。",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    },
+    {
+      "kind": "condition",
+      "quote": "更聪明的是，针对搬运方因货梯维保提出的「部分大件顺延半天」的未定意见，它没有混入正文误导大家，而是单列出了一个醒目的「待各方最终确认事项清单」，并附带对应责任人与联系方式。",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    },
+    {
+      "kind": "condition",
+      "quote": "尽管通读全篇时，我们发现它根据「箱子上写新工位号」的信息，稍微过度脑补了一句「新工位号由各部门主管提供」…",
+      "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "snapshotId": "65e7186ace9435234ddc1a529a58dd1a648295f9fa45c126c73629e8daa8ac1c",
+    "originalUrl": "https://www.qbitai.com/2026/12/519467.html",
+    "originalPublishedAt": "2026-12-25T07:24:56.000Z",
+    "checkedAt": "2026-12-26T00:14:11.742Z"
+  },
+  "topic": [
+    "ai"
+  ],
+  "score": 0.62,
+  "entities": [
+    "中国联通",
+    "元景数字员工",
+    "DeepSeek V4.1 Flash"
+  ],
+  "displayTitle": "量子位实测联通元景数字员工：能查排期冲突，也会写入未确认的分工",
+  "summary": "量子位在模拟办公任务中测试了元景数字员工。它把设备转场时间加入预约冲突检测，却在搬迁通知里自行补上了由部门主管提供工位号的说法。",
+  "investorNote": "能自动检查的时间规则与需要查证的责任分工，适合用两套不同的验收办法。",
+  "narrative": "量子位在模拟办公任务中测试了元景数字员工。它把设备转场时间加入预约冲突检测，却在搬迁通知里自行补上了由部门主管提供工位号的说法。能自动检查的时间规则与需要查证的责任分工，适合用两套不同的验收办法。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是媒体对元景数字员工的具体任务实测，不是基础模型发布或安全资质认证。"
+  },
+  "eventId": "event-41f267e79b9efb08499128bb",
+  "occurrenceId": "occ-41f267e79b9efb08499128bb",
+  "clusterId": "event-41f267e79b9efb08499128bb",
+  "duplicateOf": null,
+  "relatedItems": []
+}

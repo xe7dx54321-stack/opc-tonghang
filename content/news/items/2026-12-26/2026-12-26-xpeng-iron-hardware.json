@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-26-xpeng-iron-hardware",
+  "title": "21独家｜冲刺量产，小鹏机器人人才集结，明年研发团队破千人",
+  "url": "https://m.21jingji.com/article/20261225/herald/21bc33707e25ccee4f0410a6034e90d7.html",
+  "publishedAt": "2026-12-25T10:00:00.000Z",
+  "fetchedAt": "2026-12-26T00:10:25.782Z",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fact": {
+    "subject": "小鹏机器人",
+    "action": "据报道拟由顾捷全职负责",
+    "object": "机器人硬件体系与量产落地",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "21世纪经济报道",
+    "role": "observer"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "《21汽车·一见Auto》从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。",
+      "snapshotId": "5529883af6d891851701c326b1c76b7c9627c73857fca8102faf4a18195572cc"
+    },
+    {
+      "kind": "condition",
+      "quote": "今年6月26日，小鹏集团任命动力总成中心负责人顾捷兼任小鹏机器人具身系统工程部与操控及安全开发部负责人，直接向小鹏集团董事长兼小鹏机器人中心负责人何小鹏汇报。此次卸任动力总成负责人，是顾捷岗位的又一次重要变动。",
+      "snapshotId": "5529883af6d891851701c326b1c76b7c9627c73857fca8102faf4a18195572cc"
+    },
+    {
+      "kind": "condition",
+      "quote": "另一位是机器人算法领域资深研究科学家，此前获新加坡南洋理工大学博士学位，曾在上海人工智能实验室工作，目前负责小鹏机器人System2高阶决策模型与智能体系统的产研工作。",
+      "snapshotId": "5529883af6d891851701c326b1c76b7c9627c73857fca8102faf4a18195572cc"
+    },
+    {
+      "kind": "condition",
+      "quote": "目前，清华大学是小鹏第一大人才来源高校。预计2027年，小鹏机器人研发人员规模将超千人，岗位涵盖硬件研发、软件研发、AI研发、大模型研发。",
+      "snapshotId": "5529883af6d891851701c326b1c76b7c9627c73857fca8102faf4a18195572cc"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5529883af6d891851701c326b1c76b7c9627c73857fca8102faf4a18195572cc",
+    "originalUrl": "https://m.21jingji.com/article/20261225/herald/21bc33707e25ccee4f0410a6034e90d7.html",
+    "originalPublishedAt": "2026-12-25T10:00:00.000Z",
+    "checkedAt": "2026-12-26T00:14:11.664Z"
+  },
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.77,
+  "entities": [
+    "小鹏机器人",
+    "顾捷",
+    "IRON"
+  ],
+  "displayTitle": "据报道，小鹏副总裁顾捷将全职负责机器人硬件与量产",
+  "summary": "21世纪经济报道旗下《21汽车·一见Auto》援引多方信源称，顾捷将卸下动力总成中心负责人职务，全职投入机器人业务。此前他兼任具身系统工程及操控与安全开发两个部门的负责人。",
+  "investorNote": "从兼任改为专职后，硬件设计与生产问题有了更明确的负责人，交付节奏仍要看整机验证。",
+  "narrative": "21世纪经济报道旗下《21汽车·一见Auto》援引多方信源称，顾捷将卸下动力总成中心负责人职务，全职投入机器人业务。此前他兼任具身系统工程及操控与安全开发两个部门的负责人。从兼任改为专职后，硬件设计与生产问题有了更明确的负责人，交付节奏仍要看整机验证。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "此次新增信息是顾捷从兼任转为专职的报道，历史库无对应岗位变动。"
+  },
+  "eventId": "event-57fd9050884ec95191f6b63f",
+  "occurrenceId": "occ-57fd9050884ec95191f6b63f",
+  "clusterId": "event-57fd9050884ec95191f6b63f",
+  "duplicateOf": null,
+  "relatedItems": []
+}

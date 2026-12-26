@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-dbe5978b00bbcd0c67dc03c3",
+  "title": "西安奕材拟投约 157 亿元，合肥新建、武汉扩建 12 英寸硅片基地",
+  "firstSeen": "2026-12-26",
+  "editionDate": "2026-12-26",
+  "occurrences": [
+    {
+      "id": "occ-dbe5978b00bbcd0c67dc03c3",
+      "fact": {
+        "subject": "西安奕材",
+        "action": "披露两地硅片投资方案",
+        "object": "合肥拟新建基地与武汉基地追加投资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-26",
+      "reports": [
+        {
+          "ref": "2026-12-26/2026-12-26-eswin-wafer-investment",
+          "itemId": "2026-12-26-eswin-wafer-investment",
+          "editionDate": "2026-12-26",
+          "url": "https://finance.eastmoney.com/a/202612253964687178.html",
+          "source": "web-search",
+          "owner": "科创板日报",
+          "role": "observer",
+          "publishedAt": "2026-12-25T15:52:00.000Z",
+          "title": "西安奕材拟投约 157 亿元，合肥新建、武汉扩建 12 英寸硅片基地"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-26"
+}

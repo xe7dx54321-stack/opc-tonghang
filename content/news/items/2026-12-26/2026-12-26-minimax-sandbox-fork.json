@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-26-minimax-sandbox-fork",
+  "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+  "url": "https://www.qbitai.com/2026/12/519501.html",
+  "publishedAt": "2026-12-25T07:33:54.000Z",
+  "fetchedAt": "2026-12-25T08:35:10.911Z",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fact": {
+    "subject": "腾讯云",
+    "action": "披露与 MiniMax 的强化学习环境优化进展",
+    "object": "Agent Runtime 沙箱并发创建与快照分叉",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "quote": "12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。",
+      "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547"
+    },
+    {
+      "kind": "condition",
+      "quote": "过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。",
+      "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547"
+    },
+    {
+      "kind": "condition",
+      "quote": "目前，Agent Runtime已实现60毫秒启动；即便在不同任务需要加载不同“镜像”的情况下，每分钟仍可创建16万个沙箱。",
+      "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547"
+    },
+    {
+      "kind": "condition",
+      "quote": "以一项包含上百步操作的任务为例，如果研究人员希望模型从第80步开始尝试其他解法，借助腾讯云的“快照分叉”功能，可以直接将第79步结束时保存的环境复制出多份，让模型同时探索不同路径，无需重复执行前79步。",
+      "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547"
+    },
+    {
+      "kind": "condition",
+      "quote": "为此，腾讯云将任务环境与Harness拆分，支持两类镜像独立构建，并在运行时按需组合。原本需要维护的M×N份镜像，由此减少至M+N份。",
+      "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547"
+    },
+    {
+      "kind": "condition",
+      "quote": "腾讯云举例称，一轮实验如果包含2000个任务，每个任务并行尝试32种解决方案，就需要同时准备6.4万个沙箱。",
+      "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "snapshotId": "870a01b6c90a119437826732c0a93e793e95946778db92ecb89ff815e8a57547",
+    "originalUrl": "https://www.qbitai.com/2026/12/519501.html",
+    "originalPublishedAt": "2026-12-25T07:33:54.000Z",
+    "checkedAt": "2026-12-26T00:14:11.638Z"
+  },
+  "topic": [
+    "ai"
+  ],
+  "score": 0.83,
+  "entities": [
+    "腾讯云",
+    "MiniMax",
+    "Agent Runtime"
+  ],
+  "displayTitle": "腾讯云披露 MiniMax 训练沙箱进展，单日创建峰值超千万个",
+  "summary": "据量子位转述，腾讯云为 MiniMax 的强化学习任务优化沙箱，支持从中途快照分叉，并将任务环境和执行框架拆成两套镜像。腾讯云称，不同镜像下每分钟可创建 16 万个沙箱。",
+  "investorNote": "一轮并行实验要等最慢的一批环境就绪，单个沙箱启动耗时无法说明整轮节省了多少 GPU 时间。",
+  "narrative": "据量子位转述，腾讯云为 MiniMax 的强化学习任务优化沙箱，支持从中途快照分叉，并将任务环境和执行框架拆成两套镜像。腾讯云称，不同镜像下每分钟可创建 16 万个沙箱。一轮并行实验要等最慢的一批环境就绪，单个沙箱启动耗时无法说明整轮节省了多少 GPU 时间。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的是训练环境的并发、分叉和镜像管理，不是 MiniMax 金融评测或腾讯云网关发布。"
+  },
+  "eventId": "event-3859f317329a49366b29600a",
+  "occurrenceId": "occ-3859f317329a49366b29600a",
+  "clusterId": "event-3859f317329a49366b29600a",
+  "duplicateOf": null,
+  "relatedItems": []
+}

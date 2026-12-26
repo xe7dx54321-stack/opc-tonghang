@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-a0f2dc52adef42d6351e54dc",
+  "title": "范式智能将 4B 规划模型 Phai-E1 接入机器人框架 PhanthyMotus",
+  "firstSeen": "2026-12-26",
+  "editionDate": "2026-12-26",
+  "occurrences": [
+    {
+      "id": "occ-a0f2dc52adef42d6351e54dc",
+      "fact": {
+        "subject": "范式智能",
+        "action": "将本地规划模型接入具身框架",
+        "object": "PhanthyMotus 可选规划器 Phai-E1",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-26",
+      "reports": [
+        {
+          "ref": "2026-12-26/2026-12-26-phanthy-phai-e1",
+          "itemId": "2026-12-26-phanthy-phai-e1",
+          "editionDate": "2026-12-26",
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-25T03:44:33.000Z",
+          "title": "范式智能将 4B 规划模型 Phai-E1 接入机器人框架 PhanthyMotus"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-26"
+}
