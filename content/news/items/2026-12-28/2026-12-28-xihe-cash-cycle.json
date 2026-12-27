@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-xihe-cash-cycle",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513403&idx=1&sn=e2b48533816190b63ee607444f8712af",
+  "publishedAt": "2026-12-27T03:30:00.000Z",
+  "fact": {
+    "subject": "硅谷科技评论",
+    "action": "分析羲禾科技经营现金流与利润的差额",
+    "object": "硅光芯片采购预付、客户回款和产能保证金",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "硅谷科技评论",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513403&idx=1&sn=e2b48533816190b63ee607444f8712af",
+    "originalPublishedAt": "2026-12-27T11:30:00+08:00",
+    "checkedAt": "2026-12-27T23:42:43.841Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+      "quote": "羲禾科技前三季度净利润 4.18 亿元，经营现金流却是负 5,096 万元。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+      "quote": "上半年新增的垫款里，应收账款占了大头：半年多了 1.66 亿元，预付款只多了 0.28 亿元。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+      "quote": "6 月末的应收账款，到 9 月 30 日已经收回 96.54%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+      "quote": "第一大客户贡献了上半年 55.55% 的收入，也占了应收账款的一半。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+      "quote": "公司还解释，前三季度经营现金流由上年同期的净流入变成净流出，主要是因为付给晶圆厂的预付款和产能保证金（为锁定产能交的押金，没有算进表 1）增加了。"
+    },
+    {
+      "kind": "background",
+      "snapshotId": "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f",
+      "quote": "羲禾科技做硅光芯片：把光路做进硅片，装进光模块，让 AI 服务器之间用光传数据。"
+    }
+  ],
+  "title": "羲禾科技九个月赚 4.18 亿元，经营现金流却是负的：光互连公司卖得越多，两头垫得越多",
+  "source": "wechat-siliconvalley-review",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-27T22:42:05.121Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "羲禾科技",
+    "硅光芯片",
+    "硅谷科技评论"
+  ],
+  "displayTitle": "羲禾科技前三季度净利 4.18 亿元，经营现金为何净流出 5,096 万元",
+  "summary": "硅谷科技评论复盘羲禾科技的资金占用：6 月末应收账款到 9 月底已收回 96.54%。按文中所引公司解释，前三季度经营现金流转负，主要是向晶圆厂预付的货款和产能保证金增加。",
+  "investorNote": "评估这家硅光芯片公司的扩张成本，既要看旧账回收速度，也要看锁定下一批产能得先付多少钱。",
+  "narrative": "硅谷科技评论复盘羲禾科技的资金占用：6 月末应收账款到 9 月底已收回 96.54%。按文中所引公司解释，前三季度经营现金流转负，主要是向晶圆厂预付的货款和产能保证金增加。评估这家硅光芯片公司的扩张成本，既要看旧账回收速度，也要看锁定下一批产能得先付多少钱。",
+  "score": 0.715,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本期新增是对两个报告期及期后回款的交叉分析，不把此前上市或财务数据当作新公告。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-f0c2b8b06b65ce2316efdbda",
+  "eventId": "event-f0c2b8b06b65ce2316efdbda",
+  "occurrenceId": "occ-f0c2b8b06b65ce2316efdbda",
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e7da7002e3362a774dc4727b",
+  "title": "谷歌开始为两款 Gemini 模型部署密码安全限制",
+  "firstSeen": "2026-12-28",
+  "editionDate": "2026-12-28",
+  "occurrences": [
+    {
+      "id": "occ-e7da7002e3362a774dc4727b",
+      "fact": {
+        "subject": "Google DeepMind",
+        "action": "宣布开始分批部署专项使用限制",
+        "object": "Gemini Carbon 与 Neon 的密码安全防护",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-gemini-safeguards",
+          "itemId": "2026-12-28-gemini-safeguards",
+          "editionDate": "2026-12-28",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "deepmind",
+          "owner": "Google DeepMind",
+          "role": "principal",
+          "publishedAt": "2026-12-27T14:50:31.082Z",
+          "title": "谷歌开始为两款 Gemini 模型部署密码安全限制"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-28"
+}

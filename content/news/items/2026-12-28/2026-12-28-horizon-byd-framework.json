@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-horizon-byd-framework",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf",
+  "publishedAt": "2026-12-27T10:08:00.000Z",
+  "fact": {
+    "subject": "地平线与比亚迪",
+    "action": "披露已签署五年战略合作框架",
+    "object": "智能驾驶、智能座舱和车规半导体合作",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "地平线机器人",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e",
+    "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf",
+    "originalPublishedAt": "2026-12-27T18:08:00+08:00",
+    "checkedAt": "2026-12-27T23:42:43.834Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e",
+      "quote": "on December 25, 2026, the Company entered into a strategic cooperation framework agreement (the “Strategic Cooperation Framework Agreement ”) with BYD"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e",
+      "quote": "the Company and BYD agree to further deepen their cooperation in intelligent driving, smart cabins and cutting-edge automotive- grade semiconductor technologies"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e",
+      "quote": "the Company and BYD will, based on market-oriented principles, explore the establishment of a long-term production capacity assurance and supply chain coordination mechanism."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e",
+      "quote": "The Strategic Cooperation Framework Agreement has a term of five years from December 25, 2026."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e",
+      "quote": "As at the date of this announcement, the Group has not entered into any legally binding agreement to implement any specific transaction contemplated under the Strategic Cooperation Framework Agreement."
+    }
+  ],
+  "title": "VOLUNTARY ANNOUNCEMENT ENTERING INTO OF STRATEGIC COOPERATION FRAMEWORK AGREEMENT",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-27T23:39:47.771Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "地平线",
+    "比亚迪",
+    "车规半导体"
+  ],
+  "displayTitle": "地平线与比亚迪签订五年合作框架，拟探索长期产能保障",
+  "summary": "地平线在港交所披露，双方于 12 月 25 日签署五年战略合作框架，涉及智能驾驶、智能座舱和车规半导体，拟探索长期产能保障。公司称尚未就框架下的具体交易订立有约束力的协议。",
+  "investorNote": "在采购数量和交付安排另行落定前，五年合作期不能折算成在手订单。",
+  "narrative": "地平线在港交所披露，双方于 12 月 25 日签署五年战略合作框架，涉及智能驾驶、智能座舱和车规半导体，拟探索长期产能保障。公司称尚未就框架下的具体交易订立有约束力的协议。在采购数量和交付安排另行落定前，五年合作期不能折算成在手订单。",
+  "score": 0.863,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次为地平线和比亚迪的合作框架，与其他车企定制芯片及征程产品披露不同。"
+  },
+  "duplicateOf": "2026-12-28-horizon-byd-subscription",
+  "clusterId": "event-8819478114ed66314683e9e8",
+  "eventId": "event-8819478114ed66314683e9e8",
+  "occurrenceId": "occ-8819478114ed66314683e9e8"
+}

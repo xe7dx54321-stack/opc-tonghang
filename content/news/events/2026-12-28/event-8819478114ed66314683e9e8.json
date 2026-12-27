@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "event-8819478114ed66314683e9e8",
+  "title": "地平线与比亚迪签订五年合作框架，拟探索长期产能保障",
+  "firstSeen": "2026-12-28",
+  "editionDate": "2026-12-28",
+  "occurrences": [
+    {
+      "id": "occ-8819478114ed66314683e9e8",
+      "fact": {
+        "subject": "地平线与比亚迪",
+        "action": "披露已签署五年战略合作框架",
+        "object": "智能驾驶、智能座舱和车规半导体合作",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-horizon-byd-framework",
+          "itemId": "2026-12-28-horizon-byd-framework",
+          "editionDate": "2026-12-28",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf",
+          "source": "web-search",
+          "owner": "地平线机器人",
+          "role": "principal",
+          "publishedAt": "2026-12-27T10:08:00.000Z",
+          "title": "地平线与比亚迪签订五年合作框架，拟探索长期产能保障"
+        }
+      ]
+    },
+    {
+      "id": "occ-689a5b9964e9b32b9af68f5f",
+      "fact": {
+        "subject": "地平线机器人",
+        "action": "披露向比亚迪间接全资子公司有条件发行股份与认股权证",
+        "object": "Golden Link Worldwide 的股份及非上市认股权证认购",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-horizon-byd-subscription",
+          "itemId": "2026-12-28-horizon-byd-subscription",
+          "editionDate": "2026-12-28",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf",
+          "source": "web-search",
+          "owner": "地平线机器人",
+          "role": "principal",
+          "publishedAt": "2026-12-27T10:13:00.000Z",
+          "title": "比亚迪旗下公司拟认购地平线约 3.9 亿港元股份，另获认股权证"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-28"
+}

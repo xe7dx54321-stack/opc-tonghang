@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "window": {
+    "start": 1798327800000,
+    "end": 1798414200000
+  },
+  "digestHash": "881290e7b5170652c3928de17f304f50fd85e519e38d558da566e348838fdb2f",
+  "stories": [
+    {
+      "heading": "SK 海力士量产 8 层 HBM4E，单颗容量 32GB",
+      "itemId": "2026-12-28-sk-hynix-hbm4e",
+      "eventId": "event-391c13826b798dd89ca0c35e",
+      "occurrenceId": "occ-391c13826b798dd89ca0c35e"
+    },
+    {
+      "heading": "比亚迪旗下公司拟认购地平线约 3.9 亿港元股份，另获认股权证",
+      "itemId": "2026-12-28-horizon-byd-subscription",
+      "eventId": "event-8819478114ed66314683e9e8",
+      "occurrenceId": "occ-689a5b9964e9b32b9af68f5f"
+    },
+    {
+      "heading": "谷歌 Antigravity 向所有用户开放远程代理部署应用",
+      "itemId": "2026-12-28-antigravity-remote-deploy",
+      "eventId": "event-3716ff9fa28de37bd8372ea8",
+      "occurrenceId": "occ-3716ff9fa28de37bd8372ea8"
+    },
+    {
+      "heading": "据报道，白宫就芯片出口法案要求与国会议员紧急会面",
+      "itemId": "2026-12-28-white-house-chip-message",
+      "eventId": "event-c2b26d72e0bee00a89ebeecd",
+      "occurrenceId": "occ-b25663c55bbc536d76b20915"
+    },
+    {
+      "heading": "羲禾科技前三季度净利 4.18 亿元，经营现金为何净流出 5,096 万元",
+      "itemId": "2026-12-28-xihe-cash-cycle",
+      "eventId": "event-f0c2b8b06b65ce2316efdbda",
+      "occurrenceId": "occ-f0c2b8b06b65ce2316efdbda"
+    },
+    {
+      "heading": "谷歌开始为两款 Gemini 模型部署密码安全限制",
+      "itemId": "2026-12-28-gemini-safeguards",
+      "eventId": "event-e7da7002e3362a774dc4727b",
+      "occurrenceId": "occ-e7da7002e3362a774dc4727b"
+    },
+    {
+      "heading": "金禄电子称已量产人形机器人多类电路板，收入占比仍低",
+      "itemId": "2026-12-28-jinlu-robot-pcb",
+      "eventId": "event-6b98b5ac787cc7f464e8833a",
+      "occurrenceId": "occ-6b98b5ac787cc7f464e8833a"
+    },
+    {
+      "heading": "百度预计 2027 年下半年启动昆仑芯抗辐射改造联合验证",
+      "itemId": "2026-12-28-kunlun-space-validation",
+      "eventId": "event-12ddaa3b0a0e4ab5b27087f3",
+      "occurrenceId": "occ-12ddaa3b0a0e4ab5b27087f3"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-28-antigravity-remote-deploy.json": "8c35c34de6ad690e716d95dee44305da74315e1fd1e62fe3e94637dc06d1315a",
+    "2026-12-28-gemini-safeguards.json": "d509295ad343e1d3d7e7584876782c466c5dedaaef36b4ba78141639ce39f391",
+    "2026-12-28-horizon-byd-framework.json": "49be09375f0a82fdb93ebf1eba2d9c73f19393f307c716ea2eb10f57669ed236",
+    "2026-12-28-horizon-byd-subscription.json": "a32fa7676e6131542334e0fee7475d666ed5b97ec74bb3b6d3584c125c428738",
+    "2026-12-28-jinlu-robot-pcb.json": "8c079556811a16baa27d5e709adbc39d59a1d5dedc323fc26f3a9fd0025bcfe4",
+    "2026-12-28-kunlun-space-validation.json": "db058ac52fa05a0a0c34d80e932922ad2243803676985782f46c642e03802e2c",
+    "2026-12-28-sk-hynix-hbm4e.json": "9a3b744fff80407f848cd994d8b5c1a2d511ec94695fb4ee481e2737b65a9c4d",
+    "2026-12-28-white-house-chip-message.json": "8f223ac609fa57062aa428acb569d4027b42cd7e0f0fee52ea92d666ddff5f80",
+    "2026-12-28-xihe-cash-cycle.json": "33880843bb59b2f499c83083247c0878bc39f45ff89387b733e9df937269a0ae"
+  },
+  "evidenceHashes": {
+    "0d899a1058ff9f036810cc7346e2048da55169611364ba59ecd65cb5cd5d851d.json": "e5e3d4d061711a05c04880f30826388c9f0366c628e5fca64bab1ebd42677541",
+    "4762aed6048536568c5a892c34e079a0cdf1b6e3ea8038e9077216b38f2282e0.json": "85cfea56bbb5ec53a7f6f8028615962d9cb64ea4729fed82416a33e1ce1e0701",
+    "497368b3f57c8d7d08a0e15774dfc3784f1f84949227eff85063bbd4da8ddf27.json": "ac33322d250ef6d352155fc440e044e28f167a6e1190250db6fce0f1d1ce43d3",
+    "53096e09babebb2e03f5d74449db2bfd89b8006f3d9915d9ca41ece9f5d0692e.json": "adc3b5c9c5be261131e18f6694b9d18409ddcad4f82195417f3921bf1d9441d9",
+    "7ab91d7e6fbc81f20bcdc9c8d9a2a54670361a05b29675d95909e490be746c1f.json": "54ec513f7553827548c45a5300991c50afd62c04ace53de8c35b9ef387d8f5eb",
+    "c888706e3c07a0b3dbc579698b94fbaae432fbab8a2982d5d078a999d0b6fd7d.json": "01311cc2ecfc843df8d20ac756c687016aaf0b424de02c32d5ed96ed1a5f79b2",
+    "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10.json": "1e1d0d41737110a7a5b64d53496772d578a459e085df71d9ca43850045b3170d",
+    "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6.json": "d12f48e0b362cc73b820fa8226c12a0c244ec8b0e8c5ca32681c7584d0ecfcc9",
+    "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155.json": "55e6438562759383f648aac04f4872a7dab9eda8860d2e220439771503b38539",
+    "ee084a82a76aa6b553d33c1c9cac5719c3c8b103dc68f6d2344bf58e361c994c.json": "80fdcd3cbe3c20c06ad6b1e2b27c42be4d7759adeecfd3ee9cbe64f7f2548aa3"
+  },
+  "eventsHashes": {
+    "event-12ddaa3b0a0e4ab5b27087f3.json": "29a621b871c49d5ec34821dc83c13c5ab3f0fe32aadea4fe718ea736ac7177fe",
+    "event-3716ff9fa28de37bd8372ea8.json": "0e8a224e6b9fe4a4ee430cf89a0f661d6026298bcf0c3c84de579d4e4d0a6928",
+    "event-391c13826b798dd89ca0c35e.json": "58bcd3b24ae372ec90ecb5d202d9d9d2ce5dacb0e9d80a3f3f61e4fdf58b9c35",
+    "event-6b98b5ac787cc7f464e8833a.json": "677e333c88c0b74874811319ba3299959d8cb2e83c203bbccd5661f315c8c43a",
+    "event-8819478114ed66314683e9e8.json": "82fb94f4aa4ceb0aabf69bf5a020cd8f9e7896d8015793b544d732f164e032cf",
+    "event-c2b26d72e0bee00a89ebeecd.json": "5af7d70aba8b18a4799945e0575548c26dc6d05ab8f4a3be821dde37df2eac97",
+    "event-e7da7002e3362a774dc4727b.json": "5e4d315a40a66e46e1fa83e6cb6f027ebf5997121b07a8d953ee403f0a77567f",
+    "event-f0c2b8b06b65ce2316efdbda.json": "b29e4b9fd44b0b72aae326e5f98c191d629040996c19ca5ff3b8afc9ddadc9ad"
+  }
+}

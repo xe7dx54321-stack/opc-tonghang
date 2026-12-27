@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-jinlu-robot-pcb",
+  "url": "https://www.stcn.com/article/detail/4397396.html",
+  "publishedAt": "2026-12-27T09:30:00.000Z",
+  "fact": {
+    "subject": "金禄电子",
+    "action": "据报道介绍多类人形机器人用印制电路板的量产及收入情况",
+    "object": "控制器、视觉传感器、灵巧手与执行器用 PCB",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "人民财讯",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ee084a82a76aa6b553d33c1c9cac5719c3c8b103dc68f6d2344bf58e361c994c",
+    "originalUrl": "https://www.stcn.com/article/detail/4397396.html",
+    "originalPublishedAt": "2026-12-27T17:30:00+08:00",
+    "checkedAt": "2026-12-27T23:42:43.837Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "ee084a82a76aa6b553d33c1c9cac5719c3c8b103dc68f6d2344bf58e361c994c",
+      "quote": "人民财讯12月27日电， 金禄电子(301282)12月25日在投资者开放日活动上表示，除了一体化关节模组外，公司已在人形机器人的大脑/小脑控制器、视觉传感器、电池BMS、灵巧手、直线/旋转执行器等应用领域实现PCB量产。但需要说明的是，人形机器人行业目前尚处于量产初期，公司的人形机器人业务亦处于起步阶段，营收占比较低，未对公司经营业绩构成重大影响。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ee084a82a76aa6b553d33c1c9cac5719c3c8b103dc68f6d2344bf58e361c994c",
+      "quote": "公司量产的人形机器人PCB产品最终有应用于国内及北美部分主流的人形机器人品牌。但需要说明的是，公司与人形机器人客户在该业务领域尚处于合作初期，订单的稳定性与可持续性存在较大不确定性，该等业务目前不是公司的主要业务，短期内不会改变公司以汽车PCB业务为主的经营局面。"
+    }
+  ],
+  "title": "金禄电子：已在人形机器人多个部件实现PCB量产",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-27T23:36:04.854Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "金禄电子",
+    "人形机器人",
+    "PCB"
+  ],
+  "displayTitle": "金禄电子称已量产人形机器人多类电路板，收入占比仍低",
+  "summary": "据人民财讯，金禄电子在 12 月 25 日的投资者开放日介绍，控制器、视觉传感器、灵巧手及执行器等部位用 PCB 已量产。公司称客户合作尚在初期，订单能否持续仍有较大不确定性。",
+  "investorNote": "判断放量要看同一客户有没有连续补单，单靠覆盖了多少个部位算不出每台机器的收入。",
+  "narrative": "据人民财讯，金禄电子在 12 月 25 日的投资者开放日介绍，控制器、视觉传感器、灵巧手及执行器等部位用 PCB 已量产。公司称客户合作尚在初期，订单能否持续仍有较大不确定性。判断放量要看同一客户有没有连续补单，单靠覆盖了多少个部位算不出每台机器的收入。",
+  "score": 0.73,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新披露的是电路板供应商的量产范围及收入限制，不是整机下线或客户订单。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-6b98b5ac787cc7f464e8833a",
+  "eventId": "event-6b98b5ac787cc7f464e8833a",
+  "occurrenceId": "occ-6b98b5ac787cc7f464e8833a",
+  "relatedItems": []
+}

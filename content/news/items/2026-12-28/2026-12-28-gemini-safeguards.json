@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-gemini-safeguards",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "publishedAt": "2026-12-27T14:50:31.082Z",
+  "fact": {
+    "subject": "Google DeepMind",
+    "action": "宣布开始分批部署专项使用限制",
+    "object": "Gemini Carbon 与 Neon 的密码安全防护",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google DeepMind",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+    "originalUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "originalPublishedAt": "2026-12-27T14:50:31.082052+00:00",
+    "checkedAt": "2026-12-27T23:42:43.840Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+      "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+      "quote": "After extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+      "quote": "In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Going beyond cryptographic use, they can continue securing their software and systems similarly to before - for example, conducting security reviews, rewriting parts of a system for stronger security, or performing defensive security operations."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+      "quote": "When it comes to academic research, Gemini continues to support educational and textbook study of cryptography and cryptanalysis algorithms. Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code , alongside broader math and scientific queries."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+      "quote": "We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals. We are continuously refining our safeguards to reduce false positives."
+    }
+  ],
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "source": "deepmind",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-27T15:05:02.980Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Google DeepMind",
+    "Gemini Carbon",
+    "Gemini Neon"
+  ],
+  "displayTitle": "谷歌开始为两款 Gemini 模型部署密码安全限制",
+  "summary": "Google DeepMind 表示，已在 Gemini Carbon 和 Neon 上逐步启用专项防护，限制削弱广泛使用的密码保护的请求。开发者仍可用模型做安全审查、使用密码库和迁移至后量子密码方案。",
+  "investorNote": "对维护旧系统的团队，试用时应观察正常的迁移和审查任务有多少会被误拒。",
+  "narrative": "Google DeepMind 表示，已在 Gemini Carbon 和 Neon 上逐步启用专项防护，限制削弱广泛使用的密码保护的请求。开发者仍可用模型做安全审查、使用密码库和迁移至后量子密码方案。对维护旧系统的团队，试用时应观察正常的迁移和审查任务有多少会被误拒。",
+  "score": 0.91,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次为特定模型使用范围的调整，不是此前的 Gemini 新模型发布或代理功能上线。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-e7da7002e3362a774dc4727b",
+  "eventId": "event-e7da7002e3362a774dc4727b",
+  "occurrenceId": "occ-e7da7002e3362a774dc4727b",
+  "relatedItems": []
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-white-house-chip-message",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "publishedAt": "2026-12-27T22:15:00.000Z",
+  "fact": {
+    "subject": "白宫",
+    "action": "据报道代总统向共和党议员发出警告并要求紧急会面",
+    "object": "已获美国两院通过的芯片出口管制立法",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "0d899a1058ff9f036810cc7346e2048da55169611364ba59ecd65cb5cd5d851d",
+    "originalUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "originalPublishedAt": "2026-12-27T22:15:00+00:00",
+    "checkedAt": "2026-12-27T23:42:43.840Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "0d899a1058ff9f036810cc7346e2048da55169611364ba59ecd65cb5cd5d851d",
+      "quote": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios ."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "0d899a1058ff9f036810cc7346e2048da55169611364ba59ecd65cb5cd5d851d",
+      "quote": "The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening."
+    },
+    {
+      "kind": "background",
+      "snapshotId": "0d899a1058ff9f036810cc7346e2048da55169611364ba59ecd65cb5cd5d851d",
+      "quote": "the House and Senate recently passed the new export controls ; both votes were unanimous."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "4762aed6048536568c5a892c34e079a0cdf1b6e3ea8038e9077216b38f2282e0",
+      "quote": "requested an emergency meeting with members of Congress to discuss the matter."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "4762aed6048536568c5a892c34e079a0cdf1b6e3ea8038e9077216b38f2282e0",
+      "quote": "In a message that the White House distributed to Republican members of Congress on behalf of Trump during the Christmas holidays, the president accused lawmakers of ruining what he thinks has been the most fortunate relationship between the U.S. and China in history with the passage of the Export Controls Modernization Act of 2026."
+    }
+  ],
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "source": "techcrunch-ai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-27T22:41:56.948Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "白宫",
+    "美国国会",
+    "Export Controls Modernization Act"
+  ],
+  "displayTitle": "据报道，白宫就芯片出口法案要求与国会议员紧急会面",
+  "summary": "据 TechCrunch 和 Tom’s Hardware 转述 Axios，白宫在假期代特朗普向共和党议员发出信息，警告芯片出口限制的后果并要求紧急会面。此前特朗普曾表示会签署法案。",
+  "investorNote": "这封信息显示总统态度出现变化，但不等于否决，企业仍需按正式决定安排受限订单。",
+  "narrative": "据 TechCrunch 和 Tom’s Hardware 转述 Axios，白宫在假期代特朗普向共和党议员发出信息，警告芯片出口限制的后果并要求紧急会面。此前特朗普曾表示会签署法案。这封信息显示总统态度出现变化，但不等于否决，企业仍需按正式决定安排受限订单。",
+  "score": 0.77,
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-22/2026-12-22-house-chip-export",
+    "newInformation": "在此前表示将签署后，总统通过白宫信息表达异议并要求与议员紧急会面，尚无签署或否决结论。",
+    "reason": "同一出口管制立法已经两院表决，此次是白宫对已送交总统法案的新回应。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-c2b26d72e0bee00a89ebeecd",
+  "eventId": "event-c2b26d72e0bee00a89ebeecd",
+  "occurrenceId": "occ-b25663c55bbc536d76b20915",
+  "relatedItems": []
+}

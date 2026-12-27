@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-kunlun-space-validation",
+  "url": "https://m.nbd.com.cn/articles/2026-12-27/4688563.html",
+  "publishedAt": "2026-12-27T14:28:00.000Z",
+  "fact": {
+    "subject": "百度智能云",
+    "action": "披露计划于 2027 年下半年启动联合验证",
+    "object": "基于昆仑芯的太空算力芯片抗辐射改造",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "每日经济新闻",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "497368b3f57c8d7d08a0e15774dfc3784f1f84949227eff85063bbd4da8ddf27",
+    "originalUrl": "https://m.nbd.com.cn/articles/2026-12-27/4688563.html",
+    "originalPublishedAt": "2026-12-27T22:28:00+08:00",
+    "checkedAt": "2026-12-27T23:42:43.838Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "497368b3f57c8d7d08a0e15774dfc3784f1f84949227eff85063bbd4da8ddf27",
+      "quote": "《每日经济新闻》记者12月26日自“2026首届未来太空产业大会”现场获悉，百度智能云以全栈AI参与商业航天的全产业链，聚焦到太空算力场景，百度方面正基于昆仑芯，与多家太空算力创业公司联合开展芯片抗辐射改造等探索，“现在进展也还比较快”。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "497368b3f57c8d7d08a0e15774dfc3784f1f84949227eff85063bbd4da8ddf27",
+      "quote": "百度智能云太空智能业务负责人张健男透露，预计2027年下半年百度方面会与几家太空算力公司启动联合验证。"
+    }
+  ],
+  "title": "百度昆仑芯正与太空算力公司联合探索抗辐射改造，预计2027年下半年进行验证",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-27T23:37:31.943Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "昆仑芯",
+    "百度智能云",
+    "张健男"
+  ],
+  "displayTitle": "百度预计 2027 年下半年启动昆仑芯抗辐射改造联合验证",
+  "summary": "《每日经济新闻》报道，百度智能云在 12 月 26 日的大会上介绍，百度正与多家太空算力创业公司探索基于昆仑芯的抗辐射改造，预计 2027 年下半年启动联合验证。",
+  "investorNote": "验证计划给出了合作时间表，距离确认能上星，还需看到测试条件、结果和实际搭载安排。",
+  "narrative": "《每日经济新闻》报道，百度智能云在 12 月 26 日的大会上介绍，百度正与多家太空算力创业公司探索基于昆仑芯的抗辐射改造，预计 2027 年下半年启动联合验证。验证计划给出了合作时间表，距离确认能上星，还需看到测试条件、结果和实际搭载安排。",
+  "score": 0.765,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是针对太空算力的联合验证计划，与通用加速芯片路线或数据中心交付无关。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-12ddaa3b0a0e4ab5b27087f3",
+  "eventId": "event-12ddaa3b0a0e4ab5b27087f3",
+  "occurrenceId": "occ-12ddaa3b0a0e4ab5b27087f3",
+  "relatedItems": []
+}

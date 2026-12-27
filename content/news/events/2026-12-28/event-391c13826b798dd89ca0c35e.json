@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-391c13826b798dd89ca0c35e",
+  "title": "SK 海力士量产 8 层 HBM4E，单颗容量 32GB",
+  "firstSeen": "2026-12-28",
+  "editionDate": "2026-12-28",
+  "occurrences": [
+    {
+      "id": "occ-391c13826b798dd89ca0c35e",
+      "fact": {
+        "subject": "SK 海力士",
+        "action": "宣布完成开发并启动量产",
+        "object": "8 层 32GB HBM4E",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-sk-hynix-hbm4e",
+          "itemId": "2026-12-28-sk-hynix-hbm4e",
+          "editionDate": "2026-12-28",
+          "url": "https://news.skhynix.com/cn/mass-production-hbm4e/",
+          "source": "web-search",
+          "owner": "SK hynix",
+          "role": "principal",
+          "publishedAt": "2026-12-26T23:30:14.000Z",
+          "title": "SK 海力士量产 8 层 HBM4E，单颗容量 32GB"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-28"
+}

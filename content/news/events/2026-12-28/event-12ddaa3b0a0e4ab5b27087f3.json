@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-12ddaa3b0a0e4ab5b27087f3",
+  "title": "百度预计 2027 年下半年启动昆仑芯抗辐射改造联合验证",
+  "firstSeen": "2026-12-28",
+  "editionDate": "2026-12-28",
+  "occurrences": [
+    {
+      "id": "occ-12ddaa3b0a0e4ab5b27087f3",
+      "fact": {
+        "subject": "百度智能云",
+        "action": "披露计划于 2027 年下半年启动联合验证",
+        "object": "基于昆仑芯的太空算力芯片抗辐射改造",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-kunlun-space-validation",
+          "itemId": "2026-12-28-kunlun-space-validation",
+          "editionDate": "2026-12-28",
+          "url": "https://m.nbd.com.cn/articles/2026-12-27/4688563.html",
+          "source": "web-search",
+          "owner": "每日经济新闻",
+          "role": "observer",
+          "publishedAt": "2026-12-27T14:28:00.000Z",
+          "title": "百度预计 2027 年下半年启动昆仑芯抗辐射改造联合验证"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-28"
+}

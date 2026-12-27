@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6b98b5ac787cc7f464e8833a",
+  "title": "金禄电子称已量产人形机器人多类电路板，收入占比仍低",
+  "firstSeen": "2026-12-28",
+  "editionDate": "2026-12-28",
+  "occurrences": [
+    {
+      "id": "occ-6b98b5ac787cc7f464e8833a",
+      "fact": {
+        "subject": "金禄电子",
+        "action": "据报道介绍多类人形机器人用印制电路板的量产及收入情况",
+        "object": "控制器、视觉传感器、灵巧手与执行器用 PCB",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-jinlu-robot-pcb",
+          "itemId": "2026-12-28-jinlu-robot-pcb",
+          "editionDate": "2026-12-28",
+          "url": "https://www.stcn.com/article/detail/4397396.html",
+          "source": "web-search",
+          "owner": "人民财讯",
+          "role": "relayer",
+          "publishedAt": "2026-12-27T09:30:00.000Z",
+          "title": "金禄电子称已量产人形机器人多类电路板，收入占比仍低"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-28"
+}

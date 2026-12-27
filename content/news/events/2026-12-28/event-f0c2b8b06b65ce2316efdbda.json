@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f0c2b8b06b65ce2316efdbda",
+  "title": "羲禾科技前三季度净利 4.18 亿元，经营现金为何净流出 5,096 万元",
+  "firstSeen": "2026-12-28",
+  "editionDate": "2026-12-28",
+  "occurrences": [
+    {
+      "id": "occ-f0c2b8b06b65ce2316efdbda",
+      "fact": {
+        "subject": "硅谷科技评论",
+        "action": "分析羲禾科技经营现金流与利润的差额",
+        "object": "硅光芯片采购预付、客户回款和产能保证金",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-28",
+      "reports": [
+        {
+          "ref": "2026-12-28/2026-12-28-xihe-cash-cycle",
+          "itemId": "2026-12-28-xihe-cash-cycle",
+          "editionDate": "2026-12-28",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247513403&idx=1&sn=e2b48533816190b63ee607444f8712af",
+          "source": "wechat-siliconvalley-review",
+          "owner": "硅谷科技评论",
+          "role": "observer",
+          "publishedAt": "2026-12-27T03:30:00.000Z",
+          "title": "羲禾科技前三季度净利 4.18 亿元，经营现金为何净流出 5,096 万元"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-28"
+}

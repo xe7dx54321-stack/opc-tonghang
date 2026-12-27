@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-sk-hynix-hbm4e",
+  "url": "https://news.skhynix.com/cn/mass-production-hbm4e/",
+  "publishedAt": "2026-12-26T23:30:14.000Z",
+  "fact": {
+    "subject": "SK 海力士",
+    "action": "宣布完成开发并启动量产",
+    "object": "8 层 32GB HBM4E",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "SK hynix",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+    "originalUrl": "https://news.skhynix.com/cn/mass-production-hbm4e/",
+    "originalPublishedAt": "2026-12-26T23:30:14Z",
+    "checkedAt": "2026-12-27T23:42:43.834Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "韩国首尔，2026年12月27日 – SK海力士（以下简称“公司”， https://www.skhynix.com ）27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并开始量产。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "此次量产的产品为8层HBM4E。随着AI基础设施的不断演进，客户所需的HBM容量与堆叠层数，正重新聚焦于由8颗32Gb（千兆比特）DRAM芯片堆叠而成的8层32GB（千兆字节） HBM4E产品，此次量产正是公司提前应对这一趋势的结果。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "SK海力士已于今年6月向客户提供12层48GB HBM4E样品，在配合客户日程推进开发的同时，也为应对这一市场变化提前准备了8层产品。因此，公司得以快速应对客户需求的转变，较原计划提前了量产时点。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "该产品较上一代HBM4，性能和能效均实现全面提升。其引脚速率达16Gbps以上，实现了业界最高水平的数据处理速度，并将能效提升20%以上，满足了客户在多样化人工智能（AI）系统环境中的性能要求。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "公司在HBM4E中采用了基于第六代10纳米级（1c）工艺的32Gb DRAM单颗芯片、12纳米基底裸片 * 以及先进（Advanced）MR-MUF ** 工艺。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "公司将凭借通过前几代HBM产品积累的量产与质量管理能力，根据客户需求逐步扩大HBM4E的量产规模。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "dfcf7402e48beec4a3c7bc6fffc64ee539a7c600df8446ec9a95a0ff3380ffd6",
+      "quote": "与此同时，公司将扩大涵盖8层和12层的标准型（Standard）HBM4E产品供应，并与主要客户紧密协作，开发针对各客户AI系统与工作负载（Workload）优化的定制化（Custom）HBM，为下一代AI基础设施的性能与效率提升做出贡献。"
+    }
+  ],
+  "title": "SK海力士完成“HBM4E”开发，启动量产 – SK海力士全球新闻中心",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-27T23:36:43.392Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "SK 海力士",
+    "HBM4E",
+    "MR-MUF"
+  ],
+  "displayTitle": "SK 海力士量产 8 层 HBM4E，单颗容量 32GB",
+  "summary": "SK 海力士宣布，率先量产的 HBM4E 采用 8 层 32Gb DRAM，容量为 32GB。公司今年 6 月曾向客户提供 12 层 48GB 样品，称近期需求转向 8 层，因而提前启动量产。",
+  "investorNote": "估算硅片需求要同时看每个封装里装多少层，以及客户最终采购多少个封装。",
+  "narrative": "SK 海力士宣布，率先量产的 HBM4E 采用 8 层 32Gb DRAM，容量为 32GB。公司今年 6 月曾向客户提供 12 层 48GB 样品，称近期需求转向 8 层，因而提前启动量产。估算硅片需求要同时看每个封装里装多少层，以及客户最终采购多少个封装。",
+  "score": 0.995,
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新一代存储器的具体量产批次，不是此前的样品或下游封装路线图。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-391c13826b798dd89ca0c35e",
+  "eventId": "event-391c13826b798dd89ca0c35e",
+  "occurrenceId": "occ-391c13826b798dd89ca0c35e",
+  "relatedItems": []
+}

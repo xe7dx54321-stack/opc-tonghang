@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-28-horizon-byd-subscription",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf",
+  "publishedAt": "2026-12-27T10:13:00.000Z",
+  "fact": {
+    "subject": "地平线机器人",
+    "action": "披露向比亚迪间接全资子公司有条件发行股份与认股权证",
+    "object": "Golden Link Worldwide 的股份及非上市认股权证认购",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "地平线机器人",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+    "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf",
+    "originalPublishedAt": "2026-12-27T18:13:00+08:00",
+    "checkedAt": "2026-12-27T23:42:43.836Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "On December 25, 2026, the Company entered into the Subscription Agreement with the Subscriber, pursuant to which the Subscriber has conditionally agreed to subscribe for and the Company has conditionally agreed to allot and issue 113,405,059 Subscription Shares at the Subscription Price of HK$3.439 per Subscription Share."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "Golden Link Worldwide Limited, is a limited liability company registered in the British Virgin Islands, with its shares wholly owned by BYD (H.K.) Co., Limited, which is in turn a wholly-owned subsidiary of BYD."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "the Company has conditionally agreed to issue and the Subscriber has conditionally agreed to subscribe for 92,857,142 Warrants at nil cash consideration, conferring the right to subscribe for 92,857,142 Warrant Shares at the Exercise Price of HK$4.200 per Warrant Share (subject to adjustments)"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "The gross proceeds from the Share Subscription will amount to approximately HK$390.00 million."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "Assuming a full exercise of the Warrants, it is expected that gross proceeds of approximately HK$390.00 million will be raised"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "The closings of the Share Subscription and the Warrant Subscription are conditional upon each other"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d296e59fc129c7ead1b7b89d7d2ef8b83c01fe4dddf3b8fe35a828ad0940fa10",
+      "quote": "Specific Mandate, which is subject to the Shareholders ’ approval at the EGM."
+    }
+  ],
+  "title": "PROPOSED ISSUE OF CLASS B ORDINARY SHARES AND UNLISTED WARRANTS UNDER SPECIFIC MANDATES; VOLUNTARY LOCK-UP UNDERTAKING",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-27T23:39:47.764Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "地平线",
+    "比亚迪",
+    "Golden Link Worldwide"
+  ],
+  "displayTitle": "比亚迪旗下公司拟认购地平线约 3.9 亿港元股份，另获认股权证",
+  "summary": "地平线披露，比亚迪间接全资子公司 Golden Link Worldwide 拟以每股 3.439 港元认购约 1.134 亿股，同时认购约 9,286 万份权证。两项交割互为条件，相关授权尚待股东批准。",
+  "investorNote": "按初始行使价算，权证全部行使才会再带来约 3.9 亿港元，不能当作交割时到账的资金。",
+  "narrative": "地平线披露，比亚迪间接全资子公司 Golden Link Worldwide 拟以每股 3.439 港元认购约 1.134 亿股，同时认购约 9,286 万份权证。两项交割互为条件，相关授权尚待股东批准。按初始行使价算，权证全部行使才会再带来约 3.9 亿港元，不能当作交割时到账的资金。",
+  "score": 0.997,
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-28/2026-12-28-horizon-byd-framework",
+    "newInformation": "第二份公告披露实际认购主体、股数、权证的初始行使价以及股东批准条件。",
+    "reason": "同一对合作方同日签约，地平线在合作框架公告后单列资本安排；股权认购与业务框架是不同动作，合写一个席位。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-8819478114ed66314683e9e8",
+  "eventId": "event-8819478114ed66314683e9e8",
+  "occurrenceId": "occ-689a5b9964e9b32b9af68f5f",
+  "relatedItems": [
+    "2026-12-28-horizon-byd-framework"
+  ]
+}

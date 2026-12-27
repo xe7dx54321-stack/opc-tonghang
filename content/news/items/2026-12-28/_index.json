@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "itemCount": 9,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2026-12-28-sk-hynix-hbm4e.json",
+    "2026-12-28-horizon-byd-framework.json",
+    "2026-12-28-horizon-byd-subscription.json",
+    "2026-12-28-antigravity-remote-deploy.json",
+    "2026-12-28-white-house-chip-message.json",
+    "2026-12-28-xihe-cash-cycle.json",
+    "2026-12-28-gemini-safeguards.json",
+    "2026-12-28-jinlu-robot-pcb.json",
+    "2026-12-28-kunlun-space-validation.json"
+  ],
+  "representatives": [
+    "2026-12-28-sk-hynix-hbm4e",
+    "2026-12-28-horizon-byd-subscription",
+    "2026-12-28-antigravity-remote-deploy",
+    "2026-12-28-white-house-chip-message",
+    "2026-12-28-xihe-cash-cycle",
+    "2026-12-28-gemini-safeguards",
+    "2026-12-28-jinlu-robot-pcb",
+    "2026-12-28-kunlun-space-validation"
+  ]
+}

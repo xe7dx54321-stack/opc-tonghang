@@ -1,0 +1,16 @@
+{
+  "snapshotId": "ea55e5c54a29191e3b7a2cbf81069496952734b14a97608d453cace2324ce155",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "publishedAt": "2026-12-27T14:50:31.082052+00:00",
+  "publishedAtQuote": "2026-12-27T14:50:31.082052+00:00",
+  "retrievedAt": "2026-12-27T23:42:43.840Z",
+  "method": "agent-tool",
+  "contentHash": "69f1838785f0ec7884ddead616cb5f157e8047f880859b6e6bdae0c6dae51450",
+  "quotations": [
+    "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
+    "After extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.",
+    "In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Going beyond cryptographic use, they can continue securing their software and systems similarly to before - for example, conducting security reviews, rewriting parts of a system for stronger security, or performing defensive security operations.",
+    "When it comes to academic research, Gemini continues to support educational and textbook study of cryptography and cryptanalysis algorithms. Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code , alongside broader math and scientific queries.",
+    "We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals. We are continuously refining our safeguards to reduce false positives."
+  ]
+}
