@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-neolix-lang-xianpeng",
+  "url": "https://www.leiphone.com/category/transportation/XuZGjDKrhIoETY4r.html",
+  "title": "前昆仑行机器人CTO郎咸朋，将加盟无人车公司新石器",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T12:24:12.849Z",
+  "publishedAt": "2026-12-28T10:16:00.000Z",
+  "fact": {
+    "subject": "雷峰网",
+    "action": "独家报道郎咸朋拟加盟",
+    "object": "L4 无人配送公司新石器",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5763edb9fd6843c22d6f582fa397a1fe4b536664f4412138fa52673d77b0c4e4",
+    "originalUrl": "https://www.leiphone.com/category/transportation/XuZGjDKrhIoETY4r.html",
+    "originalPublishedAt": "2026-12-28T10:16:00.000Z",
+    "checkedAt": "2026-12-28T23:38:29.864Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "5763edb9fd6843c22d6f582fa397a1fe4b536664f4412138fa52673d77b0c4e4",
+      "kind": "fact",
+      "quote": "雷峰网独家获悉，前昆仑行机器人联合创始人、CTO，原理想汽车自动驾驶负责人郎咸朋，将加盟L4级无人配送公司新石器。"
+    },
+    {
+      "snapshotId": "5763edb9fd6843c22d6f582fa397a1fe4b536664f4412138fa52673d77b0c4e4",
+      "kind": "background",
+      "quote": "今年3月，我们曾独家报道，前阿里巴巴副总裁、阿里云中国区总裁任庚将联手郎咸朋创业，对标特斯拉人形机器人。随后，两人共同创立昆仑行机器人，任庚出任CEO，郎咸朋出任CTO。"
+    },
+    {
+      "snapshotId": "5763edb9fd6843c22d6f582fa397a1fe4b536664f4412138fa52673d77b0c4e4",
+      "kind": "background",
+      "quote": "入职理想后，郎咸朋从零搭建了理想的智驾研发体系，招来了贾鹏、夏中谱、王佳佳等一批智驾核心骨干，还一手搭建了后来帮助理想智驾弯道超车的数据闭环体系。 2021年，郎咸朋主导了理想智驾首个自研项目“卫城计划”，此后带队完成高速NOA、城市NOA的量产落地，又先后推动端到端、VLA等技术方案上车。"
+    }
+  ],
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.66,
+  "entities": [
+    "郎咸朋",
+    "新石器",
+    "昆仑行机器人",
+    "理想汽车"
+  ],
+  "displayTitle": "据雷峰网报道，前昆仑行机器人 CTO 郎咸朋将加盟新石器",
+  "summary": "雷峰网称，曾负责理想汽车自动驾驶业务、后参与创立昆仑行机器人的郎咸朋将加盟 L4 无人配送公司新石器。报道未披露正式到岗日期或具体分工。",
+  "investorNote": "乘用车量产经验转到无人配送，最直接的检验是相同路线下每车需要多少人工协助。",
+  "narrative": "雷峰网称，曾负责理想汽车自动驾驶业务、后参与创立昆仑行机器人的郎咸朋将加盟 L4 无人配送公司新石器。报道未披露正式到岗日期或具体分工。乘用车量产经验转到无人配送，最直接的检验是相同路线下每车需要多少人工协助。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新石器拟引入自动驾驶研发负责人，与乾章科技团队变动无关；仅保留媒体报道的将来时。"
+  },
+  "eventId": "event-e667962659ae86715145a91f",
+  "occurrenceId": "occ-e667962659ae86715145a91f",
+  "clusterId": "event-e667962659ae86715145a91f",
+  "duplicateOf": null,
+  "relatedItems": []
+}

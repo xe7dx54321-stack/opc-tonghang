@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-3a5bcb1b6410c1ba101edc81",
+  "title": "MiniMax 披露 Bunny 如何在一个对话里调度最多 20 项任务",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-3a5bcb1b6410c1ba101edc81",
+      "fact": {
+        "subject": "量子位",
+        "action": "披露 MiniMax Bunny 的任务调度和验收机制",
+        "object": "主会话与并行任务之间的分工",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-minimax-bunny-architecture",
+          "itemId": "2026-12-29-minimax-bunny-architecture",
+          "editionDate": "2026-12-29",
+          "url": "https://www.qbitai.com/2026/12/519897.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-28T05:51:57.000Z",
+          "title": "MiniMax 披露 Bunny 如何在一个对话里调度最多 20 项任务"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

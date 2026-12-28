@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-45b22ed0c348f270e2eb",
+      "title": "新加坡起诉 Megaspeed，指其涉嫌串谋非法转移 576 台服务器",
+      "summary": "检方指控 Megaspeed 涉嫌串谋转移与欺诈有关的服务器，指控尚待审理。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
+        },
+        {
+          "name": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
+        }
+      ],
+      "memberUrls": [
+        "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+        "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
+      ]
+    },
+    {
+      "id": "candidate-ec485c789571f60010d4",
+      "title": "特朗普称不会签署或否决芯片出口管制法案",
+      "summary": "两篇报道均指向特朗普对同一部美国出口管制法案的公开表态。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "name": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+        }
+      ],
+      "memberUrls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+      ]
+    },
+    {
+      "id": "candidate-d3343b3edbde7158c566",
+      "title": "Anthropic 称已停止 Claude Desktop 部分账号的设备检查测试",
+      "summary": "公司称测试旨在识别批量注册和转售账号的行为。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
+        },
+        {
+          "name": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+        }
+      ],
+      "memberUrls": [
+        "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+      ]
+    }
+  ]
+}

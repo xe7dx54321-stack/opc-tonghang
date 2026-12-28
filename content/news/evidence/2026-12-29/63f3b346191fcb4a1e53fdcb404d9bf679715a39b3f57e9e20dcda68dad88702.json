@@ -1,0 +1,14 @@
+{
+  "snapshotId": "63f3b346191fcb4a1e53fdcb404d9bf679715a39b3f57e9e20dcda68dad88702",
+  "url": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
+  "publishedAt": "2026-12-28T10:12:00.000Z",
+  "publishedAtQuote": "2026-12-28 18:12",
+  "retrievedAt": "2026-12-28T23:38:29.862Z",
+  "method": "agent-tool",
+  "contentHash": "82ea151dfac1b36475d523b4b71ccab4ae0038055029c5726c1a692286a13358",
+  "quotations": [
+    "12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。",
+    "此次蚂蚁联合平头哥的优化，覆盖了Prefill（预填充）、Decode（解码）与长上下文等推理全链路。以DeepSeek-V4.1-Flash模型为例，蚂蚁集团和平头哥在开源推理软件栈中累计实现160余项优化，涉及计算、跨卡通信、负载均衡及请求调度等环节。蚂蚁提供的测试数据显示，在处理输入内容的Prefill阶段和生成回答的Decode，单卡吞吐均有显著提升。",
+    "除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力"
+  ]
+}

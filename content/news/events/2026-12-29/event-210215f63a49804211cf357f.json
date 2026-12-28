@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-210215f63a49804211cf357f",
+  "title": "人工智能法草案首次提请全国人大常委会审议，拟实行分级分类治理",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-210215f63a49804211cf357f",
+      "fact": {
+        "subject": "全国人大常委会",
+        "action": "初次审议",
+        "object": "人工智能法草案",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-china-ai-law-first-reading",
+          "itemId": "2026-12-29-china-ai-law-first-reading",
+          "editionDate": "2026-12-29",
+          "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+          "source": "web-search",
+          "owner": "新华社",
+          "role": "observer",
+          "publishedAt": "2026-12-28T06:15:16.000Z",
+          "title": "人工智能法草案首次提请全国人大常委会审议，拟实行分级分类治理"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

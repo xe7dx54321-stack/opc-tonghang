@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-06f316870966954f314f16c6",
+  "title": "SlimSkydive 演示桌面操作：Mac 每秒跟踪 30 帧，跟丢目标就拦下点击",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-06f316870966954f314f16c6",
+      "fact": {
+        "subject": "雷峰网",
+        "action": "刊出桌面操作演示分析",
+        "object": "SlimSkydive 的本地跟踪、云端决策与点击校验",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-slimskydive-desktop-demo",
+          "itemId": "2026-12-29-slimskydive-desktop-demo",
+          "editionDate": "2026-12-29",
+          "url": "https://www.leiphone.com/category/ai/mDjsBAqRplZnhgW8.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-28T03:48:00.000Z",
+          "title": "SlimSkydive 演示桌面操作：Mac 每秒跟踪 30 帧，跟丢目标就拦下点击"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

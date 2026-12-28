@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-65b5d1042ffb65677461d78b",
+  "title": "据雷峰网报道，LLaDA 核心研究者李崇轩已加入乾章科技",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-65b5d1042ffb65677461d78b",
+      "fact": {
+        "subject": "雷峰网",
+        "action": "独家报道李崇轩已加入",
+        "object": "具身智能初创公司乾章科技",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-qianzhang-li-chongxuan",
+          "itemId": "2026-12-29-qianzhang-li-chongxuan",
+          "editionDate": "2026-12-29",
+          "url": "https://www.leiphone.com/category/ai/BMscYvtcBv7ZEsab.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-28T03:58:00.000Z",
+          "title": "据雷峰网报道，LLaDA 核心研究者李崇轩已加入乾章科技"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

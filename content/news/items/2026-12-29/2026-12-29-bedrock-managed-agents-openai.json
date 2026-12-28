@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-bedrock-managed-agents-openai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "source": "aws-machine-learning",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T17:31:57.017Z",
+  "publishedAt": "2026-12-28T17:08:11.000Z",
+  "fact": {
+    "subject": "AWS",
+    "action": "公布预览版的会话、执行环境及计费方案",
+    "object": "Amazon Bedrock Managed Agents for OpenAI",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon Web Services",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+    "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "originalPublishedAt": "2026-12-28T17:08:11.000Z",
+    "checkedAt": "2026-12-28T23:38:29.861Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "fact",
+      "quote": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply. Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock."
+    },
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "background",
+      "quote": "In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it."
+    },
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "condition",
+      "quote": "None Nothing The agent only needs to converse, return structured output, or work with images, or its tools are all remote MCP tools reached through AgentCore gateway. No local commands or code run, because there is no workspace. Self-hosted A host, a workspace, network access, and a running exec server You want to use an existing developer machine, container, or compute fleet. AgentCore runtime An AgentCore runtime that contains the exec server You want AWS managed compute and storage for the environment, in your AWS account. AgentCore runtime sessions are separate from BMA sessions."
+    },
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "condition",
+      "quote": "BMA keeps what it needs to run a session: its conversation items and events. They’re stored in Amazon Bedrock in the session’s Region until you delete the session."
+    },
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "condition",
+      "quote": "AWS CloudTrail records calls to the BMA API as Amazon Bedrock events, with the IAM action as the event name, such as CreateOpenAISession . Management events are logged automatically. Sending events, and reading a session’s items, events, and subagents, are data events. To log data events, add an advanced event selector for the AWS::Bedrock::OpenAISession resource type. CloudTrail data event charges apply."
+    },
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "condition",
+      "quote": "The preview is available in select AWS Regions."
+    },
+    {
+      "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+      "kind": "condition",
+      "quote": "There is no separate charge to use BMA in preview. You pay for the OpenAI model inference and for the AWS resources your agents use at their standard rates."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.89,
+  "entities": [
+    "AWS",
+    "Amazon Bedrock",
+    "OpenAI",
+    "Codex",
+    "AgentCore"
+  ],
+  "displayTitle": "AWS 公布 Bedrock 托管 Codex 的预览方案，工具可在客户环境运行",
+  "summary": "AWS 介绍了 Amazon Bedrock Managed Agents for OpenAI 的预览用法。Bedrock 管理推理和会话，客户可把本地命令放在自有机器或 AgentCore 环境执行。预览限部分区域，托管服务不单收费，推理和资源照常计费。",
+  "investorNote": "评估企业智能体的运行成本，要把会话保存、实际执行和审计日志分开看。",
+  "narrative": "AWS 介绍了 Amazon Bedrock Managed Agents for OpenAI 的预览用法。Bedrock 管理推理和会话，客户可把本地命令放在自有机器或 AgentCore 环境执行。预览限部分区域，托管服务不单收费，推理和资源照常计费。评估企业智能体的运行成本，要把会话保存、实际执行和审计日志分开看。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "此次是 Codex 运行与会话托管方案，不是此前 Bedrock 上架 GLM 模型或桌面工具升级。"
+  },
+  "eventId": "event-838910ef50e2f46f4dd962af",
+  "occurrenceId": "occ-838910ef50e2f46f4dd962af",
+  "clusterId": "event-838910ef50e2f46f4dd962af",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-china-ai-law-first-reading",
+  "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+  "title": "China's top legislature mulls draft AI law",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-28T23:35:09.362Z",
+  "publishedAt": "2026-12-28T06:15:16.000Z",
+  "fact": {
+    "subject": "全国人大常委会",
+    "action": "初次审议",
+    "object": "人工智能法草案",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "新华社",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015",
+    "originalUrl": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+    "originalPublishedAt": "2026-12-28T06:15:16.000Z",
+    "checkedAt": "2026-12-28T23:38:29.859Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015",
+      "kind": "fact",
+      "quote": "BEIJING, Dec. 28 (Xinhua) -- A draft law on artificial intelligence (AI) was submitted to China's top legislature for its first reading on Monday."
+    },
+    {
+      "snapshotId": "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015",
+      "kind": "fact",
+      "quote": "The draft was submitted at the 26th session of the 14th National People's Congress Standing Committee, which runs from Monday to Thursday this week."
+    },
+    {
+      "snapshotId": "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015",
+      "kind": "condition",
+      "quote": "Consisting of six chapters and 81 articles, the draft calls for balancing AI development with security safeguards, establishing a national coordination mechanism to guide the sector's development, and building an efficient and coordinated innovation system. It also calls for building a comprehensive system to prevent and address safety risks throughout the entire life cycle of AI."
+    },
+    {
+      "snapshotId": "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015",
+      "kind": "condition",
+      "quote": "The draft law also sets out rules for AI governance, including establishing a tiered and categorized governance mechanism and an effective and dynamically adaptable regulatory system, laying out basic principles for AI ethics and safety governance, and setting specific rules for the governance of key AI technologies."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.93,
+  "entities": [
+    "全国人大常委会",
+    "人工智能法草案"
+  ],
+  "displayTitle": "人工智能法草案首次提请全国人大常委会审议，拟实行分级分类治理",
+  "summary": "据新华社报道，人工智能法草案于 12 月 28 日提请全国人大常委会初次审议。草案共六章、81 条，提出建立国家层面的协调机制，实行分级分类治理，对关键人工智能技术作专门规定。",
+  "investorNote": "目前仍在初审，具体产品如何归类、开发和部署双方怎样划分责任，还要看后续条文。",
+  "narrative": "据新华社报道，人工智能法草案于 12 月 28 日提请全国人大常委会初次审议。草案共六章、81 条，提出建立国家层面的协调机制，实行分级分类治理，对关键人工智能技术作专门规定。目前仍在初审，具体产品如何归类、开发和部署双方怎样划分责任，还要看后续条文。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "全国人大常委会初审综合性人工智能立法，区别于单独的模型安全措施。"
+  },
+  "eventId": "event-210215f63a49804211cf357f",
+  "occurrenceId": "occ-210215f63a49804211cf357f",
+  "clusterId": "event-210215f63a49804211cf357f",
+  "duplicateOf": null,
+  "relatedItems": []
+}

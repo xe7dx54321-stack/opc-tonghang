@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-slimskydive-desktop-demo",
+  "url": "https://www.leiphone.com/category/ai/mDjsBAqRplZnhgW8.html",
+  "title": "每秒采集 30 帧，最快 660 毫秒完成一次操作，拆解开源桌面 Agent SlimSkydive",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T06:17:54.086Z",
+  "publishedAt": "2026-12-28T03:48:00.000Z",
+  "fact": {
+    "subject": "雷峰网",
+    "action": "刊出桌面操作演示分析",
+    "object": "SlimSkydive 的本地跟踪、云端决策与点击校验",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+    "originalUrl": "https://www.leiphone.com/category/ai/mDjsBAqRplZnhgW8.html",
+    "originalPublishedAt": "2026-12-28T03:48:00.000Z",
+    "checkedAt": "2026-12-28T23:38:29.863Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+      "kind": "fact",
+      "quote": "继续往下看视频。1 分 32 秒时，用户第一次让助手找出论文里的 Transformer 架构图。中间又提醒了一次，助手随后就把图框了出来。"
+    },
+    {
+      "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+      "kind": "fact",
+      "quote": "SlimSkydive 用每轮新出现的画面来区分这两种情况。开着连续观察模式时，一轮结束，系统就会自动为下一轮做准备，把前后两轮的画面分开，同时清空上一轮的重复动作记录。这样一来，就算答案还是中间，它也能根据这次追踪到的轨迹，再次点击同样的位置。"
+    },
+    {
+      "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+      "kind": "fact",
+      "quote": "Mac 每秒采集 30 帧画面，在本机追踪杯子。云端视觉模型通常每秒做出 0.5 到 1.5 次决策。"
+    },
+    {
+      "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+      "kind": "condition",
+      "quote": "比如，你让助手点一个按钮，另一个窗口却刚好挡住了按钮的中心。系统会先通过 macOS 辅助功能接口读取控件信息，再根据窗口的前后顺序排除被遮住的部分，找出剩下最大的一块可点击区域。"
+    },
+    {
+      "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+      "kind": "condition",
+      "quote": "SlimSkydive 用到的是 Lucas-Kanade 光流算法。通过比较相邻的两帧画面，它可以估算不同区域的像素往哪个方向移动，进而区分杯子是在原地抬起，还是两只杯子交换了位置；如果中途跟丢，即使模型给出了坐标，本机也会拦下点击。"
+    },
+    {
+      "snapshotId": "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4",
+      "kind": "condition",
+      "quote": "根据项目公布的测试结果，在搭载 Apple Silicon 的 Mac 上，使用 1080p 主屏，接入 DeepSeek V4.1 Flash 并关闭深度思考后，从用户说完话到电脑完成一次操作，SlimSkydive 用了 660 至 930 毫秒。 把各个环节的耗时拆开来看，花时间最多的是大模型的推理和输出，仅这一项就需要 470 至 675 毫秒。 ▲数据来自 SlimSkydive 项目 README，部分步骤并行执行，端到端耗时单独测量"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.69,
+  "entities": [
+    "SlimSkydive",
+    "Apple Silicon",
+    "DeepSeek V4.1 Flash"
+  ],
+  "displayTitle": "SlimSkydive 演示桌面操作：Mac 每秒跟踪 30 帧，跟丢目标就拦下点击",
+  "summary": "雷峰网拆解了开源桌面助手 SlimSkydive 的操作演示。在换杯游戏里，Mac 每秒采集 30 帧，云端视觉模型通常每秒决策 0.5 至 1.5 次。跟踪失败时，本机会拦下模型给出的点击。",
+  "investorNote": "这类任务里，画面采集频率和模型决策频率相差很大，比较两种方案应同时看误点率和等待时间。",
+  "narrative": "雷峰网拆解了开源桌面助手 SlimSkydive 的操作演示。在换杯游戏里，Mac 每秒采集 30 帧，云端视觉模型通常每秒决策 0.5 至 1.5 次。跟踪失败时，本机会拦下模型给出的点击。这类任务里，画面采集频率和模型决策频率相差很大，比较两种方案应同时看误点率和等待时间。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是独立开源项目的演示分析，并非 OpenAI Skydive 更新或该项目首次开源公告。"
+  },
+  "eventId": "event-06f316870966954f314f16c6",
+  "occurrenceId": "occ-06f316870966954f314f16c6",
+  "clusterId": "event-06f316870966954f314f16c6",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e667962659ae86715145a91f",
+  "title": "据雷峰网报道，前昆仑行机器人 CTO 郎咸朋将加盟新石器",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-e667962659ae86715145a91f",
+      "fact": {
+        "subject": "雷峰网",
+        "action": "独家报道郎咸朋拟加盟",
+        "object": "L4 无人配送公司新石器",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-neolix-lang-xianpeng",
+          "itemId": "2026-12-29-neolix-lang-xianpeng",
+          "editionDate": "2026-12-29",
+          "url": "https://www.leiphone.com/category/transportation/XuZGjDKrhIoETY4r.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-28T10:16:00.000Z",
+          "title": "据雷峰网报道，前昆仑行机器人 CTO 郎咸朋将加盟新石器"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

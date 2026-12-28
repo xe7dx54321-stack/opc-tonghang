@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-a485ff72a42c2180784801f9",
+  "title": "美国国防部公示将长鑫存储移出第 1260H 条名单",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-a485ff72a42c2180784801f9",
+      "fact": {
+        "subject": "美国国防部",
+        "action": "公开移出名单的预公示通知",
+        "object": "长鑫存储（CXMT）与第 1260H 条名单",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-cxmt-1260h-notice",
+          "itemId": "2026-12-29-cxmt-1260h-notice",
+          "editionDate": "2026-12-29",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "relayer",
+          "publishedAt": "2026-12-28T17:15:00.000Z",
+          "title": "美国国防部公示将长鑫存储移出第 1260H 条名单"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

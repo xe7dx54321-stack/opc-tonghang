@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "event-45bbe2a16646a0642d3aac4b",
+  "title": "C4ADS 负责人谈 Megaspeed 调查：股权线索能证明什么",
+  "firstSeen": "2026-12-14",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-45bbe2a16646a0642d3aac4b",
+      "fact": {
+        "subject": "TechCrunch",
+        "action": "刊发对 C4ADS 执行董事 Varun Vira 的采访",
+        "object": "Megaspeed 调查分工、股权材料及其证明边界",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-14",
+      "reports": [
+        {
+          "ref": "2026-12-14/2026-12-14-c4ads-megaspeed-interview",
+          "itemId": "2026-12-14-c4ads-megaspeed-interview",
+          "editionDate": "2026-12-14",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2026-12-13T18:46:34Z",
+          "title": "C4ADS 负责人谈 Megaspeed 调查：股权线索能证明什么"
+        }
+      ]
+    },
+    {
+      "id": "occ-2001a49caf7ee827c8aba477",
+      "fact": {
+        "subject": "新加坡检方",
+        "action": "起诉 Megaspeed 涉嫌串谋非法转移",
+        "object": "576 台装有英伟达芯片的服务器",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-megaspeed-singapore-charges",
+          "itemId": "2026-12-29-megaspeed-singapore-charges",
+          "editionDate": "2026-12-29",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "relayer",
+          "publishedAt": "2026-12-28T21:24:37.000Z",
+          "title": "新加坡起诉 Megaspeed，指其涉嫌串谋非法转移 576 台服务器"
+        },
+        {
+          "ref": "2026-12-29/2026-12-29-megaspeed-charges-detail",
+          "itemId": "2026-12-29-megaspeed-charges-detail",
+          "editionDate": "2026-12-29",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "relayer",
+          "publishedAt": "2026-12-28T13:28:14.000Z",
+          "title": "Megaspeed 案两项指控分别涉及 512 台和 64 台服务器"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

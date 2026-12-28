@@ -1,0 +1,15 @@
+{
+  "snapshotId": "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015",
+  "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+  "publishedAt": "2026-12-28T06:15:16.000Z",
+  "publishedAtQuote": "2026-12-28 14:15:16",
+  "retrievedAt": "2026-12-28T23:38:29.859Z",
+  "method": "agent-tool",
+  "contentHash": "2d54f32efa85577b95c7267864e0457660c215cf2d519c1447ec805239df83c1",
+  "quotations": [
+    "BEIJING, Dec. 28 (Xinhua) -- A draft law on artificial intelligence (AI) was submitted to China's top legislature for its first reading on Monday.",
+    "The draft was submitted at the 26th session of the 14th National People's Congress Standing Committee, which runs from Monday to Thursday this week.",
+    "Consisting of six chapters and 81 articles, the draft calls for balancing AI development with security safeguards, establishing a national coordination mechanism to guide the sector's development, and building an efficient and coordinated innovation system. It also calls for building a comprehensive system to prevent and address safety risks throughout the entire life cycle of AI.",
+    "The draft law also sets out rules for AI governance, including establishing a tiered and categorized governance mechanism and an effective and dynamically adaptable regulatory system, laying out basic principles for AI ethics and safety governance, and setting specific rules for the governance of key AI technologies."
+  ]
+}

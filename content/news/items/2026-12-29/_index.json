@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-29",
+  "itemCount": 10,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-29-cxmt-1260h-notice.json",
+    "2026-12-29-china-ai-law-first-reading.json",
+    "2026-12-29-megaspeed-singapore-charges.json",
+    "2026-12-29-megaspeed-charges-detail.json",
+    "2026-12-29-bedrock-managed-agents-openai.json",
+    "2026-12-29-ant-thead-zhenwu-inference.json",
+    "2026-12-29-minimax-bunny-architecture.json",
+    "2026-12-29-slimskydive-desktop-demo.json",
+    "2026-12-29-qianzhang-li-chongxuan.json",
+    "2026-12-29-neolix-lang-xianpeng.json"
+  ],
+  "representatives": [
+    "2026-12-29-cxmt-1260h-notice",
+    "2026-12-29-china-ai-law-first-reading",
+    "2026-12-29-megaspeed-singapore-charges",
+    "2026-12-29-bedrock-managed-agents-openai",
+    "2026-12-29-ant-thead-zhenwu-inference",
+    "2026-12-29-minimax-bunny-architecture",
+    "2026-12-29-slimskydive-desktop-demo",
+    "2026-12-29-qianzhang-li-chongxuan",
+    "2026-12-29-neolix-lang-xianpeng"
+  ]
+}

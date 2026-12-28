@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-ant-thead-zhenwu-inference",
+  "url": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
+  "title": "蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T12:24:12.849Z",
+  "publishedAt": "2026-12-28T10:12:00.000Z",
+  "fact": {
+    "subject": "蚂蚁集团与平头哥",
+    "action": "披露适配与推理优化进展",
+    "object": "真武系列芯片上的 Ling、Qwen、DeepSeek 和 Kimi 等模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "63f3b346191fcb4a1e53fdcb404d9bf679715a39b3f57e9e20dcda68dad88702",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
+    "originalPublishedAt": "2026-12-28T10:12:00.000Z",
+    "checkedAt": "2026-12-28T23:38:29.862Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "63f3b346191fcb4a1e53fdcb404d9bf679715a39b3f57e9e20dcda68dad88702",
+      "kind": "fact",
+      "quote": "12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。"
+    },
+    {
+      "snapshotId": "63f3b346191fcb4a1e53fdcb404d9bf679715a39b3f57e9e20dcda68dad88702",
+      "kind": "condition",
+      "quote": "此次蚂蚁联合平头哥的优化，覆盖了Prefill（预填充）、Decode（解码）与长上下文等推理全链路。以DeepSeek-V4.1-Flash模型为例，蚂蚁集团和平头哥在开源推理软件栈中累计实现160余项优化，涉及计算、跨卡通信、负载均衡及请求调度等环节。蚂蚁提供的测试数据显示，在处理输入内容的Prefill阶段和生成回答的Decode，单卡吞吐均有显著提升。"
+    },
+    {
+      "snapshotId": "63f3b346191fcb4a1e53fdcb404d9bf679715a39b3f57e9e20dcda68dad88702",
+      "kind": "fact",
+      "quote": "除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力"
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.78,
+  "entities": [
+    "蚂蚁集团",
+    "平头哥",
+    "真武",
+    "Ling-3.3-flash",
+    "DeepSeek-V4.1-Flash"
+  ],
+  "displayTitle": "蚂蚁与平头哥披露真武推理优化，Ling-3.3-flash 已完成适配",
+  "summary": "据雷峰网报道，真武系列芯片已适配 Ling-3.3-flash，并为阿福、灵光提供推理算力。针对 DeepSeek-V4.1-Flash，双方在开源推理软件栈中累计完成 160 余项优化，涉及计算、通信、负载均衡与调度。",
+  "investorNote": "优化数量不等于成本降幅，比较部署经济性还缺相同延迟约束下的吞吐和功耗数据。",
+  "narrative": "据雷峰网报道，真武系列芯片已适配 Ling-3.3-flash，并为阿福、灵光提供推理算力。针对 DeepSeek-V4.1-Flash，双方在开源推理软件栈中累计完成 160 余项优化，涉及计算、通信、负载均衡与调度。优化数量不等于成本降幅，比较部署经济性还缺相同延迟约束下的吞吐和功耗数据。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露具体芯片上的推理工程，与此前 DeepSeek 更新模型、第三方优化框架均非同一次发布。"
+  },
+  "eventId": "event-c9566966dba63ca5cb88d215",
+  "occurrenceId": "occ-c9566966dba63ca5cb88d215",
+  "clusterId": "event-c9566966dba63ca5cb88d215",
+  "duplicateOf": null,
+  "relatedItems": []
+}

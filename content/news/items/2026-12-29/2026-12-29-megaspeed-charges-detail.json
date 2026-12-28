@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-megaspeed-charges-detail",
+  "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+  "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T13:56:59.836Z",
+  "publishedAt": "2026-12-28T13:28:14.000Z",
+  "fact": {
+    "subject": "新加坡检方",
+    "action": "就涉嫌转移犯罪所得提出两项控罪",
+    "object": "Megaspeed 涉及的 576 台服务器",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "4ef2bcb0116c245cd48343a4a7559cc40e0abb24df5931630fe74f9c6847ac51",
+    "originalUrl": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+    "originalPublishedAt": "2026-12-28T13:28:14.000Z",
+    "checkedAt": "2026-12-28T23:38:29.860Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "4ef2bcb0116c245cd48343a4a7559cc40e0abb24df5931630fe74f9c6847ac51",
+      "kind": "fact",
+      "quote": "Megaspeed, a former customer of Nvidia, has been charged by officials in Singapore with conspiracy to transfer 576 servers with a value of $161.84 million that are believed to have been the proceeds of fraud. There are two charges under Singapore’s Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, as prosecutors argue that Megaspeed conspired with Aperia International to transfer servers that Aperia then sold to Superphi."
+    },
+    {
+      "snapshotId": "4ef2bcb0116c245cd48343a4a7559cc40e0abb24df5931630fe74f9c6847ac51",
+      "kind": "condition",
+      "quote": "The first charge, CNBC reports , relates to 512 Dell H8000 servers valued at $142.8 million that are said to be the proceeds of criminal conduct by Aperia International. The second relates to 64 Asus H800 servers valued at $19.04 million. Those servers, prosecutors say, represented proceeds of criminal conduct by Aperia Cloud Services."
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.79,
+  "entities": [
+    "Megaspeed",
+    "Aperia International",
+    "Superphi"
+  ],
+  "displayTitle": "Megaspeed 案两项指控分别涉及 512 台和 64 台服务器",
+  "summary": "据 Tom’s Hardware 报道，新加坡检方就同一案件提出两项指控，分别涉及 512 台戴尔服务器和 64 台华硕服务器，合计估值约 1.62 亿美元。",
+  "investorNote": "两批设备对应同一被告和转移安排，合计金额不能与其他媒体报道的总额重复计算。",
+  "narrative": "据 Tom’s Hardware 报道，新加坡检方就同一案件提出两项指控，分别涉及 512 台戴尔服务器和 64 台华硕服务器，合计估值约 1.62 亿美元。两批设备对应同一被告和转移安排，合计金额不能与其他媒体报道的总额重复计算。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-29/2026-12-29-megaspeed-singapore-charges",
+    "reason": "被告、起诉机关、交易对手、576 台服务器及所涉欺诈所得完全对应；该报道补充两项指控的分批数量。"
+  },
+  "eventId": "event-45bbe2a16646a0642d3aac4b",
+  "occurrenceId": "occ-2001a49caf7ee827c8aba477",
+  "clusterId": "event-45bbe2a16646a0642d3aac4b",
+  "duplicateOf": "2026-12-29-megaspeed-singapore-charges"
+}

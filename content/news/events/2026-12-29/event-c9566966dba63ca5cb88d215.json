@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c9566966dba63ca5cb88d215",
+  "title": "蚂蚁与平头哥披露真武推理优化，Ling-3.3-flash 已完成适配",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-c9566966dba63ca5cb88d215",
+      "fact": {
+        "subject": "蚂蚁集团与平头哥",
+        "action": "披露适配与推理优化进展",
+        "object": "真武系列芯片上的 Ling、Qwen、DeepSeek 和 Kimi 等模型",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-ant-thead-zhenwu-inference",
+          "itemId": "2026-12-29-ant-thead-zhenwu-inference",
+          "editionDate": "2026-12-29",
+          "url": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-28T10:12:00.000Z",
+          "title": "蚂蚁与平头哥披露真武推理优化，Ling-3.3-flash 已完成适配"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

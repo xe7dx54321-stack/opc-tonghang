@@ -1,0 +1,18 @@
+{
+  "snapshotId": "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "publishedAt": "2026-12-28T17:08:11.000Z",
+  "publishedAtQuote": "2026-12-28T09:08:11-08:00",
+  "retrievedAt": "2026-12-28T23:38:29.861Z",
+  "method": "agent-tool",
+  "contentHash": "435f5f4430cf57540a38d845bf2b09db6865625bcc7e9a04f3c5e8a8ec58fc3a",
+  "quotations": [
+    "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply. Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock.",
+    "In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it.",
+    "None Nothing The agent only needs to converse, return structured output, or work with images, or its tools are all remote MCP tools reached through AgentCore gateway. No local commands or code run, because there is no workspace. Self-hosted A host, a workspace, network access, and a running exec server You want to use an existing developer machine, container, or compute fleet. AgentCore runtime An AgentCore runtime that contains the exec server You want AWS managed compute and storage for the environment, in your AWS account. AgentCore runtime sessions are separate from BMA sessions.",
+    "BMA keeps what it needs to run a session: its conversation items and events. They’re stored in Amazon Bedrock in the session’s Region until you delete the session.",
+    "AWS CloudTrail records calls to the BMA API as Amazon Bedrock events, with the IAM action as the event name, such as CreateOpenAISession . Management events are logged automatically. Sending events, and reading a session’s items, events, and subagents, are data events. To log data events, add an advanced event selector for the AWS::Bedrock::OpenAISession resource type. CloudTrail data event charges apply.",
+    "The preview is available in select AWS Regions.",
+    "There is no separate charge to use BMA in preview. You pay for the OpenAI model inference and for the AWS resources your agents use at their standard rates."
+  ]
+}

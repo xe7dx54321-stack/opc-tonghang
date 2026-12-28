@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-megaspeed-singapore-charges",
+  "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+  "title": "Megaspeed now faces criminal charges in Singapore",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T21:35:16.085Z",
+  "publishedAt": "2026-12-28T21:24:37.000Z",
+  "fact": {
+    "subject": "新加坡检方",
+    "action": "起诉 Megaspeed 涉嫌串谋非法转移",
+    "object": "576 台装有英伟达芯片的服务器",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "32f00f660489394bafd92d6560f4ec96c2021f742cf8d905d3e757a8229c0ef1",
+    "originalUrl": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "originalPublishedAt": "2026-12-28T21:24:37.000Z",
+    "checkedAt": "2026-12-28T23:38:29.860Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "32f00f660489394bafd92d6560f4ec96c2021f742cf8d905d3e757a8229c0ef1",
+      "kind": "fact",
+      "quote": "On Monday, Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another Singaporean company."
+    },
+    {
+      "snapshotId": "32f00f660489394bafd92d6560f4ec96c2021f742cf8d905d3e757a8229c0ef1",
+      "kind": "condition",
+      "quote": "The Singapore case isn’t about American export rules, though. It starts with Aperia, a local company accused of lying to get the servers. Prosecutors say Megaspeed then teamed up with Aperia to sell them to another firm, Superphi, which police say knew they had been obtained through fraud."
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.85,
+  "entities": [
+    "Megaspeed",
+    "Aperia",
+    "Superphi",
+    "NVIDIA"
+  ],
+  "displayTitle": "新加坡起诉 Megaspeed，指其涉嫌串谋非法转移 576 台服务器",
+  "summary": "据 TechCrunch 报道，新加坡检方指控 Megaspeed 涉嫌与 Aperia 串谋，向另一家新加坡公司转移装有英伟达芯片的服务器，涉案价值约 1.62 亿美元。检方指称设备系欺诈所得，指控尚待审理。",
+  "investorNote": "这宗案件追问的是设备如何取得和转手，不能凭起诉就认定存在违反美国出口规则的行为。",
+  "narrative": "据 TechCrunch 报道，新加坡检方指控 Megaspeed 涉嫌与 Aperia 串谋，向另一家新加坡公司转移装有英伟达芯片的服务器，涉案价值约 1.62 亿美元。检方指称设备系欺诈所得，指控尚待审理。这宗案件追问的是设备如何取得和转手，不能凭起诉就认定存在违反美国出口规则的行为。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-14/2026-12-14-c4ads-megaspeed-interview",
+    "reason": "沿用此前 Megaspeed 调查线索，但新加坡检方的诉讼动作与此前的股权调查采访不同。",
+    "newInformation": "新加坡检方提出两项涉及涉嫌转移犯罪所得的控罪，涉及 576 台服务器和具体交易对手。"
+  },
+  "eventId": "event-45bbe2a16646a0642d3aac4b",
+  "occurrenceId": "occ-2001a49caf7ee827c8aba477",
+  "clusterId": "event-45bbe2a16646a0642d3aac4b",
+  "duplicateOf": null,
+  "relatedItems": []
+}

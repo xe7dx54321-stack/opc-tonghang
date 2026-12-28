@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-29",
+  "window": {
+    "start": 1798414200000,
+    "end": 1798500600000
+  },
+  "digestHash": "9712b0916a0a6360a5266fa0539314a90d8ca28f94b239fa57006696f3a23c2f",
+  "stories": [
+    {
+      "heading": "美国国防部公示将长鑫存储移出第 1260H 条名单",
+      "itemId": "2026-12-29-cxmt-1260h-notice",
+      "eventId": "event-a485ff72a42c2180784801f9",
+      "occurrenceId": "occ-a485ff72a42c2180784801f9"
+    },
+    {
+      "heading": "人工智能法草案首次提请全国人大常委会审议，拟实行分级分类治理",
+      "itemId": "2026-12-29-china-ai-law-first-reading",
+      "eventId": "event-210215f63a49804211cf357f",
+      "occurrenceId": "occ-210215f63a49804211cf357f"
+    },
+    {
+      "heading": "新加坡起诉 Megaspeed，指其涉嫌串谋非法转移 576 台服务器",
+      "itemId": "2026-12-29-megaspeed-singapore-charges",
+      "eventId": "event-45bbe2a16646a0642d3aac4b",
+      "occurrenceId": "occ-2001a49caf7ee827c8aba477"
+    },
+    {
+      "heading": "AWS 公布 Bedrock 托管 Codex 的预览方案，工具可在客户环境运行",
+      "itemId": "2026-12-29-bedrock-managed-agents-openai",
+      "eventId": "event-838910ef50e2f46f4dd962af",
+      "occurrenceId": "occ-838910ef50e2f46f4dd962af"
+    },
+    {
+      "heading": "蚂蚁与平头哥披露真武推理优化，Ling-3.3-flash 已完成适配",
+      "itemId": "2026-12-29-ant-thead-zhenwu-inference",
+      "eventId": "event-c9566966dba63ca5cb88d215",
+      "occurrenceId": "occ-c9566966dba63ca5cb88d215"
+    },
+    {
+      "heading": "MiniMax 披露 Bunny 如何在一个对话里调度最多 20 项任务",
+      "itemId": "2026-12-29-minimax-bunny-architecture",
+      "eventId": "event-3a5bcb1b6410c1ba101edc81",
+      "occurrenceId": "occ-3a5bcb1b6410c1ba101edc81"
+    },
+    {
+      "heading": "SlimSkydive 演示桌面操作：Mac 每秒跟踪 30 帧，跟丢目标就拦下点击",
+      "itemId": "2026-12-29-slimskydive-desktop-demo",
+      "eventId": "event-06f316870966954f314f16c6",
+      "occurrenceId": "occ-06f316870966954f314f16c6"
+    },
+    {
+      "heading": "据雷峰网报道，LLaDA 核心研究者李崇轩已加入乾章科技",
+      "itemId": "2026-12-29-qianzhang-li-chongxuan",
+      "eventId": "event-65b5d1042ffb65677461d78b",
+      "occurrenceId": "occ-65b5d1042ffb65677461d78b"
+    },
+    {
+      "heading": "据雷峰网报道，前昆仑行机器人 CTO 郎咸朋将加盟新石器",
+      "itemId": "2026-12-29-neolix-lang-xianpeng",
+      "eventId": "event-e667962659ae86715145a91f",
+      "occurrenceId": "occ-e667962659ae86715145a91f"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-29-ant-thead-zhenwu-inference.json": "9efab375c40da3734151d40f704f4cf6735f8bd1e5a3a0d3e21c77a78b3ffa42",
+    "2026-12-29-bedrock-managed-agents-openai.json": "e8a255bb795e40fd53fde8a16f1dbd375247cd74e8790ae5c9b69b621dedd6c2",
+    "2026-12-29-china-ai-law-first-reading.json": "960e8929287f41e55203832c5dd7d0dfb193ccac471e4f585d876f8c0353179a",
+    "2026-12-29-cxmt-1260h-notice.json": "d15075471c09136c84b77dc4315f2c320942e34b2d631ea318fa1da50156eba4",
+    "2026-12-29-megaspeed-charges-detail.json": "e001e8461335226ac409822e85dd515892130b6cab316ff091641dc8b0a5891c",
+    "2026-12-29-megaspeed-singapore-charges.json": "3a87fbe7d4318a5ba08a3f752f39fa361691f836adcc3a3c2dbab2929e439856",
+    "2026-12-29-minimax-bunny-architecture.json": "9180e77e613cbf9b34f2c0e36da045e670f4da2bbeeabf4553a8ffc41302b468",
+    "2026-12-29-neolix-lang-xianpeng.json": "f3b734b73f173f0d478ce360cf966a10f5771753619f1eb80557bf0cf81641e3",
+    "2026-12-29-qianzhang-li-chongxuan.json": "87431e9e1dcaa3df10d60cd00359a488eadf337f97498b0c5ccdaf0051dad58f",
+    "2026-12-29-slimskydive-desktop-demo.json": "52e1a678ca485506bbdf9f71620a7e8f1481f67384c0a4c9f1205f1278f9a210"
+  },
+  "evidenceHashes": {
+    "1f4c0034ebd0c41e04efd19691d2f82279f2dded521e80717a9f7ca8f0395582.json": "3dd197ca62b02320713f97a0913f084097e8cd0a1f82a8f8174639b88b88f4fd",
+    "32f00f660489394bafd92d6560f4ec96c2021f742cf8d905d3e757a8229c0ef1.json": "0f7167ea4cd5c3829d1387a032812020cfd03ebd4aa9a5180ace449e7ad246e4",
+    "37f259d9012c49b82abc472d9c8afcd6398cc338c2f21e9dc7e5fd1425f4d72a.json": "1a9dee625db5c2e85aee75d6e5ea05ba70e7d810b3859ca90c1f6ae7e87690be",
+    "4ef2bcb0116c245cd48343a4a7559cc40e0abb24df5931630fe74f9c6847ac51.json": "076ce9aef4d4a6a835b5ee463eee83ffb1d885f9dd1d8c20541185af9e3dd2af",
+    "5555fec86c73fe48b0010496e9e58da057e980532ac8b8a647127259ad8ab015.json": "e541e1d4e7db81f5fc66bfb8ba1e14a944789bfe6239d07f5521fe655ffba11e",
+    "5763edb9fd6843c22d6f582fa397a1fe4b536664f4412138fa52673d77b0c4e4.json": "0ee6fd67c60b01c092e724d933e65d67defe6d9569a423bbca606d2913acceda",
+    "63f3b346191fcb4a1e53fdcb404d9bf679715a39b3f57e9e20dcda68dad88702.json": "0e10e0f040faf0f2f14815e4d18117922eba5c31701ee8ddf9110ea9a2ebfe29",
+    "8b65abfb02d2ab5e6380bc311e01492e0c36b46164c038be04fc1ea751024c35.json": "f2e2acb3d624e0f5a81b3482b1371536eda948eac0f2ee5b6b9593789b05b19d",
+    "a14ee6fd607e93a36eea7430f6ec3b03400738fbeb466a531ddc32949ae31be4.json": "29c79ae3132c7d93f16f7935c1f54b32cd98a211471e2a0d67e76fe87d1f1933",
+    "d45e148d01ecf4960c0479e9a0dbe99d2a756ef2604c0b65428f59d4abd48dd4.json": "2a06e06641a31ae9ec548d6f8ba9978c7b86393c12ed88798546c81b54cdff52",
+    "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc.json": "16d510319eb0c07d2de0d030a91eee94c2cb15a2421a6d8f95226465fdb9aace"
+  },
+  "eventsHashes": {
+    "event-06f316870966954f314f16c6.json": "a00c3db7ac82c6547997dc7a880cd04934c0e190885d8d0dd07f62db17d3013e",
+    "event-210215f63a49804211cf357f.json": "9105f596e944405e7395954d937050dff4c4b17caa7ed2faa4e655455f9f81bf",
+    "event-3a5bcb1b6410c1ba101edc81.json": "ff470fff8b5c9430bc345c7297ca5b764a750a884b9acc9b79d75e7a8f8531f7",
+    "event-45bbe2a16646a0642d3aac4b.json": "b51db1b59b3e44d827e363846e33ee7ed05f87843ba6f1d4782b90ec1189f4ee",
+    "event-65b5d1042ffb65677461d78b.json": "0ae6f65dfbfe064d9670f7eba40e7fc07dd6330a59c47645fbac15248f204c90",
+    "event-838910ef50e2f46f4dd962af.json": "780942ed08942ec314ee50c1d560d31df6a0eac6615f064d25718c791c0ba4ee",
+    "event-a485ff72a42c2180784801f9.json": "080c44a996fd7cabf1791ad3f3c63847262610ad31337025e6f91824817a4faa",
+    "event-c9566966dba63ca5cb88d215.json": "ce9b3ac95dabb96f747a0d57840ff60e7765412d6a7ae30a28a2aab04329407b",
+    "event-e667962659ae86715145a91f.json": "1903ad8a18cbc14a4448c5f96cd82997bc8fd599c26d2d8bd0153edb32289e0a"
+  }
+}

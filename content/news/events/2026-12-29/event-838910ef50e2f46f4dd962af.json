@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-838910ef50e2f46f4dd962af",
+  "title": "AWS 公布 Bedrock 托管 Codex 的预览方案，工具可在客户环境运行",
+  "firstSeen": "2026-12-29",
+  "editionDate": "2026-12-29",
+  "occurrences": [
+    {
+      "id": "occ-838910ef50e2f46f4dd962af",
+      "fact": {
+        "subject": "AWS",
+        "action": "公布预览版的会话、执行环境及计费方案",
+        "object": "Amazon Bedrock Managed Agents for OpenAI",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-29",
+      "reports": [
+        {
+          "ref": "2026-12-29/2026-12-29-bedrock-managed-agents-openai",
+          "itemId": "2026-12-29-bedrock-managed-agents-openai",
+          "editionDate": "2026-12-29",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "source": "aws-machine-learning",
+          "owner": "Amazon Web Services",
+          "role": "principal",
+          "publishedAt": "2026-12-28T17:08:11.000Z",
+          "title": "AWS 公布 Bedrock 托管 Codex 的预览方案，工具可在客户环境运行"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-29"
+}

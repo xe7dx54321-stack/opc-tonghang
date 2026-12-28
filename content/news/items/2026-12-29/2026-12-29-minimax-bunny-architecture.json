@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-minimax-bunny-architecture",
+  "url": "https://www.qbitai.com/2026/12/519897.html",
+  "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T07:49:14.858Z",
+  "publishedAt": "2026-12-28T05:51:57.000Z",
+  "fact": {
+    "subject": "量子位",
+    "action": "披露 MiniMax Bunny 的任务调度和验收机制",
+    "object": "主会话与并行任务之间的分工",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+    "originalUrl": "https://www.qbitai.com/2026/12/519897.html",
+    "originalPublishedAt": "2026-12-28T05:51:57.000Z",
+    "checkedAt": "2026-12-28T23:38:29.862Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "fact",
+      "quote": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "background",
+      "quote": "MiniMax Bunny是MiniMax在今年12月6日OpenDay上发布的一款内置于MiniMax Code的AI工作管家。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "condition",
+      "quote": "按MiniMax的模拟评测，在3～5项任务并行的场景下，这套机制相比人工管理多个独立会话，能把人的注意力开销降低约 20%～68% 。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "condition",
+      "quote": "当操作涉及代码合并、对外发送消息、部署等高风险操作，则默认停下来等用户授权。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "fact",
+      "quote": "用户消息、定时任务和外部通知统一写入Inbox （收件箱） ，系统对事件进行排序、合并，再由调度器唤醒对应的会话。 调度遵循一个基本原则， 同一会话内串行，不同会话间并行。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "fact",
+      "quote": "主对话剥离了重型执行工具，主要负责理解需求、派单、验收和记账。 后台独立的任务会话负责读取代码仓库、修改文件、执行命令、操作浏览器等具体工作。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "fact",
+      "quote": "第二步，由协调模型对照用户的原始需求，检查实际交付物。复杂任务还可以交给独立的只读Agent复核。 没达标，就静默打回原任务返工，改完再回Inbox复验。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "condition",
+      "quote": "普通进展只保留在桌面对话中，只有确实需要人拍板、授权，或者成果已经通过验收时，才会主动推送。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "condition",
+      "quote": "再次，为了维持长达数月的主对话，Bunny在上下文窗口用到60%时，就开始异步压缩。 每轮对话结束后，一旦越过这条线，Bunny就会在后台整理好交接信息，等到下一轮再替换旧上下文。用户可以继续发消息。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "condition",
+      "quote": "比如，多路任务集中交卷时，Bunny会以2秒为窗口合批处理。检测到用户正在打字，待发送的简报则自动顺延，等用户敲下回车，再合并到同一轮回复里。"
+    },
+    {
+      "snapshotId": "fc80d3d2ff36becf835c55dcf779605bdae2c4b54103e686e64f1d97e06fd1cc",
+      "kind": "condition",
+      "quote": "ShiJie补充道，主动检查长时间运行的任务，是团队下一阶段的规划。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.73,
+  "entities": [
+    "MiniMax",
+    "MiniMax Code",
+    "Bunny"
+  ],
+  "displayTitle": "MiniMax 披露 Bunny 如何在一个对话里调度最多 20 项任务",
+  "summary": "量子位介绍了 MiniMax Code 内置管家 Bunny 的调度设计。主会话负责派单和验收，后台任务各自执行。合并代码等操作默认等待授权。厂商模拟评测只覆盖 3 至 5 项并行任务。",
+  "investorNote": "衡量这套分工能否减轻负担，既要统计少了多少次打断，也要看任务卡住后多久能被发现。",
+  "narrative": "量子位介绍了 MiniMax Code 内置管家 Bunny 的调度设计。主会话负责派单和验收，后台任务各自执行。合并代码等操作默认等待授权。厂商模拟评测只覆盖 3 至 5 项并行任务。衡量这套分工能否减轻负担，既要统计少了多少次打断，也要看任务卡住后多久能被发现。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "12 月 6 日已发布产品；本期选取调度、复核和通知机制的技术披露，不重复计入产品发布。"
+  },
+  "eventId": "event-3a5bcb1b6410c1ba101edc81",
+  "occurrenceId": "occ-3a5bcb1b6410c1ba101edc81",
+  "clusterId": "event-3a5bcb1b6410c1ba101edc81",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-29-cxmt-1260h-notice",
+  "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+  "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-28T17:32:14.937Z",
+  "publishedAt": "2026-12-28T17:15:00.000Z",
+  "fact": {
+    "subject": "美国国防部",
+    "action": "公开移出名单的预公示通知",
+    "object": "长鑫存储（CXMT）与第 1260H 条名单",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "37f259d9012c49b82abc472d9c8afcd6398cc338c2f21e9dc7e5fd1425f4d72a",
+    "originalUrl": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+    "originalPublishedAt": "2026-12-28T17:15:00.000Z",
+    "checkedAt": "2026-12-28T23:38:29.859Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "37f259d9012c49b82abc472d9c8afcd6398cc338c2f21e9dc7e5fd1425f4d72a",
+      "kind": "fact",
+      "quote": "Today, the U.S. Department of Defense issued a notice removing Chinese memory maker ChangXin Memory Technologies, or CXMT, from a list of Chinese military companies."
+    },
+    {
+      "snapshotId": "1f4c0034ebd0c41e04efd19691d2f82279f2dded521e80717a9f7ca8f0395582",
+      "kind": "fact",
+      "quote": "The Deputy Secretary of Defense has decided to delist the following entity from the list of “Chinese military companies” in accordance with section 1260H, without prejudice to relisting the entity on additional or supplementary grounds: ChangXin Memory Technologies, Inc. (CXMT)"
+    },
+    {
+      "snapshotId": "1f4c0034ebd0c41e04efd19691d2f82279f2dded521e80717a9f7ca8f0395582",
+      "kind": "condition",
+      "quote": "• The Deputy Secretary of Defense has determined that CXMT should be removed from the most recent Section 1260H List that was announced in the Federal Register on June 10, 2026, in compliance with the August 18, 2026, decision issued by the United States Court of Appeals for the District of Columbia Circuit in Hesai Technology Co., Ltd. v. Department of Defense."
+    },
+    {
+      "snapshotId": "1f4c0034ebd0c41e04efd19691d2f82279f2dded521e80717a9f7ca8f0395582",
+      "kind": "condition",
+      "quote": "Dated: December 23, 2026."
+    },
+    {
+      "snapshotId": "1f4c0034ebd0c41e04efd19691d2f82279f2dded521e80717a9f7ca8f0395582",
+      "kind": "condition",
+      "quote": "[FR Doc. 2026-26493 Filed: 12/28/2026 8:45 am; Publication Date: 12/29/2026]"
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.94,
+  "entities": [
+    "长鑫存储",
+    "CXMT",
+    "美国国防部"
+  ],
+  "displayTitle": "美国国防部公示将长鑫存储移出第 1260H 条名单",
+  "summary": "美国《联邦公报》预公示文件显示，国防部决定将长鑫存储移出第 1260H 条名单。通知落款为 12 月 23 日，28 日备案，定于 29 日刊登。文件保留依据其他或补充理由重新列名的空间。",
+  "investorNote": "判断这次调整能带来多少订单，得先找到只因这份名单而暂停验证的具体客户。",
+  "narrative": "美国《联邦公报》预公示文件显示，国防部决定将长鑫存储移出第 1260H 条名单。通知落款为 12 月 23 日，28 日备案，定于 29 日刊登。文件保留依据其他或补充理由重新列名的空间。判断这次调整能带来多少订单，得先找到只因这份名单而暂停验证的具体客户。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这份通知只针对长鑫的名单身份，与美国国会审议的芯片出口法案不同。"
+  },
+  "eventId": "event-a485ff72a42c2180784801f9",
+  "occurrenceId": "occ-a485ff72a42c2180784801f9",
+  "clusterId": "event-a485ff72a42c2180784801f9",
+  "duplicateOf": null,
+  "relatedItems": []
+}
