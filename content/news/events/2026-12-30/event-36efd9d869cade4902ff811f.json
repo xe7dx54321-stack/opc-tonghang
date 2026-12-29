@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-36efd9d869cade4902ff811f",
+  "title": "机器科学免费开放咚咚包，机械臂技能可用对话修改和分享",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-36efd9d869cade4902ff811f",
+      "fact": {
+        "subject": "机器科学",
+        "action": "发布并免费开放机器人技能创作平台",
+        "object": "Dodopod 咚咚包",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-roboscience-dodopod",
+          "itemId": "2026-12-30-roboscience-dodopod",
+          "editionDate": "2026-12-30",
+          "url": "https://www.qbitai.com/2026/12/519999.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T03:17:30Z",
+          "title": "机器科学免费开放咚咚包，机械臂技能可用对话修改和分享"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}

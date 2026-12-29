@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-roboscience-dodopod",
+  "url": "https://www.qbitai.com/2026/12/519999.html",
+  "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-29T08:44:46.474Z",
+  "publishedAt": "2026-12-29T03:17:30Z",
+  "fact": {
+    "subject": "机器科学",
+    "action": "发布并免费开放机器人技能创作平台",
+    "object": "Dodopod 咚咚包",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+    "originalUrl": "https://www.qbitai.com/2026/12/519999.html",
+    "originalPublishedAt": "2026-12-29T03:17:30Z",
+    "checkedAt": "2026-12-29T23:38:15.076Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "fact",
+      "quote": "今天，机器科学正式发布Dodopod咚咚包， 一个面向所有人的机器人技能创作平台 。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "不需要任何繁琐的操作，只要将SO ARM连上电脑，打开Dodopod咚咚包平台的网页，就可以开始操作。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "background",
+      "quote": "抓得太靠上了，往中间挪一点。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "background",
+      "quote": "举慢点，碰完记得放回桌上再松手。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "刚才一起磨合的动作细节，就会被存进本领库。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "这项新本领还可以一键分享给其他SO ARM玩家。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "如果是机器人开发者，想挑战更精细的操作任务，或者手里已经有了自己训练好的操作模型，也可以将模型封装成自定义技能 （Skill） ，接入Dodopod咚咚包平台。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "模型只需专注于自己最擅长的操作任务，理解指令、拆解任务、编排技能这些工作，都可以交给Dodopod咚咚包平台。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "Dodopod咚咚包平台开放了硬件抽象层 （HAL） 。"
+    },
+    {
+      "snapshotId": "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0",
+      "kind": "condition",
+      "quote": "免费开放，即刻体验！"
+    }
+  ],
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.715,
+  "entities": [
+    "机器科学",
+    "RoboScience",
+    "Dodopod",
+    "SO ARM"
+  ],
+  "displayTitle": "机器科学免费开放咚咚包，机械臂技能可用对话修改和分享",
+  "summary": "据量子位刊载的介绍，机器科学发布机器人技能创作平台 Dodopod 咚咚包。用户可在网页接入 SO ARM 机械臂，用自然语言纠正动作并分享技能。开发者还可封装已有操作模型。",
+  "investorNote": "跨设备复现需要多少额外标定，决定技能分享功能能否节约开发者的现场时间。",
+  "narrative": "据量子位刊载的介绍，机器科学发布机器人技能创作平台 Dodopod 咚咚包。用户可在网页接入 SO ARM 机械臂，用自然语言纠正动作并分享技能。开发者还可封装已有操作模型。同款机械臂之间能分享技能，与换一副夹爪后依然能完成动作，是两项不同的测试。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新增技能创作和分享平台，区别于本体发布与具身基础模型融资。"
+  },
+  "eventId": "event-36efd9d869cade4902ff811f",
+  "occurrenceId": "occ-36efd9d869cade4902ff811f",
+  "clusterId": "event-36efd9d869cade4902ff811f",
+  "duplicateOf": null,
+  "relatedItems": []
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-robbyant-series-a",
+  "title": "蚂蚁灵波完成60亿元A轮融资，将加大具身原生基础模型研发投入",
+  "url": "https://www.bjnews.com.cn/detail/1798513550129409.html",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-29T23:35:11+00:00",
+  "publishedAt": "2026-12-29T14:50:00+08:00",
+  "fact": {
+    "subject": "蚂蚁灵波科技",
+    "action": "宣布完成融资",
+    "object": "60 亿元 A 轮融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "新京报贝壳财经",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "b5577b21f84e26589cd5faf1b6e32ebd439747a8187f3e2eddd1cc13d02f4f3c",
+    "originalUrl": "https://www.bjnews.com.cn/detail/1798513550129409.html",
+    "originalPublishedAt": "2026-12-29T14:50:00+08:00",
+    "checkedAt": "2026-12-29T23:38:15.021Z"
+  },
+  "evidence": [
+    {
+      "quote": "新京报贝壳财经讯（记者罗亦丹）12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。",
+      "kind": "fact",
+      "snapshotId": "b5577b21f84e26589cd5faf1b6e32ebd439747a8187f3e2eddd1cc13d02f4f3c"
+    },
+    {
+      "quote": "蚂蚁灵波坚持“具身原生”的技术主张，持续推进具身基础模型研发，打造机器人行业“通用大脑”。在商业化方面，蚂蚁灵波已与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。",
+      "kind": "background",
+      "snapshotId": "b5577b21f84e26589cd5faf1b6e32ebd439747a8187f3e2eddd1cc13d02f4f3c"
+    }
+  ],
+  "topic": [
+    "embodied-ai"
+  ],
+  "score": 0.94,
+  "entities": [
+    "蚂蚁灵波",
+    "蚂蚁集团",
+    "钛虎",
+    "乐聚"
+  ],
+  "displayTitle": "蚂蚁灵波宣布完成 60 亿元 A 轮融资",
+  "summary": "据新京报贝壳财经报道，蚂蚁灵波科技宣布完成 60 亿元 A 轮融资，20 余家机构参投。资金主要用于具身原生基础模型研发和商业化，公司已与本体厂商及集成商合作开展上下料、线束整理和包裹分拣等应用。",
+  "investorNote": "比较同一工序在不同本体上的调试工时，可以区分通用模型收入和一次性工程收入。",
+  "narrative": "据新京报贝壳财经报道，蚂蚁灵波科技宣布完成 60 亿元 A 轮融资，20 余家机构参投。资金主要用于具身原生基础模型研发和商业化，公司已与本体厂商及集成商合作开展上下料、线束整理和包裹分拣等应用。模型团队能否在下一家工厂少做一轮现场调试，决定了合作伙伴带来的项目能否转化为可重复的软件销售。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次为灵波的 A 轮融资结果，独立于蚂蚁与平头哥的推理适配。"
+  },
+  "eventId": "event-9afb0760f2931e526816262b",
+  "occurrenceId": "occ-9afb0760f2931e526816262b",
+  "clusterId": "event-9afb0760f2931e526816262b",
+  "duplicateOf": null,
+  "relatedItems": []
+}

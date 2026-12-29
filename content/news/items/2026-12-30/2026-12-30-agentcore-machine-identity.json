@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-agentcore-machine-identity",
+  "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+  "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+  "source": "aws-machine-learning",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-29T16:55:14.344Z",
+  "publishedAt": "2026-12-29T08:50:05-08:00",
+  "fact": {
+    "subject": "AWS",
+    "action": "公开无人值守编程代理访问模型的配置示例",
+    "object": "Claude Code 通过 AgentCore 网关用机器身份调用模型",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Amazon Web Services",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a",
+    "originalUrl": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+    "originalPublishedAt": "2026-12-29T08:50:05-08:00",
+    "checkedAt": "2026-12-29T23:38:15.211Z"
+  },
+  "evidence": [
+    {
+      "quote": "In this post, we show how to implement this pattern with Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale, with any framework or model. Its Gateway inference targets act as a managed LLM gateway with no software for you to operate. The pattern isn’t tied to AgentCore gateway. If you already run a central LLM gateway, your agents can use the same client credentials flow with it, as long as it validates tokens from your IdP and serves an API that Claude Code supports (see Connect Claude Code to an LLM gateway ). We walk through a deployable sample from the Amazon Bedrock AgentCore samples repository, Claude Code with Gateway inference targets . It runs Claude Code headless on AgentCore runtime and sends its model requests through AgentCore gateway.",
+      "kind": "fact",
+      "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a"
+    },
+    {
+      "quote": "The solution is to give the agent its own identity using the OAuth 2.0 client credentials grant , a widely used machine-to-machine (M2M) flow. You register each agent, or class of agents, as an OAuth client in your IdP. An agent exchanges its client ID and secret for a short-lived JSON Web Token (JWT). This gives you four properties that matter for unattended agents:",
+      "kind": "condition",
+      "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a"
+    },
+    {
+      "quote": "No AWS credential for model access in the agent. In this design, you grant Amazon Bedrock access only to the gateway’s AWS Identity and Access Management (IAM) role. The agent authenticates to the gateway with a short-lived token and has no Amazon Bedrock permissions of its own.",
+      "kind": "condition",
+      "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a"
+    },
+    {
+      "quote": "Small, revocable scope. If an agent environment is experiencing inadvertent access, the exposure is one OAuth client. You disable it at the IdP without touching IAM, and tokens already issued expire within their short lifetime.",
+      "kind": "condition",
+      "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a"
+    },
+    {
+      "quote": "Identity granularity. Issue one OAuth client per agent type or team, so you can attribute usage and revoke access at that level. If you use Cognito, restrict access with allowedClients , because Cognito client credentials tokens don’t carry an aud claim.",
+      "kind": "condition",
+      "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.692,
+  "entities": [
+    "AWS",
+    "Amazon Bedrock AgentCore",
+    "Claude Code",
+    "OAuth 2.0"
+  ],
+  "displayTitle": "AWS 演示如何让无人值守的 Claude Code 用独立身份调用模型",
+  "summary": "AWS 公布了一套 AgentCore 示例，Claude Code 向身份服务申请短期令牌，再由网关调用 Bedrock。模型访问权限授予网关，代理自身无需持有直接调用 Bedrock 的权限。",
+  "investorNote": "企业在部署时要验证停用单个代理会波及哪些任务，以及已签发令牌能继续使用多久。",
+  "narrative": "AWS 公布了一套 AgentCore 示例，Claude Code 向身份服务申请短期令牌，再由网关调用 Bedrock。模型访问权限授予网关，代理自身无需持有直接调用 Bedrock 的权限。如果多个任务共享一个身份，停用它们仍会互相影响。设计时应先决定哪些任务必须能单独停下。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "当期为 AWS 发布 Claude Code 机器身份实作，昨日为托管 OpenAI 代理的产品预览，技术对象和动作均不同。"
+  },
+  "eventId": "event-6a86262b847f03e93e67eaeb",
+  "occurrenceId": "occ-6a86262b847f03e93e67eaeb",
+  "clusterId": "event-6a86262b847f03e93e67eaeb",
+  "duplicateOf": null,
+  "relatedItems": []
+}

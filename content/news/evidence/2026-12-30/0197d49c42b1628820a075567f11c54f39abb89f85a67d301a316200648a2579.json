@@ -1,0 +1,15 @@
+{
+  "snapshotId": "0197d49c42b1628820a075567f11c54f39abb89f85a67d301a316200648a2579",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817756&idx=1&sn=34f702be4aa454c0ba0ec67e7345d8c2",
+  "publishedAt": "2026-12-29T13:30:00+08:00",
+  "publishedAtQuote": "2026-12-29 13:30",
+  "retrievedAt": "2026-12-29T23:38:14.963Z",
+  "method": "rss-syndication",
+  "retrievedFrom": "https://wechat2rss.bestblogs.dev/feed/cfd52b4245ca6119b2fda4ef934832c689028927.xml",
+  "contentHash": "b4d1f4b7dadf1b738538eb9ea36a3c53d65638e909a976fed23dc2efd47849a1",
+  "quotations": [
+    "Sand.ai 向全球开发者 开放MAGI-2基础模型权重和推理代码。",
+    "这是一款总参数量达 4820亿、 每个Token激活约 270亿参数 的前沿视频生成模型，能够同步生成 画面与声音。",
+    "从部署门槛看，基础模型权重约965GB，以生成540p、每秒25帧的有声视频为例，参考配置使用8张GPU，每张配备约288GB显存，单卡常驻模型权重约占155GB显存，推理时单卡显存占用峰值约为210GB。"
+  ]
+}

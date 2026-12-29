@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-shanghai-ai-plan",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817742&idx=1&sn=10be50422bb8f168590572807cd59774",
+  "title": "上海重磅新政！AI产业目标8500亿",
+  "source": "wechat-zhidongxi",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-29T20:28:06.743Z",
+  "publishedAt": "2026-12-29T11:47:00+08:00",
+  "fact": {
+    "subject": "上海市政府",
+    "action": "公开智能经济实施方案",
+    "object": "模塑申城新方案及 2028 年量化目标",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "智东西",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f35492815c2de7a34a9f8d99873eb98ce2ce22f2c33800ac07bdbcb694aba9bc",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817742&idx=1&sn=10be50422bb8f168590572807cd59774",
+    "originalPublishedAt": "2026-12-29T11:47:00+08:00",
+    "checkedAt": "2026-12-29T23:38:15.048Z"
+  },
+  "evidence": [
+    {
+      "quote": "智东西12月29日消息，今日，上海市政府官网公开了《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》（以下简称《方案》）。",
+      "kind": "fact",
+      "snapshotId": "f35492815c2de7a34a9f8d99873eb98ce2ce22f2c33800ac07bdbcb694aba9bc"
+    },
+    {
+      "quote": "《方案》提出，到2028年，上海要实现以下六项量化目标： 1、重点领域智能体应用普及率达到85%。 2、培育标志性智能原生产品和服务100个以上。 3、推动2万台具身智能机器人实景应用。 4、孵化人工智能相关创新企业3000家以上。 5、实现多款新型智能终端出货量超千万台。 6、带动人工智能产业规模超8500亿元。",
+      "kind": "condition",
+      "snapshotId": "f35492815c2de7a34a9f8d99873eb98ce2ce22f2c33800ac07bdbcb694aba9bc"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.855,
+  "entities": [
+    "上海市政府",
+    "模塑申城"
+  ],
+  "displayTitle": "上海提出到 2028 年推动 2 万台具身智能机器人进入实际场景",
+  "summary": "据智东西报道，上海公开新一轮“模塑申城”实施方案，提出到 2028 年重点领域智能体应用普及率达 85%，推动 2 万台具身智能机器人实景应用，带动人工智能产业规模超过 8500 亿元。",
+  "investorNote": "区分应用目标与采购预算，跟踪使用单位披露的验收标准和持续付费情况。",
+  "narrative": "据智东西报道，上海公开新一轮“模塑申城”实施方案，提出到 2028 年重点领域智能体应用普及率达 85%，推动 2 万台具身智能机器人实景应用，带动人工智能产业规模超过 8500 亿元。目标覆盖哪些场景、同一设备如何计数，会影响市场规模估算。产业规模也不能直接换算为财政支出。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新一轮方案列出面向 2028 年的应用指标，不是对旧版目标的完成情况复述。"
+  },
+  "eventId": "event-40a5ec7dd8626e7ad1fffaf3",
+  "occurrenceId": "occ-40a5ec7dd8626e7ad1fffaf3",
+  "clusterId": "event-40a5ec7dd8626e7ad1fffaf3",
+  "duplicateOf": null,
+  "relatedItems": []
+}

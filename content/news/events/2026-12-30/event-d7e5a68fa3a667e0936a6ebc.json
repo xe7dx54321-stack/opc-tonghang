@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-d7e5a68fa3a667e0936a6ebc",
+  "title": "谷歌披露测试环境遭入侵，两款 Gemini 4 模型的部分版本代码被复制",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-d7e5a68fa3a667e0936a6ebc",
+      "fact": {
+        "subject": "Google",
+        "action": "披露独立云测试环境遭入侵",
+        "object": "Gemini 4 Hydrogen 和 Carbon 部分版本代码被复制",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-gemini-test-environment",
+          "itemId": "2026-12-30-gemini-test-environment",
+          "editionDate": "2026-12-30",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "source": "hnrss-frontpage",
+          "owner": "Google",
+          "role": "principal",
+          "publishedAt": "2026-12-29T14:00:00+00:00",
+          "title": "谷歌披露测试环境遭入侵，两款 Gemini 4 模型的部分版本代码被复制"
+        },
+        {
+          "ref": "2026-12-30/2026-12-30-gemini-code-report",
+          "itemId": "2026-12-30-gemini-code-report",
+          "editionDate": "2026-12-30",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T17:35:23+00:00",
+          "title": "谷歌通报两款 Gemini 模型代码失窃，权重情况未说明"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}

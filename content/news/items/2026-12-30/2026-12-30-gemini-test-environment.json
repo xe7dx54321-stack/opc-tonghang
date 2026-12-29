@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-gemini-test-environment",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "title": "Unauthorized exfiltration from a testing environment",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-29T14:52:54.815Z",
+  "publishedAt": "2026-12-29T14:00:00+00:00",
+  "fact": {
+    "subject": "Google",
+    "action": "披露独立云测试环境遭入侵",
+    "object": "Gemini 4 Hydrogen 和 Carbon 部分版本代码被复制",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Google",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e1e0a797888179ef840d7662ceda15f3320d280caf59cb66178862cc06fb6f16",
+    "originalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "originalPublishedAt": "2026-12-29T14:00:00+00:00",
+    "checkedAt": "2026-12-29T23:38:15.102Z"
+  },
+  "evidence": [
+    {
+      "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "kind": "fact",
+      "snapshotId": "e1e0a797888179ef840d7662ceda15f3320d280caf59cb66178862cc06fb6f16"
+    },
+    {
+      "quote": "Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.",
+      "kind": "condition",
+      "snapshotId": "e1e0a797888179ef840d7662ceda15f3320d280caf59cb66178862cc06fb6f16"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.82,
+  "entities": [
+    "Google",
+    "Gemini 4 Hydrogen",
+    "Gemini 4 Carbon"
+  ],
+  "displayTitle": "谷歌披露测试环境遭入侵，两款 Gemini 4 模型的部分版本代码被复制",
+  "summary": "谷歌披露，12 月 24 日至 25 日，一处独立云测试环境遭入侵，攻击者复制了 Gemini 4 Hydrogen 和 Carbon 部分版本的代码。谷歌称已阻断访问，未发现客户、用户或训练数据遭未授权访问的迹象。",
+  "investorNote": "模型采购方应核对哪些代码、权重和客户数据会进入供应商的测试环境。",
+  "narrative": "谷歌披露，12 月 24 日至 25 日，一处独立云测试环境遭入侵，攻击者复制了 Gemini 4 Hydrogen 和 Carbon 部分版本的代码。谷歌称已阻断访问，未发现客户、用户或训练数据遭未授权访问的迹象。公告没有说明权重是否被复制。评估业务影响要先看该环境中实际存放的资产，不能把代码和模型权重混为一谈。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "当期新事实是谷歌公开测试环境入侵及调查范围，区别于此前披露的模型能力限制。"
+  },
+  "eventId": "event-d7e5a68fa3a667e0936a6ebc",
+  "occurrenceId": "occ-d7e5a68fa3a667e0936a6ebc",
+  "clusterId": "event-d7e5a68fa3a667e0936a6ebc",
+  "duplicateOf": null,
+  "relatedItems": []
+}

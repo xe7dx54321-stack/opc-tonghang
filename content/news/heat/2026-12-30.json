@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-e25ba89436fc8b64055e",
+      "title": "Anthropic 停止 Claude 设备反欺诈测试，开始删除所收集数据",
+      "summary": "据 The Decoder 报道，Anthropic 称已停用 Claude Desktop 的 Umber Finch 测试及移动端类似检查，正在删除所收集的数据。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it"
+        },
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "memberUrls": [
+        "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ]
+    },
+    {
+      "id": "candidate-95737304f6acc9d2b8bd",
+      "title": "Sand.ai 开放 MAGI-2 基础模型权重和推理代码",
+      "summary": "据量子位报道，Sand.ai 开放了 4820 亿参数的 MAGI-2 基础模型权重和推理代码，支持文字、首帧图片及多种参考素材输入，可生成 540p 或 720p 有声视频。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "qbitai.com",
+          "url": "https://www.qbitai.com/2026/12/520025.html"
+        },
+        {
+          "name": "mp.weixin.qq.com",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw%3D%3D&idx=1&mid=2652817756&sn=34f702be4aa454c0ba0ec67e7345d8c2"
+        }
+      ],
+      "memberUrls": [
+        "https://www.qbitai.com/2026/12/520025.html",
+        "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw%3D%3D&idx=1&mid=2652817756&sn=34f702be4aa454c0ba0ec67e7345d8c2"
+      ]
+    }
+  ]
+}

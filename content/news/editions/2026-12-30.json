@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-30",
+  "window": {
+    "start": 1798500600000,
+    "end": 1798587000000
+  },
+  "digestHash": "3232135bbae427b890c284de182ac3b919592805b253c302a358d0b06edfb707",
+  "stories": [
+    {
+      "heading": "摩尔线程发布 MTT S6000 和夸娥十万卡级集群方案",
+      "itemId": "2026-12-30-mtt-s6000-kuae",
+      "eventId": "event-67db0ed9f3dfcd4f12b6e103",
+      "occurrenceId": "occ-67db0ed9f3dfcd4f12b6e103"
+    },
+    {
+      "heading": "Sand.ai 开放 MAGI-2 基础模型权重和推理代码",
+      "itemId": "2026-12-30-magi-2-base",
+      "eventId": "event-f15d2d5466f55b609007b694",
+      "occurrenceId": "occ-f15d2d5466f55b609007b694"
+    },
+    {
+      "heading": "摩尔线程展示 96GB 显存的 MTT S180，尚未公布售价",
+      "itemId": "2026-12-30-mtt-s180",
+      "eventId": "event-47ebb3b866d202d4ac10eb37",
+      "occurrenceId": "occ-47ebb3b866d202d4ac10eb37"
+    },
+    {
+      "heading": "蚂蚁灵波宣布完成 60 亿元 A 轮融资",
+      "itemId": "2026-12-30-robbyant-series-a",
+      "eventId": "event-9afb0760f2931e526816262b",
+      "occurrenceId": "occ-9afb0760f2931e526816262b"
+    },
+    {
+      "heading": "上海提出到 2028 年推动 2 万台具身智能机器人进入实际场景",
+      "itemId": "2026-12-30-shanghai-ai-plan",
+      "eventId": "event-40a5ec7dd8626e7ad1fffaf3",
+      "occurrenceId": "occ-40a5ec7dd8626e7ad1fffaf3"
+    },
+    {
+      "heading": "机器科学免费开放咚咚包，机械臂技能可用对话修改和分享",
+      "itemId": "2026-12-30-roboscience-dodopod",
+      "eventId": "event-36efd9d869cade4902ff811f",
+      "occurrenceId": "occ-36efd9d869cade4902ff811f"
+    },
+    {
+      "heading": "谷歌披露测试环境遭入侵，两款 Gemini 4 模型的部分版本代码被复制",
+      "itemId": "2026-12-30-gemini-test-environment",
+      "eventId": "event-d7e5a68fa3a667e0936a6ebc",
+      "occurrenceId": "occ-d7e5a68fa3a667e0936a6ebc"
+    },
+    {
+      "heading": "Anthropic 停止 Claude 设备反欺诈测试，开始删除所收集数据",
+      "itemId": "2026-12-30-claude-fraud-test",
+      "eventId": "event-69b41cf254e30da91e3b517f",
+      "occurrenceId": "occ-69b41cf254e30da91e3b517f"
+    },
+    {
+      "heading": "AWS 演示如何让无人值守的 Claude Code 用独立身份调用模型",
+      "itemId": "2026-12-30-agentcore-machine-identity",
+      "eventId": "event-6a86262b847f03e93e67eaeb",
+      "occurrenceId": "occ-6a86262b847f03e93e67eaeb"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-30-agentcore-machine-identity.json": "6603541c16223761f023329dcec9e3db18475ac217b914a25d419e0bc9b30f1d",
+    "2026-12-30-claude-fraud-test.json": "507f3b8c76894f70ad33375f5a445d48c257977d00e50e59e151750687737de7",
+    "2026-12-30-claude-fraud-verge.json": "5708b6737d4a852520b1dcbddb764bc21b3573d283f5ac93b902349de92b2bdd",
+    "2026-12-30-gemini-code-report.json": "d5d6babd8f3c303dd62e845ac58daaf94e5902dca6f0e300e6dbaf6b05212541",
+    "2026-12-30-gemini-test-environment.json": "af252b4b825873c4a4bb7ee604fec078ca717c5cc62aceac3c296ccea4cc9e32",
+    "2026-12-30-magi-2-base.json": "d1ef25edb873e2e6e994fea18e858a6123062032d74790d01325405b93fb5acf",
+    "2026-12-30-magi-2-memory.json": "eb70b6febfa159c2e08febb4567bc09dd7d441759b84555aeb282820265b9e0f",
+    "2026-12-30-mtt-s180.json": "ae3e887b453917f59050a0b2050574e877efd9681431be3d582b8693f655880d",
+    "2026-12-30-mtt-s6000-kuae.json": "2d9316eb1d452612dc56c0e096a3a9257ebbb322ae6fababea82e17c044687bd",
+    "2026-12-30-robbyant-series-a.json": "27771483da8e149b03558359432e504dc25945b71630bc91ef622a08e5d2bc16",
+    "2026-12-30-roboscience-dodopod.json": "f2b910e3bb85dd04122d0304a516cef563d81a751cf547ed9943cb0b14abef1b",
+    "2026-12-30-shanghai-ai-plan.json": "f02ae84ddb6c4e3552e5d7c64885de365529de2042be185bef6dff5e925f1826"
+  },
+  "evidenceHashes": {
+    "0197d49c42b1628820a075567f11c54f39abb89f85a67d301a316200648a2579.json": "78e773352460b89fb7c86c062ffa7bdbdc6c83126d9cc1c9b116f795c2b72bcc",
+    "11d026589fd3f7f31d7129588850f6e78ef017a79d0f9f67d32945ef45e992c0.json": "b69374c9317d8284e472a80e7baeab8b4adf412549be18b90b2f65859f5b5dd5",
+    "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9.json": "47bccaac01044a69c7bf5f3995fe6f32a982d4466ff8f9e9369705892cdd7c57",
+    "467657736931d9800af584c40abae9cc379c7dced42c2c13bc4b339b392c0b4a.json": "bc3282cfccc5c186769723026d11ffd5d4afffea8672d6e471d65485389d61aa",
+    "9235e68316d48a09239a51907bf3da8b8a2ab342d7c9fa0e5568f16238304876.json": "f87734625a0441e6912408a36c2d0413fdfb487a354783b53cd9e50d29bd34bf",
+    "ad74784a8c5ff2819404c5a58d04c295d25d4ce8c7cc83ef0c29b96fc17cb034.json": "9d59592fb5ec85c61768892f494f5a86cbb0dcde013a5dc6203b979dda5af1f3",
+    "b5577b21f84e26589cd5faf1b6e32ebd439747a8187f3e2eddd1cc13d02f4f3c.json": "548febd44ce58b5c4a7784b21fd68d381736ba4387d4154eb53f4fd5cef2d4d6",
+    "c69924a3d88d9aa55273e3f6049a8082b99ba756e71e02f7ae0f88bdb3cda371.json": "4c594257f59e0c5c38e56a8e37399add67b982b7bed78cac4f86a7cac124da95",
+    "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a.json": "a7989453496ef97067e7395c7c141898569f3881b8867fe3134b2a844f23c345",
+    "cc7d109e81260bf446d454f3cd714c2b4d944a34bb4c23f79658ac62d278af3f.json": "6bc2be416a49f33bef73b40e281724ada119e03f303c95adb7a82a333ab83488",
+    "e1e0a797888179ef840d7662ceda15f3320d280caf59cb66178862cc06fb6f16.json": "d73e6bd6d8c2469030343f83359c103e8021e319c2c5b36531b72c62c47edc30",
+    "f35492815c2de7a34a9f8d99873eb98ce2ce22f2c33800ac07bdbcb694aba9bc.json": "c06641eb838d8bfffba2eb7ea598e0cfa08f5d52f26e9d192ed23e0ba78971ff"
+  },
+  "eventsHashes": {
+    "event-36efd9d869cade4902ff811f.json": "c067efe30450ee85770d748b68d39ea89bad74533c603bcdb2ee2a2950d2509e",
+    "event-40a5ec7dd8626e7ad1fffaf3.json": "534f1d1b6480b770971045050bffb37d6a67cee930746745fc040ab683feed80",
+    "event-47ebb3b866d202d4ac10eb37.json": "6e260421e0a48f0f7742df5f56f80fd20dde994f84fe6ce29cf6d97a6be3af22",
+    "event-67db0ed9f3dfcd4f12b6e103.json": "98af8cbf08a8254cc36f49ee72b7c4aadd5b278f9e85b7ae105542575ca18c6a",
+    "event-69b41cf254e30da91e3b517f.json": "82871f10ba1009139cdf7b8d05ed2f5e6fd26adf5646f3c44e44dfd2d1cd21af",
+    "event-6a86262b847f03e93e67eaeb.json": "df213ef9c11fadb50653ea5400823966a0ffc2826b2c9709c865cdc4fdbee7fd",
+    "event-9afb0760f2931e526816262b.json": "b0e6aa5325bae242f7824be523996dfec311c012c10333ce63deba22a4e35409",
+    "event-d7e5a68fa3a667e0936a6ebc.json": "e8828270b6a0d2c9e65e5d50121b149a3843dc7bee13af160ff1019bb9b11124",
+    "event-f15d2d5466f55b609007b694.json": "28af49aa08af6c14043155b4abc9d9b326ce8bf681884d5b812295e601b2f2af"
+  }
+}

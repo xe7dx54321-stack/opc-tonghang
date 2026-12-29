@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-mtt-s6000-kuae",
+  "title": "打通先进算力全链条国产化！摩尔线程发布10余款新品，商业化落地成关键",
+  "url": "https://m.10jqka.com.cn/20261229/c683394469.shtml",
+  "source": "web-search",
+  "sourceTier": 3,
+  "fetchedAt": "2026-12-29T23:35:11+00:00",
+  "publishedAt": "2026-12-29T19:54:11+08:00",
+  "fact": {
+    "subject": "摩尔线程",
+    "action": "发布旗舰 GPU 及配套集群方案",
+    "object": "MTT S6000、C256 与夸娥十万卡级集群",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "北京商报",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "467657736931d9800af584c40abae9cc379c7dced42c2c13bc4b339b392c0b4a",
+    "originalUrl": "https://m.10jqka.com.cn/20261229/c683394469.shtml",
+    "originalPublishedAt": "2026-12-29T19:54:11+08:00",
+    "checkedAt": "2026-12-29T23:38:14.905Z"
+  },
+  "evidence": [
+    {
+      "quote": "如今，伴随大模型加速迭代，超大规模训练已经成为中国AI产业亟待突围的主战场。当日会上，摩尔线程发布旗舰级GPU MTT S6000，以及基于其构建的服务器MTT SGX6000H与超节点MTT C256。同步发布的夸娥十万卡级智算集群方案，AI算力可达240EFLOPS，稳定性预计超过95%，可高效支撑10万亿级参数模型训练。",
+      "kind": "fact",
+      "snapshotId": "467657736931d9800af584c40abae9cc379c7dced42c2c13bc4b339b392c0b4a"
+    },
+    {
+      "quote": "据摩尔线程介绍，公司此前发布的S5000已成为推理Prefill(预填充)负载的优选，而S6000凭借大显存、高带宽等优势是Decode(解码)负载的优选。",
+      "kind": "condition",
+      "snapshotId": "467657736931d9800af584c40abae9cc379c7dced42c2c13bc4b339b392c0b4a"
+    },
+    {
+      "quote": "12月29日，摩尔线程2026MUSA开发者大会(以下简称“MDC2026”)在北京举行，公司创始人、董事长兼CEO张建中手持晶圆登台，系统阐述基于全功能GPU的全栈算力布局，发布10+重磅新产品、技术与解决方案。",
+      "kind": "background",
+      "snapshotId": "467657736931d9800af584c40abae9cc379c7dced42c2c13bc4b339b392c0b4a"
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "score": 0.92,
+  "entities": [
+    "摩尔线程",
+    "MTT S6000",
+    "MTT SGX6000H",
+    "MTT C256",
+    "夸娥"
+  ],
+  "displayTitle": "摩尔线程发布 MTT S6000 和夸娥十万卡级集群方案",
+  "summary": "据北京商报报道，摩尔线程在北京发布旗舰 GPU MTT S6000、配套服务器 SGX6000H 和超节点 C256，并公布夸娥十万卡级集群方案。公司把 S5000 和 S6000 分别推荐给预填充和解码环节。",
+  "investorNote": "评估新卡对存量机房的价值，先比较混合部署与全量换卡的单位服务成本。",
+  "narrative": "据北京商报报道，摩尔线程在北京发布旗舰 GPU MTT S6000、配套服务器 SGX6000H 和超节点 C256，并公布夸娥十万卡级集群方案。公司把 S5000 和 S6000 分别推荐给预填充和解码环节。这给已有 S5000 的客户留出分段扩容的选择。两组卡之间传递上下文需要时间，客户负载下的首字等待和连续出字速度，才决定分工能否省下钱。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "大会公布计算卡、配套服务器及集群方案，历史未见该方案；与面向个人电脑的 S180 是不同产品动作。"
+  },
+  "eventId": "event-67db0ed9f3dfcd4f12b6e103",
+  "occurrenceId": "occ-67db0ed9f3dfcd4f12b6e103",
+  "clusterId": "event-67db0ed9f3dfcd4f12b6e103",
+  "duplicateOf": null,
+  "relatedItems": []
+}

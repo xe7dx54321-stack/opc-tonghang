@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-magi-2-base",
+  "url": "https://www.qbitai.com/2026/12/520025.html",
+  "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-29T08:44:46.474Z",
+  "publishedAt": "2026-12-29T06:47:36Z",
+  "fact": {
+    "subject": "Sand.ai",
+    "action": "开放基础模型权重与推理代码",
+    "object": "MAGI-2",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+    "originalUrl": "https://www.qbitai.com/2026/12/520025.html",
+    "originalPublishedAt": "2026-12-29T06:47:36Z",
+    "checkedAt": "2026-12-29T23:38:14.933Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+      "kind": "fact",
+      "quote": "今天，专注视频生成基础模型的创业公司 Sand.ai正式开源旗下旗舰视频生成模型MAGI-2 ，向全球开发者开放基础模型权重及推理代码。"
+    },
+    {
+      "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+      "kind": "condition",
+      "quote": "按照Sand.ai给出的参考配置，生成540P、25FPS的有声视频，用到了8张配备约288GB显存的GPU。单卡推理峰值显存占用就有210GB。"
+    },
+    {
+      "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+      "kind": "background",
+      "quote": "今年8月，MiniMax开源H3，将原生音画同步生成、全模态参考等能力带给开源社区。同月，Sand.ai也开放了MAGI-2 Preview的模型权重。"
+    },
+    {
+      "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+      "kind": "condition",
+      "quote": "具体而言，此次开放的MAGI-2基础模型拥有4820亿参数，支持文生视频、首帧图生视频，以及以图片、视频、音频为素材的参考生成。"
+    },
+    {
+      "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+      "kind": "condition",
+      "quote": "模型可以直接输出540P或720P的有声视频，两种分辨率均支持25FPS和12.5FPS。"
+    },
+    {
+      "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+      "kind": "condition",
+      "quote": "配套推理代码采用纯PyTorch和FlashAttention实现，部署时还需加载Qwen3.5-27B文本编码器、Wan2.2 VAE视频编解码器和εar-VAE音频编解码器。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.935,
+  "entities": [
+    "Sand.ai",
+    "MAGI-2"
+  ],
+  "displayTitle": "Sand.ai 开放 MAGI-2 基础模型权重和推理代码",
+  "summary": "据量子位报道，Sand.ai 开放了 4820 亿参数的 MAGI-2 基础模型权重和推理代码，支持文字、首帧图片及多种参考素材输入，可生成 540p 或 720p 有声视频。此前开放的是 Preview 版。",
+  "investorNote": "对推理服务商，按同一质量要求交付成片所需的总卡时，比单步提速更有参考价值。",
+  "narrative": "据量子位报道，Sand.ai 开放了 4820 亿参数的 MAGI-2 基础模型权重和推理代码，支持文字、首帧图片及多种参考素材输入，可生成 540p 或 720p 有声视频。此前开放的是 Preview 版。在 540p、每秒 25 帧的参考配置下，八张卡中每张的显存占用峰值达到 210GB。压缩权重究竟能省几张卡，还要看生成过程中其他数据占用多少显存。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次开放基础版权重与推理实现，区别于今年 8 月的 Preview 权重。"
+  },
+  "eventId": "event-f15d2d5466f55b609007b694",
+  "occurrenceId": "occ-f15d2d5466f55b609007b694",
+  "clusterId": "event-f15d2d5466f55b609007b694",
+  "duplicateOf": null,
+  "relatedItems": []
+}

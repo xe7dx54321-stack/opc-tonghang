@@ -1,0 +1,17 @@
+{
+  "snapshotId": "1fa71cc505340d3b0ff06ba12ac88291ff09f0e38d07904bcf3a3d206dbc36e9",
+  "url": "https://www.qbitai.com/2026/12/520025.html",
+  "publishedAt": "2026-12-29T06:47:36Z",
+  "publishedAtQuote": "\"date_gmt\":\"2026-12-29T06:47:36\"",
+  "retrievedAt": "2026-12-29T23:38:14.933Z",
+  "method": "agent-tool",
+  "contentHash": "40a81e0f2b97b009781e35520ed426908eb4eb3f19f7350d6a5125471b459adf",
+  "quotations": [
+    "今天，专注视频生成基础模型的创业公司 Sand.ai正式开源旗下旗舰视频生成模型MAGI-2 ，向全球开发者开放基础模型权重及推理代码。",
+    "按照Sand.ai给出的参考配置，生成540P、25FPS的有声视频，用到了8张配备约288GB显存的GPU。单卡推理峰值显存占用就有210GB。",
+    "今年8月，MiniMax开源H3，将原生音画同步生成、全模态参考等能力带给开源社区。同月，Sand.ai也开放了MAGI-2 Preview的模型权重。",
+    "具体而言，此次开放的MAGI-2基础模型拥有4820亿参数，支持文生视频、首帧图生视频，以及以图片、视频、音频为素材的参考生成。",
+    "模型可以直接输出540P或720P的有声视频，两种分辨率均支持25FPS和12.5FPS。",
+    "配套推理代码采用纯PyTorch和FlashAttention实现，部署时还需加载Qwen3.5-27B文本编码器、Wan2.2 VAE视频编解码器和εar-VAE音频编解码器。"
+  ]
+}

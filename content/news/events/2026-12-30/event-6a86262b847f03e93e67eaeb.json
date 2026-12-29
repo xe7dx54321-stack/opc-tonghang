@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-6a86262b847f03e93e67eaeb",
+  "title": "AWS 演示如何让无人值守的 Claude Code 用独立身份调用模型",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-6a86262b847f03e93e67eaeb",
+      "fact": {
+        "subject": "AWS",
+        "action": "公开无人值守编程代理访问模型的配置示例",
+        "object": "Claude Code 通过 AgentCore 网关用机器身份调用模型",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-agentcore-machine-identity",
+          "itemId": "2026-12-30-agentcore-machine-identity",
+          "editionDate": "2026-12-30",
+          "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "source": "aws-machine-learning",
+          "owner": "Amazon Web Services",
+          "role": "principal",
+          "publishedAt": "2026-12-29T08:50:05-08:00",
+          "title": "AWS 演示如何让无人值守的 Claude Code 用独立身份调用模型"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "c95680edefe7d091241ed2b3773b60d2756085a4598f4940510cbe83df31fe3a",
+  "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+  "publishedAt": "2026-12-29T08:50:05-08:00",
+  "publishedAtQuote": "2026-12-29T08:50:05-08:00",
+  "retrievedAt": "2026-12-29T23:38:15.211Z",
+  "method": "agent-tool",
+  "contentHash": "f67ba4c0e22daafe15f57675fb8425d9c9826a3667849a1b3d17f60a180e17f7",
+  "quotations": [
+    "In this post, we show how to implement this pattern with Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale, with any framework or model. Its Gateway inference targets act as a managed LLM gateway with no software for you to operate. The pattern isn’t tied to AgentCore gateway. If you already run a central LLM gateway, your agents can use the same client credentials flow with it, as long as it validates tokens from your IdP and serves an API that Claude Code supports (see Connect Claude Code to an LLM gateway ). We walk through a deployable sample from the Amazon Bedrock AgentCore samples repository, Claude Code with Gateway inference targets . It runs Claude Code headless on AgentCore runtime and sends its model requests through AgentCore gateway.",
+    "The solution is to give the agent its own identity using the OAuth 2.0 client credentials grant , a widely used machine-to-machine (M2M) flow. You register each agent, or class of agents, as an OAuth client in your IdP. An agent exchanges its client ID and secret for a short-lived JSON Web Token (JWT). This gives you four properties that matter for unattended agents:",
+    "No AWS credential for model access in the agent. In this design, you grant Amazon Bedrock access only to the gateway’s AWS Identity and Access Management (IAM) role. The agent authenticates to the gateway with a short-lived token and has no Amazon Bedrock permissions of its own.",
+    "Small, revocable scope. If an agent environment is experiencing inadvertent access, the exposure is one OAuth client. You disable it at the IdP without touching IAM, and tokens already issued expire within their short lifetime.",
+    "Identity granularity. Issue one OAuth client per agent type or team, so you can attribute usage and revoke access at that level. If you use Cognito, restrict access with allowedClients , because Cognito client credentials tokens don’t carry an aud claim."
+  ]
+}

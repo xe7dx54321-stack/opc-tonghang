@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-f15d2d5466f55b609007b694",
+  "title": "Sand.ai 开放 MAGI-2 基础模型权重和推理代码",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-f15d2d5466f55b609007b694",
+      "fact": {
+        "subject": "Sand.ai",
+        "action": "开放基础模型权重与推理代码",
+        "object": "MAGI-2",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-magi-2-base",
+          "itemId": "2026-12-30-magi-2-base",
+          "editionDate": "2026-12-30",
+          "url": "https://www.qbitai.com/2026/12/520025.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T06:47:36Z",
+          "title": "Sand.ai 开放 MAGI-2 基础模型权重和推理代码"
+        },
+        {
+          "ref": "2026-12-30/2026-12-30-magi-2-memory",
+          "itemId": "2026-12-30-magi-2-memory",
+          "editionDate": "2026-12-30",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817756&idx=1&sn=34f702be4aa454c0ba0ec67e7345d8c2",
+          "source": "wechat-zhidongxi",
+          "owner": "智东西",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T13:30:00+08:00",
+          "title": "智东西披露 MAGI-2 开放版本的参考显存占用"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}

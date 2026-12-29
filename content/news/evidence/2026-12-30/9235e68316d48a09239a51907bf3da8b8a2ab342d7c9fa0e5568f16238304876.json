@@ -1,0 +1,13 @@
+{
+  "snapshotId": "9235e68316d48a09239a51907bf3da8b8a2ab342d7c9fa0e5568f16238304876",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "publishedAt": "2026-12-29T11:11:29+00:00",
+  "publishedAtQuote": "2026-12-29T11:11:29+00:00",
+  "retrievedAt": "2026-12-29T23:38:15.184Z",
+  "method": "agent-tool",
+  "contentHash": "6a0f8399706e5860d4ccddb09f9b48b4310da285dd1b271549413a181c93dd41",
+  "quotations": [
+    "Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it. Users can also remove any inactive code by updating to the latest version of the Claude Desktop app. In the support page update, Anthropic said:",
+    "“Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.”"
+  ]
+}

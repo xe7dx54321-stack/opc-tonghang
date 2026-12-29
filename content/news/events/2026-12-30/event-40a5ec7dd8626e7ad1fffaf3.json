@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-40a5ec7dd8626e7ad1fffaf3",
+  "title": "上海提出到 2028 年推动 2 万台具身智能机器人进入实际场景",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-40a5ec7dd8626e7ad1fffaf3",
+      "fact": {
+        "subject": "上海市政府",
+        "action": "公开智能经济实施方案",
+        "object": "模塑申城新方案及 2028 年量化目标",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-shanghai-ai-plan",
+          "itemId": "2026-12-30-shanghai-ai-plan",
+          "editionDate": "2026-12-30",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817742&idx=1&sn=10be50422bb8f168590572807cd59774",
+          "source": "wechat-zhidongxi",
+          "owner": "智东西",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T11:47:00+08:00",
+          "title": "上海提出到 2028 年推动 2 万台具身智能机器人进入实际场景"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}

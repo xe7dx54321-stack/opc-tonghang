@@ -1,0 +1,13 @@
+{
+  "snapshotId": "e1e0a797888179ef840d7662ceda15f3320d280caf59cb66178862cc06fb6f16",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "publishedAt": "2026-12-29T14:00:00+00:00",
+  "publishedAtQuote": "2026-12-29T14:00:00+00:00",
+  "retrievedAt": "2026-12-29T23:38:15.102Z",
+  "method": "agent-tool",
+  "contentHash": "9967ddc09b4b8968ee2be84ca0d37e9bdc5fd8c8a3fa6a344dc3daf2be1044c8",
+  "quotations": [
+    "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-67db0ed9f3dfcd4f12b6e103",
+  "title": "摩尔线程发布 MTT S6000 和夸娥十万卡级集群方案",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-67db0ed9f3dfcd4f12b6e103",
+      "fact": {
+        "subject": "摩尔线程",
+        "action": "发布旗舰 GPU 及配套集群方案",
+        "object": "MTT S6000、C256 与夸娥十万卡级集群",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-mtt-s6000-kuae",
+          "itemId": "2026-12-30-mtt-s6000-kuae",
+          "editionDate": "2026-12-30",
+          "url": "https://m.10jqka.com.cn/20261229/c683394469.shtml",
+          "source": "web-search",
+          "owner": "北京商报",
+          "role": "observer",
+          "publishedAt": "2026-12-29T19:54:11+08:00",
+          "title": "摩尔线程发布 MTT S6000 和夸娥十万卡级集群方案"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}

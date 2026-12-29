@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-30",
+  "itemCount": 12,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-30-mtt-s6000-kuae.json",
+    "2026-12-30-magi-2-base.json",
+    "2026-12-30-magi-2-memory.json",
+    "2026-12-30-mtt-s180.json",
+    "2026-12-30-robbyant-series-a.json",
+    "2026-12-30-shanghai-ai-plan.json",
+    "2026-12-30-roboscience-dodopod.json",
+    "2026-12-30-gemini-test-environment.json",
+    "2026-12-30-gemini-code-report.json",
+    "2026-12-30-claude-fraud-test.json",
+    "2026-12-30-claude-fraud-verge.json",
+    "2026-12-30-agentcore-machine-identity.json"
+  ],
+  "representatives": [
+    "2026-12-30-mtt-s6000-kuae",
+    "2026-12-30-magi-2-base",
+    "2026-12-30-mtt-s180",
+    "2026-12-30-robbyant-series-a",
+    "2026-12-30-shanghai-ai-plan",
+    "2026-12-30-roboscience-dodopod",
+    "2026-12-30-gemini-test-environment",
+    "2026-12-30-claude-fraud-test",
+    "2026-12-30-agentcore-machine-identity"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-30-claude-fraud-verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-29T11:17:25.166Z",
+  "publishedAt": "2026-12-29T11:11:29+00:00",
+  "fact": {
+    "subject": "Anthropic",
+    "action": "确认结束反欺诈测试",
+    "object": "Claude Desktop 的 Umber Finch",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Verge",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9235e68316d48a09239a51907bf3da8b8a2ab342d7c9fa0e5568f16238304876",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "originalPublishedAt": "2026-12-29T11:11:29+00:00",
+    "checkedAt": "2026-12-29T23:38:15.184Z"
+  },
+  "evidence": [
+    {
+      "quote": "Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it. Users can also remove any inactive code by updating to the latest version of the Claude Desktop app. In the support page update, Anthropic said:",
+      "kind": "fact",
+      "snapshotId": "9235e68316d48a09239a51907bf3da8b8a2ab342d7c9fa0e5568f16238304876"
+    },
+    {
+      "quote": "“Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.”",
+      "kind": "background",
+      "snapshotId": "9235e68316d48a09239a51907bf3da8b8a2ab342d7c9fa0e5568f16238304876"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "score": 0.646,
+  "entities": [
+    "Anthropic",
+    "Claude Desktop",
+    "Umber Finch"
+  ],
+  "displayTitle": "Anthropic 确认终止 Claude 桌面端设备检查",
+  "summary": "据 The Verge 报道，Anthropic 已终止桌面端反欺诈测试，并说明正在删除相关数据。用户可更新 Claude Desktop 来移除不再运行的代码。",
+  "investorNote": "终端管理团队应区分远程关闭功能和设备上实际安装的软件版本。",
+  "narrative": "据 The Verge 报道，Anthropic 已终止桌面端反欺诈测试，并说明正在删除相关数据。用户可更新 Claude Desktop 来移除不再运行的代码。仅查开关无法确认安装包是否已经更新。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-30/2026-12-30-claude-fraud-test",
+    "reason": "两篇都报道 Anthropic 停用 Claude Desktop 的 Umber Finch 并删除数据，移动端说明补充同一回应。"
+  },
+  "eventId": "event-69b41cf254e30da91e3b517f",
+  "occurrenceId": "occ-69b41cf254e30da91e3b517f",
+  "clusterId": "event-69b41cf254e30da91e3b517f",
+  "duplicateOf": "2026-12-30-claude-fraud-test"
+}

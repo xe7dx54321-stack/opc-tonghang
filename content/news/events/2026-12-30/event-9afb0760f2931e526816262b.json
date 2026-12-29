@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-9afb0760f2931e526816262b",
+  "title": "蚂蚁灵波宣布完成 60 亿元 A 轮融资",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-30",
+  "occurrences": [
+    {
+      "id": "occ-9afb0760f2931e526816262b",
+      "fact": {
+        "subject": "蚂蚁灵波科技",
+        "action": "宣布完成融资",
+        "object": "60 亿元 A 轮融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-robbyant-series-a",
+          "itemId": "2026-12-30-robbyant-series-a",
+          "editionDate": "2026-12-30",
+          "url": "https://www.bjnews.com.cn/detail/1798513550129409.html",
+          "source": "web-search",
+          "owner": "新京报贝壳财经",
+          "role": "observer",
+          "publishedAt": "2026-12-29T14:50:00+08:00",
+          "title": "蚂蚁灵波宣布完成 60 亿元 A 轮融资"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-30"
+}
