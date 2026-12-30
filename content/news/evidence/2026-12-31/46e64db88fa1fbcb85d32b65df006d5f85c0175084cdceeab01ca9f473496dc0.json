@@ -1,0 +1,16 @@
+{
+  "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+  "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+  "publishedAt": "2026-12-30T13:26:54.000Z",
+  "publishedAtQuote": "2026-12-30T13:26:54+00:00",
+  "retrievedAt": "2026-12-30T23:38:30.175Z",
+  "method": "agent-tool",
+  "contentHash": "8fc036ca4b2529275b6a49a4018509d40ee7518d48bd587665a197de6d5594ef",
+  "quotations": [
+    "Alibaba ATH has unveiled Qwen-Image-3.5, a new AI model for generating and editing images.",
+    "Qwen-Image-3.5 can reportedly maintain pixel-level precision across more than 100 successive edits.",
+    "In one of Alibaba's demos, the Mona Lisa tries on 500 different outfits without losing her smile or moving her folded hands.",
+    "Qwen-Image-3.5 also accepts up to 10 reference images per request, letting users mix and match people, clothing, accessories, props, and settings.",
+    "Qwen-Image-3.5 is available now through QwenCloud and Alibaba Cloud Model Studio , with an API for developers who want to integrate it into their own apps. Alibaba hasn't released the weights needed to run it locally."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-robosense-sc1",
+  "url": "https://www.qbitai.com/2026/12/520243.html",
+  "publishedAt": "2026-12-30T13:32:06.000Z",
+  "fact": {
+    "subject": "速腾聚创",
+    "action": "披露面向机器人采集与部署的相机规格",
+    "object": "SC1 空间相机",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+    "originalUrl": "https://www.qbitai.com/2026/12/520243.html",
+    "originalPublishedAt": "2026-12-30T13:32:06.000Z",
+    "checkedAt": "2026-12-30T23:38:30.097Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+      "quote": "CES 2027启幕前夕，这款被硅谷提前锁定的产品终于浮出水面—— 速腾聚创的空间相机SC1 。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+      "quote": "这台只有 鸡蛋大小、典型功耗不超过5瓦 的相机，能以 每秒30帧 的速度直接输出像素级对齐的彩色图像和实测深度图像，"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+      "quote": "精度与测距：典型深度精度 5mm （1σ，实际表现受测量距离、目标反射率等因素影响），10%反射率下测距可达 30米 ；"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+      "quote": "视场与帧率： 120°×90°融合视场 ，支持 30Hz 实时输出彩色图像与实测深度图，"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+      "quote": "工人把SC1戴在头上，空间相机同步记录双手与零件的彩色画面和实测深度，结合手部追踪算法，就能提取手指、手腕在三维空间里的运动轨迹。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34",
+      "quote": "不必在专用场地布设数十台相机，人员也不用穿戴标记服，只需在工位周围布置 2到8台SC1 ，同步采集并实时融合点云，就能配合算法进行无标记全身动捕。"
+    }
+  ],
+  "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T14:14:53.397Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "速腾聚创",
+    "RoboSense",
+    "SC1"
+  ],
+  "score": 0.69,
+  "displayTitle": "速腾聚创披露 SC1 空间相机规格，同步输出彩色图和深度图",
+  "summary": "据量子位报道，速腾聚创的 SC1 支持每秒 30 帧输出对齐的彩色图和深度图。厂商标出的典型深度精度为 5 毫米，实际表现受距离和反射率影响。",
+  "investorNote": "对采集团队，最有用的验收指标是每小时能留下多少手指和零件都看得清的有效轨迹。",
+  "narrative": "据量子位报道，速腾聚创的 SC1 支持每秒 30 帧输出对齐的彩色图和深度图。厂商标出的典型深度精度为 5 毫米，实际表现受距离和反射率影响。对采集团队，最有用的验收指标是每小时能留下多少手指和零件都看得清的有效轨迹。",
+  "duplicateOf": null,
+  "clusterId": "event-caa5f93a61a7002119cbd78d",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次为采集硬件参数披露，不采信未具名硅谷客户的采购说法。"
+  },
+  "eventId": "event-caa5f93a61a7002119cbd78d",
+  "occurrenceId": "occ-caa5f93a61a7002119cbd78d",
+  "relatedItems": []
+}

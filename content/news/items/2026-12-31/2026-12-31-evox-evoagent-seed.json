@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-evox-evoagent-seed",
+  "url": "https://www.leiphone.com/category/industrynews/huUtKxIKCw0SiVTp.html",
+  "publishedAt": "2026-12-30T06:01:00.000Z",
+  "fact": {
+    "subject": "EvoX",
+    "action": "向雷峰网披露种子轮、产品及巡检进度",
+    "object": "辰韬资本领投的数千万元种子轮与 EvoAgent",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/huUtKxIKCw0SiVTp.html",
+    "originalPublishedAt": "2026-12-30T06:01:00.000Z",
+    "checkedAt": "2026-12-30T23:38:29.890Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff",
+      "quote": "12月，EvoX 完成数千万元种子轮融资，由辰韬资本领投，并正式发布EvoAgent（悟理）——一款面向物理 AI 的商用 RSI（递归自我改进）智能体。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff",
+      "quote": "第三层是智能化。系统能够根据运行证据发现缺陷、分析问题、提出改进方案，并通过实验和评测验证效果。整个过程中，人仍然保留对关键决策的审核权。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff",
+      "quote": "中环是任务之间的能力改进。系统会汇总机器人运行中的成功、失败和人工接管记录，分析问题，提出候选改进方案，再通过仿真、离线评测和真机验证，决定哪些改进可以进入下一个版本。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff",
+      "quote": "安防巡检是我们较早推进的方向。我们已经在成都一个大型物业运营区域推进了百台规模的巡检项目。机器人主要承担定点巡逻、任务打卡和信息回传等工作。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff",
+      "quote": "EvoX 联合创始人兼 CEO 蔡娜想从这个问题切入。"
+    }
+  ],
+  "title": "独家首发｜前Momenta高管蔡娜入局物理AI，辰韬领投数千万元种子轮",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T08:07:57.862Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "EvoX",
+    "蔡娜",
+    "辰韬资本",
+    "EvoAgent"
+  ],
+  "score": 0.92,
+  "displayTitle": "辰韬领投 EvoX 数千万元种子轮，首批应用瞄准安防巡检",
+  "summary": "雷峰网专访披露，EvoX 在 12 月完成数千万元种子轮融资并发布 EvoAgent。联合创始人蔡娜称，团队在成都推进百台规模巡检项目，利用失败和人工接管记录筛选技能改进方案。",
+  "investorNote": "项目规模还不能折算为回款，能否减少下一处物业的驻场调试才是软件复用的检验。",
+  "narrative": "雷峰网专访披露，EvoX 在 12 月完成数千万元种子轮融资并发布 EvoAgent。联合创始人蔡娜称，团队在成都推进百台规模巡检项目，利用失败和人工接管记录筛选技能改进方案。项目规模还不能折算为回款，能否减少下一处物业的驻场调试才是软件复用的检验。",
+  "duplicateOf": null,
+  "clusterId": "event-c6bc68e401e39b4b1c138373",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "融资主体是蔡娜团队 EvoX，并非由高瓴领投的子午线光年。"
+  },
+  "eventId": "event-c6bc68e401e39b4b1c138373",
+  "occurrenceId": "occ-c6bc68e401e39b4b1c138373",
+  "relatedItems": []
+}

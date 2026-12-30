@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-0a4b40aae6b437e11b7edbb1",
+  "title": "阿里开放 Qwen-Audio-4 三款接口，通话中能改任务",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-0a4b40aae6b437e11b7edbb1",
+      "fact": {
+        "subject": "阿里巴巴",
+        "action": "发布三款语音模型并开放 API",
+        "object": "Qwen-Audio-4 Live、TTS、ASR",
+        "occurredAt": "2026-12-30"
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-qwen-audio-4",
+          "itemId": "2026-12-31-qwen-audio-4",
+          "editionDate": "2026-12-31",
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-30T06:06:28.000Z",
+          "title": "阿里开放 Qwen-Audio-4 三款接口，通话中能改任务"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

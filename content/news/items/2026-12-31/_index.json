@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "itemCount": 10,
+  "storyCount": 9,
+  "clusterCount": 9,
+  "files": [
+    "2026-12-31-xiaomi-robotics-2.json",
+    "2026-12-31-qwen-audio-4.json",
+    "2026-12-31-amap-abot-sim-0.json",
+    "2026-12-31-evox-evoagent-seed.json",
+    "2026-12-31-broadcom-frore-liquidjet.json",
+    "2026-12-31-innosilicon-dram-logic.json",
+    "2026-12-31-s180-speed-way.json",
+    "2026-12-31-robosense-sc1.json",
+    "2026-12-31-qwen-image-35-api.json",
+    "2026-12-31-qwen-image-35-demo.json"
+  ],
+  "representatives": [
+    "2026-12-31-xiaomi-robotics-2",
+    "2026-12-31-qwen-audio-4",
+    "2026-12-31-amap-abot-sim-0",
+    "2026-12-31-evox-evoagent-seed",
+    "2026-12-31-broadcom-frore-liquidjet",
+    "2026-12-31-innosilicon-dram-logic",
+    "2026-12-31-s180-speed-way",
+    "2026-12-31-robosense-sc1",
+    "2026-12-31-qwen-image-35-api"
+  ]
+}

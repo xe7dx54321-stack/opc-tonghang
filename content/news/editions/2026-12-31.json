@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "window": {
+    "start": 1798587000000,
+    "end": 1798673400000
+  },
+  "digestHash": "35d25b18f2b327ae59e1cda89b72778b7263d42397d882749b9d2bc729b9f33b",
+  "stories": [
+    {
+      "heading": "小米发布 Xiaomi-Robotics-2，两台机器人连续 20 小时折了 3294 个料箱",
+      "itemId": "2026-12-31-xiaomi-robotics-2",
+      "eventId": "event-1a1722e2478219ed1681aa44",
+      "occurrenceId": "occ-1a1722e2478219ed1681aa44"
+    },
+    {
+      "heading": "高德披露 ABot-Sim 0 真机测试，补货和拣货成功率均为 91.67%",
+      "itemId": "2026-12-31-amap-abot-sim-0",
+      "eventId": "event-5a0c611abd52249b97e9f6af",
+      "occurrenceId": "occ-5a0c611abd52249b97e9f6af"
+    },
+    {
+      "heading": "辰韬领投 EvoX 数千万元种子轮，首批应用瞄准安防巡检",
+      "itemId": "2026-12-31-evox-evoagent-seed",
+      "eventId": "event-c6bc68e401e39b4b1c138373",
+      "occurrenceId": "occ-c6bc68e401e39b4b1c138373"
+    },
+    {
+      "heading": "阿里开放 Qwen-Audio-4 三款接口，通话中能改任务",
+      "itemId": "2026-12-31-qwen-audio-4",
+      "eventId": "event-0a4b40aae6b437e11b7edbb1",
+      "occurrenceId": "occ-0a4b40aae6b437e11b7edbb1"
+    },
+    {
+      "heading": "千问图像 3.5 支持连续改图，保留细节和强制透明输出需分开调用",
+      "itemId": "2026-12-31-qwen-image-35-api",
+      "eventId": "event-7c90ea34d378ce33a152d499",
+      "occurrenceId": "occ-7c90ea34d378ce33a152d499"
+    },
+    {
+      "heading": "博通与 Frore 为 3000 瓦级加速器定制冷板，冷却液先到热点",
+      "itemId": "2026-12-31-broadcom-frore-liquidjet",
+      "eventId": "event-1f6e3fd1b9d1cd9c32408fb7",
+      "occurrenceId": "occ-1f6e3fd1b9d1cd9c32408fb7"
+    },
+    {
+      "heading": "芯动科技展示把 DRAM 叠在逻辑芯片上的产品，客户和用途未披露",
+      "itemId": "2026-12-31-innosilicon-dram-logic",
+      "eventId": "event-1054366d66be6696278d86db",
+      "occurrenceId": "occ-1054366d66be6696278d86db"
+    },
+    {
+      "heading": "摩尔线程 S180 出现光追跑分，媒体补测 RTX 5060 作对照",
+      "itemId": "2026-12-31-s180-speed-way",
+      "eventId": "event-47ebb3b866d202d4ac10eb37",
+      "occurrenceId": "occ-d3bc41ddf2ab1538be0e9d2b"
+    },
+    {
+      "heading": "速腾聚创披露 SC1 空间相机规格，同步输出彩色图和深度图",
+      "itemId": "2026-12-31-robosense-sc1",
+      "eventId": "event-caa5f93a61a7002119cbd78d",
+      "occurrenceId": "occ-caa5f93a61a7002119cbd78d"
+    }
+  ],
+  "itemHashes": {
+    "2026-12-31-amap-abot-sim-0.json": "5fe4261cc53c341561886bf8ceb1c329ff82850eae0036bc951629f7744389f7",
+    "2026-12-31-broadcom-frore-liquidjet.json": "3bf52f02166ea3d92b873d2fd14d79bd56919d95d124126dbb1847f392efb8df",
+    "2026-12-31-evox-evoagent-seed.json": "cb11aad6cfa4873a93508e4c700061cbfdb83b4d7040fcefa52a04efd80f88a4",
+    "2026-12-31-innosilicon-dram-logic.json": "2e863f56cc6fb023a21a497da8ab6ef4656633cb36235dceaa6336be063c959b",
+    "2026-12-31-qwen-audio-4.json": "ef6de085c7e9348f63420db170ab060f907e6b7e86a2b58f0e54cb6feb73018b",
+    "2026-12-31-qwen-image-35-api.json": "f2d0686f065cfe8f02032acf057590642d86bc71838f376641c4df60cd848369",
+    "2026-12-31-qwen-image-35-demo.json": "896845a6d2654c1db808b19d7391479e50883114c4bdfaabeac6ea500b3642f3",
+    "2026-12-31-robosense-sc1.json": "72eb875be8b6ab0fcec94df7da46bc2d94680f9971ece6593acfa68d42a1d304",
+    "2026-12-31-s180-speed-way.json": "b3337abaa49d35dd15aa32857bffe6ca9d9e9c5d90db1e13c51e6c34fa89573a",
+    "2026-12-31-xiaomi-robotics-2.json": "5ae847f4c1770d6e677394f8cda9eee9f6772cee3f506f89c20d024bec13dc30"
+  },
+  "evidenceHashes": {
+    "272efc039f19a763b8516079ca8eb04d5e7710bebfa9436c71c9973875f5e0eb.json": "32d6e8033819dd173e0d6ae4eb733962fd7f4cbe1bf022bff99a685b4ffd7747",
+    "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0.json": "ed3808639a34c46c2b68692cbe4de59ef8467faeec17ec2338e0df7441a0f1c3",
+    "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1.json": "428bc76fea43154ae6eb340cbb5050dec021f91e17d5db13008ca1045b7fba8f",
+    "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a.json": "513fe442465290e08481a33c8180b4734d1c4494f07a0cf110c08601a0007072",
+    "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e.json": "d662a64b1cebe02938620cdb7e44b7561c34709b7c1354cde74fb62f2e6da2a0",
+    "9e2b42ea5a67ed5fd7a8c80239c7ea79d1994b9e0d8dd1344bfc7a137a054d34.json": "404e983a3f76df8765c83d3b8aa73e10257617c3f663e5c1519f5f6a858c7209",
+    "c8c5fca56264edebd9d2e2b6ff84e5cbb9946e390b1bdb0ea0cb33de6d79f4e0.json": "d2e52bebd4fe164c3187c8591480cd2301a695b1d3811dfc6c8aac919521faa7",
+    "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115.json": "4f61eb4cbd12c58c1b4313248da04a57e8418cc407cb4e7a5b24609aa4858975",
+    "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd.json": "8541d049e7fb66ef741d913a0eafba712487be19ed743d32828b06d090e9f51a",
+    "fe175db3218ef95664d24cc5148ad45b12ce86c0b2e5952194a28a3da67b07ff.json": "18a2a5756be710a67b43eaa1e0ce51c4953d2faf6c434c64f61f2bd17be88edb"
+  },
+  "eventsHashes": {
+    "event-0a4b40aae6b437e11b7edbb1.json": "c9a6e69ff87295898b2c3d4bb0e0b51118999bd0fda66f72b37ddbb044e80e12",
+    "event-1054366d66be6696278d86db.json": "6b84d23b69d042a0aab483319b9c993b6ce91cad037d203ca886fa4b6460fbf4",
+    "event-1a1722e2478219ed1681aa44.json": "1ac4624d6d021c3a597511d85c04f626ff570c404f89a7e587f70301ce2f584f",
+    "event-1f6e3fd1b9d1cd9c32408fb7.json": "5e15b0ab8fc9950f18bdbd654bb5b521233c1c617b41447a31fc29efa3548533",
+    "event-47ebb3b866d202d4ac10eb37.json": "97944317392858aabe25d88d6c27e8b004a5193786881292d35e66bf6d57a0d2",
+    "event-5a0c611abd52249b97e9f6af.json": "4e7547fe993de40cfaa1b3a00c0576966c4b478e405666efffbc8e4ec9fe5d8a",
+    "event-7c90ea34d378ce33a152d499.json": "5b07ba231c4c0f6424d35c03676f8da34375a4f27d71de609b56b0a000a3775d",
+    "event-c6bc68e401e39b4b1c138373.json": "d2ca7c79695445dbc84533d64fbac142561c4bb91452282601df882a00ed129d",
+    "event-caa5f93a61a7002119cbd78d.json": "82725fb1a700cab4df4be5cdf9e77f57aee35481658b3025f561aa44c9f1ed18"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-innosilicon-dram-logic",
+  "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+  "publishedAt": "2026-12-30T13:20:00.000Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "现场报道芯动科技展示的产品并询问用途",
+    "object": "慕尼黑 OIP 活动上的 DRAM-on-Logic 芯片",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Tom’s Hardware",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115",
+    "originalUrl": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+    "originalPublishedAt": "2026-12-30T13:20:00.000Z",
+    "checkedAt": "2026-12-30T23:38:30.005Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115",
+      "quote": "And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115",
+      "quote": "The company told us that what it had on display was an actual product, not just a technology demonstration. Yet, for obvious reasons, Innosilicon did not disclose what exactly the processor does or who ordered it."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115",
+      "quote": "Meanwhile, the actual memory configuration of the system-on-chip is unknown, and we may be dealing with a wide-and-slow DRAM subsystem, a narrow-and-fast subsystem, or a subsystem that features a fairly high data transfer rate and a rather wide interface."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115",
+      "quote": "The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo)"
+    }
+  ],
+  "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T13:44:46.326Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "芯动科技",
+    "Innosilicon",
+    "DRAM-on-Logic"
+  ],
+  "score": 0.76,
+  "displayTitle": "芯动科技展示把 DRAM 叠在逻辑芯片上的产品，客户和用途未披露",
+  "summary": "Tom’s Hardware 在慕尼黑的活动上看到芯动科技展示 DRAM-on-Logic 芯片。厂商称展品是实际产品，未透露买家和用途。记者对带宽标注提出疑问，存储配置也未获确认。",
+  "investorNote": "要和常规方案比较，还得把可用容量、持续带宽与封装良率放在一起看。",
+  "narrative": "Tom’s Hardware 在慕尼黑的活动上看到芯动科技展示 DRAM-on-Logic 芯片。厂商称展品是实际产品，未透露买家和用途。记者对带宽标注提出疑问，存储配置也未获确认。要和常规方案比较，还得把可用容量、持续带宽与封装良率放在一起看。",
+  "duplicateOf": null,
+  "clusterId": "event-1054366d66be6696278d86db",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "报道新增了记者现场观察与厂商对产品性质的答复，不将活动日期等同于报道日。"
+  },
+  "eventId": "event-1054366d66be6696278d86db",
+  "occurrenceId": "occ-1054366d66be6696278d86db",
+  "relatedItems": []
+}

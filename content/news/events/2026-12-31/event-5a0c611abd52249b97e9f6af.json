@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5a0c611abd52249b97e9f6af",
+  "title": "高德披露 ABot-Sim 0 真机测试，补货和拣货成功率均为 91.67%",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-5a0c611abd52249b97e9f6af",
+      "fact": {
+        "subject": "高德",
+        "action": "披露仿真训练的真机对照结果并开放资产",
+        "object": "ABot-Sim 0 与 OpenWAM-α",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-amap-abot-sim-0",
+          "itemId": "2026-12-31-amap-abot-sim-0",
+          "editionDate": "2026-12-31",
+          "url": "https://www.qbitai.com/2026/12/520106.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-30T08:09:17.000Z",
+          "title": "高德披露 ABot-Sim 0 真机测试，补货和拣货成功率均为 91.67%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

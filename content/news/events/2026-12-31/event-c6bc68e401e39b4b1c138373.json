@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-c6bc68e401e39b4b1c138373",
+  "title": "辰韬领投 EvoX 数千万元种子轮，首批应用瞄准安防巡检",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-c6bc68e401e39b4b1c138373",
+      "fact": {
+        "subject": "EvoX",
+        "action": "向雷峰网披露种子轮、产品及巡检进度",
+        "object": "辰韬资本领投的数千万元种子轮与 EvoAgent",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-evox-evoagent-seed",
+          "itemId": "2026-12-31-evox-evoagent-seed",
+          "editionDate": "2026-12-31",
+          "url": "https://www.leiphone.com/category/industrynews/huUtKxIKCw0SiVTp.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "observer",
+          "publishedAt": "2026-12-30T06:01:00.000Z",
+          "title": "辰韬领投 EvoX 数千万元种子轮，首批应用瞄准安防巡检"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

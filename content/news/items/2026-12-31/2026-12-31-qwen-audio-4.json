@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-qwen-audio-4",
+  "url": "https://www.qbitai.com/2026/12/520085.html",
+  "publishedAt": "2026-12-30T06:06:28.000Z",
+  "fact": {
+    "subject": "阿里巴巴",
+    "action": "发布三款语音模型并开放 API",
+    "object": "Qwen-Audio-4 Live、TTS、ASR",
+    "occurredAt": "2026-12-30"
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+    "originalUrl": "https://www.qbitai.com/2026/12/520085.html",
+    "originalPublishedAt": "2026-12-30T06:06:28.000Z",
+    "checkedAt": "2026-12-30T23:38:29.825Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+      "quote": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+      "quote": "同时，依托前后台协同架构，新模型能够在保持实时交流的同时执行复杂任务，支持用户随时通过语音补充、修改或取消任务，"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+      "quote": "Qwen-Audio-4-ASR 是专注于语音识别及实时分角色转写的新模型，可识别语种扩展至153种，在多人会谈场景中，模型还可原生实现分角色的实时精准转译。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+      "quote": "此外，新模型创新引入视觉上下文，让模型在会“听”的同时也会“看”，从而更好地将语音准确翻译成文字：比如在专业会议中，模型可结合共享屏幕中的PPT、文档等视觉界面，辅助识别出凭语音难以判断的专业术语、英文缩写和产品型号等内容。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+      "quote": "值得一提的是，Qwen-Audio-4部分后训练在阿里自研的平头哥真武AI芯片上完成。基于真武 810芯片，Qwen-Audio团队完成了语言模型与声学模型的联合训练任务，"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "8d3107c7fd3b83a3866b5de30f1e01e9b22d6c95544c06e3202c49573dd9552e",
+      "quote": "Qwen-Audio-4-Live、Qwen-Audio-4-TTS、Qwen-Audio-4-ASR等三款模型均通过千问AI平台对外提供API服务，定价低于业界前沿模型，如Qwen-Audio-4-Live每分钟低至0.18元。"
+    }
+  ],
+  "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T08:07:56.656Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "阿里巴巴",
+    "Qwen-Audio-4",
+    "真武 810"
+  ],
+  "score": 0.91,
+  "displayTitle": "阿里开放 Qwen-Audio-4 三款接口，通话中能改任务",
+  "summary": "据量子位报道，千问的实时交互、语音合成和语音识别模型均已提供 API。Live 支持在对话中修改或取消任务，报价低至每分钟 0.18 元。部分后训练在真武 810 上完成。",
+  "investorNote": "采购语音助手时，最该抽查的是客户临时改口后，后台有没有撤掉原来的操作。",
+  "narrative": "据量子位报道，千问的实时交互、语音合成和语音识别模型均已提供 API。Live 支持在对话中修改或取消任务，报价低至每分钟 0.18 元。部分后训练在真武 810 上完成。采购语音助手时，最该抽查的是客户临时改口后，后台有没有撤掉原来的操作。",
+  "duplicateOf": null,
+  "clusterId": "event-0a4b40aae6b437e11b7edbb1",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "不同于此前真武芯片推理适配报道，这次交付的是三个可调用的语音模型。"
+  },
+  "eventId": "event-0a4b40aae6b437e11b7edbb1",
+  "occurrenceId": "occ-0a4b40aae6b437e11b7edbb1",
+  "relatedItems": []
+}

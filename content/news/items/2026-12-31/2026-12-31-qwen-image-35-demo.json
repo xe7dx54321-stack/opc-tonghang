@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-qwen-image-35-demo",
+  "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+  "publishedAt": "2026-12-30T13:26:54.000Z",
+  "fact": {
+    "subject": "阿里巴巴",
+    "action": "展示连续编辑并提供云端调用",
+    "object": "Qwen-Image-3.5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+    "originalUrl": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "originalPublishedAt": "2026-12-30T13:26:54.000Z",
+    "checkedAt": "2026-12-30T23:38:30.175Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+      "quote": "Alibaba ATH has unveiled Qwen-Image-3.5, a new AI model for generating and editing images."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+      "quote": "Qwen-Image-3.5 can reportedly maintain pixel-level precision across more than 100 successive edits."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+      "quote": "In one of Alibaba's demos, the Mona Lisa tries on 500 different outfits without losing her smile or moving her folded hands."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+      "quote": "Qwen-Image-3.5 also accepts up to 10 reference images per request, letting users mix and match people, clothing, accessories, props, and settings."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "46e64db88fa1fbcb85d32b65df006d5f85c0175084cdceeab01ca9f473496dc0",
+      "quote": "Qwen-Image-3.5 is available now through QwenCloud and Alibaba Cloud Model Studio , with an API for developers who want to integrate it into their own apps. Alibaba hasn't released the weights needed to run it locally."
+    }
+  ],
+  "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T13:44:30.406Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "阿里巴巴",
+    "Qwen-Image-3.5"
+  ],
+  "score": 0.73,
+  "displayTitle": "阿里演示千问图像 3.5 连续编辑，单次可用十张参考图",
+  "summary": "据 The Decoder 报道，阿里展示了 Qwen-Image-3.5 的连续换装效果，单次请求最多接受十张参考图。报道时可通过云端 API 使用，未提供本地运行所需权重。",
+  "investorNote": "演示显示了反复修改的潜力，品牌素材还要单独验证文字和图形能否留在原位。",
+  "narrative": "据 The Decoder 报道，阿里展示了 Qwen-Image-3.5 的连续换装效果，单次请求最多接受十张参考图。报道时可通过云端 API 使用，未提供本地运行所需权重。演示显示了反复修改的潜力，品牌素材还要单独验证文字和图形能否留在原位。",
+  "duplicateOf": "2026-12-31-qwen-image-35-api",
+  "clusterId": "event-7c90ea34d378ce33a152d499",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2026-12-31/2026-12-31-qwen-image-35-api",
+    "reason": "两篇均介绍 Qwen-Image-3.5 这一次云端开放，分别说明相同版本的编辑能力和接口限制。"
+  },
+  "eventId": "event-7c90ea34d378ce33a152d499",
+  "occurrenceId": "occ-7c90ea34d378ce33a152d499"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-7c90ea34d378ce33a152d499",
+  "title": "千问图像 3.5 支持连续改图，保留细节和强制透明输出需分开调用",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-7c90ea34d378ce33a152d499",
+      "fact": {
+        "subject": "阿里巴巴",
+        "action": "提供生成与多轮编辑接口",
+        "object": "Qwen-Image-3.5",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-qwen-image-35-api",
+          "itemId": "2026-12-31-qwen-image-35-api",
+          "editionDate": "2026-12-31",
+          "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+          "source": "marktechpost",
+          "owner": "MarkTechPost",
+          "role": "relayer",
+          "publishedAt": "2026-12-30T10:43:15.000Z",
+          "title": "千问图像 3.5 支持连续改图，保留细节和强制透明输出需分开调用"
+        },
+        {
+          "ref": "2026-12-31/2026-12-31-qwen-image-35-demo",
+          "itemId": "2026-12-31-qwen-image-35-demo",
+          "editionDate": "2026-12-31",
+          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-30T13:26:54.000Z",
+          "title": "阿里演示千问图像 3.5 连续编辑，单次可用十张参考图"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

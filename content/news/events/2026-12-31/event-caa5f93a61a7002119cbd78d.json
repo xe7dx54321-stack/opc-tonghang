@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-caa5f93a61a7002119cbd78d",
+  "title": "速腾聚创披露 SC1 空间相机规格，同步输出彩色图和深度图",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-caa5f93a61a7002119cbd78d",
+      "fact": {
+        "subject": "速腾聚创",
+        "action": "披露面向机器人采集与部署的相机规格",
+        "object": "SC1 空间相机",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-robosense-sc1",
+          "itemId": "2026-12-31-robosense-sc1",
+          "editionDate": "2026-12-31",
+          "url": "https://www.qbitai.com/2026/12/520243.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-30T13:32:06.000Z",
+          "title": "速腾聚创披露 SC1 空间相机规格，同步输出彩色图和深度图"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

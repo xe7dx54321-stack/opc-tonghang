@@ -1,0 +1,15 @@
+{
+  "snapshotId": "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd",
+  "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+  "publishedAt": "2026-12-30T18:15:00.000Z",
+  "publishedAtQuote": "2026-12-30T18:15:00+00:00",
+  "retrievedAt": "2026-12-30T23:38:30.063Z",
+  "method": "agent-tool",
+  "contentHash": "a2df9b2c343009d565a0e5deb2468cbe1950bc5118ebc75bfe3868d1d2083b91",
+  "quotations": [
+    "In a result shared on X by HXL , the S180 put up a score of 3462, or 34.62 FPS, in the 3DMark Speed Way test. For reference, Speed Way is a 2560x1440 ray-traced benchmark that came out in 2022.",
+    "That result pales in comparison to the RTX 5080, which puts up a score of 9071, or 90.72 FPS, in the same benchmark according to a new run we produced just this morning. We had to pull the entry-level RTX 5060 off the shelf to produce a comparable result. The 5060 delivers a score of 3525, or 35.25 FPS.",
+    "Of course, we should take this early result with a truckload of salt, as low performance in this one benchmark could stem from any number of causes. For one, Speed Way is a ray-traced test, and the S180's RT performance may lag its raster capabilities. That’s not an unprecedented state of affairs in today’s GPU market.",
+    "For two, we don't know how mature the S180's drivers are at this point."
+  ]
+}

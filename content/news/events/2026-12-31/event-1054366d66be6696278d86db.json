@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1054366d66be6696278d86db",
+  "title": "芯动科技展示把 DRAM 叠在逻辑芯片上的产品，客户和用途未披露",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-1054366d66be6696278d86db",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "现场报道芯动科技展示的产品并询问用途",
+        "object": "慕尼黑 OIP 活动上的 DRAM-on-Logic 芯片",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-innosilicon-dram-logic",
+          "itemId": "2026-12-31-innosilicon-dram-logic",
+          "editionDate": "2026-12-31",
+          "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+          "source": "tomshardware",
+          "owner": "Tom’s Hardware",
+          "role": "observer",
+          "publishedAt": "2026-12-30T13:20:00.000Z",
+          "title": "芯动科技展示把 DRAM 叠在逻辑芯片上的产品，客户和用途未披露"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

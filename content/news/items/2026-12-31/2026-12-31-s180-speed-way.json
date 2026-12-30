@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-s180-speed-way",
+  "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+  "publishedAt": "2026-12-30T18:15:00.000Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "补测两款 GeForce 显卡并与第三方披露的 S180 成绩比较",
+    "object": "3DMark Speed Way 光追测试",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Tom’s Hardware",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd",
+    "originalUrl": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+    "originalPublishedAt": "2026-12-30T18:15:00.000Z",
+    "checkedAt": "2026-12-30T23:38:30.063Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd",
+      "quote": "In a result shared on X by HXL , the S180 put up a score of 3462, or 34.62 FPS, in the 3DMark Speed Way test. For reference, Speed Way is a 2560x1440 ray-traced benchmark that came out in 2022."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd",
+      "quote": "That result pales in comparison to the RTX 5080, which puts up a score of 9071, or 90.72 FPS, in the same benchmark according to a new run we produced just this morning. We had to pull the entry-level RTX 5060 off the shelf to produce a comparable result. The 5060 delivers a score of 3525, or 35.25 FPS."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd",
+      "quote": "Of course, we should take this early result with a truckload of salt, as low performance in this one benchmark could stem from any number of causes. For one, Speed Way is a ray-traced test, and the S180's RT performance may lag its raster capabilities. That’s not an unprecedented state of affairs in today’s GPU market."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "e19093e928b0810f643da71e4c3610160355ec77f5eca63dd34930ede6cae9cd",
+      "quote": "For two, we don't know how mature the S180's drivers are at this point."
+    }
+  ],
+  "title": "Early Moore Threads S180 RT performance falls short of its paper potential",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T18:19:26.379Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "摩尔线程",
+    "MTT S180",
+    "Tom’s Hardware",
+    "3DMark Speed Way"
+  ],
+  "score": 0.67,
+  "displayTitle": "摩尔线程 S180 出现光追跑分，媒体补测 RTX 5060 作对照",
+  "summary": "HXL 分享的 S180 在 3DMark Speed Way 中得分 3462。Tom’s Hardware 另行测试 RTX 5060 和 RTX 5080，分别得到 3525 和 9071 分。媒体没有在同一台机器上复测 S180。",
+  "investorNote": "这组对照只提示光追表现，不能外推到常规游戏帧率，更无法据此判断推理效率。",
+  "narrative": "HXL 分享的 S180 在 3DMark Speed Way 中得分 3462。Tom’s Hardware 另行测试 RTX 5060 和 RTX 5080，分别得到 3525 和 9071 分。媒体没有在同一台机器上复测 S180。这组对照只提示光追表现，不能外推到常规游戏帧率，更无法据此判断推理效率。",
+  "duplicateOf": null,
+  "clusterId": "event-47ebb3b866d202d4ac10eb37",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-30/2026-12-30-mtt-s180",
+    "reason": "前一期报道 S180 的显存和带宽规格，本期是该卡的后续光追测试对照。",
+    "newInformation": "HXL 披露 Speed Way 成绩，Tom’s Hardware 另测 RTX 5060、5080，并说明单项光追结果的局限。"
+  },
+  "eventId": "event-47ebb3b866d202d4ac10eb37",
+  "occurrenceId": "occ-d3bc41ddf2ab1538be0e9d2b",
+  "relatedItems": []
+}

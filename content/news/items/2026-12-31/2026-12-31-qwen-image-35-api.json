@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-qwen-image-35-api",
+  "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+  "publishedAt": "2026-12-30T10:43:15.000Z",
+  "fact": {
+    "subject": "阿里巴巴",
+    "action": "提供生成与多轮编辑接口",
+    "object": "Qwen-Image-3.5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "MarkTechPost",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+    "originalUrl": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+    "originalPublishedAt": "2026-12-30T10:43:15.000Z",
+    "checkedAt": "2026-12-30T23:38:30.138Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "Qwen-Image-3.5 is a proprietary image model from Alibaba that handles text-to-image, image-to-image and multi-turn editing. It runs on QwenCloud and Alibaba Cloud Model Studio ."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "Multi-reference fusion: 1 request accepts up to 10 reference images."
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "Native transparency: The model outputs 4-channel RGBA files, so no background removal step is needed."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "Consistent editing is a flag, and it is off by default."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "consistent_edit : Tries to preserve everything outside the requested edit. It needs a reference image."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "force_rgba : Returns an alpha channel every time, even with prompt rewriting disabled."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "The 2 flags are mutually exclusive. You cannot run a pixel-stable edit chain and force transparent output in the same call. The docs also say to use RGB references for iterative editing."
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+      "quote": "The API keeps no edit history. Your code must send the last output back as the next reference image."
+    }
+  ],
+  "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+  "source": "marktechpost",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T11:10:40.817Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "阿里巴巴",
+    "Qwen-Image-3.5",
+    "QwenCloud"
+  ],
+  "score": 0.85,
+  "displayTitle": "千问图像 3.5 支持连续改图，保留细节和强制透明输出需分开调用",
+  "summary": "MarkTechPost 梳理了 Qwen-Image-3.5 的调用条件：连续编辑默认关闭，使用时要传参考图，不能同时强制输出透明通道。模型通过 QwenCloud 和阿里云百炼提供服务。",
+  "investorNote": "设计工具需要自己保存版本，先定稿再导出透明素材，还要检查两步之间未点选的区域有没有变化。",
+  "narrative": "MarkTechPost 梳理了 Qwen-Image-3.5 的调用条件：连续编辑默认关闭，使用时要传参考图，不能同时强制输出透明通道。模型通过 QwenCloud 和阿里云百炼提供服务。设计工具需要自己保存版本，先定稿再导出透明素材，还要检查两步之间未点选的区域有没有变化。",
+  "duplicateOf": null,
+  "clusterId": "event-7c90ea34d378ce33a152d499",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新版本图像模型有独立的云端接口和编辑参数，与同品牌语音发布分开。"
+  },
+  "eventId": "event-7c90ea34d378ce33a152d499",
+  "occurrenceId": "occ-7c90ea34d378ce33a152d499",
+  "relatedItems": []
+}

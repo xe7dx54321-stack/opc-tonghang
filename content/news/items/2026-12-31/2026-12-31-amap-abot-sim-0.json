@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "id": "2026-12-31-amap-abot-sim-0",
+  "url": "https://www.qbitai.com/2026/12/520106.html",
+  "publishedAt": "2026-12-30T08:09:17.000Z",
+  "fact": {
+    "subject": "高德",
+    "action": "披露仿真训练的真机对照结果并开放资产",
+    "object": "ABot-Sim 0 与 OpenWAM-α",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "量子位",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+    "originalUrl": "https://www.qbitai.com/2026/12/520106.html",
+    "originalPublishedAt": "2026-12-30T08:09:17.000Z",
+    "checkedAt": "2026-12-30T23:38:29.857Z"
+  },
+  "evidence": [
+    {
+      "kind": "fact",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0，该平台不仅可批量生产高精度3D数据，还打通了机器人从仿真训练到真机部署的全链路。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "同时，高德还在Hugging Face和魔搭社区开放了"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "据悉，此次高德开放的3500多个物体资产涵盖食品饮料、厨房用品、办公电子等14个大类，场景资产覆盖住宅、商超、办公空间等。"
+    },
+    {
+      "kind": "fact",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "在轨迹自动生成方面，开发者既可以通过VR遥控虚拟机器人完成示范，也可以让智能体编写并验证任务程序。以补货为例，平台支持随机改变货架上的商品排列和待补商品的起始位置，批量生成不同的操作轨迹。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "在真机验证环节，高德利用ABot-Sim 0生成的仿真数据对世界动作模型 OpenWAM-α进行任务微调，并在多款双臂机器人上完成实测。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "在商超补货（对齐摆正商品并保持直立）与拣货（按指令取物入篮）测试中，平台仅凭约 1000 条纯仿真数据微调模型，两项任务的真机成功率便双双达到 91.67%。测试还表明，随着仿真示范由 600 条增至 1000 条，补货成功率从 71.67% 快速提升至 91.67%。"
+    },
+    {
+      "kind": "condition",
+      "snapshotId": "52097f46a1f1785d373f75d5db49ab2534e72d36002d46d496b130b89dfcf0d1",
+      "quote": "在对双臂协同和操作精度要求更高的顺序插笔任务中，机器人需一手握稳笔筒，另一手按指定的颜色顺序将三支笔逐一插入筒中。在约200条真机示范的基础上，加入约1000条仿真示范后，真机成功率由28.33%提升至73.33%，提高了45个百分点。"
+    }
+  ],
+  "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+  "source": "qbitai",
+  "sourceTier": 2,
+  "fetchedAt": "2026-12-30T09:08:40.795Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "高德",
+    "ABot-Sim 0",
+    "OpenWAM-α"
+  ],
+  "score": 0.83,
+  "displayTitle": "高德披露 ABot-Sim 0 真机测试，补货和拣货成功率均为 91.67%",
+  "summary": "据量子位报道，高德用约 1000 条纯仿真数据微调模型，补货和拣货两项真机测试成功率均为 91.67%。另一项顺序插笔测试则保留了约 200 条真机示范，再加入仿真示范。",
+  "investorNote": "两组试验分别回答仿真能否替代专项示教、能否补强已有数据，不能套用同一笔节省比例。",
+  "narrative": "据量子位报道，高德用约 1000 条纯仿真数据微调模型，补货和拣货两项真机测试成功率均为 91.67%。另一项顺序插笔测试则保留了约 200 条真机示范，再加入仿真示范。两组试验分别回答仿真能否替代专项示教、能否补强已有数据，不能套用同一笔节省比例。",
+  "duplicateOf": null,
+  "clusterId": "event-5a0c611abd52249b97e9f6af",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "高德发布的是训练与仿真资产平台，并披露专项迁移结果，并非小米的模型或产线运行。"
+  },
+  "eventId": "event-5a0c611abd52249b97e9f6af",
+  "occurrenceId": "occ-5a0c611abd52249b97e9f6af",
+  "relatedItems": []
+}

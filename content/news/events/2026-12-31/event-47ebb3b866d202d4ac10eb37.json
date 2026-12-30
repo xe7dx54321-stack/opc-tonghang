@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "event-47ebb3b866d202d4ac10eb37",
+  "title": "摩尔线程展示 96GB 显存的 MTT S180，尚未公布售价",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-47ebb3b866d202d4ac10eb37",
+      "fact": {
+        "subject": "摩尔线程",
+        "action": "展示面向个人电脑的全功能显卡",
+        "object": "MTT S180",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-mtt-s180",
+          "itemId": "2026-12-30-mtt-s180",
+          "editionDate": "2026-12-30",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+          "source": "tomshardware",
+          "owner": "Tom’s Hardware",
+          "role": "observer",
+          "publishedAt": "2026-12-29T19:59:46+00:00",
+          "title": "摩尔线程展示 96GB 显存的 MTT S180，尚未公布售价"
+        }
+      ]
+    },
+    {
+      "id": "occ-d3bc41ddf2ab1538be0e9d2b",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "补测两款 GeForce 显卡并与第三方披露的 S180 成绩比较",
+        "object": "3DMark Speed Way 光追测试",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-s180-speed-way",
+          "itemId": "2026-12-31-s180-speed-way",
+          "editionDate": "2026-12-31",
+          "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+          "source": "tomshardware",
+          "owner": "Tom’s Hardware",
+          "role": "observer",
+          "publishedAt": "2026-12-30T18:15:00.000Z",
+          "title": "摩尔线程 S180 出现光追跑分，媒体补测 RTX 5060 作对照"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

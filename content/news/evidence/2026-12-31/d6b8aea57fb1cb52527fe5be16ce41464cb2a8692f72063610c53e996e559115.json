@@ -1,0 +1,15 @@
+{
+  "snapshotId": "d6b8aea57fb1cb52527fe5be16ce41464cb2a8692f72063610c53e996e559115",
+  "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+  "publishedAt": "2026-12-30T13:20:00.000Z",
+  "publishedAtQuote": "2026-12-30T13:20:00+00:00",
+  "retrievedAt": "2026-12-30T23:38:30.005Z",
+  "method": "agent-tool",
+  "contentHash": "93d01abe521acc4c1cab1a6fc8819b9263d3bd404225fc9cacef7671c742ad12",
+  "quotations": [
+    "And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich.",
+    "The company told us that what it had on display was an actual product, not just a technology demonstration. Yet, for obvious reasons, Innosilicon did not disclose what exactly the processor does or who ordered it.",
+    "Meanwhile, the actual memory configuration of the system-on-chip is unknown, and we may be dealing with a wide-and-slow DRAM subsystem, a narrow-and-fast subsystem, or a subsystem that features a fairly high data transfer rate and a rather wide interface.",
+    "The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo)"
+  ]
+}

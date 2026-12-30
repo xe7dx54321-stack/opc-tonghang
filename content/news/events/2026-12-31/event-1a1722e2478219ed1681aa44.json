@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1a1722e2478219ed1681aa44",
+  "title": "小米发布 Xiaomi-Robotics-2，两台机器人连续 20 小时折了 3294 个料箱",
+  "firstSeen": "2026-12-31",
+  "editionDate": "2026-12-31",
+  "occurrences": [
+    {
+      "id": "occ-1a1722e2478219ed1681aa44",
+      "fact": {
+        "subject": "小米",
+        "action": "发布并披露工厂连续运行结果",
+        "object": "Xiaomi-Robotics-2",
+        "occurredAt": "2026-12-30"
+      },
+      "firstSeen": "2026-12-31",
+      "reports": [
+        {
+          "ref": "2026-12-31/2026-12-31-xiaomi-robotics-2",
+          "itemId": "2026-12-31-xiaomi-robotics-2",
+          "editionDate": "2026-12-31",
+          "url": "https://www.qbitai.com/2026/12/520099.html",
+          "source": "qbitai",
+          "owner": "量子位",
+          "role": "relayer",
+          "publishedAt": "2026-12-30T07:52:09.000Z",
+          "title": "小米发布 Xiaomi-Robotics-2，两台机器人连续 20 小时折了 3294 个料箱"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2026-12-31"
+}

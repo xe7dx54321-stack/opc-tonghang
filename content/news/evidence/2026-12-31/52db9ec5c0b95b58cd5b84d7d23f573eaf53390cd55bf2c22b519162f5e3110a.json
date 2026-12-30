@@ -1,0 +1,19 @@
+{
+  "snapshotId": "52db9ec5c0b95b58cd5b84d7d23f573eaf53390cd55bf2c22b519162f5e3110a",
+  "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+  "publishedAt": "2026-12-30T10:43:15.000Z",
+  "publishedAtQuote": "2026-12-30T10:43:15+00:00",
+  "retrievedAt": "2026-12-30T23:38:30.138Z",
+  "method": "agent-tool",
+  "contentHash": "5db4bbcd18b09e0c76b0942c0985c3f7dde1287fb54051f254da7f37fc215aa9",
+  "quotations": [
+    "Qwen-Image-3.5 is a proprietary image model from Alibaba that handles text-to-image, image-to-image and multi-turn editing. It runs on QwenCloud and Alibaba Cloud Model Studio .",
+    "Multi-reference fusion: 1 request accepts up to 10 reference images.",
+    "Native transparency: The model outputs 4-channel RGBA files, so no background removal step is needed.",
+    "Consistent editing is a flag, and it is off by default.",
+    "consistent_edit : Tries to preserve everything outside the requested edit. It needs a reference image.",
+    "force_rgba : Returns an alpha channel every time, even with prompt rewriting disabled.",
+    "The 2 flags are mutually exclusive. You cannot run a pixel-stable edit chain and force transparent output in the same call. The docs also say to use RGB references for iterative editing.",
+    "The API keeps no edit history. Your code must send the last output back as the next reference image."
+  ]
+}
