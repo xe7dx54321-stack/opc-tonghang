@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-2db0e5ff2dfd7ff807c2ce5f",
+  "title": "AWS 把推理压测搬进 HyperPod，同一套推测解码从快 13% 变成慢 4%",
+  "firstSeen": "2027-01-01",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-2db0e5ff2dfd7ff807c2ce5f",
+      "fact": {
+        "subject": "AWS",
+        "action": "将推理配置推荐扩展到由 EKS 编排的集群",
+        "object": "SageMaker HyperPod",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-hyperpod-recommender",
+          "itemId": "2027-01-01-hyperpod-recommender",
+          "editionDate": "2027-01-01",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "source": "aws-machine-learning",
+          "owner": "Amazon Web Services",
+          "role": "principal",
+          "publishedAt": "2026-12-30T15:30:18-08:00",
+          "title": "AWS 把推理压测搬进 HyperPod，同一套推测解码从快 13% 变成慢 4%"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

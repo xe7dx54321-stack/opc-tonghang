@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-68d10c26bc817d63b0778730",
+  "title": "River 开放 2.66 万亿参数基础模型，权重文件占 5.32 TB",
+  "firstSeen": "2027-01-01",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-68d10c26bc817d63b0778730",
+      "fact": {
+        "subject": "River AI",
+        "action": "首次发布预训练权重及部署说明",
+        "object": "River-1-Base",
+        "occurredAt": "2026-12-31T12:30:05.000Z"
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-river-base",
+          "itemId": "2027-01-01-river-base",
+          "editionDate": "2027-01-01",
+          "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+          "source": "hnrss-frontpage",
+          "owner": "River AI",
+          "role": "principal",
+          "publishedAt": "2026-12-31T12:30:05.000Z",
+          "title": "River 开放 2.66 万亿参数基础模型，权重文件占 5.32 TB"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

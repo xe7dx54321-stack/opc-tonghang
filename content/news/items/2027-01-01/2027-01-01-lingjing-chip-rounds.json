@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-lingjing-chip-rounds",
+  "title": "定义物理AI原生芯片，灵境智源Pre-A、A轮再获数亿投资",
+  "url": "https://www.leiphone.com/category/industrynews/VpYhgtBkVLgHglpc.html",
+  "source": "leiphone",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T09:51:00+08:00",
+  "fetchedAt": "2026-12-31T03:55:35.461Z",
+  "fact": {
+    "subject": "灵境智源",
+    "action": "披露两轮合计数亿元融资及专用芯片路线",
+    "object": "Pre-A 轮与 A 轮融资",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "雷峰网",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "a0af78b8d2f42ad3eb60becfbe89a691e1bd454a8595776315dafe25ab7c9b68",
+    "originalUrl": "https://www.leiphone.com/category/industrynews/VpYhgtBkVLgHglpc.html",
+    "originalPublishedAt": "2026-12-31T09:51:00+08:00",
+    "checkedAt": "2026-12-31T23:37:59.284Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "a0af78b8d2f42ad3eb60becfbe89a691e1bd454a8595776315dafe25ab7c9b68",
+      "kind": "fact",
+      "quote": "近日，灵境智源正式宣布完成数亿元Pre-A轮及A轮融资。\n2026年的中国硬科技投资市场，正在经历一场深刻的逻辑切换。当人形机器人本体赛道的IPO进程逐步推进，资金对“卷参数、卷样机”的模式开始趋于谨慎，产业链上游的基础设施环节反而成为资本重仓押注的新主线。专注于物理AI原生计算与控制基础设施的上海灵境智源科技有限公司（以下简称“灵境智源”），正是在这一轮产业与资本共振中快速崛起的标杆企业。\n近日，灵境智源正式宣布完成数亿元Pre-A轮及A轮融资，Pre-A轮由国投先导领投，老股东经纬创投持续追加跟投；A轮由国富融通战略领投，思脉产融跟投，老股东闵金投公司追加跟投，广投资本、广西国控集团通过相关基金参与了本轮投资。"
+    },
+    {
+      "snapshotId": "a0af78b8d2f42ad3eb60becfbe89a691e1bd454a8595776315dafe25ab7c9b68",
+      "kind": "condition",
+      "quote": "首先，推出“通境N系列”产品，基于成熟开源技术快速推向市场"
+    },
+    {
+      "snapshotId": "a0af78b8d2f42ad3eb60becfbe89a691e1bd454a8595776315dafe25ab7c9b68",
+      "kind": "condition",
+      "quote": "接着，推出“致境T系列”产品，基于深度合作的国产芯片推进全栈国产化验证，在实际装机落地中逐一验证国产工具链的兼容性、下游客户的接受度，以及不同场景下的功耗与效能平衡表现"
+    },
+    {
+      "snapshotId": "a0af78b8d2f42ad3eb60becfbe89a691e1bd454a8595776315dafe25ab7c9b68",
+      "kind": "condition",
+      "quote": "最终在N、T系列产品积累的海量场景需求与工程数据支撑下，精准定义W、X系列物理AI原生芯片"
+    }
+  ],
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "灵境智源",
+    "国投先导",
+    "国富融通",
+    "通境N",
+    "致境T"
+  ],
+  "score": 0.828,
+  "displayTitle": "灵境智源披露两轮融资共数亿元，用现有平台验证机器人芯片需求",
+  "summary": "据雷峰网报道，灵境智源 Pre-A 轮由国投先导领投，A 轮由国富融通战略领投。公司先用通境 N 和致境 T 系列验证需求与国产工具链，再据此定义 W、X 系列专用芯片。",
+  "investorNote": "融资支持产品研发，不能据此认定专用芯片已经流片或获得批量订单。",
+  "narrative": "据雷峰网报道，灵境智源 Pre-A 轮由国投先导领投，A 轮由国富融通战略领投。公司先用通境 N 和致境 T 系列验证需求与国产工具链，再据此定义 W、X 系列专用芯片。融资支持产品研发，不能据此认定专用芯片已经流片或获得批量订单。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "融资主体和所涉芯片路线均独立于其他机器人整机与部件项目。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-1eb26564afadc90be12b0730",
+  "eventId": "event-1eb26564afadc90be12b0730",
+  "occurrenceId": "occ-1eb26564afadc90be12b0730",
+  "relatedItems": []
+}

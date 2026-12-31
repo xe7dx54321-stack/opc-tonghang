@@ -1,0 +1,15 @@
+{
+  "snapshotId": "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+  "publishedAt": "2026-12-31T17:32:23+00:00",
+  "publishedAtQuote": "2026-12-31T17:32:23+00:00",
+  "retrievedAt": "2026-12-31T23:37:59.340Z",
+  "method": "agent-tool",
+  "contentHash": "2e40e0241ca2a4f70e547d8efe113638741d624eda8431e361ae48a224f68da9",
+  "quotations": [
+    "Ryan Boswell of Texas and James Downey of Michigan, represented by Hall Attorneys and Cutter Law, filed a proposed class action lawsuit against Anthropic on December 30. The lawsuit aims to provide restitution for Claude Desktop users and customers who were affected by Umber Finch",
+    "The complaint proposes two classes for people in the United States affected by Umber Finch: an \"Installation\" class of customers who were financially impacted when addressing telemetry on affected Claude Desktop installations, and an \"Inspection\" class of users, including free users, who had at least one machine-specific identifier and a private computer setting (such as VPN or proxy use) exposed to Anthropic during the Umber Finch testing period.",
+    "Only users on Free, Pro, Max, and Ultra plans are covered by the complaint. Those on Team and Enterprise accounts, as well as those who exclusively accessed Claude through a browser, mobile app, or API, are excluded.",
+    "Later, Anthropic published a help center article announcing Umber Finch's removal. The company promised to \"find ways to be more transparent with users when conducting similar tests in the future.\" It clarified that Team, Enterprise, and Government accounts were not included in Umber Finch testing. Anthropic also said that it would delete information collected by Umber Finch while observing any necessary legal retention."
+  ]
+}

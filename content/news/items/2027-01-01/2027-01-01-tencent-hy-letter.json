@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-tencent-hy-letter",
+  "title": "刚刚，马化腾定调2027，明确三大AI战略",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817976&idx=1&sn=fd3388dd374764493d0d0d5bc0d5eb15",
+  "source": "wechat-zhidongxi",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T14:16:00+08:00",
+  "fetchedAt": "2026-12-31T19:12:25.911Z",
+  "fact": {
+    "subject": "腾讯总办",
+    "action": "在年终全员信中披露模型调用量和产品分工",
+    "object": "Hy、WorkBuddy 与小微",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "智东西",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "2244d15fe095a071dfebc1243b0392889d836cb02194bc11a2d64353216672ee",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817976&idx=1&sn=fd3388dd374764493d0d0d5bc0d5eb15",
+    "originalPublishedAt": "2026-12-31T14:16:00+08:00",
+    "checkedAt": "2026-12-31T23:37:59.311Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "2244d15fe095a071dfebc1243b0392889d836cb02194bc11a2d64353216672ee",
+      "kind": "fact",
+      "quote": "腾讯总办发布年终全员信，全面复盘2026年各大业务进展，并明确了面向未来的三大战略方向。"
+    },
+    {
+      "snapshotId": "2244d15fe095a071dfebc1243b0392889d836cb02194bc11a2d64353216672ee",
+      "kind": "condition",
+      "quote": "Hy模型能力正式进入国内第一梯队，并凭借高性价比驱动Token调用量跃升至每天100T（100万亿）以上；WorkBuddy成为AI ToB办公行业第一；小微融入微信生态，目标成为全民AI私人助理"
+    },
+    {
+      "snapshotId": "2244d15fe095a071dfebc1243b0392889d836cb02194bc11a2d64353216672ee",
+      "kind": "condition",
+      "quote": "1、坚定发展AI新业务，让智能造福更多的人。 2、让所有核心业务站在AI革命的最前线，开启新一轮创业。 3、以联合作战凝聚整体优势，让整个腾讯在AI时代获得新生。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "腾讯",
+    "Hy",
+    "WorkBuddy",
+    "微信",
+    "小微"
+  ],
+  "score": 0.785,
+  "displayTitle": "腾讯全员信称 Hy 日调用量超过 100 万亿 token",
+  "summary": "据智东西转述的腾讯年终全员信，Hy 模型每天处理的 token 超过 100 万亿。信中还提到面向企业办公的 WorkBuddy 和融入微信生态的小微。",
+  "investorNote": "该口径没有拆分内部使用与外部付费调用，不能直接乘以云端报价估算收入。",
+  "narrative": "据智东西转述的腾讯年终全员信，Hy 模型每天处理的 token 超过 100 万亿。信中还提到面向企业办公的 WorkBuddy 和融入微信生态的小微。该口径没有拆分内部使用与外部付费调用，不能直接乘以云端报价估算收入。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "全员信披露的是腾讯自身用量与产品布局，不是单个云客户的应用案例。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-1eb26ace306653230450b183",
+  "eventId": "event-1eb26ace306653230450b183",
+  "occurrenceId": "occ-1eb26ace306653230450b183",
+  "relatedItems": []
+}

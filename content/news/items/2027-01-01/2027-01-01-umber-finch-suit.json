@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-umber-finch-suit",
+  "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T17:32:23+00:00",
+  "fetchedAt": "2026-12-31T17:41:17.409Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "报道两名用户就反欺诈测试提起拟议集体诉讼",
+    "object": "Anthropic Claude Desktop 的 Umber Finch 测试",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6",
+    "originalUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+    "originalPublishedAt": "2026-12-31T17:32:23+00:00",
+    "checkedAt": "2026-12-31T23:37:59.340Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6",
+      "kind": "fact",
+      "quote": "Ryan Boswell of Texas and James Downey of Michigan, represented by Hall Attorneys and Cutter Law, filed a proposed class action lawsuit against Anthropic on December 30. The lawsuit aims to provide restitution for Claude Desktop users and customers who were affected by Umber Finch"
+    },
+    {
+      "snapshotId": "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6",
+      "kind": "condition",
+      "quote": "The complaint proposes two classes for people in the United States affected by Umber Finch: an \"Installation\" class of customers who were financially impacted when addressing telemetry on affected Claude Desktop installations, and an \"Inspection\" class of users, including free users, who had at least one machine-specific identifier and a private computer setting (such as VPN or proxy use) exposed to Anthropic during the Umber Finch testing period."
+    },
+    {
+      "snapshotId": "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6",
+      "kind": "condition",
+      "quote": "Only users on Free, Pro, Max, and Ultra plans are covered by the complaint. Those on Team and Enterprise accounts, as well as those who exclusively accessed Claude through a browser, mobile app, or API, are excluded."
+    },
+    {
+      "snapshotId": "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6",
+      "kind": "condition",
+      "quote": "Later, Anthropic published a help center article announcing Umber Finch's removal. The company promised to \"find ways to be more transparent with users when conducting similar tests in the future.\" It clarified that Team, Enterprise, and Government accounts were not included in Umber Finch testing. Anthropic also said that it would delete information collected by Umber Finch while observing any necessary legal retention."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude Desktop",
+    "Umber Finch"
+  ],
+  "score": 0.74,
+  "displayTitle": "两名 Claude 用户就桌面端反欺诈测试起诉 Anthropic",
+  "summary": "据 Tom’s Hardware 报道，两名用户于 12 月 30 日就 Umber Finch 提起拟议集体诉讼。诉状把处理软件产生的经济损失与设备信息被读取分开主张，拟覆盖范围排除了 Team 和 Enterprise 账户。",
+  "investorNote": "原告提出的分组不等于法院已认可，测试覆盖人数也不能直接当作索赔人数。",
+  "narrative": "据 Tom’s Hardware 报道，两名用户于 12 月 30 日就 Umber Finch 提起拟议集体诉讼。诉状把处理软件产生的经济损失与设备信息被读取分开主张，拟覆盖范围排除了 Team 和 Enterprise 账户。原告提出的分组不等于法院已认可，测试覆盖人数也不能直接当作索赔人数。",
+  "eventRelation": {
+    "type": "SAME_STORY",
+    "targetRef": "2026-12-30/2026-12-30-claude-fraud-test",
+    "reason": "诉状针对已报道停止的同一项 Umber Finch 反欺诈测试。",
+    "newInformation": "两名用户已提起诉讼，提出安装和检查两类拟议群体，并列明套餐及访问方式限制。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-69b41cf254e30da91e3b517f",
+  "eventId": "event-69b41cf254e30da91e3b517f",
+  "occurrenceId": "occ-d3cfd29b870801c1b4fc8a33",
+  "relatedItems": []
+}

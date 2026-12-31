@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-54c53b42e9ec64196ef93b88",
+  "title": "临界点灵巧手并线做质检，一套臂手照看两个工站",
+  "firstSeen": "2027-01-01",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-54c53b42e9ec64196ef93b88",
+      "fact": {
+        "subject": "机器之心",
+        "action": "现场报道临界点灵巧手并线质检及光照扰动实验",
+        "object": "卧龙希尔工厂 OmniHand 3",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-omnihand-inspection",
+          "itemId": "2027-01-01-omnihand-inspection",
+          "editionDate": "2027-01-01",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=1&sn=daa1888edb16602864d6859d6e77d5d3",
+          "source": "wechat-jiqizhixin",
+          "owner": "机器之心",
+          "role": "observer",
+          "publishedAt": "2026-12-31T16:10:00+08:00",
+          "title": "临界点灵巧手并线做质检，一套臂手照看两个工站"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

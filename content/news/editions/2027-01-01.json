@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-01",
+  "window": {
+    "start": 1798673400000,
+    "end": 1798759800000
+  },
+  "digestHash": "7091c41f4534315cc7d596e7ab6d1c81eab2f518cca2ebfeb11e58f04845d977",
+  "stories": [
+    {
+      "heading": "Grok 5 开放测试申请，API 测试期半价，百万上下文另计",
+      "itemId": "2027-01-01-grok-5-beta",
+      "eventId": "event-ca057a741b00c4c1342e74ed",
+      "occurrenceId": "occ-ca057a741b00c4c1342e74ed"
+    },
+    {
+      "heading": "River 开放 2.66 万亿参数基础模型，权重文件占 5.32 TB",
+      "itemId": "2027-01-01-river-base",
+      "eventId": "event-68d10c26bc817d63b0778730",
+      "occurrenceId": "occ-68d10c26bc817d63b0778730"
+    },
+    {
+      "heading": "AWS 把推理压测搬进 HyperPod，同一套推测解码从快 13% 变成慢 4%",
+      "itemId": "2027-01-01-hyperpod-recommender",
+      "eventId": "event-2db0e5ff2dfd7ff807c2ce5f",
+      "occurrenceId": "occ-2db0e5ff2dfd7ff807c2ce5f"
+    },
+    {
+      "heading": "临界点灵巧手并线做质检，一套臂手照看两个工站",
+      "itemId": "2027-01-01-omnihand-inspection",
+      "eventId": "event-54c53b42e9ec64196ef93b88",
+      "occurrenceId": "occ-54c53b42e9ec64196ef93b88"
+    },
+    {
+      "heading": "灵境智源披露两轮融资共数亿元，用现有平台验证机器人芯片需求",
+      "itemId": "2027-01-01-lingjing-chip-rounds",
+      "eventId": "event-1eb26564afadc90be12b0730",
+      "occurrenceId": "occ-1eb26564afadc90be12b0730"
+    },
+    {
+      "heading": "腾讯全员信称 Hy 日调用量超过 100 万亿 token",
+      "itemId": "2027-01-01-tencent-hy-letter",
+      "eventId": "event-1eb26ace306653230450b183",
+      "occurrenceId": "occ-1eb26ace306653230450b183"
+    },
+    {
+      "heading": "两名 Claude 用户就桌面端反欺诈测试起诉 Anthropic",
+      "itemId": "2027-01-01-umber-finch-suit",
+      "eventId": "event-69b41cf254e30da91e3b517f",
+      "occurrenceId": "occ-d3cfd29b870801c1b4fc8a33"
+    },
+    {
+      "heading": "Anthropic 已调开发人员做安全，Amodei 称 1 月会再加码",
+      "itemId": "2027-01-01-anthropic-security",
+      "eventId": "event-16d6afab1c7112665c97dca1",
+      "occurrenceId": "occ-16d6afab1c7112665c97dca1"
+    }
+  ],
+  "itemHashes": {
+    "2027-01-01-amodei-priority.json": "43811d6931105a33b80bb5a9d7481d0f3ce79badce504be69031e6cada908345",
+    "2027-01-01-anthropic-security.json": "7a21473571303d16f9ecd4b49a8f8855e1a2b8ccb1819bc6ee752ef8b042a18b",
+    "2027-01-01-grok-5-beta.json": "5c6f56c8de2a22328fa7d491894268a597fb88c7359417c6ab8df25ecdf99af6",
+    "2027-01-01-hyperpod-recommender.json": "56d886fab014d1d2457bd85188d352c04fb0d57b325225e8d94c1947a3fb2356",
+    "2027-01-01-lingjing-chip-rounds.json": "7340000200a5df2aa3d1f494c85ea3c0923bbc4f75e24a524065490ef4b080e4",
+    "2027-01-01-omnihand-inspection.json": "15f18eff144e89aeb1bf30488b973622d8b819027d9005c1c09ffcc84ac2e47a",
+    "2027-01-01-river-base.json": "b08fdf3ce70165c0a93ae1d4c502559b3aeb68c436fd06ab7b5d195225ce4e52",
+    "2027-01-01-tencent-hy-letter.json": "b7373e597cb47a9ee0a5152efe16b2b7f881f4275af4d3807050679a93b5b59a",
+    "2027-01-01-umber-finch-suit.json": "ddeaefe368ac380152f9903e64998a1f7167893494d3965286bd141a6408258b"
+  },
+  "evidenceHashes": {
+    "07b6587bbd564802f65c755398b7a44cd9a71e257011c26bc83143b82cd421a9.json": "32921ac9f11ae037e26267ab30ce8c8277413993349409103270498ad8a04b95",
+    "2244d15fe095a071dfebc1243b0392889d836cb02194bc11a2d64353216672ee.json": "fd954a2442bdc7a4d66dc51e95815ae6354dfd5c75ebdc44ed8972b87eb133ea",
+    "3177bf134f91f5d5313327d03c27ad82e964e9f0bd17e6ad17bf59a46fbcb6f0.json": "688b321d6713117927ac9f94c895028b5be8db60c97e5acea2601357a4b598e9",
+    "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9.json": "95357127dc861c78c555f0bea73e438d2211e3ca3e0daa75f5c02ebdc01bcb2c",
+    "39a8b34821ec812fa3efb237338fb99fcf829880abc396d0024cc8a69155a038.json": "fd87595f69b9469808f8341b551c92b98735ff7d2a5134242743aab5cf042b64",
+    "7164a8f57f47e62e6b4e8fe45568009d728567f07b0adba310b3ed02d6654e82.json": "797b6b9a8b8774fc336a3ebb57c3603fa07e0d1faf4cae794295d534aa50fda2",
+    "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54.json": "aba9c572d9db4e5553f3794a8cf8b781cece82121432ffd3a848ab03eba557df",
+    "a0af78b8d2f42ad3eb60becfbe89a691e1bd454a8595776315dafe25ab7c9b68.json": "0daaee09170becebc27502bff5f420a669f9b43dd90d6d1b17c2431c154a79e5",
+    "f1112a2a436132b420013efedf4751ac4a63fec72ff5f126cf2c791abfc9dac6.json": "1724f629ef9d061012263031d9eb0845a3fff56df091e6587502d73beef34344"
+  },
+  "eventsHashes": {
+    "event-16d6afab1c7112665c97dca1.json": "d0541a683ad43c81f3301a58d97b688df05e8da8aac10ae57834fd5e913d607f",
+    "event-1eb26564afadc90be12b0730.json": "68bf717393acacb6981bfa34aa712cc7bf6a5eefa55564de15a211c42bbc7d0d",
+    "event-1eb26ace306653230450b183.json": "d92f866942437371bf4f426f0afd08bdfacc43a1c63162e0ee75eb3681e13c76",
+    "event-2db0e5ff2dfd7ff807c2ce5f.json": "1f326cbeda70199b5a74a6971bed0923fdcac178712dd5efb17290d0ed6f8790",
+    "event-54c53b42e9ec64196ef93b88.json": "3ff986fd7ea31e98cd9f8d3b61b77fcaa9f1907dedaa43a73e9468d355409b9b",
+    "event-68d10c26bc817d63b0778730.json": "8a2f5d99bd0b797a92e985201e94016dfe0e717cecd73dad6dd6b66ccab2650e",
+    "event-69b41cf254e30da91e3b517f.json": "aa3268d57ac6a39d004271cec0ab71869ca1d79500e5fd28ec6f1e405b6ff77c",
+    "event-ca057a741b00c4c1342e74ed.json": "11830eb099d70d709a2ab94b69944c6f84ace4091e4ec164c66311c63e6dfae5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+  "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+  "publishedAt": "2026-12-31T12:30:05.000Z",
+  "publishedAtQuote": "Thu, 31 Dec 2026 12:30:05 GMT",
+  "retrievedAt": "2026-12-31T23:37:59.195Z",
+  "method": "agent-tool",
+  "contentHash": "905abb615ee26000992d1f5119a4824e202c5a42d934f86fc892c4fd699b16a2",
+  "quotations": [
+    "Initial release of River-1-Base",
+    "is a 2.66T-parameter (`52.8B` active per token, `50.4×` sparsity), native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens.",
+    "is a pretrained base checkpoint, not an instruction-tuned or chat model.",
+    "`254` safetensors shards (`4,957.64 GiB` / `5.32 TB`), stored in **BF16**",
+    "The two Engram tables (`layers.1.engram.table` and `layers.30.engram.table`, `437.1 GiB` / `469.3 GB` combined, stored as single `~218.6 GiB` shards) are accessed via sparse row gathers (`24` rows/token/layer) and are designed to reside in host CPU DRAM while GPU HBM holds the remaining weights (`~1.71 TiB` / `~1.88 TB` packed in NVFP4/MXFP8 including block scales"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-16d6afab1c7112665c97dca1",
+  "title": "Anthropic 已调开发人员做安全，Amodei 称 1 月会再加码",
+  "firstSeen": "2027-01-01",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-16d6afab1c7112665c97dca1",
+      "fact": {
+        "subject": "Dario Amodei",
+        "action": "披露研发人员转岗并预告一月加大安全投入",
+        "object": "Anthropic 的安全团队",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-anthropic-security",
+          "itemId": "2027-01-01-anthropic-security",
+          "editionDate": "2027-01-01",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-31T11:07:55+00:00",
+          "title": "Anthropic 已调开发人员做安全，Amodei 称 1 月会再加码"
+        },
+        {
+          "ref": "2027-01-01/2027-01-01-amodei-priority",
+          "itemId": "2027-01-01-amodei-priority",
+          "editionDate": "2027-01-01",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652818021&idx=1&sn=1c8fc47a6e50366f1b7cb7c615b2b5a5",
+          "source": "wechat-zhidongxi",
+          "owner": "智东西",
+          "role": "relayer",
+          "publishedAt": "2026-12-31T18:05:00+08:00",
+          "title": "Amodei 称安全是 Anthropic 2027 年首要任务"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

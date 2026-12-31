@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-01",
+  "itemCount": 9,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2027-01-01-grok-5-beta.json",
+    "2027-01-01-river-base.json",
+    "2027-01-01-hyperpod-recommender.json",
+    "2027-01-01-omnihand-inspection.json",
+    "2027-01-01-lingjing-chip-rounds.json",
+    "2027-01-01-tencent-hy-letter.json",
+    "2027-01-01-umber-finch-suit.json",
+    "2027-01-01-anthropic-security.json",
+    "2027-01-01-amodei-priority.json"
+  ],
+  "representatives": [
+    "2027-01-01-grok-5-beta",
+    "2027-01-01-river-base",
+    "2027-01-01-hyperpod-recommender",
+    "2027-01-01-omnihand-inspection",
+    "2027-01-01-lingjing-chip-rounds",
+    "2027-01-01-tencent-hy-letter",
+    "2027-01-01-umber-finch-suit",
+    "2027-01-01-anthropic-security"
+  ]
+}

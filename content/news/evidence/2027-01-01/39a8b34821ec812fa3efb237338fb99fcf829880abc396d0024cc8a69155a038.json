@@ -1,0 +1,13 @@
+{
+  "snapshotId": "39a8b34821ec812fa3efb237338fb99fcf829880abc396d0024cc8a69155a038",
+  "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "publishedAt": "2026-12-31T11:07:55+00:00",
+  "publishedAtQuote": "2026-12-31T11:07:55+00:00",
+  "retrievedAt": "2026-12-31T23:37:59.367Z",
+  "method": "agent-tool",
+  "contentHash": "237d27477153905ae840da25d588d1ddedcfeca1f4d95720763307a33444f3fe",
+  "quotations": [
+    "The company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year.",
+    "He urged the entire industry to invest far more in security, even if it slows down model development."
+  ]
+}

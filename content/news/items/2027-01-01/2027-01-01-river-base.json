@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-river-base",
+  "title": "Initial release of River-1-Base",
+  "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T12:30:05.000Z",
+  "fetchedAt": "2026-12-31T19:42:44.728Z",
+  "fact": {
+    "subject": "River AI",
+    "action": "首次发布预训练权重及部署说明",
+    "object": "River-1-Base",
+    "occurredAt": "2026-12-31T12:30:05.000Z"
+  },
+  "sourceIdentity": {
+    "owner": "River AI",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+    "originalUrl": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+    "originalPublishedAt": "2026-12-31T12:30:05.000Z",
+    "checkedAt": "2026-12-31T23:37:59.195Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+      "kind": "fact",
+      "quote": "Initial release of River-1-Base"
+    },
+    {
+      "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+      "kind": "condition",
+      "quote": "is a 2.66T-parameter (`52.8B` active per token, `50.4×` sparsity), native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens."
+    },
+    {
+      "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+      "kind": "condition",
+      "quote": "is a pretrained base checkpoint, not an instruction-tuned or chat model."
+    },
+    {
+      "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+      "kind": "condition",
+      "quote": "`254` safetensors shards (`4,957.64 GiB` / `5.32 TB`), stored in **BF16**"
+    },
+    {
+      "snapshotId": "3593be79505150a66791f73298d0e5fd2ebf3717cb3ec032185d076f4cb068b9",
+      "kind": "condition",
+      "quote": "The two Engram tables (`layers.1.engram.table` and `layers.30.engram.table`, `437.1 GiB` / `469.3 GB` combined, stored as single `~218.6 GiB` shards) are accessed via sparse row gathers (`24` rows/token/layer) and are designed to reside in host CPU DRAM while GPU HBM holds the remaining weights (`~1.71 TiB` / `~1.88 TB` packed in NVFP4/MXFP8 including block scales"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "River AI",
+    "River-1-Base",
+    "Engram"
+  ],
+  "score": 0.965,
+  "displayTitle": "River 开放 2.66 万亿参数基础模型，权重文件占 5.32 TB",
+  "summary": "River-1-Base 每个 token 激活 528 亿参数，原生支持约百万 token 上下文。首次发布的模型卡写明，这是预训练检查点，没做指令微调；团队建议把两张共约 469 GB 的表放进主机内存。",
+  "investorNote": "激活参数量影响每步计算，部署预算还得另算权重存储和数据搬运。",
+  "narrative": "River-1-Base 每个 token 激活 528 亿参数，原生支持约百万 token 上下文。首次发布的模型卡写明，这是预训练检查点，没做指令微调；团队建议把两张共约 469 GB 的表放进主机内存。激活参数量影响每步计算，部署预算还得另算权重存储和数据搬运。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次以官方权重库首次发布为准，不沿用社区提交时间。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-68d10c26bc817d63b0778730",
+  "eventId": "event-68d10c26bc817d63b0778730",
+  "occurrenceId": "occ-68d10c26bc817d63b0778730",
+  "relatedItems": []
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-amodei-priority",
+  "title": "刚刚，Anthropic CEO发文敲定明年头等大事",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652818021&idx=1&sn=1c8fc47a6e50366f1b7cb7c615b2b5a5",
+  "source": "wechat-zhidongxi",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T18:05:00+08:00",
+  "fetchedAt": "2026-12-31T19:12:25.910Z",
+  "fact": {
+    "subject": "Dario Amodei",
+    "action": "称安全将列为新年首要任务",
+    "object": "Anthropic 的安全团队",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "智东西",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7164a8f57f47e62e6b4e8fe45568009d728567f07b0adba310b3ed02d6654e82",
+    "originalUrl": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652818021&idx=1&sn=1c8fc47a6e50366f1b7cb7c615b2b5a5",
+    "originalPublishedAt": "2026-12-31T18:05:00+08:00",
+    "checkedAt": "2026-12-31T23:37:59.394Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7164a8f57f47e62e6b4e8fe45568009d728567f07b0adba310b3ed02d6654e82",
+      "kind": "fact",
+      "quote": "今日，Anthropic联合创始人兼CEO Dario Amodei在X上发文称，Anthropic将把安全列为2027年的首要任务。Anthropic已将部分顶尖模型研发人员调往安全岗位，明年1月将进一步向安全业务倾斜资源。"
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Dario Amodei"
+  ],
+  "score": 0.7,
+  "displayTitle": "Amodei 称安全是 Anthropic 2027 年首要任务",
+  "summary": "智东西转述 Amodei 的公开发言称，部分模型研发人员已转做安全，2027 年 1 月还将加大投入。",
+  "investorNote": "这与英文报道转述的是同一项安排，不能累计为两次调岗。",
+  "narrative": "智东西转述 Amodei 的公开发言称，部分模型研发人员已转做安全，2027 年 1 月还将加大投入。这与英文报道转述的是同一项安排，不能累计为两次调岗。",
+  "eventRelation": {
+    "type": "SAME_OCCURRENCE",
+    "targetRef": "2027-01-01/2027-01-01-anthropic-security",
+    "reason": "中英文稿均转述 Amodei 同一则公开发言，均提到已经转岗和一月追加投入。"
+  },
+  "duplicateOf": "2027-01-01-anthropic-security",
+  "clusterId": "event-16d6afab1c7112665c97dca1",
+  "eventId": "event-16d6afab1c7112665c97dca1",
+  "occurrenceId": "occ-16d6afab1c7112665c97dca1"
+}

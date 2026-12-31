@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-1eb26564afadc90be12b0730",
+  "title": "灵境智源披露两轮融资共数亿元，用现有平台验证机器人芯片需求",
+  "firstSeen": "2027-01-01",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-1eb26564afadc90be12b0730",
+      "fact": {
+        "subject": "灵境智源",
+        "action": "披露两轮合计数亿元融资及专用芯片路线",
+        "object": "Pre-A 轮与 A 轮融资",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-lingjing-chip-rounds",
+          "itemId": "2027-01-01-lingjing-chip-rounds",
+          "editionDate": "2027-01-01",
+          "url": "https://www.leiphone.com/category/industrynews/VpYhgtBkVLgHglpc.html",
+          "source": "leiphone",
+          "owner": "雷峰网",
+          "role": "relayer",
+          "publishedAt": "2026-12-31T09:51:00+08:00",
+          "title": "灵境智源披露两轮融资共数亿元，用现有平台验证机器人芯片需求"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

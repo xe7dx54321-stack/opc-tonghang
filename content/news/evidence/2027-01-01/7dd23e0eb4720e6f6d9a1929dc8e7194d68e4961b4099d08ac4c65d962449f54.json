@@ -1,0 +1,16 @@
+{
+  "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+  "url": "https://spacexsi.com/news/grok-5",
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "publishedAtQuote": "2026-12-31T00:00:00Z",
+  "retrievedAt": "2026-12-31T23:37:59.123Z",
+  "method": "agent-tool",
+  "contentHash": "a8903d466ae01542c06a49c15ce7a0ab19cd1598e5e02606252760194c1b66d9",
+  "quotations": [
+    "We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+    "Apply to join the Grok 5 beta to share your feedback to help us improve the model. For enterprise customers, contact your account team to discuss beta access.",
+    "Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens. During the beta, API pricing is 50% off and we have substantially higher usage limits. Long context (1M) will be available at 3x the standard price after the beta period.",
+    "Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.",
+    "Grok 5 rebuilt more than 45,000 Manhattan buildings from photos, lidar and city data, along with traffic that obeys signals and a subway you can ride. From a single session, it ran 29,000 agents and produced 4.5 million lines of code."
+  ]
+}

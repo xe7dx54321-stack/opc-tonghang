@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-ca057a741b00c4c1342e74ed",
+  "title": "Grok 5 开放测试申请，API 测试期半价，百万上下文另计",
+  "firstSeen": "2027-01-01",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-ca057a741b00c4c1342e74ed",
+      "fact": {
+        "subject": "SpaceX Super Intelligence",
+        "action": "开放测试申请并公布分阶段费率",
+        "object": "Grok 5",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-grok-5-beta",
+          "itemId": "2027-01-01-grok-5-beta",
+          "editionDate": "2027-01-01",
+          "url": "https://spacexsi.com/news/grok-5",
+          "source": "hnrss-frontpage",
+          "owner": "SpaceX Super Intelligence",
+          "role": "principal",
+          "publishedAt": "2026-12-31T00:00:00Z",
+          "title": "Grok 5 开放测试申请，API 测试期半价，百万上下文另计"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

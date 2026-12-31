@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "id": "event-69b41cf254e30da91e3b517f",
+  "title": "Anthropic 停止 Claude 设备反欺诈测试，开始删除所收集数据",
+  "firstSeen": "2026-12-30",
+  "editionDate": "2027-01-01",
+  "occurrences": [
+    {
+      "id": "occ-69b41cf254e30da91e3b517f",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "说明已停止设备反欺诈测试并在删除数据",
+        "object": "Claude Desktop 的 Umber Finch 及移动端类似测试",
+        "occurredAt": null
+      },
+      "firstSeen": "2026-12-30",
+      "reports": [
+        {
+          "ref": "2026-12-30/2026-12-30-claude-fraud-test",
+          "itemId": "2026-12-30-claude-fraud-test",
+          "editionDate": "2026-12-30",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T14:02:07+00:00",
+          "title": "Anthropic 停止 Claude 设备反欺诈测试，开始删除所收集数据"
+        },
+        {
+          "ref": "2026-12-30/2026-12-30-claude-fraud-verge",
+          "itemId": "2026-12-30-claude-fraud-verge",
+          "editionDate": "2026-12-30",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "theverge",
+          "owner": "The Verge",
+          "role": "relayer",
+          "publishedAt": "2026-12-29T11:11:29+00:00",
+          "title": "Anthropic 确认终止 Claude 桌面端设备检查"
+        }
+      ]
+    },
+    {
+      "id": "occ-d3cfd29b870801c1b4fc8a33",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "报道两名用户就反欺诈测试提起拟议集体诉讼",
+        "object": "Anthropic Claude Desktop 的 Umber Finch 测试",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-01",
+      "reports": [
+        {
+          "ref": "2027-01-01/2027-01-01-umber-finch-suit",
+          "itemId": "2027-01-01-umber-finch-suit",
+          "editionDate": "2027-01-01",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "observer",
+          "publishedAt": "2026-12-31T17:32:23+00:00",
+          "title": "两名 Claude 用户就桌面端反欺诈测试起诉 Anthropic"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-01"
+}

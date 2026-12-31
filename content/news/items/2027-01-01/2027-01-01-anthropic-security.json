@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-anthropic-security",
+  "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+  "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T11:07:55+00:00",
+  "fetchedAt": "2026-12-31T11:33:31.759Z",
+  "fact": {
+    "subject": "Dario Amodei",
+    "action": "披露研发人员转岗并预告一月加大安全投入",
+    "object": "Anthropic 的安全团队",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "39a8b34821ec812fa3efb237338fb99fcf829880abc396d0024cc8a69155a038",
+    "originalUrl": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+    "originalPublishedAt": "2026-12-31T11:07:55+00:00",
+    "checkedAt": "2026-12-31T23:37:59.367Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "39a8b34821ec812fa3efb237338fb99fcf829880abc396d0024cc8a69155a038",
+      "kind": "fact",
+      "quote": "The company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year."
+    },
+    {
+      "snapshotId": "39a8b34821ec812fa3efb237338fb99fcf829880abc396d0024cc8a69155a038",
+      "kind": "condition",
+      "quote": "He urged the entire industry to invest far more in security, even if it slows down model development."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Anthropic",
+    "Dario Amodei"
+  ],
+  "score": 0.745,
+  "displayTitle": "Anthropic 已调开发人员做安全，Amodei 称 1 月会再加码",
+  "summary": "据 The Decoder 和智东西转述，Anthropic 已把部分开发人员调到安全岗位。CEO Dario Amodei 称，2027 年 1 月将加大投入，并呼吁同行即使放慢模型开发也要加强保护。",
+  "investorNote": "可以确认的是人员安排，发言没有给出新增预算，也不能据此推断模型延期。",
+  "narrative": "据 The Decoder 和智东西转述，Anthropic 已把部分开发人员调到安全岗位。CEO Dario Amodei 称，2027 年 1 月将加大投入，并呼吁同行即使放慢模型开发也要加强保护。可以确认的是人员安排，发言没有给出新增预算，也不能据此推断模型延期。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "发言针对模型和知识产权保护，不能并入针对桌面反欺诈测试的用户诉讼。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-16d6afab1c7112665c97dca1",
+  "eventId": "event-16d6afab1c7112665c97dca1",
+  "occurrenceId": "occ-16d6afab1c7112665c97dca1",
+  "relatedItems": []
+}

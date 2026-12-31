@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-01-grok-5-beta",
+  "title": "Introducing Grok 5",
+  "url": "https://spacexsi.com/news/grok-5",
+  "source": "hnrss-frontpage",
+  "sourceTier": 2,
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "fetchedAt": "2026-12-31T21:13:43.939Z",
+  "fact": {
+    "subject": "SpaceX Super Intelligence",
+    "action": "开放测试申请并公布分阶段费率",
+    "object": "Grok 5",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "SpaceX Super Intelligence",
+    "role": "principal"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+    "originalUrl": "https://spacexsi.com/news/grok-5",
+    "originalPublishedAt": "2026-12-31T00:00:00Z",
+    "checkedAt": "2026-12-31T23:37:59.123Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+      "kind": "fact",
+      "quote": "We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work."
+    },
+    {
+      "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+      "kind": "condition",
+      "quote": "Apply to join the Grok 5 beta to share your feedback to help us improve the model. For enterprise customers, contact your account team to discuss beta access."
+    },
+    {
+      "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+      "kind": "condition",
+      "quote": "Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens. During the beta, API pricing is 50% off and we have substantially higher usage limits. Long context (1M) will be available at 3x the standard price after the beta period."
+    },
+    {
+      "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+      "kind": "condition",
+      "quote": "Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days."
+    },
+    {
+      "snapshotId": "7dd23e0eb4720e6f6d9a1929dc8e7194d68e4961b4099d08ac4c65d962449f54",
+      "kind": "condition",
+      "quote": "Grok 5 rebuilt more than 45,000 Manhattan buildings from photos, lidar and city data, along with traffic that obeys signals and a subway you can ride. From a single session, it ran 29,000 agents and produced 4.5 million lines of code."
+    }
+  ],
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "SpaceX Super Intelligence",
+    "Grok 5",
+    "NVIDIA"
+  ],
+  "score": 0.99,
+  "displayTitle": "Grok 5 开放测试申请，API 测试期半价，百万上下文另计",
+  "summary": "SpaceX Super Intelligence 公布 Grok 5 测试方案。每百万输入、输出和缓存 token 的标准价分别为 2、6 和 0.2 美元，测试期 API 打五折。百万 token 上下文计划在测试结束后开放，按标准价的三倍收费。",
+  "investorNote": "对需要读完整代码库的团队，用短任务的测试价做全年预算会低估长任务成本。",
+  "narrative": "SpaceX Super Intelligence 公布 Grok 5 测试方案。每百万输入、输出和缓存 token 的标准价分别为 2、6 和 0.2 美元，测试期 API 打五折。百万 token 上下文计划在测试结束后开放，按标准价的三倍收费。对需要读完整代码库的团队，用短任务的测试价做全年预算会低估长任务成本。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是 Grok 5 的测试准入和正式费率安排，不是对其他公司模型训练争议的回应。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-ca057a741b00c4c1342e74ed",
+  "eventId": "event-ca057a741b00c4c1342e74ed",
+  "occurrenceId": "occ-ca057a741b00c4c1342e74ed",
+  "relatedItems": []
+}
