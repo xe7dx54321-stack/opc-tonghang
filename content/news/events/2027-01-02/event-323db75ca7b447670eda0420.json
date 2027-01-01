@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-323db75ca7b447670eda0420",
+  "title": "Plaud 将向受影响用户说明哪些录音、转写和摘要遭到访问",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-323db75ca7b447670eda0420",
+      "fact": {
+        "subject": "Plaud",
+        "action": "回应云存储事件，说明受影响文件的告知安排",
+        "object": "部分客户工作区的录音、转写和 AI 摘要",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-plaud-files",
+          "itemId": "2027-01-02-plaud-files",
+          "editionDate": "2027-01-02",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "observer",
+          "publishedAt": "2027-01-01T21:08:31+00:00",
+          "title": "Plaud 将向受影响用户说明哪些录音、转写和摘要遭到访问"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

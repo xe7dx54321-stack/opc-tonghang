@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "id": "event-e44b151d7b8a1f7065c24190",
+  "title": "Anthropic 误将 Claude 聊天标题发给 Sift，部分手机用户还涉及定位",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-e44b151d7b8a1f7065c24190",
+      "fact": {
+        "subject": "Anthropic",
+        "action": "说明误传标题、网址及部分定位数据并与供应商清理",
+        "object": "Claude 向反欺诈供应商 Sift 发送的数据",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-claude-sift",
+          "itemId": "2027-01-02-claude-sift",
+          "editionDate": "2027-01-02",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "theverge",
+          "owner": "Vox Media",
+          "role": "observer",
+          "publishedAt": "2027-01-01T16:56:47+00:00",
+          "title": "Anthropic 误将 Claude 聊天标题发给 Sift，部分手机用户还涉及定位"
+        },
+        {
+          "ref": "2027-01-02/2027-01-02-claude-sift-coverage",
+          "itemId": "2027-01-02-claude-sift-coverage",
+          "editionDate": "2027-01-02",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2027-01-01T08:01:11+00:00",
+          "title": "Anthropic 称发给 Sift 的数据不含完整对话和 API 请求响应"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-02-faa-asi-warrant",
+  "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+  "publishedAt": "2027-01-01T00:27:13+00:00",
+  "fact": {
+    "subject": "美国联邦航空管理局",
+    "action": "披露取得认股权证",
+    "object": "空管软件商 Air Space Intelligence",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "6a9685b6087e59915fb6c8cbf6573a6b1ef7448d0a92e46326dc2d517c3f5000",
+    "originalUrl": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "originalPublishedAt": "2027-01-01T00:27:13+00:00",
+    "checkedAt": "2027-01-01T23:37:24.169Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "6a9685b6087e59915fb6c8cbf6573a6b1ef7448d0a92e46326dc2d517c3f5000",
+      "kind": "fact",
+      "quote": "As 2026 draws to a close, the government is lining up one last startup stake. The Federal Aviation Administration said Thursday it has secured a warrant in Air Space Intelligence, a Boston company whose AI software helps manage air traffic."
+    },
+    {
+      "snapshotId": "6a9685b6087e59915fb6c8cbf6573a6b1ef7448d0a92e46326dc2d517c3f5000",
+      "kind": "condition",
+      "quote": "The warrant covers up to 10% of the company, according to The Wall Street Journal, which first reported the deal. It cost nothing up front, and the agency isn’t obligated to exercise it."
+    },
+    {
+      "snapshotId": "6a9685b6087e59915fb6c8cbf6573a6b1ef7448d0a92e46326dc2d517c3f5000",
+      "kind": "background",
+      "quote": "The FAA is already a major customer. In June, it awarded ASI a 12-year contract worth roughly $875 million covering two systems: SMART, designed to anticipate problems and reduce delays, and Flow Management Data and Services, which will replace the agency’s legacy flight and traffic management software."
+    }
+  ],
+  "title": "The government squeezes in one more startup stake before 2027",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2027-01-01T00:46:16.555Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "FAA",
+    "Air Space Intelligence",
+    "SMART"
+  ],
+  "score": 0.72,
+  "displayTitle": "美国联邦航空管理局取得空管 AI 供应商 ASI 的认股权证",
+  "summary": "据 TechCrunch 报道，美国联邦航空管理局取得 Air Space Intelligence 的认股权证，报道援引的比例上限为 10%。该机构无须预付费用，也没有行权义务。",
+  "investorNote": "这份权证让采购方有机会分享供应商增值，估算股权稀释还需行权价格和期限。",
+  "narrative": "据 TechCrunch 报道，美国联邦航空管理局取得 Air Space Intelligence 的认股权证，报道援引的比例上限为 10%。该机构无须预付费用，也没有行权义务。这份权证让采购方有机会分享供应商增值，估算股权稀释还需行权价格和期限。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "本次披露的是客户取得股权选择权，早前的软件采购合同只作背景。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-5e75d64c177c7410e3b2a347",
+  "eventId": "event-5e75d64c177c7410e3b2a347",
+  "occurrenceId": "occ-5e75d64c177c7410e3b2a347",
+  "relatedItems": []
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "publishedAt": "2027-01-01T21:08:31+00:00",
+  "publishedAtQuote": "2027-01-01T21:08:31+00:00",
+  "retrievedAt": "2027-01-01T23:37:24.055Z",
+  "method": "agent-tool",
+  "contentHash": "1261809f73167dfccc95b6101eae3800b8aa886d6e25add90bda2dcf155a6c42",
+  "quotations": [
+    "On December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”",
+    "Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out.",
+    "The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes.",
+    "Plaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated.",
+    "But that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud."
+  ]
+}

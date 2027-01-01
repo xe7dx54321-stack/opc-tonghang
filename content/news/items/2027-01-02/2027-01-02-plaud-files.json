@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-02-plaud-files",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "publishedAt": "2027-01-01T21:08:31+00:00",
+  "fact": {
+    "subject": "Plaud",
+    "action": "回应云存储事件，说明受影响文件的告知安排",
+    "object": "部分客户工作区的录音、转写和 AI 摘要",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Vox Media",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+    "originalUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "originalPublishedAt": "2027-01-01T21:08:31+00:00",
+    "checkedAt": "2027-01-01T23:37:24.055Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+      "kind": "fact",
+      "quote": "On December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”"
+    },
+    {
+      "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+      "kind": "fact",
+      "quote": "Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out."
+    },
+    {
+      "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+      "kind": "fact",
+      "quote": "The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes."
+    },
+    {
+      "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+      "kind": "condition",
+      "quote": "Plaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated."
+    },
+    {
+      "snapshotId": "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273",
+      "kind": "background",
+      "quote": "But that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud."
+    }
+  ],
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "source": "theverge",
+  "sourceTier": 2,
+  "fetchedAt": "2027-01-01T21:37:55.154Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Plaud",
+    "AWS"
+  ],
+  "score": 0.82,
+  "displayTitle": "Plaud 将向受影响用户说明哪些录音、转写和摘要遭到访问",
+  "summary": "Plaud 向 The Verge 表示，部分客户的录音、转写和 AI 摘要遭到未经授权的访问。公司称已处理 AWS 云存储的访问问题，计划在应用内告知具体文件，未披露涉及人数。",
+  "investorNote": "会议记录一旦生成多份文件，企业需要知道每一份存在哪里，以及哪些参会者应当收到通知。",
+  "narrative": "Plaud 向 The Verge 表示，部分客户的录音、转写和 AI 摘要遭到未经授权的访问。公司称已处理 AWS 云存储的访问问题，计划在应用内告知具体文件，未披露涉及人数。会议记录一旦生成多份文件，企业需要知道每一份存在哪里，以及哪些参会者应当收到通知。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这是 Plaud 对云存储访问和文件通知的回应，不是客户端正常流程中的误传。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-323db75ca7b447670eda0420",
+  "eventId": "event-323db75ca7b447670eda0420",
+  "occurrenceId": "occ-323db75ca7b447670eda0420",
+  "relatedItems": []
+}

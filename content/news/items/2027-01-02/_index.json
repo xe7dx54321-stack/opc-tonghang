@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-02",
+  "itemCount": 9,
+  "storyCount": 8,
+  "clusterCount": 8,
+  "files": [
+    "2027-01-02-codex-diff.json",
+    "2027-01-02-claude-sift.json",
+    "2027-01-02-claude-sift-coverage.json",
+    "2027-01-02-plaud-files.json",
+    "2027-01-02-airjet-net-cooling.json",
+    "2027-01-02-nimbus-electrode.json",
+    "2027-01-02-agility-contract.json",
+    "2027-01-02-faa-asi-warrant.json",
+    "2027-01-02-anr-render-time.json"
+  ],
+  "representatives": [
+    "2027-01-02-codex-diff",
+    "2027-01-02-claude-sift",
+    "2027-01-02-plaud-files",
+    "2027-01-02-airjet-net-cooling",
+    "2027-01-02-nimbus-electrode",
+    "2027-01-02-agility-contract",
+    "2027-01-02-faa-asi-warrant",
+    "2027-01-02-anr-render-time"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+  "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+  "publishedAt": "2027-01-01T13:30:39+00:00",
+  "publishedAtQuote": "2027-01-01T13:30:39+00:00",
+  "retrievedAt": "2027-01-01T23:37:24.113Z",
+  "method": "agent-tool",
+  "contentHash": "2d0a0d311fef27451afeb1498ef84df5c077a67f688b6ebbb2bff82624eec970",
+  "quotations": [
+    "Plate size matters. Sabi’s funding release describes sensors of 1 to 5 mm , not 3 cm. We applied Sabi’s formula to a 5 mm sensor. It keeps about 26% at 1 mm and 6.5% at 5 mm.",
+    "Driven-guard shielding and custom ESD protection cut input capacitance to 0.5 pF.",
+    "Sabi modeled a 3 cm plate held 1 to 5 mm off the scalp. Nimbus-1 keeps 71% to 93% of the signal. A 20 pF input keeps 6% to 24%. This is a capacitive divider calculation through air, not a human test. Sabi expects hair to couple better than air.",
+    "Noise figures use different gains, bandwidths and setups, so treat them as indicative. On raw noise, the ADS1299 datasheet is ahead. Nimbus-1’s advantage is capacitance.",
+    "Nimbus-1 is a sensor ASIC from Sabi that amplifies and digitizes EEG without touching the scalp. Sabi is a startup building a brain-computer interface inside a baseball cap."
+  ]
+}

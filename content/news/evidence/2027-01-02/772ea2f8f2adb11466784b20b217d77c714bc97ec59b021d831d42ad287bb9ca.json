@@ -1,0 +1,14 @@
+{
+  "snapshotId": "772ea2f8f2adb11466784b20b217d77c714bc97ec59b021d831d42ad287bb9ca",
+  "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+  "publishedAt": "2027-01-01T08:01:11+00:00",
+  "publishedAtQuote": "2027-01-01T08:01:11+00:00",
+  "retrievedAt": "2027-01-01T23:37:24.019Z",
+  "method": "agent-tool",
+  "contentHash": "71e968ddfe2c7a1fb14f60103656ba3b1c93ec3ea7ca030cd32c51e4c6880795",
+  "quotations": [
+    "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift. Most titles are summaries that Claude generates automatically, but they can also quote prompts word for word. Some URLs may have included prefilled prompts or search terms. In a few cases, Sift may also have collected location data from mobile devices if users had given the Claude app permission to access it.",
+    "Anthropic says it's fixing the issue and working with Sift to delete the data.",
+    "Anthropic says it didn't share full conversations, API requests, or API responses. The leak affected Claude on the web and Claude Desktop from June 2024 to December 2026."
+  ]
+}

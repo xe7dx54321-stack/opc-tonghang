@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-9da1789936a842664219212e",
+  "title": "OpenAI 停用桌面端代码变更上报，服务器丢弃相关事件",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-9da1789936a842664219212e",
+      "fact": {
+        "subject": "OpenAI",
+        "action": "确认客户端遗漏分析设置检查，关闭功能并部署服务端丢弃措施",
+        "object": "桌面端 Git 变更分析事件",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-codex-diff",
+          "itemId": "2027-01-02-codex-diff",
+          "editionDate": "2027-01-02",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "source": "the-decoder",
+          "owner": "The Decoder",
+          "role": "relayer",
+          "publishedAt": "2027-01-01T09:01:47+00:00",
+          "title": "OpenAI 停用桌面端代码变更上报，服务器丢弃相关事件"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

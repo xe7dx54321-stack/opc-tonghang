@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-02-agility-contract",
+  "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+  "publishedAt": "2027-01-01T17:00:00+00:00",
+  "fact": {
+    "subject": "Agility Robotics 首席执行官 Peggy Johnson",
+    "action": "在采访中解释选择 SPAC 的履约资金动因",
+    "object": "3 亿美元合同与融资方式",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "TechCrunch",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "8bf64f4e468a2de8cbce9c769580a4a5b369c1df3c0840787035963f8ae769fc",
+    "originalUrl": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "originalPublishedAt": "2027-01-01T17:00:00+00:00",
+    "checkedAt": "2027-01-01T23:37:24.141Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "8bf64f4e468a2de8cbce9c769580a4a5b369c1df3c0840787035963f8ae769fc",
+      "kind": "fact",
+      "quote": "Agility CEO Peggy Johnson told TechCrunch that the company’s decision to go public through a SPAC this year was driven partly by the need to deliver on a $300 million contract, its largest, while FORT Robotics CEO Samuel Reeves said growing demand for its robotic safety systems led to his company to plan a SPAC transaction for early 2027."
+    },
+    {
+      "snapshotId": "8bf64f4e468a2de8cbce9c769580a4a5b369c1df3c0840787035963f8ae769fc",
+      "kind": "condition",
+      "quote": "For many of these companies, the main prize is the “PIPE,” or private investment in public equity: money that selected investors commit alongside the merger. PIPE money offers more certainty, since a SPAC’s public shareholders can ask for their money back before the deal closes. Agility raised $201 million through its PIPE and $164 million from the SPAC’s public investors, while Quantum Space raised $300 million through private placements and just $4 million from public investors."
+    },
+    {
+      "snapshotId": "8bf64f4e468a2de8cbce9c769580a4a5b369c1df3c0840787035963f8ae769fc",
+      "kind": "background",
+      "quote": "Agility, a startup that builds humanoid robots and debuted on the Nasdaq in November after merging with Churchill Capital Corp XI, a SPAC, is perhaps the most prominent example."
+    }
+  ],
+  "title": "SPACs are back, and robot makers are lining up to use them",
+  "source": "techcrunch",
+  "sourceTier": 2,
+  "fetchedAt": "2027-01-01T17:04:51.727Z",
+  "topic": [
+    "embodied-ai"
+  ],
+  "entities": [
+    "Agility Robotics",
+    "Peggy Johnson",
+    "Churchill Capital Corp XI"
+  ],
+  "score": 0.74,
+  "displayTitle": "Agility CEO 谈借壳上市：交付 3 亿美元合同是原因之一",
+  "summary": "Agility Robotics 首席执行官 Peggy Johnson 在 TechCrunch 采访中解释了选择 SPAC 上市的履约压力。公司通过配套私募融资获得 2.01 亿美元，另有 1.64 亿美元来自 SPAC 公众投资者。",
+  "investorNote": "评估机器人订单能否兑现，要把交付前的用款时间同融资到账、客户预付和验收回款对齐。",
+  "narrative": "Agility Robotics 首席执行官 Peggy Johnson 在 TechCrunch 采访中解释了选择 SPAC 上市的履约压力。公司通过配套私募融资获得 2.01 亿美元，另有 1.64 亿美元来自 SPAC 公众投资者。评估机器人订单能否兑现，要把交付前的用款时间同融资到账、客户预付和验收回款对齐。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "选取本期访谈中 CEO 对具体合同与融资决策的说明，不把年度交易统计或去年上市作为新事件。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-77cbe1588afb9f27ae391bec",
+  "eventId": "event-77cbe1588afb9f27ae391bec",
+  "occurrenceId": "occ-77cbe1588afb9f27ae391bec",
+  "relatedItems": []
+}

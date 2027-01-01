@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-02",
+  "window": {
+    "start": 1798759800000,
+    "end": 1798846200000
+  },
+  "digestHash": "a591dc5b7bc35336389c0a27fd1b78542fa1b29cd86207d00bf7f29d40c17b79",
+  "stories": [
+    {
+      "heading": "OpenAI 停用桌面端代码变更上报，服务器丢弃相关事件",
+      "itemId": "2027-01-02-codex-diff",
+      "eventId": "event-9da1789936a842664219212e",
+      "occurrenceId": "occ-9da1789936a842664219212e"
+    },
+    {
+      "heading": "Anthropic 误将 Claude 聊天标题发给 Sift，部分手机用户还涉及定位",
+      "itemId": "2027-01-02-claude-sift",
+      "eventId": "event-e44b151d7b8a1f7065c24190",
+      "occurrenceId": "occ-e44b151d7b8a1f7065c24190"
+    },
+    {
+      "heading": "Plaud 将向受影响用户说明哪些录音、转写和摘要遭到访问",
+      "itemId": "2027-01-02-plaud-files",
+      "eventId": "event-323db75ca7b447670eda0420",
+      "occurrenceId": "occ-323db75ca7b447670eda0420"
+    },
+    {
+      "heading": "Frore 确认 AirJet Mini G3 标称散热 10 瓦，留给处理器的是 8.8 瓦",
+      "itemId": "2027-01-02-airjet-net-cooling",
+      "eventId": "event-25bc16804ea428ccce6421be",
+      "occurrenceId": "occ-25bc16804ea428ccce6421be"
+    },
+    {
+      "heading": "脑电电极缩至 5 毫米，Nimbus-1 的信号保留率估算从 93% 降至 26%",
+      "itemId": "2027-01-02-nimbus-electrode",
+      "eventId": "event-fcd2241eb2dc95fdb75e78a1",
+      "occurrenceId": "occ-fcd2241eb2dc95fdb75e78a1"
+    },
+    {
+      "heading": "Agility CEO 谈借壳上市：交付 3 亿美元合同是原因之一",
+      "itemId": "2027-01-02-agility-contract",
+      "eventId": "event-77cbe1588afb9f27ae391bec",
+      "occurrenceId": "occ-77cbe1588afb9f27ae391bec"
+    },
+    {
+      "heading": "美国联邦航空管理局取得空管 AI 供应商 ASI 的认股权证",
+      "itemId": "2027-01-02-faa-asi-warrant",
+      "eventId": "event-5e75d64c177c7410e3b2a347",
+      "occurrenceId": "occ-5e75d64c177c7410e3b2a347"
+    },
+    {
+      "heading": "Apex 宣称渲染快近三成，测试只计原生 4K 下的抗锯齿耗时",
+      "itemId": "2027-01-02-anr-render-time",
+      "eventId": "event-5e6bb1c96888e2eabd63640c",
+      "occurrenceId": "occ-5e6bb1c96888e2eabd63640c"
+    }
+  ],
+  "itemHashes": {
+    "2027-01-02-agility-contract.json": "dc51566fad3c43352455c4ca4175f5d5066adcf415399989e3439e2a57997150",
+    "2027-01-02-airjet-net-cooling.json": "1f19304b37f0aec242144a80961400a1fdfc35acf193a429a758320396972785",
+    "2027-01-02-anr-render-time.json": "5fe5516b639286aefa70cb1220b6266a251a649ca00b23917b337546ee6260e7",
+    "2027-01-02-claude-sift-coverage.json": "9ae34522855a8a64e1ceb1c9905f6c4158b4a3623c19e6e2fb4d7ce44f34c7ef",
+    "2027-01-02-claude-sift.json": "858b3af8cf9f80da63957095dfc4417eeb5b9330273eba20ae57cc3208ce4232",
+    "2027-01-02-codex-diff.json": "1eebcb8b3dddaff08d7cf40cd1a5e40733791e9d4789940205367737fd7d146e",
+    "2027-01-02-faa-asi-warrant.json": "06eda3946ba723885eb5b9b434ad7c2feb6deae88a51bfb2ba6575ec17c5773a",
+    "2027-01-02-nimbus-electrode.json": "5b77798a7daa58da4465e548af46697147d0fc71522003c88933ac3efccb7cec",
+    "2027-01-02-plaud-files.json": "65e1e608b5ca6e812b355422dfba1d5b136f748444c3005509a062ad77d7466b"
+  },
+  "evidenceHashes": {
+    "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090.json": "aeb9ea4b3d0a56999399837394cf3e6805d8e540111bd43e98291ce538e0e421",
+    "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1.json": "705a04a2cb13abe785f89175e5b79320977787f824c75e0b0bcea9fd7a48a403",
+    "6a9685b6087e59915fb6c8cbf6573a6b1ef7448d0a92e46326dc2d517c3f5000.json": "11452c21490a3e66e6e1694390c6ad3b47d4dd3edf759d092e42633ebf4dc6a7",
+    "772ea2f8f2adb11466784b20b217d77c714bc97ec59b021d831d42ad287bb9ca.json": "1309487d16cba6790be0a7c1fca7c34d7c5f7d000b4bc8f1677b9625c22ffd3a",
+    "7e06efa619dc7fbe91924702f3841422b7b1fb4ea610242a4c475b4266235273.json": "b1a7272e07e24afc8e31bab817f9d17b5b78ae057f777fcd624e83ba6c44a94a",
+    "8b21da0689ed836fd35f2672f1dbfe3e397b8f6d3dc71ff8a112877f03b856db.json": "4ea1685fc72a6158cc75ac6493758790b403c6861091bcc9588729be2bf43ebd",
+    "8bf64f4e468a2de8cbce9c769580a4a5b369c1df3c0840787035963f8ae769fc.json": "8792836d05adc3dc4fc7d953f1af3a0b5bbea29e2c8d2f877cf112c8baedc087",
+    "92def41cda759e6808c07e3e81902f8175305c3472ef3c85231f8f4e97d77e56.json": "c5739c5bf7b3a463ed2aeef8c6cabf8b75c55ead74ccf084fa199d13858ecdfa",
+    "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0.json": "d0a27dfd0a8a57d780e189639decfbf8f161a2d5786b40faf2c760a94d17bc94"
+  },
+  "eventsHashes": {
+    "event-25bc16804ea428ccce6421be.json": "e2a5805116c9ae871d2e74c179a57dfbb395a7f06d18910d2442d99687cfb8a8",
+    "event-323db75ca7b447670eda0420.json": "efa3e300f4ed1c7083af140d434455a264cf7a53c6d90ba9235f172acf9a905f",
+    "event-5e6bb1c96888e2eabd63640c.json": "ed83fa2121388fed5a7384a411418e9c53c84e13142920f7f5225daf66f3ae25",
+    "event-5e75d64c177c7410e3b2a347.json": "62aa36a11c1b012c5ec796325d0979e200373dfb1bff6ae773e6162f78d19822",
+    "event-77cbe1588afb9f27ae391bec.json": "4b4f6ff9107325478442c675b79a3229db00aa907b265508e6c4907ff4743aa3",
+    "event-9da1789936a842664219212e.json": "b9d82282aaff2a7adca7ef2c9aca885b2ecd695fc1edd13f91e2b4720fcdfb67",
+    "event-e44b151d7b8a1f7065c24190.json": "3606baafafd5db9cd0eeacbc6d80b26582442a96dd66dba74ebb7718be72322f",
+    "event-fcd2241eb2dc95fdb75e78a1.json": "7bf25fa0f5d9ada54ac7889b0f9002df4c1f81fc47a0ffa3c089f4805e2533d4"
+  }
+}

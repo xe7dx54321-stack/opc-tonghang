@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-02-anr-render-time",
+  "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+  "publishedAt": "2027-01-01T14:00:00Z",
+  "fact": {
+    "subject": "Tom’s Hardware",
+    "action": "拆解厂商渲染测试的计时范围与对照配置",
+    "object": "Apex Neural Rendering 超分辨率测试",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "Future plc",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090",
+    "originalUrl": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+    "originalPublishedAt": "2027-01-01T14:00:00Z",
+    "checkedAt": "2027-01-01T23:37:24.198Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090",
+      "kind": "fact",
+      "quote": "For the 30% number, Apex only timed the AI pass, and not the whole frame, on an RTX 5090 at 4K. The gain comes from DLAA — an Nvidia mode where the AI smooths edges but does not upscale. In that scenario, ANR took only 2.21 ms per frame, while DLSS required 2.83 ms. With upscaling, the Ultra Performance mode is 6% faster, the Quality and Balanced modes saw a 2% lead, and Performance actually saw a decline of 1%."
+    },
+    {
+      "snapshotId": "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090",
+      "kind": "fact",
+      "quote": "For DLAA, where Apex gets its up-to-30% claim, the default is Preset K, an older and lighter model : Nvidia’s guide shows K as lighter in Performance mode, where it takes 0.87 ms versus M’s 1.05 ms, at 4K on an RTX 5090."
+    },
+    {
+      "snapshotId": "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090",
+      "kind": "condition",
+      "quote": "In the best case, then, improvement is 0.62 ms per frame, which would, in theory, take a game from 100 FPS with DLSS to roughly 107, not the 130 you might expect. In modes that actually upscale, the upscaler’s improvement is reduced to 0.05 ms per frame at most."
+    },
+    {
+      "snapshotId": "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090",
+      "kind": "condition",
+      "quote": "DLSS currently comes in multiple AI models, which Nvidia refers to as presets. Apex tested its upscaler against Preset M in every mode, while ray reconstruction was tested against Preset F instead."
+    },
+    {
+      "snapshotId": "09861d12136d7c188d9a4f43ba10dbdc64e5d7d2f94b915786c160e1c3913090",
+      "kind": "background",
+      "quote": "Apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards."
+    }
+  ],
+  "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+  "source": "tomshardware",
+  "sourceTier": 2,
+  "fetchedAt": "2027-01-01T14:31:32.781Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "Apex Compute",
+    "ANR",
+    "NVIDIA",
+    "DLSS"
+  ],
+  "score": 0.65,
+  "displayTitle": "Apex 宣称渲染快近三成，测试只计原生 4K 下的抗锯齿耗时",
+  "summary": "Tom’s Hardware 核对 Apex Compute 的测试发现，RTX 5090 在原生 4K 下执行抗锯齿，ANR 耗时 2.21 毫秒，对照组为 2.83 毫秒。该组没有执行放大，且对照模型并非此模式的默认选项。",
+  "investorNote": "替换渲染组件的收益要看相同画质、默认配置下整帧省了多少时间。",
+  "narrative": "Tom’s Hardware 核对 Apex Compute 的测试发现，RTX 5090 在原生 4K 下执行抗锯齿，ANR 耗时 2.21 毫秒，对照组为 2.83 毫秒。该组没有执行放大，且对照模型并非此模式的默认选项。替换渲染组件的收益要看相同画质、默认配置下整帧省了多少时间。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "媒体核对的是 ANR 性能宣称所用的基准配置，不是显卡发布或独立复测。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-5e6bb1c96888e2eabd63640c",
+  "eventId": "event-5e6bb1c96888e2eabd63640c",
+  "occurrenceId": "occ-5e6bb1c96888e2eabd63640c",
+  "relatedItems": []
+}

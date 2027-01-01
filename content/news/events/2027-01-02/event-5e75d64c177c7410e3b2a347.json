@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5e75d64c177c7410e3b2a347",
+  "title": "美国联邦航空管理局取得空管 AI 供应商 ASI 的认股权证",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-5e75d64c177c7410e3b2a347",
+      "fact": {
+        "subject": "美国联邦航空管理局",
+        "action": "披露取得认股权证",
+        "object": "空管软件商 Air Space Intelligence",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-faa-asi-warrant",
+          "itemId": "2027-01-02-faa-asi-warrant",
+          "editionDate": "2027-01-02",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "relayer",
+          "publishedAt": "2027-01-01T00:27:13+00:00",
+          "title": "美国联邦航空管理局取得空管 AI 供应商 ASI 的认股权证"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

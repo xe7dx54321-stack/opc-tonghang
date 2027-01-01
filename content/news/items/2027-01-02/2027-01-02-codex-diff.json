@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-02-codex-diff",
+  "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "publishedAt": "2027-01-01T09:01:47+00:00",
+  "fact": {
+    "subject": "OpenAI",
+    "action": "确认客户端遗漏分析设置检查，关闭功能并部署服务端丢弃措施",
+    "object": "桌面端 Git 变更分析事件",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "The Decoder",
+    "role": "relayer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+    "originalUrl": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "originalPublishedAt": "2027-01-01T09:01:47+00:00",
+    "checkedAt": "2027-01-01T23:37:23.960Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "fact",
+      "quote": "OpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off. Two independent tests reveal the extent of the data leak. OpenAI has confirmed the bug and disabled the feature."
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "fact",
+      "quote": "OpenAI product manager Tibo Sottiaux confirmed the incident on X , attributing it to a bug introduced in June. \"The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks.\""
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "fact",
+      "quote": "He also outlined the changes OpenAI has made in response to the bug. \"We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\""
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "condition",
+      "quote": "According to both reports, the ChatGPT app only uploaded files when users opened it in an existing Git repository. Regular chats outside a Git project didn't trigger any uploads. So if you ar eregular user not using ChatGPT for coding work or using it for coding work but not with Github, you shold bei fine."
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "condition",
+      "quote": "\"First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\" As for the Git diffs themselves, Sottiaux said, \"The data reaches the servers, after which it goes unused.\""
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "background",
+      "quote": "Holton examined the app's code and tested the ARM64 version for macOS in an isolated virtual machine using synthetic files. In one test, he simply typed \"hi\" in the chat without attaching a file or asking the assistant to do anything."
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "background",
+      "quote": "Two seconds later, the app sent three unrelated test files from the project folder in plain text."
+    },
+    {
+      "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+      "kind": "background",
+      "quote": "The app uploaded Git diffs showing uncommitted changes to existing files, along with the contents of any new local files not excluded by .gitignore ."
+    }
+  ],
+  "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+  "source": "the-decoder",
+  "sourceTier": 2,
+  "fetchedAt": "2027-01-01T09:24:44.911Z",
+  "topic": [
+    "ai"
+  ],
+  "entities": [
+    "OpenAI",
+    "Codex",
+    "ChatGPT",
+    "Tibo Sottiaux"
+  ],
+  "score": 0.91,
+  "displayTitle": "OpenAI 停用桌面端代码变更上报，服务器丢弃相关事件",
+  "summary": "据 The Decoder 报道，开发者关闭分析和模型训练后，桌面应用仍会在 Git 项目中上传未提交的改动。OpenAI 产品经理称，处理代码差异的程序漏查了设置，相关功能已停用，服务器也改为丢弃这类事件。",
+  "investorNote": "企业验收编程助手时，数据能否离开电脑和能否用于训练，需要分开测试。",
+  "narrative": "据 The Decoder 报道，开发者关闭分析和模型训练后，桌面应用仍会在 Git 项目中上传未提交的改动。OpenAI 产品经理称，处理代码差异的程序漏查了设置，相关功能已停用，服务器也改为丢弃这类事件。企业验收编程助手时，数据能否离开电脑和能否用于训练，需要分开测试。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "这次涉及 OpenAI 客户端对代码变更的上报逻辑，与 Claude 的供应商收数无关。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-9da1789936a842664219212e",
+  "eventId": "event-9da1789936a842664219212e",
+  "occurrenceId": "occ-9da1789936a842664219212e",
+  "relatedItems": []
+}

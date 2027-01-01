@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "2027-01-02-nimbus-electrode",
+  "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+  "publishedAt": "2027-01-01T13:30:39+00:00",
+  "fact": {
+    "subject": "MarkTechPost",
+    "action": "用厂商公式重算缩小感应电极后的信号保留比例",
+    "object": "Sabi Nimbus-1 非接触脑电芯片",
+    "occurredAt": null
+  },
+  "sourceIdentity": {
+    "owner": "MarkTechPost",
+    "role": "observer"
+  },
+  "verification": {
+    "status": "verified",
+    "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+    "originalUrl": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+    "originalPublishedAt": "2027-01-01T13:30:39+00:00",
+    "checkedAt": "2027-01-01T23:37:24.113Z"
+  },
+  "evidence": [
+    {
+      "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+      "kind": "fact",
+      "quote": "Plate size matters. Sabi’s funding release describes sensors of 1 to 5 mm , not 3 cm. We applied Sabi’s formula to a 5 mm sensor. It keeps about 26% at 1 mm and 6.5% at 5 mm."
+    },
+    {
+      "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+      "kind": "fact",
+      "quote": "Driven-guard shielding and custom ESD protection cut input capacitance to 0.5 pF."
+    },
+    {
+      "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+      "kind": "condition",
+      "quote": "Sabi modeled a 3 cm plate held 1 to 5 mm off the scalp. Nimbus-1 keeps 71% to 93% of the signal. A 20 pF input keeps 6% to 24%. This is a capacitive divider calculation through air, not a human test. Sabi expects hair to couple better than air."
+    },
+    {
+      "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+      "kind": "condition",
+      "quote": "Noise figures use different gains, bandwidths and setups, so treat them as indicative. On raw noise, the ADS1299 datasheet is ahead. Nimbus-1’s advantage is capacitance."
+    },
+    {
+      "snapshotId": "18b664a3b07cb98c3730178d112f514b46003cc81899df0bb1ed9454786d4ca1",
+      "kind": "background",
+      "quote": "Nimbus-1 is a sensor ASIC from Sabi that amplifies and digitizes EEG without touching the scalp. Sabi is a startup building a brain-computer interface inside a baseball cap."
+    }
+  ],
+  "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+  "source": "marktechpost",
+  "sourceTier": 2,
+  "fetchedAt": "2027-01-01T15:33:06.813Z",
+  "topic": [
+    "semiconductor"
+  ],
+  "entities": [
+    "Sabi",
+    "Nimbus-1",
+    "MarkTechPost"
+  ],
+  "score": 0.73,
+  "displayTitle": "脑电电极缩至 5 毫米，Nimbus-1 的信号保留率估算从 93% 降至 26%",
+  "summary": "MarkTechPost 用 Sabi 的公式重算非接触脑电感应效果。隔着 1 毫米空气，3 厘米感应板的信号保留率约 93%，换成 5 毫米电极约为 26%。两者均为模型计算。",
+  "investorNote": "评估高密度脑电帽，重点是产品实际电极尺寸下的信噪比，而非大感应板的理论上限。",
+  "narrative": "MarkTechPost 用 Sabi 的公式重算非接触脑电感应效果。隔着 1 毫米空气，3 厘米感应板的信号保留率约 93%，换成 5 毫米电极约为 26%。两者均为模型计算。评估高密度脑电帽，重点是产品实际电极尺寸下的信噪比，而非大感应板的理论上限。",
+  "eventRelation": {
+    "type": "UNRELATED",
+    "reason": "新信息是媒体按小尺寸重算的结果，非芯片首发或人体试验。"
+  },
+  "duplicateOf": null,
+  "clusterId": "event-fcd2241eb2dc95fdb75e78a1",
+  "eventId": "event-fcd2241eb2dc95fdb75e78a1",
+  "occurrenceId": "occ-fcd2241eb2dc95fdb75e78a1",
+  "relatedItems": []
+}

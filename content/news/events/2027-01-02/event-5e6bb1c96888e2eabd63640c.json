@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-5e6bb1c96888e2eabd63640c",
+  "title": "Apex 宣称渲染快近三成，测试只计原生 4K 下的抗锯齿耗时",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-5e6bb1c96888e2eabd63640c",
+      "fact": {
+        "subject": "Tom’s Hardware",
+        "action": "拆解厂商渲染测试的计时范围与对照配置",
+        "object": "Apex Neural Rendering 超分辨率测试",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-anr-render-time",
+          "itemId": "2027-01-02-anr-render-time",
+          "editionDate": "2027-01-02",
+          "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "observer",
+          "publishedAt": "2027-01-01T14:00:00Z",
+          "title": "Apex 宣称渲染快近三成，测试只计原生 4K 下的抗锯齿耗时"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

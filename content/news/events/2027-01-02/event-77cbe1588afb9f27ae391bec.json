@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-77cbe1588afb9f27ae391bec",
+  "title": "Agility CEO 谈借壳上市：交付 3 亿美元合同是原因之一",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-77cbe1588afb9f27ae391bec",
+      "fact": {
+        "subject": "Agility Robotics 首席执行官 Peggy Johnson",
+        "action": "在采访中解释选择 SPAC 的履约资金动因",
+        "object": "3 亿美元合同与融资方式",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-agility-contract",
+          "itemId": "2027-01-02-agility-contract",
+          "editionDate": "2027-01-02",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "source": "techcrunch",
+          "owner": "TechCrunch",
+          "role": "observer",
+          "publishedAt": "2027-01-01T17:00:00+00:00",
+          "title": "Agility CEO 谈借壳上市：交付 3 亿美元合同是原因之一"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

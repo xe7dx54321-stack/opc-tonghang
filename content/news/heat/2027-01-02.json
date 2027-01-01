@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "windowHours": 48,
+  "events": [
+    {
+      "id": "candidate-de4c59d65546d491bfe9",
+      "title": "Anthropic 披露向 Sift 误传 Claude 标题等数据",
+      "summary": "Anthropic 表示正在与反欺诈供应商 Sift 删除误传数据。",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "name": "the-decoder.com",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift"
+        }
+      ],
+      "memberUrls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift"
+      ]
+    }
+  ]
+}

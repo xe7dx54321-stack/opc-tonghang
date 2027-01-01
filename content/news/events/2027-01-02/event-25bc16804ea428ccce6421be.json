@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "event-25bc16804ea428ccce6421be",
+  "title": "Frore 确认 AirJet Mini G3 标称散热 10 瓦，留给处理器的是 8.8 瓦",
+  "firstSeen": "2027-01-02",
+  "editionDate": "2027-01-02",
+  "occurrences": [
+    {
+      "id": "occ-25bc16804ea428ccce6421be",
+      "fact": {
+        "subject": "Frore Systems",
+        "action": "向媒体确认散热指标包含自身功耗",
+        "object": "AirJet Mini G3 净散热能力",
+        "occurredAt": null
+      },
+      "firstSeen": "2027-01-02",
+      "reports": [
+        {
+          "ref": "2027-01-02/2027-01-02-airjet-net-cooling",
+          "itemId": "2027-01-02-airjet-net-cooling",
+          "editionDate": "2027-01-02",
+          "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+          "source": "tomshardware",
+          "owner": "Future plc",
+          "role": "observer",
+          "publishedAt": "2027-01-01T16:00:00Z",
+          "title": "Frore 确认 AirJet Mini G3 标称散热 10 瓦，留给处理器的是 8.8 瓦"
+        }
+      ]
+    }
+  ],
+  "lastSeen": "2027-01-02"
+}

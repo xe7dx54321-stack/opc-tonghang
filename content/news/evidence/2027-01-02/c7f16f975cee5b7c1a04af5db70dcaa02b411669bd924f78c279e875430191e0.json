@@ -1,0 +1,19 @@
+{
+  "snapshotId": "c7f16f975cee5b7c1a04af5db70dcaa02b411669bd924f78c279e875430191e0",
+  "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "publishedAt": "2027-01-01T09:01:47+00:00",
+  "publishedAtQuote": "2027-01-01T09:01:47+00:00",
+  "retrievedAt": "2027-01-01T23:37:23.960Z",
+  "method": "agent-tool",
+  "contentHash": "1da1ec261f2672827ba55f2cb911febb3bce09fec4ddf92c8f6e274d2497dd5d",
+  "quotations": [
+    "OpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off. Two independent tests reveal the extent of the data leak. OpenAI has confirmed the bug and disabled the feature.",
+    "OpenAI product manager Tibo Sottiaux confirmed the incident on X , attributing it to a bug introduced in June. \"The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks.\"",
+    "He also outlined the changes OpenAI has made in response to the bug. \"We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\"",
+    "According to both reports, the ChatGPT app only uploaded files when users opened it in an existing Git repository. Regular chats outside a Git project didn't trigger any uploads. So if you ar eregular user not using ChatGPT for coding work or using it for coding work but not with Github, you shold bei fine.",
+    "\"First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\" As for the Git diffs themselves, Sottiaux said, \"The data reaches the servers, after which it goes unused.\"",
+    "Holton examined the app's code and tested the ARM64 version for macOS in an isolated virtual machine using synthetic files. In one test, he simply typed \"hi\" in the chat without attaching a file or asking the assistant to do anything.",
+    "Two seconds later, the app sent three unrelated test files from the project folder in plain text.",
+    "The app uploaded Git diffs showing uncommitted changes to existing files, along with the contents of any new local files not excluded by .gitignore ."
+  ]
+}
